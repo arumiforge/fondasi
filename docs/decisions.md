@@ -295,3 +295,24 @@ it follows. Madrasah apps use the same structure until the Ditjen Pendis guideli
 from JDIH Kota Surabaya because the ministry's Ruang GTK entry links the wrong file. The guide's worked examples keep
 their invented pupil names as printed (fictional, not personal data). Version = the newest dated source (KMA
 1503/2025), as in `mapel`.
+
+## F-046 — Typing practice module: levels by skill, presentation by age (2026-11-29)
+Status: accepted (user, 2026-11-29: "setuju, tulis spesifikasinya")
+Context: The user wants a module in the school apps that adapts an online typing tutor (typing.com): learning to
+type, practice, grouping by age, a profile per student and progress tracking, without games. Interview answers: PC
+lab and laptops with a physical keyboard; SD/MI kelas 1–6 and SMP/MTs first; teachers give assignments, targets and
+grades; "chart bukan chat" (charts, no chat). The user then pointed out that grouping by class fails in some regions,
+where SMP students still need the level of SD kelas 1–3 or 4–6.
+Decision: `docs/typing-practice.md` specifies the module (catalog `ADM-39`). What a student practises is set by a
+**level** (Tingkat 1–8, keys and skills) from a placement test, passing levels and the teacher, never by class. The
+class only sets the **age group** (SD awal, SD atas, SMP; SMA/SMK later), which decides presentation, vocabulary,
+session length and the speed needed to pass. Accuracy needed is the same for all. Students never see a class equivalent
+("setara kelas …") or rankings. Measurement is shared by every app (5 characters per word, corrected errors still count,
+pauses over 15 s excluded, paste rejected). The server checks summaries and only flags implausible ones. Keystroke logs
+exist only for graded tests and are deleted after recompute and lock (≤ 30 days). Grades default to each student's own
+level target: nilai = 100 × (0.6 × accuracy part + 0.4 × speed part), tuntas at the school's KKTP, exported to ADM-11.
+Lab computers use a teacher-started lab session with a class code and a 4-digit PIN (pictures for SD awal); this
+exception to the password rules holds only inside such a session, for one class, at most 2 hours, for this module
+only. Pass criteria are starting values to calibrate after a pilot. Lessons and word banks are written in Indonesian
+by Arumi Studios, nothing copied from other tutors, and become the planned Fondasi content set `latihan-mengetik`.
+Apps build the module (F-015).

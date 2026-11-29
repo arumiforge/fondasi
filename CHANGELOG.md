@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `docs/typing-practice.md` (F-046): typing practice module *Latihan mengetik* (catalog `ADM-39`, source `Pr P-02`
+  typing.com public pages). Eight skill levels independent of class, presentation by age group (SD awal, SD atas,
+  SMP), pass criteria per level and age group (starting values), placement test, shared measurement rules, server
+  checks, charts for students, teachers, headteachers and parents, assignments, targets and a grade formula with
+  export to ADM-11, lab sessions with class code and PIN, data tables and retention, phases, minimum tests; follow-up
+  content set `latihan-mengetik`. Linked from `CLAUDE.md`, `docs/README.md` and `docs/school-admin.md`.
 - `asesmen-rapor` 2025-09-22 (F-045; ADM-11): assessment and report-card rules from Panduan Pembelajaran dan Asesmen
   Edisi Revisi 2025 (BSKAP), Permendikbudristek 21/2022, Permendikdasmen 10/2025 (SKL) and 13/2025, KMA 1503/2025:
   the 8 profile dimensions with SKL per level, formatif/sumatif rules, achievement criteria, final-grade options with

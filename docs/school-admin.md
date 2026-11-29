@@ -75,6 +75,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-12 | Kalender pendidikan | School calendar on top of the national and provincial layers: holidays, exams, report days, school events | wakasek, semua | R | `tahun-ajaran`, `libur-nasional`, `kaldik-jateng`, `kaldik-madrasah-jateng` | Inti | Re `kaldik-jateng`, `kaldik-madrasah-jateng` |
 | ADM-13 | Supervisi dan kinerja guru | Classroom supervision schedules, observation notes, follow-up, teacher performance records | kepala sekolah, wakasek, guru | P | — | Tambahan | usulan |
 | ADM-14 | Latihan soal untuk siswa | Public or class practice questions, no login needed for public sets | siswa | R | `kerangka-tka` (sample questions) | Tambahan | Pr P-01; Re `kerangka-tka` |
+| ADM-39 | Latihan mengetik | Ten-finger typing lessons by skill level (not by class), presented per age group; placement test, speed tests, profile and charts per student, assignments, targets and grades for teachers, lab sessions; no games, no chat. Full specification: `typing-practice.md` (F-046) | siswa, guru, wali kelas, kepala sekolah, orang tua | P | `typing-practice.md`; content set `latihan-mengetik` (planned) | Tambahan | Pr P-02 |
 
 ### Kesiswaan
 
@@ -201,6 +202,7 @@ How to record what a school does today, so observations can be compared:
 | ID | Service | Read | Pages read | Taken |
 | --- | --- | --- | --- | --- |
 | P-01 | SiTuntas (situntas.id), web app for school administration | 2026-11-28 | home, harga, syarat-ketentuan, tentang | Public list of modules and their purpose |
+| P-02 | Typing.com, online typing tutor with a teacher portal | 2026-11-29 | home, teachers (the student lessons page shows no content without signing in) | Schools use typing tutors with classes, assigned lessons and tests, speed and accuracy minimums, practice-time goals, automatic grading thresholds and reports. Its lessons are grouped by grade; ADM-39 groups them by skill level instead (F-046) |
 
 Add other services the same way (public pages only, date read). Comparing several services shows which tasks are
 common and which are one vendor's idea.
