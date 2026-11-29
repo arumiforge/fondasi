@@ -82,7 +82,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-15 | Presensi siswa | Daily and per-lesson attendance: by the teacher, by QR card, or by face recognition; recap per class and per month; notice to parents | guru, wali kelas, piket, orang tua | P, **S** with face recognition | `school-data.md`; see "Attendance with biometrics" | Inti | Pr P-01 |
 | ADM-16 | Poin pelanggaran dan prestasi | Rule breaches and achievements as points, thresholds that trigger a warning letter or a call to parents | wali kelas, BK, wakasek kesiswaan, orang tua | S | `school-data.md` | Inti | Pr P-01 |
-| ADM-17 | Pembiasaan karakter | Daily habits (for example the 7 Kebiasaan Anak Indonesia Hebat) filled or signed by parents, recap per class | orang tua, wali kelas | P | list of habits still missing (follow-up 4) | Inti | Pr P-01 |
+| ADM-17 | Pembiasaan karakter | Daily habits (for example the 7 Kebiasaan Anak Indonesia Hebat) filled or signed by parents, recap per class | orang tua, wali kelas | P | `kebiasaan-anak-hebat` (F-044) | Inti | Pr P-01 |
 | ADM-18 | Piket guru | Duty roster, duty log: late students, permits to leave, incidents | guru piket, wakasek | P | — | Lanjutan | Pr P-01 |
 | ADM-19 | Ekstrakurikuler dan OSIS | Groups, members, schedules, attendance, grades for the report, certificates with QR | pembina, siswa | P | `web-baseline.md` §11 (QR) | Lanjutan | Pr P-01 |
 | ADM-20 | Pemilihan OSIS | Candidates and voting for the student council, one vote per student, results after closing | siswa, pembina OSIS | P | `web-baseline.md` (permissions, audit log) | Tambahan | Pr P-01 |
@@ -173,8 +173,8 @@ Gaps the catalog shows. Each one becomes its own PR, with a decision when it nee
 3. **Archive classification codes**: done 2026-11-29 (`klasifikasi-arsip`, Permendagri 83/2022 and KMA 44/2010,
    F-043). Still open: a newer Kemenag KMA if one exists (R-20), the letter-number layout (tata naskah dinas) and
    retention schedules (JRA) (ADM-24).
-4. **Character habits**: the 7 Kebiasaan Anak Indonesia Hebat with their indicators, from the ministry's official
-   guideline (ADM-17).
+4. **Character habits**: done 2026-11-29 (`kebiasaan-anak-hebat`, SEB 1/2025 and the six guides, F-044). Still
+   open: SE Sesjen 14/2025 (R-21) and the per-habit tips (ADM-17).
 5. **Assessment and report rules**: the parts of the official assessment guideline that a report tool needs, such as
    the report's sections and the description rules (ADM-11).
 

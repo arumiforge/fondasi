@@ -265,3 +265,17 @@ Printed code errors that break the printed hierarchy are stored as the code the 
 printed one kept in `printed_code` and the reason in `errata` (a resolved erratum, F-031); labels stay as printed.
 Section A (Kemendagri itself) is kept for completeness. Letter-number layout (tata naskah dinas) and retention
 schedules (JRA) are separate follow-ups.
+
+## F-044 — `kebiasaan-anak-hebat`: every printed variant kept; the guides' 2/3 rule by default (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-17 (F-040) records the 7 habits. The SEB and the six guides name two habits Beribadah and
+Bermasyarakat; the recap forms and the ministry's RCHK workbook print Taat Beribadah and Aktif Bermasyarakat.
+Definitions differ slightly between guides. The guides call a month "sudah terbiasa" at ≥ 2/3 of its days; RCHK uses
+three categories (> 20, 11–20, < 11 days).
+Decision: The set stores every printed variant with its documents and picks none. Apps show `label` and the
+definition of the child's level (the parents' guide on parent screens) and use `label_recap` in recap exports.
+Monthly conclusions use the guides' rule (two categories, ≥ 2/3 of the days of that month) by default; the RCHK
+categories are used only for export to the RCHK workbook. Journals are personal data about a child
+(`docs/school-data.md`). Version = the SEB's date (2025-01-16), since the guides are dated only "Maret 2025". The
+guides are large, so they are pinned by SHA-256 and fetched by the converter instead of kept. Per-habit tips for
+teachers and parents are left for a later version.

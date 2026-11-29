@@ -5,6 +5,13 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `kebiasaan-anak-hebat` 2025-01-16 (F-044; ADM-17): Gerakan 7 Kebiasaan Anak Indonesia Hebat from SEB 1/2025 (three
+  ministers) and the six Kemendikdasmen guides (PAUD, SD, SMP, SMA/SMK, SLB, Orang Tua/Wali; Maret 2025): 7 habits
+  with every printed definition variant, wake-up and sleep times, Catatan Harian rules per level, the 7-step
+  mechanism, the official journal, reflection and teacher forms, the RCHK recap workbook (three day-count
+  categories); 303 text units checked against the PDFs, 41 read on page images, 5 errata, 4 conflicts kept side by
+  side (F-031). The guides (79 MB) are pinned by SHA-256 and fetched by `tools/converters/kebiasaan-anak-hebat.py`;
+  only the SEB is kept. SE Sesjen 14/2025 not reachable (R-21).
 - `klasifikasi-arsip` 2022-09-12 (F-043; ADM-24): archive classification codes for letter numbers. Permendagri
   83/2022 sections A and B (3,981 codes; B Pemerintah Daerah 2,988, education 400.3 with 78 codes; 10 printed code
   errors resolved with `printed_code` kept, 3 labels kept as printed) and KMA 44/2010 Kemenag (174 codes, hand
