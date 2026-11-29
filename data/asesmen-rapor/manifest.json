@@ -1,0 +1,27 @@
+{
+ "version": "2025-09-22",
+ "description": "Assessment and report-card rules for an internal grades-and-report tool (ADM-11): the 8 dimensi profil lulusan with their descriptions and the graduate competencies per level (PAUD, SD, SMP, SMA, SMK); the assessment standard (principles, procedure, formatif and sumatif, reporting, promotion and graduation); the guide's assessment forms, achievement criteria and their approaches, techniques and instruments, SMK assessments (PKL, UKK, ujian unit kompetensi), processing into the final grade (options and worked examples, recomputed), the report's minimum components (SD–SMK, PAUD), the numbered report format with fill-in rules, description rules, report templates per level (PAUD, SD Fase A with and without numbers, SD, SMP, SMA X and XI, SDLB, Paket A), promotion and graduation; madrasah assessment principles and forms (KMA 1503/2025); what is left to the school (school_decides); errata.",
+ "status": "partial: Kemendikdasmen rules ready; madrasah report details wait for the Ditjen Pendis guideline, kokurikuler report details for Panduan Kokurikuler 2025 (not on a reachable official host)",
+ "source": "Panduan Pembelajaran dan Asesmen Edisi Revisi 2025 (BSKAP, Juli 2025), Permendikbudristek 21/2022 (2022-04-26), Permendikdasmen 10/2025 (2025-06-10), Permendikdasmen 13/2025 (2025-07-15) and KMA 1503/2025 (2025-09-22). Raw PDFs and SOURCE.txt in sources/asesmen-rapor/ (13/2025 and KMA 1503/2025 in sources/mapel/)",
+ "licence": "Public government documents",
+ "procedure": "Transcribed by hand into tools/converters/asesmen-rapor.py; python3 -I tools/converters/asesmen-rapor.py sources/asesmen-rapor data checks the SHA-256 of every PDF, checks every Indonesian text unit against the text layer of its document (letters and digits; running heads and page numbers removed) and the guide's units against their PDF page, recomputes the guide's worked examples (weighting, percentage, average, per-goal marks, rubric conversion), checks that each erratum is printed on its page and kept in the data, then writes asesmen-rapor.json. KMA 1503/2025 is scanned: its two passages were read on page images. Printing errors are kept and listed (F-031). The guide is guidance, not a regulation: what it leaves to the teacher or school is marked school_decides. Version = date of the newest source (KMA 1503/2025); the main document, the guide, is dated only 'Juli 2025'.",
+ "counts": {
+  "dimensions": 8,
+  "skl_levels": 5,
+  "standar_penilaian_rules": 25,
+  "report_format_fields": 17,
+  "report_minimum_components_sd_smk": 12,
+  "report_minimum_components_paud": 8,
+  "report_templates": 8,
+  "worked_examples": 6,
+  "school_decides": 12,
+  "errata": 5
+ },
+ "files": [
+  "asesmen-rapor.json"
+ ],
+ "format": {
+  "asesmen-rapor.json": "sources{PPA,P21,P10,P13,KMA}; in_force_note; profil_lulusan{source,intro,dimensions[{no,huruf,key,label,description,skl{PAUD,SD,SMP,SMA,SMK}}],skl_pairing_note,levels[{level,ref,applies_to,intro,aspects?}],focus[],graduation[],kokurikuler{rules[]}}; standar_penilaian{rules[{topic,ref,text,items?}]}; ekstrakurikuler{rules[]}; panduan{scope,dimensions,principles[],jenis_asesmen{forms[{key,label,definition,kinds?,rules[]}],diagnostik,functions,remedial_pengayaan[]},kriteria{intro[],approaches_text,approaches[],interval_example{rows[{min,max,text}]},discretion},instrumen[],teknik[],teknik_rules[],smk[],pengolahan{rules[],options_text,options[],qualitative_scale_example,closing,worked_examples[]},rapor{general[],minimum_components[],format{fields[{no,section,label,fill}],absence_rows[],place_date,signatures[],notes[]},description{intro,rule,options[],phrasing_in_examples},rules[],other_forms[],templates[{key,levels,page,title,subtitle?,identity[],columns?,groups?,parts?,sections?,signatures[],notes?,note?}],templates_note},kenaikan_kelas{heading,rule,aspects[],rules[],issues_example[]},kelulusan{heading,aspects[],rules[]}}; madrasah{dimensions,assessment{definition,principles[],forms,techniques,further_rules},pending}; school_decides[{topic,path}]; summary_for_apps{final_grade,scale_predicate,report_sections_sd_smk,promotion_graduation}; errata[{doc,page,printed,status,reason}]. Printed text units are objects {page,text,school_decides?,levels?}; page is the PDF page of the guide (printed page + 8). example: true marks the guide's examples; school_decides: true marks what the guide leaves to the teacher or school. English only in note/notes/summary fields."
+ },
+ "related": "ADM-11 (Nilai dan rapor) in docs/school-admin.md, follow-up 5; subjects and phases from mapel, learning outcomes (CP) from capaian-pembelajaran, school years and semesters from tahun-ajaran, ekstrakurikuler and kokurikuler JP from mapel. An internal report tool does not replace e-Rapor: it exports in the form e-Rapor accepts (docs/school-admin.md, Grades and reports)."
+}

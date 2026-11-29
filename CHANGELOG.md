@@ -5,12 +5,43 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
-- `docs/typing-practice.md` (F-041): typing practice module *Latihan mengetik* (catalog `ADM-39`, source `Pr P-02`
+- `docs/typing-practice.md` (F-046): typing practice module *Latihan mengetik* (catalog `ADM-39`, source `Pr P-02`
   typing.com public pages). Eight skill levels independent of class, presentation by age group (SD awal, SD atas,
   SMP), pass criteria per level and age group (starting values), placement test, shared measurement rules, server
   checks, charts for students, teachers, headteachers and parents, assignments, targets and a grade formula with
   export to ADM-11, lab sessions with class code and PIN, data tables and retention, phases, minimum tests; follow-up
   content set `latihan-mengetik`. Linked from `CLAUDE.md`, `docs/README.md` and `docs/school-admin.md`.
+- `asesmen-rapor` 2025-09-22 (F-045; ADM-11): assessment and report-card rules from Panduan Pembelajaran dan Asesmen
+  Edisi Revisi 2025 (BSKAP), Permendikbudristek 21/2022, Permendikdasmen 10/2025 (SKL) and 13/2025, KMA 1503/2025:
+  the 8 profile dimensions with SKL per level, formatif/sumatif rules, achievement criteria, final-grade options with
+  recomputed worked examples, rapor minimum components (12 SD–SMK, 8 PAUD), numbered format and templates per level,
+  promotion and graduation, the 12 things each school decides; 5 errata. Partial: madrasah report details and the
+  Panduan Kokurikuler 2025 wait for a browser run (R-22).
+- `kebiasaan-anak-hebat` 2025-01-16 (F-044; ADM-17): Gerakan 7 Kebiasaan Anak Indonesia Hebat from SEB 1/2025 (three
+  ministers) and the six Kemendikdasmen guides (PAUD, SD, SMP, SMA/SMK, SLB, Orang Tua/Wali; Maret 2025): 7 habits
+  with every printed definition variant, wake-up and sleep times, Catatan Harian rules per level, the 7-step
+  mechanism, the official journal, reflection and teacher forms, the RCHK recap workbook (three day-count
+  categories); 303 text units checked against the PDFs, 41 read on page images, 5 errata, 4 conflicts kept side by
+  side (F-031). The guides (79 MB) are pinned by SHA-256 and fetched by `tools/converters/kebiasaan-anak-hebat.py`;
+  only the SEB is kept. SE Sesjen 14/2025 not reachable (R-21).
+- `klasifikasi-arsip` 2022-09-12 (F-043; ADM-24): archive classification codes for letter numbers. Permendagri
+  83/2022 sections A and B (3,981 codes; B Pemerintah Daerah 2,988, education 400.3 with 78 codes; 10 printed code
+  errors resolved with `printed_code` kept, 3 labels kept as printed) and KMA 44/2010 Kemenag (174 codes, hand
+  transcribed from the official scan and checked against its OCR; 6 errata), with the scheme per school type in the
+  manifest. `tools/converters/klasifikasi-arsip.py` checks unique codes, parents, gapless numbering and the total
+  against an independent count of the text.
+- `komponen-bosp` 2026-02-05 (F-042; ADM-29): Dana BOSP components from Permendikdasmen 8/2026 (Juknis BOSP, revokes
+  8/2025). 3 funds, 10 component sets, 51 components with 239 Lampiran I examples; the book share (min 5 %/10 %),
+  maintenance (max 20 %) and honor limits (negeri/swasta) with their conditions; report deadlines, late-report cuts
+  and cut-offs; 15 + 5 prohibitions; Lampiran II stages; 42 articles as printed; 12 errata (3 unresolved). No
+  account codes (the regulation prints none). Source: the Biro Hukum SALINAN as a regency education office
+  publishes it, since the ministry's copy is not reachable from the cloud; byte comparison and ARKAS lists in R-19.
+  `tools/converters/komponen-bosp.py` checks every count and re-reads the text with pdfplumber.
+- `skema-ptk` 2026-11-29 (F-041; ADM-02, ADM-25): staff data schema like `skema-siswa`. 89 fields in 12 groups, 23
+  detail tables aligned with the 21 Dapodik GTK categories plus teaching and documents, sensitivity per field, each
+  field mapped to the Dapodik PTK form, the Daftar Guru/Tendik and Rekap Pembelajaran columns and getGtk;
+  `tools/converters/skema-ptk.py` refuses to build unless every Dapodik item is mapped or listed as not mapped. 30 of
+  37 option lists wait for R-07 (pangkat/golongan from BKN later).
 - `docs/school-admin.md` (F-040): school administration feature catalog. 38 features (`ADM-01`…ADM-38) in six
   groups (data induk, kurikulum dan pembelajaran, kesiswaan, tata usaha, keuangan, komunikasi), each with users,
   data sensitivity, Fondasi rules and data sets, a priority and its basis (online services, field observation,

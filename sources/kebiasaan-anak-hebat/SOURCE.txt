@@ -1,0 +1,55 @@
+`kebiasaan-anak-hebat` (built into data/kebiasaan-anak-hebat by tools/converters/kebiasaan-anak-hebat.py) — Gerakan
+Tujuh Kebiasaan Anak Indonesia Hebat (7 KAIH), catalog feature ADM-17. All files retrieved 2026-11-29 from
+Kemendikdasmen's own sites or from Google Drive links that the ministry's page publishes. Public government documents.
+
+Kept here
+SEB_1_Tahun_2025_Penguatan_Pendidikan_Karakter_melalui_Pembiasaan_di_Satuan_Pendidikan.pdf  5 pages, 324,539 bytes
+  SHA-256 bfa4626a6723ccf43d6296f288204a931a2978de314b54b35b053ac9c925974a
+  Surat Edaran Bersama Menteri Pendidikan Dasar dan Menengah Nomor 1 Tahun 2025, Menteri Dalam Negeri Nomor
+  800.2.1/225/SJ, dan Menteri Agama Nomor 1 Tahun 2025 tentang Penguatan Pendidikan Karakter melalui Pembiasaan di
+  Satuan Pendidikan; ditetapkan di Jakarta, 16 Januari 2025. Scan (JDIH Kemendikbud stamp) with an OCR layer.
+  https://cerdasberkarakter.kemendikdasmen.go.id/wp-content/uploads/2026/08/SEB-No.-1-Tahun-2025-PPKPSP.pdf
+  (linked from https://cerdasberkarakter.kemendikdasmen.go.id/seb-gerakan-tujuh-kebiasaan/); byte-identical copy at
+  https://www.kemendikdasmen.go.id/download/file/1393
+
+Not kept (11–19 MB each; the converter downloads them into its cache folder and checks the SHA-256)
+The six guides "Panduan Penerapan Gerakan Tujuh Kebiasaan Anak Indonesia Hebat", Kemendikdasmen (Kata Pengantar
+signed by the Sekretaris Jenderal, "Maret 2025"), published on
+https://cerdasberkarakter.kemendikdasmen.go.id/gerakan7kebiasaan/#panduan (download buttons behind a form; the files
+are served directly from wp-content/uploads/2025/07/):
+  BUKU-PANDUAN-JENJANG-PAUD-7KAIH.pdf                         86 pages  11,477,331 bytes
+    SHA-256 5e5c64cfd0adb5227019c0d3475c4f9c835091328815b4d6425f305db545118d
+  BUKU-PANDUAN-PENERAPAN-GERAKAN-7KAIH-JENJANG-SD.pdf         89 pages  12,872,171 bytes
+    SHA-256 35e5841eddf81c2eec9392f38b85652bacb774ee85ddc474d27f015fdda80eab
+  BUKU-PANDUAN-PENERAPAN-GERAKAN-7KAIH-JENJANG-SMP.pdf        87 pages  11,062,625 bytes
+    SHA-256 db4f53dc2bc38d816fecf90cb6a951f82ad9bd7663c8656cc900356f31aa2340
+  BUKU-PANDUAN-PENERAPAN-GERAKAN-7KAIH-JENJANG-SMA.pdf        88 pages  12,408,217 bytes  (SMA/SMK)
+    SHA-256 3487cc6168410ead88df6302932406abd94a251c15a0bd33385044f0554daf74
+  BUKU-PANDUAN-PENERAPAN-GERAKAN-7KAIH-UNTUK-ORANG-TUA.pdf    84 pages  12,456,423 bytes
+    SHA-256 d9c519ce56d2c1a484c2c36d877fd353287654b69f1a7eff199ffdd4d7acc20f
+  SLB guide: https://s.id/panduan7kaih_SLB (the official page's "Unduh Panduan SLB") -> Google Drive file
+    1BFGZ4MGKP_AhWYHt5FGpSOld_L_pRUOS; saved as BUKU-PANDUAN-PENERAPAN-GERAKAN-7KAIH-SLB.pdf
+                                                              112 pages  19,097,091 bytes
+    SHA-256 2f1f6544c16054ddd3d65bd3d6dc7d2f3d13640961f4707314c0a945baf1e0fe
+
+Templates folder https://bit.ly/template7kaih (printed in every guide's Lampiran) -> Google Drive folder
+1TCxL5egwEXvzl8tzN9YRJlmA1Tu5QK-M (listed 2026-11-29). Not needed to build; pinned here:
+  1. PAUD - Template 7 KAIH.pdf and 2. SD (kelas 1-4) - Template 7 KAIH.pdf (same bytes)   8,064,882 bytes
+    SHA-256 fec3e2e2bd8500de55152c2a307c98d4a0194451020f08e3a2a11d0017222457
+  3. SD (kelas 5-6), 4. SMP, 5. SMA & SMK - Template 7 KAIH.pdf (same bytes)                7,695,848 bytes
+    SHA-256 3d4e655db1748513fd371eeae9aecc8f85f186105506c0b209c59db5675af6e9
+  Rekapitulasi Catatan Harian Kelas (RCHK) Rombel.rar                                      8,292,243 bytes
+    SHA-256 07b4411d119e0b51f40c33b28423d4da7fa0e6b0a4e5989005a2b16a99181fb7
+    contains TANPA MAKRO_RCHK_NPSN_ROMBEL_TAHUNAJARANMULAI.xlsx (SHA-256
+    8bc7610e2f79245d2fd06a2e950e2d28537337bb463db03c5008c69bda8d54f3), the .xlsm, VERSI CETAK.xlsx, FLOW RCHK.png
+    and "Panduan Rekapitulasi Catatan Harian Kelas (RCHK).pdf" (Pusat Penguatan Karakter). The `rchk` part of the
+    data was read from the .xlsx without macros with openpyxl (sheets, labels, validation, category formulas);
+    the workbook's file properties name a person, which is not copied.
+
+Referenced, not retrieved
+  Surat Edaran Sekretaris Jenderal Nomor 14 Tahun 2025 tentang Optimalisasi Pelaksanaan Gerakan Tujuh Kebiasaan Anak
+  Indonesia Hebat di Satuan Pendidikan (announced 2025-09-12): its only official copy
+  (https://s.id/se_optimalisasi7kaih -> jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/SE_SESJEN_No_14_Tahun_
+  2025_...pdf) does not answer from this environment. Nothing from it is in the data.
+
+Licence: public government documents (Kemendikdasmen; SEB of three ministers).

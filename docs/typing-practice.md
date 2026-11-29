@@ -1,4 +1,4 @@
-# Typing practice module — Latihan mengetik (ADM-39, F-041)
+# Typing practice module — Latihan mengetik (ADM-39, F-046)
 
 A module that teaches students to type with ten fingers and tracks their progress, for any Arumi Studios app that
 serves schools. It covers lessons, free practice and speed tests, a profile per student, charts, and assignments,
@@ -224,7 +224,7 @@ Lab computers are shared, and kelas 1–3 students cannot type a password yet. S
 4. Five wrong PINs lock the student until the teacher resets the PIN. Rate limits per session and per computer.
 
 The PIN is weaker than the password rules of `web-baseline.md` §1. This is accepted only because it works inside a lab
-session started by a signed-in teacher, for one class, for a short time, and only for this module (F-041). Outside the
+session started by a signed-in teacher, for one class, for a short time, and only for this module (F-046). Outside the
 lab (a laptop at home), students sign in the normal way of the app.
 
 ## Pages and URLs

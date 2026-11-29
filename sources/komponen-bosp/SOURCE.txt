@@ -1,0 +1,30 @@
+`komponen-bosp` (built into data/komponen-bosp by tools/converters/komponen-bosp.py) — Dana BOSP technical guideline.
+Public government documents. Retrieved 2026-11-29.
+
+Permendikdasmen_No_8_Tahun_2026_Juknis_Pengelolaan_Dana_BOSP.pdf  46 pages, 348,858 bytes
+  SHA-256 f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c
+  Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2026 tentang Petunjuk Teknis Pengelolaan Dana
+  Bantuan Operasional Satuan Pendidikan. Set 2026-02-05, promulgated and in force 2026-02-06, Berita Negara 2026
+  Nomor 89. Revokes Permendikdasmen 8/2025 (BN 2025 Nomor 325) (Pasal 75). SALINAN "sesuai dengan aslinya" of the
+  Kepala Biro Hukum Kemendikdasmen; Word export (PDF metadata: Microsoft Word 2019, created 2026-02-10), clean
+  text layer. Downloaded from https://drive.google.com/file/d/1dRJ-m9LhXnvhlaJgBJbd5zsNXORsKKE_/view, the link
+  published by Dinas Pendidikan Kabupaten Lebak on its own page
+  https://disdik.lebakkab.go.id/berita/detail/pahami-juknis-bosp-2026-kelola-dana-tepat-sasaran (2026-02-13).
+
+Tried and not reachable from this environment (2026-11-29):
+  https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf  (ministry copy, linked by
+    the Buku Saku below; connection reset; WebFetch 503)
+  https://peraturan.go.id/files/Permendikdasmen-no-8-tahun-2026.pdf  (connection reset; WebFetch 503)
+  https://peraturan.bpk.go.id/Details/345734/permendikdasmen-no-8-tahun-2026  (403; lists set 05-02-2026,
+    promulgated 06-02-2026, BN 2026 (89), 46 hlm, as found by web search)
+  jdih.kemendikdasmen.go.id (connection reset); bos.kemendikdasmen.go.id (404 on every path);
+  dikpora.bimakota.go.id copy of Permendikdasmen 8/2025 (403), so no comparison with the revoked text.
+
+Cross-check (not kept, not used by the converter):
+  Buku Saku BOP PAUD Tahun 2026, Kemendikdasmen (PAUDPedia), 48 pages, 1,895,111 bytes
+  https://paudpedia.kemendikdasmen.go.id/uploads/pdfs/TINY_20260514_092517.pdf
+  SHA-256 204a03c94b0ccc887f29f288ef2272e7e6a7f6ba4449764db94b3d914e5603a0
+  Quotes Pasal 38, 39, 40, 59 ayat (2) and (3), 66 ayat (1) and 69 ayat (1) of 8/2026 citing the ditsd copy; the
+  wording matches this PDF, including "apabila laporan pada tanggal 1" (Pasal 59 ayat (2) huruf c). Also the
+  BBPMP Jawa Tengah article of 2026-02-18 (bbpmpjateng.kemendikdasmen.go.id) gives the same percentages
+  (5 %, 10 %, 40 %, 20 %/40 %).
