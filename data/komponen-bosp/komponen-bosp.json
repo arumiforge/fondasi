@@ -1,0 +1,4657 @@
+{
+ "source": {
+  "title": "Peraturan Menteri Pendidikan Dasar dan Menengah Republik Indonesia Nomor 8 Tahun 2026 tentang Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Satuan Pendidikan",
+  "short": "Permendikdasmen 8/2026",
+  "set": "2026-02-05",
+  "promulgated": "2026-02-06",
+  "in_force": "2026-02-06",
+  "gazette": "Berita Negara Republik Indonesia Tahun 2026 Nomor 89",
+  "pages": 46,
+  "revokes": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2025 tentang Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Satuan Pendidikan (Berita Negara Republik Indonesia Tahun 2025 Nomor 325)",
+  "revokes_ref": "Pasal 75",
+  "file": "Permendikdasmen_No_8_Tahun_2026_Juknis_Pengelolaan_Dana_BOSP.pdf",
+  "sha256": "f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c"
+ },
+ "codes": {
+  "printed": false,
+  "note": "Permendikdasmen 8/2026 prints no account codes (kode rekening), activity codes or spending types (jenis belanja). Planning, spending and reports go through the ministry's application (Pasal 62 ayat (2), Lampiran II; ARKAS), which keeps its own reference lists; those are not in this set. A component is identified by its set key and its printed letter (no)."
+ },
+ "definitions": [
+  {
+   "no": "7",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Satuan Pendidikan yang selanjutnya disebut Dana BOSP adalah dana alokasi khusus nonfisik untuk mendukung biaya operasional nonpersonalia bagi Satuan Pendidikan.",
+   "ref": "Pasal 1 angka 7"
+  },
+  {
+   "no": "8",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini yang selanjutnya disebut Dana BOP PAUD adalah Dana BOSP untuk operasional Satuan Pendidikan dalam menyelenggarakan layanan pendidikan anak usia dini.",
+   "ref": "Pasal 1 angka 8"
+  },
+  {
+   "no": "9",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Sekolah yang selanjutnya disebut Dana BOS adalah Dana BOSP untuk operasional Satuan Pendidikan dalam menyelenggarakan pendidikan dasar dan pendidikan menengah.",
+   "ref": "Pasal 1 angka 9"
+  },
+  {
+   "no": "10",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan yang selanjutnya disebut Dana BOP Kesetaraan adalah Dana BOSP untuk operasional Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan.",
+   "ref": "Pasal 1 angka 10"
+  },
+  {
+   "no": "11",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Reguler yang selanjutnya disebut Dana BOP PAUD Reguler adalah Dana BOP PAUD yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan layanan pendidikan anak usia dini.",
+   "ref": "Pasal 1 angka 11"
+  },
+  {
+   "no": "12",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Sekolah Reguler yang selanjutnya disebut Dana BOS Reguler adalah Dana BOS yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan pendidikan dasar dan pendidikan menengah.",
+   "ref": "Pasal 1 angka 12"
+  },
+  {
+   "no": "13",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Reguler yang selanjutnya disebut Dana BOP Kesetaraan Reguler adalah Dana BOP Kesetaraan yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C.",
+   "ref": "Pasal 1 angka 13"
+  },
+  {
+   "no": "14",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Kinerja yang selanjutnya disebut Dana BOP PAUD Kinerja adalah Dana BOP PAUD yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan anak usia dini yang dinilai berkinerja baik.",
+   "ref": "Pasal 1 angka 14"
+  },
+  {
+   "no": "15",
+   "page": 3,
+   "text": "Dana Bantuan Operasional Sekolah Kinerja yang selanjutnya disebut Dana BOS Kinerja adalah Dana BOS yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan dasar dan pendidikan menengah yang dinilai berkinerja baik.",
+   "ref": "Pasal 1 angka 15"
+  },
+  {
+   "no": "16",
+   "page": 4,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Kinerja yang selanjutnya disebut Dana BOP Kesetaraan Kinerja adalah yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C yang dinilai berkinerja baik.",
+   "ref": "Pasal 1 angka 16"
+  },
+  {
+   "no": "17",
+   "page": 4,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Afirmasi yang selanjutnya disebut Dana BOP PAUD Afirmasi adalah Dana BOP PAUD yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan layanan pendidikan anak usia dini yang berada di daerah khusus.",
+   "ref": "Pasal 1 angka 17"
+  },
+  {
+   "no": "18",
+   "page": 4,
+   "text": "Dana Bantuan Operasional Sekolah Afirmasi yang selanjutnya disebut Dana BOS Afirmasi adalah Dana BOS yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan pendidikan dasar dan pendidikan menengah yang berada di daerah khusus.",
+   "ref": "Pasal 1 angka 18"
+  },
+  {
+   "no": "19",
+   "page": 4,
+   "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Afirmasi yang selanjutnya disebut Dana BOP Kesetaraan Afirmasi adalah Dana BOP Kesetaraan yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C yang berada di daerah khusus.",
+   "ref": "Pasal 1 angka 19"
+  },
+  {
+   "no": "27",
+   "page": 5,
+   "text": "Rencana Kegiatan dan Anggaran Satuan Pendidikan yang selanjutnya disebut RKAS adalah dokumen perencanaan kegiatan dan penganggaran untuk 1 (satu) tahun anggaran yang dikelola oleh Satuan Pendidikan.",
+   "ref": "Pasal 1 angka 27"
+  },
+  {
+   "no": "31",
+   "page": 5,
+   "text": "Rekening Satuan Pendidikan adalah rekening atas nama Satuan Pendidikan yang digunakan oleh Satuan Pendidikan untuk menerima Dana BOSP yang dibuka pada bank umum yang terdaftar dalam Sistem Kliring Nasional Bank Indonesia dan/atau Bank Indonesia-Real Time Gross Settlement sesuai dengan ketentuan peraturan perundang-undangan.",
+   "ref": "Pasal 1 angka 31"
+  },
+  {
+   "no": "32",
+   "page": 5,
+   "text": "Daerah Khusus adalah daerah yang terpencil atau terbelakang, daerah dengan kondisi masyarakat adat yang terpencil, daerah perbatasan dengan negara lain, daerah yang mengalami bencana alam, bencana sosial, atau daerah yang berada dalam keadaan darurat lain.",
+   "ref": "Pasal 1 angka 32"
+  }
+ ],
+ "funds": [
+  {
+   "key": "bop_paud",
+   "label": "Dana BOP PAUD",
+   "definition": {
+    "ref": "Pasal 1 angka 8",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini yang selanjutnya disebut Dana BOP PAUD adalah Dana BOSP untuk operasional Satuan Pendidikan dalam menyelenggarakan layanan pendidikan anak usia dini."
+   },
+   "units": [
+    "taman kanak-kanak",
+    "kelompok bermain",
+    "taman penitipan anak",
+    "satuan PAUD sejenis",
+    "sanggar kegiatan belajar",
+    "pusat kegiatan belajar masyarakat"
+   ],
+   "units_ref": "Pasal 4 ayat (2)",
+   "kinds_ref": "Pasal 4 ayat (3)",
+   "sets": [
+    "bop_paud_reguler",
+    "bop_paud_kinerja",
+    "bop_paud_afirmasi"
+   ]
+  },
+  {
+   "key": "bos",
+   "label": "Dana BOS",
+   "definition": {
+    "ref": "Pasal 1 angka 9",
+    "text": "Dana Bantuan Operasional Sekolah yang selanjutnya disebut Dana BOS adalah Dana BOSP untuk operasional Satuan Pendidikan dalam menyelenggarakan pendidikan dasar dan pendidikan menengah."
+   },
+   "units": [
+    "SD",
+    "SMP",
+    "SMA",
+    "SLB",
+    "SMK"
+   ],
+   "units_ref": "Pasal 8 ayat (1)",
+   "kinds_ref": "Pasal 8 ayat (2)",
+   "sets": [
+    "bos_reguler",
+    "bos_kinerja_prestasi",
+    "bos_kinerja_terbaik",
+    "bos_afirmasi"
+   ]
+  },
+  {
+   "key": "bop_kesetaraan",
+   "label": "Dana BOP Kesetaraan",
+   "definition": {
+    "ref": "Pasal 1 angka 10",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan yang selanjutnya disebut Dana BOP Kesetaraan adalah Dana BOSP untuk operasional Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan."
+   },
+   "units": [
+    "sanggar kegiatan belajar",
+    "pusat kegiatan belajar masyarakat"
+   ],
+   "units_ref": "Pasal 14 ayat (1)",
+   "kinds_ref": "Pasal 14 ayat (2)",
+   "sets": [
+    "bop_kesetaraan_reguler",
+    "bop_kesetaraan_kinerja",
+    "bop_kesetaraan_afirmasi"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "key": "bop_paud_reguler",
+   "fund": "bop_paud",
+   "label": "Dana BOP PAUD Reguler",
+   "kind": "Reguler",
+   "definition": {
+    "ref": "Pasal 1 angka 11",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Reguler yang selanjutnya disebut Dana BOP PAUD Reguler adalah Dana BOP PAUD yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan layanan pendidikan anak usia dini."
+   },
+   "components_ref": "Pasal 38 ayat (1)",
+   "lampiran_ref": "Lampiran I huruf A angka 1",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP PAUD Reguler",
+   "components": [
+    {
+     "no": "a",
+     "label": "penerimaan Murid baru",
+     "ref": "Pasal 38 ayat (1) huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf a",
+      "page": 29,
+      "label": "Penerimaan Murid baru",
+      "text": "Penerimaan Murid baru merupakan komponen yang digunakan untuk pembiayaan dalam mendukung kegiatan-kegiatan pelaksanaan rangkaian penerimaan Murid baru, mulai dari persiapan penerimaan sampai dengan pasca penerimaan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 29,
+        "text": "penggandaan formulir pendaftaran;"
+       },
+       {
+        "no": "2)",
+        "page": 29,
+        "text": "penerimaan Murid baru daring;"
+       },
+       {
+        "no": "3)",
+        "page": 29,
+        "text": "publikasi atau pengumuman penerimaan Murid baru;"
+       },
+       {
+        "no": "4)",
+        "page": 29,
+        "text": "kegiatan pengenalan lingkungan Satuan Pendidikan untuk anak dan orang tua;"
+       },
+       {
+        "no": "5)",
+        "page": 29,
+        "text": "pendataan ulang Murid lama;"
+       },
+       {
+        "no": "6)",
+        "page": 29,
+        "text": "pendataan atau proses identifikasi Murid berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "7)",
+        "page": 29,
+        "text": "kegiatan lain yang relevan dalam rangka pelaksanaan penerimaan Murid baru."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "pengembangan perpustakaan dan/atau layanan pojok baca",
+     "ref": "Pasal 38 ayat (1) huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf b",
+      "page": 29,
+      "label": "Pengembangan perpustakaan dan/atau layanan pojok baca",
+      "text": "Pengembangan perpustakaan dan/atau layanan pojok baca merupakan komponen yang digunakan untuk pembiayaan dalam rangka meningkatkan layanan perpustakaan dan kegiatan minat baca, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 29,
+        "text": "penyediaan buku teks utama termasuk buku digital dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 29,
+          "text": "buku yang dibeli sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan;"
+         },
+         {
+          "no": "b)",
+          "page": 29,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada pada https://buku.kemendikdasmen.go.id/;"
+         },
+         {
+          "no": "c)",
+          "page": 29,
+          "text": "memenuhi rasio 1 (satu) buku untuk setiap Murid pada setiap tema atau mata pelajaran;"
+         },
+         {
+          "no": "d)",
+          "page": 29,
+          "text": "memenuhi kebutuhan buku untuk guru pada setiap tema atau mata pelajaran yang diajarkan; dan/atau"
+         },
+         {
+          "no": "e)",
+          "page": 29,
+          "text": "buku yang dibeli oleh sekolah harus dijadikan pegangan dalam proses pembelajaran di sekolah;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 29,
+        "text": "penyediaan buku nonteks untuk mendukung pengembangan berpikir komputasional berbasis sains, teknologi, rekayasa, seni, dan matematika, serta penerapan pembelajaran mendalam dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 29,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/;"
+         },
+         {
+          "no": "b)",
+          "page": 30,
+          "text": "judul buku yang diadakan harus sesuai dengan jenjang peruntukan; dan/atau"
+         }
+        ]
+       },
+       {
+        "no": "3)",
+        "page": 30,
+        "text": "kegiatan pengembangan perpustakaan dan/atau layanan pojok baca lainnya termasuk pemenuhan buku untuk Murid berkebutuhan khusus."
+       }
+      ]
+     },
+     "mandatory": true,
+     "mandatory_ref": "Pasal 38 ayat (2)",
+     "limits": [
+      {
+       "kind": "min",
+       "percent": 5,
+       "of": "keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima",
+       "for": "penyediaan buku",
+       "ref": "Pasal 38 ayat (2)"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "label": "pelaksanaan kegiatan pembelajaran dan bermain",
+     "ref": "Pasal 38 ayat (1) huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf c",
+      "page": 30,
+      "label": "Pelaksanaan kegiatan pembelajaran dan bermain",
+      "text": "Pelaksanaan kegiatan pembelajaran dan bermain merupakan komponen yang digunakan untuk pembiayaan dalam melaksanakan kegiatan pembelajaran dan bermain bagi Murid sesuai dengan konteks tematik program Kementerian, baik berbasis teknologi maupun nonteknologi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 30,
+        "text": "penyediaan Alat Permainan Edukatif (APE) termasuk untuk penunjang pengembangan berpikir komputasional berbasis sains, teknologi, rekayasa, seni, dan matematika, serta alat musik dan alat olahraga;"
+       },
+       {
+        "no": "2)",
+        "page": 30,
+        "text": "penyediaan dan/atau perbaikan alat multimedia pembelajaran sesuai analisis kebutuhan meliputi:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 30,
+          "text": "komputer desktop dan/atau laptop untuk digunakan dalam proses pembelajaran;"
+         },
+         {
+          "no": "b)",
+          "page": 30,
+          "text": "printer dan/atau scanner;"
+         },
+         {
+          "no": "c)",
+          "page": 30,
+          "text": "Liquid Crystal Display (LCD) proyektor; dan/atau"
+         },
+         {
+          "no": "d)",
+          "page": 30,
+          "text": "alat multimedia pembelajaran lainnya dalam rangka menunjang kegiatan belajar berbasis teknologi informasi dan komunikasi;"
+         }
+        ]
+       },
+       {
+        "no": "3)",
+        "page": 30,
+        "text": "pengembangan media pembelajaran berbasis teknologi informasi dan komunikasi, seperti pengembangan buku elektronik dan video pembelajaran;"
+       },
+       {
+        "no": "4)",
+        "page": 30,
+        "text": "penyediaan aplikasi atau perangkat lunak yang digunakan untuk mendukung pembelajaran berbasis sains, teknologi, rekayasa, seni, dan matematika;"
+       },
+       {
+        "no": "5)",
+        "page": 30,
+        "text": "penyediaan bahan pendukung pembelajaran;"
+       },
+       {
+        "no": "6)",
+        "page": 30,
+        "text": "pembiayaan dalam rangka mengikuti dan/atau menyelenggarakan festival, gebyar, atau kegiatan sejenis lainnya;"
+       },
+       {
+        "no": "7)",
+        "page": 30,
+        "text": "pengembangan kegiatan praliterasi;"
+       },
+       {
+        "no": "8)",
+        "page": 30,
+        "text": "penguatan pendidikan karakter dan penumbuhan budi pekerti, termasuk pencegahan dan penanggulangan tindak kekerasan, dan penguatan kebinekaan di lingkungan Satuan Pendidikan;"
+       },
+       {
+        "no": "9)",
+        "page": 30,
+        "text": "pembiayaan diskusi perkembangan anak;"
+       },
+       {
+        "no": "10)",
+        "page": 30,
+        "text": "pelaksanaan pembelajaran melalui kunjungan rumah Murid; dan/atau"
+       },
+       {
+        "no": "11)",
+        "page": 30,
+        "text": "kegiatan lain yang relevan dalam rangka pelaksanaan kegiatan pembelajaran dan bermain termasuk untuk pembelajaran Murid berkebutuhan khusus."
+       }
+      ]
+     }
+    },
+    {
+     "no": "d",
+     "label": "pelaksanaan kegiatan evaluasi/asesmen pembelajaran dan bermain",
+     "ref": "Pasal 38 ayat (1) huruf d",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf d",
+      "page": 30,
+      "label": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain",
+      "text": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain merupakan komponen yang digunakan untuk pembiayaan dalam pelaksanaan evaluasi dan/atau asesmen dalam rangka peningkatan mutu Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 30,
+        "text": "pelaksanaan refleksi pembelajaran termasuk survei lingkungan belajar;"
+       },
+       {
+        "no": "2)",
+        "page": 30,
+        "text": "kegiatan evaluasi capaian perkembangan anak; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 30,
+        "text": "kegiatan lain yang relevan dalam rangka pelaksanaan evaluasi/asesmen pembelajaran dan bermain termasuk untuk Murid berkebutuhan khusus."
+       }
+      ]
+     }
+    },
+    {
+     "no": "e",
+     "label": "pelaksanaan administrasi kegiatan Satuan Pendidikan",
+     "ref": "Pasal 38 ayat (1) huruf e",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf e",
+      "page": 31,
+      "label": "Pelaksanaan administrasi kegiatan Satuan Pendidikan",
+      "text": "Pelaksanaan administrasi kegiatan Satuan Pendidikan merupakan komponen yang digunakan untuk pembiayaan dalam pemenuhan kebutuhan administrasi Satuan Pendidikan dan penguatan tata kelola Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 31,
+        "text": "penyelenggaraan kemitraan dengan orang tua/wali atau kegiatan pertemuan kelas orang tua/wali atau pada Satuan Pendidikan;"
+       },
+       {
+        "no": "2)",
+        "page": 31,
+        "text": "pengelolaan dan operasional rutin Satuan Pendidikan, misalnya untuk pembelian alat tulis kantor, alat-alat kebersihan, dan lainnya;"
+       },
+       {
+        "no": "3)",
+        "page": 31,
+        "text": "penyusunan perencanaan, pelaksanaan pengawasan, pelaksanaan evaluasi, dan penyusunan tata tertib Satuan Pendidikan dalam rangka penguatan tata kelola Satuan Pendidikan; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 31,
+        "text": "kegiatan lain yang relevan dalam rangka pelaksanaan administrasi kegiatan Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "f",
+     "label": "pengembangan profesi pendidik dan tenaga kependidikan",
+     "ref": "Pasal 38 ayat (1) huruf f",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf f",
+      "page": 31,
+      "label": "Pengembangan profesi pendidik dan tenaga kependidikan",
+      "text": "Pengembangan profesi pendidik dan tenaga kependidikan merupakan komponen yang digunakan untuk pembiayaan dalam meningkatkan mutu pendidik dan tenaga kependidikan, baik secara mandiri maupun dengan berpartisipasi pada kelompok kerja/komunitas belajar dalam rangka mendukung program penguatan baca tulis, pendidikan sains, teknologi, rekayasa, seni, dan matematika, serta tujuh kebiasaan anak Indonesia hebat, serta penerapan pembelajaran mendalam, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 31,
+        "text": "pengembangan/peningkatan kompetensi pendidik dan tenaga kependidikan;"
+       },
+       {
+        "no": "2)",
+        "page": 31,
+        "text": "pengembangan/peningkatan kompetensi pendidik dan tenaga kependidikan yang menangani Murid berkebutuhan khusus;"
+       },
+       {
+        "no": "3)",
+        "page": 31,
+        "text": "pelatihan pembelajaran mendalam;"
+       },
+       {
+        "no": "4)",
+        "page": 31,
+        "text": "pelatihan pembelajaran koding dan kecerdasan artifisial;"
+       },
+       {
+        "no": "5)",
+        "page": 31,
+        "text": "pelatihan implementasi digitalisasi pembelajaran;"
+       },
+       {
+        "no": "6)",
+        "page": 31,
+        "text": "pengembangan pendidik dan tenaga kependidikan terkait kapasitas perencanaan pembelajaran;"
+       },
+       {
+        "no": "7)",
+        "page": 31,
+        "text": "pengembangan inovasi terkait konten pembelajaran dan metode pembelajaran;"
+       },
+       {
+        "no": "8)",
+        "page": 31,
+        "text": "partisipasi di kelompok kerja/komunitas belajar dalam rangka kolaborasi antara Satuan Pendidikan untuk peningkatan mutu pendidikan; dan/atau"
+       },
+       {
+        "no": "9)",
+        "page": 31,
+        "text": "kegiatan lain yang relevan dalam rangka pengembangan profesi pendidik dan tenaga kependidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "g",
+     "label": "pembiayaan langganan daya dan jasa",
+     "ref": "Pasal 38 ayat (1) huruf g",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf g",
+      "page": 31,
+      "label": "Pembiayaan langganan daya dan jasa",
+      "text": "Pembiayaan langganan daya dan jasa merupakan komponen yang digunakan untuk pembiayaan dalam menyediakan daya dan jasa untuk mendukung operasional rutin Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 31,
+        "text": "sewa atau pembelian genset atau panel surya, termasuk peralatan pendukungnya sesuai dengan kebutuhan, termasuk biaya perawatan dan/atau perbaikan bagi Satuan Pendidikan yang belum ada jaringan listrik atau kondisi listrik tidak stabil;"
+       },
+       {
+        "no": "2)",
+        "page": 31,
+        "text": "pembayaran daya dan/atau jasa yang mendukung operasional Satuan Pendidikan, meliputi: pemasangan baru, penambahan kapasitas, dan/atau pembayaran langganan rutin daya dan jasa (listrik, telepon, air, dan internet); dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 31,
+        "text": "pembiayaan lain yang relevan dalam rangka pemenuhan kebutuhan daya dan/atau jasa Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "h",
+     "label": "pemeliharaan sarana dan prasarana",
+     "ref": "Pasal 38 ayat (1) huruf h",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf h",
+      "page": 32,
+      "label": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+      "text": "Pemeliharaan sarana dan prasarana Satuan Pendidikan merupakan komponen yang digunakan untuk pembiayaan kegiatan dalam memelihara prasarana Satuan Pendidikan dan menyediakan atau memelihara sarana Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 32,
+        "text": "perbaikan kerusakan ringan pada komponen nonstruktural bangunan Satuan Pendidikan seperti:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 32,
+          "text": "penutup atap;"
+         },
+         {
+          "no": "b)",
+          "page": 32,
+          "text": "penutup plafon;"
+         },
+         {
+          "no": "c)",
+          "page": 32,
+          "text": "kelistrikan;"
+         },
+         {
+          "no": "d)",
+          "page": 32,
+          "text": "pintu, jendela dan aksesoris lainnya;"
+         },
+         {
+          "no": "e)",
+          "page": 32,
+          "text": "pengecatan; dan/atau"
+         },
+         {
+          "no": "f)",
+          "page": 32,
+          "text": "penutup lantai;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 32,
+        "text": "perbaikan meubelair, dan/atau pembelian meja dan/atau kursi Murid atau pendidik jika meja dan/atau kursi yang ada sudah tidak berfungsi dan/atau jumlahnya kurang mencukupi kebutuhan;"
+       },
+       {
+        "no": "3)",
+        "page": 32,
+        "text": "Penyediaan dan/atau pemeliharaan sarana/peralatan/fasilitas/aksesibilitas bagi Murid berkebutuhan khusus;"
+       },
+       {
+        "no": "4)",
+        "page": 32,
+        "text": "perbaikan toilet, tempat cuci tangan, saluran air kotor dan sanitasi lainnya;"
+       },
+       {
+        "no": "5)",
+        "page": 32,
+        "text": "penyediaan sumber air bersih termasuk pompa dan instalasinya bagi yang belum memiliki air bersih;"
+       },
+       {
+        "no": "6)",
+        "page": 32,
+        "text": "pemeliharaan dan/atau perbaikan komputer, printer, laptop, proyektor, dan/atau pendingin ruangan;"
+       },
+       {
+        "no": "7)",
+        "page": 32,
+        "text": "pemeliharaan dan/atau perbaikan APE;"
+       },
+       {
+        "no": "8)",
+        "page": 32,
+        "text": "pemeliharaan taman dan fasilitas lainnya; dan/atau"
+       },
+       {
+        "no": "9)",
+        "page": 32,
+        "text": "kegiatan lain yang relevan dalam rangka pemeliharaan sarana dan prasarana Satuan Pendidikan."
+       }
+      ]
+     },
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 20,
+       "of": "keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima",
+       "ref": "Pasal 38 ayat (3)"
+      }
+     ]
+    },
+    {
+     "no": "i",
+     "label": "penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan",
+     "ref": "Pasal 38 ayat (1) huruf i",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 1 huruf i",
+      "page": 32,
+      "label": "Penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan",
+      "text": "Penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan merupakan komponen yang digunakan untuk pembiayaan dalam mendukung terpenuhinya kesehatan, gizi, dan kebersihan bagi Murid pada Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 32,
+        "text": "penyediaan alat-alat deteksi dini tumbuh kembang;"
+       },
+       {
+        "no": "2)",
+        "page": 32,
+        "text": "penyediaan obat-obatan dan peralatan kesehatan lainnya;"
+       },
+       {
+        "no": "3)",
+        "page": 32,
+        "text": "pembelian cairan atau sabun pembersih tangan, pembasmi kuman (disinfectant), masker atau penunjang kebersihan lainnya;"
+       },
+       {
+        "no": "4)",
+        "page": 32,
+        "text": "penyediaan makanan tambahan; dan/atau"
+       },
+       {
+        "no": "5)",
+        "page": 32,
+        "text": "kegiatan lain yang relevan dalam rangka penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "j",
+     "label": "pembayaran honor",
+     "ref": "Pasal 38 ayat (1) huruf j",
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 40,
+       "of": "keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima",
+       "ref": "Pasal 38 ayat (4)"
+      }
+     ],
+     "requirements_ref": [
+      "Pasal 38 ayat (5)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bop_paud_kinerja",
+   "fund": "bop_paud",
+   "label": "Dana BOP PAUD Kinerja",
+   "kind": "Kinerja",
+   "definition": {
+    "ref": "Pasal 1 angka 14",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Kinerja yang selanjutnya disebut Dana BOP PAUD Kinerja adalah Dana BOP PAUD yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan anak usia dini yang dinilai berkinerja baik."
+   },
+   "components_ref": "Pasal 39",
+   "lampiran_ref": "Lampiran I huruf B angka 1",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP PAUD Kinerja",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan literasi dan numerasi",
+     "ref": "Pasal 39 huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 1 huruf a",
+      "page": 40,
+      "label": "Penguatan literasi dan numerasi",
+      "text": "Penguatan literasi dan numerasi merupakan komponen yang digunakan untuk pembiayaan yang mendukung penguatan kemampuan dasar literasi dan numerasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 40,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 40,
+        "text": "penyediaan perangkat dan bahan ajar penunjang;"
+       },
+       {
+        "no": "3)",
+        "page": 40,
+        "text": "kegiatan perlombaan dan kompetensi literasi dan numerasi; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 40,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan literasi dan numerasi."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan implementasi digitalisasi pembelajaran",
+     "ref": "Pasal 39 huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 1 huruf b",
+      "page": 41,
+      "label": "Penguatan implementasi digitalisasi pembelajaran",
+      "text": "Penguatan implementasi digitalisasi pembelajaran merupakan komponen yang digunakan untuk pembiayaan yang mendukung optimalisasi pemanfaatan teknologi dalam pembelajaran, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 41,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 41,
+        "text": "penyusunan dan pengembangan konten pembelajaran;"
+       },
+       {
+        "no": "3)",
+        "page": 41,
+        "text": "langganan konten; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 41,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan implementasi digitalisasi pembelajaran."
+       }
+      ]
+     }
+    },
+    {
+     "no": "c",
+     "label": "penguatan tata kelola Satuan Pendidikan",
+     "ref": "Pasal 39 huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 1 huruf c",
+      "page": 41,
+      "label": "Penguatan tata kelola Satuan Pendidikan",
+      "text": "Penguatan tata kelola Satuan Pendidikan merupakan komponen penggunaan untuk mendukung peningkatan kualitas pengelolaan sumber daya di Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 41,
+        "text": "perencanaan berbasis data;"
+       },
+       {
+        "no": "2)",
+        "page": 41,
+        "text": "implementasi sistem penjaminan mutu internal Satuan Pendidikan; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 41,
+        "text": "kemitraan sekolah."
+       }
+      ]
+     }
+    }
+   ],
+   "lampiran_unplaced": [
+    {
+     "no": "d",
+     "page": 41,
+     "text": "Kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan tata kelola Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "key": "bop_paud_afirmasi",
+   "fund": "bop_paud",
+   "label": "Dana BOP PAUD Afirmasi",
+   "kind": "Afirmasi",
+   "definition": {
+    "ref": "Pasal 1 angka 17",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Anak Usia Dini Afirmasi yang selanjutnya disebut Dana BOP PAUD Afirmasi adalah Dana BOP PAUD yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan layanan pendidikan anak usia dini yang berada di daerah khusus."
+   },
+   "components_ref": "Pasal 40",
+   "lampiran_ref": "Lampiran I huruf C angka 1",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP PAUD Afirmasi",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan akses Satuan Pendidikan",
+     "ref": "Pasal 40 huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 1 huruf a",
+      "page": 43,
+      "label": "Penguatan akses Satuan Pendidikan",
+      "text": "Penguatan akses Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "langganan daya dan jasa;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "fasilitasi transportasi Murid dan guru;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "sanitasi dan penyediaan air bersih; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan akses Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan mutu Satuan Pendidikan",
+     "ref": "Pasal 40 huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 1 huruf b",
+      "page": 43,
+      "label": "Penguatan mutu Satuan Pendidikan",
+      "text": "Penguatan mutu Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "layanan pojok baca;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "kegiatan pembelajaran dan ekstrakurikuler; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan mutu Satuan Pendidikan."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "bos_reguler",
+   "fund": "bos",
+   "label": "Dana BOS Reguler",
+   "kind": "Reguler",
+   "definition": {
+    "ref": "Pasal 1 angka 12",
+    "text": "Dana Bantuan Operasional Sekolah Reguler yang selanjutnya disebut Dana BOS Reguler adalah Dana BOS yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan pendidikan dasar dan pendidikan menengah."
+   },
+   "components_ref": "Pasal 42 ayat (1)",
+   "lampiran_ref": "Lampiran I huruf A angka 2",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOS Reguler",
+   "components": [
+    {
+     "no": "a",
+     "label": "penerimaan Murid baru",
+     "ref": "Pasal 42 ayat (1) huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf a",
+      "page": 32,
+      "label": "Penerimaan Murid baru",
+      "text": "Penerimaan Murid baru merupakan komponen yang digunakan untuk pembiayaan dalam mendukung kegiatan-kegiatan pelaksanaan rangkaian penerimaan Murid baru, mulai dari persiapan penerimaan sampai dengan pasca penerimaan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 32,
+        "text": "penggandaan formulir dan publikasi atau pengumuman penerimaan Murid baru, dan biaya layanan penerimaan Murid daring;"
+       },
+       {
+        "no": "2)",
+        "page": 32,
+        "text": "biaya kegiatan pengenalan lingkungan sekolah;"
+       },
+       {
+        "no": "3)",
+        "page": 32,
+        "text": "penentuan peminatan bagi sekolah yang diselenggarakan oleh Pemerintah Daerah dan tes bakat skolastik atau tes potensi akademik bagi sekolah yang diselenggarakan oleh masyarakat;"
+       },
+       {
+        "no": "4)",
+        "page": 32,
+        "text": "pendataan ulang bagi Murid lama;"
+       },
+       {
+        "no": "5)",
+        "page": 33,
+        "text": "pendataan atau proses identifikasi Murid berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 33,
+        "text": "kegiatan lainnya dalam rangka pelaksanaan penerimaan Murid baru yang relevan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "pengembangan perpustakaan",
+     "ref": "Pasal 42 ayat (1) huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf b",
+      "page": 33,
+      "label": "Pengembangan perpustakaan",
+      "text": "Pengembangan perpustakaan merupakan komponen yang digunakan untuk pembiayaan dalam rangka meningkatkan layanan perpustakaan dan kegiatan minat baca, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 33,
+        "text": "penyediaan buku teks utama termasuk buku digital dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 33,
+          "text": "buku yang dibeli sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan;"
+         },
+         {
+          "no": "b)",
+          "page": 33,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/;"
+         },
+         {
+          "no": "c)",
+          "page": 33,
+          "text": "memenuhi rasio 1 (satu) buku untuk setiap Murid pada setiap tema atau mata pelajaran;"
+         },
+         {
+          "no": "d)",
+          "page": 33,
+          "text": "memenuhi kebutuhan buku untuk guru pada setiap tema atau mata pelajaran yang diajarkan; dan/atau"
+         },
+         {
+          "no": "e)",
+          "page": 33,
+          "text": "buku yang dibeli oleh sekolah harus dijadikan pegangan dalam proses pembelajaran di sekolah;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 33,
+        "text": "penyediaan buku nonteks untuk mendukung program penguatan baca tulis, program tujuh kebiasaan anak Indonesia hebat, dan penerapan pembelajaran mendalam dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 33,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/; dan/atau"
+         },
+         {
+          "no": "b)",
+          "page": 33,
+          "text": "judul buku yang diadakan harus sesuai dengan jenjang peruntukan;"
+         }
+        ]
+       },
+       {
+        "no": "3)",
+        "page": 33,
+        "text": "penyediaan buku teks pendamping sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan, termasuk buku digital yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/, yang mendukung proses belajar; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 33,
+        "text": "kegiatan pengembangan perpustakaan lainnya termasuk pemenuhan buku untuk Murid berkebutuhan khusus."
+       }
+      ]
+     },
+     "mandatory": true,
+     "mandatory_ref": "Pasal 42 ayat (2)",
+     "limits": [
+      {
+       "kind": "min",
+       "percent": 10,
+       "of": "keseluruhan jumlah alokasi Dana BOS Reguler yang diterima",
+       "for": "penyediaan buku",
+       "ref": "Pasal 42 ayat (2)"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "label": "pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "ref": "Pasal 42 ayat (1) huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf c",
+      "page": 33,
+      "label": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+      "text": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler merupakan komponen yang digunakan untuk pembiayaan dalam kegiatan pembelajaran sesuai kurikulum yang digunakan Satuan Pendidikan dan ekstrakurikuler yang bertujuan untuk mengembangkan potensi, bakat, minat, dan karakter Murid.",
+      "items": [
+       {
+        "no": "1)",
+        "page": 33,
+        "text": "kegiatan pembelajaran, seperti:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 33,
+          "text": "penyediaan alat pendidikan dan/atau bahan pendukung pembelajaran;"
+         },
+         {
+          "no": "b)",
+          "page": 33,
+          "text": "penyediaan media pembelajaran koding dan kecerdasan artifisial;"
+         },
+         {
+          "no": "c)",
+          "page": 33,
+          "text": "pengadaan platform pembelajaran digital (Learning Management System/LMS) yang terintegrasi dengan konten pembelajaran, perangkat asesmen, dan analisis hasil belajar;"
+         },
+         {
+          "no": "d)",
+          "page": 33,
+          "text": "pembelajaran remedial, pembelajaran pengayaan, dan persiapan ujian;"
+         },
+         {
+          "no": "e)",
+          "page": 33,
+          "text": "biaya untuk mengembangkan media pembelajaran berbasis teknologi informasi dan komunikasi;"
+         },
+         {
+          "no": "f)",
+          "page": 34,
+          "text": "penyediaan aplikasi atau perangkat lunak yang digunakan dalam proses pembelajaran;"
+         },
+         {
+          "no": "g)",
+          "page": 34,
+          "text": "penyediaan dan/atau pengembangan konten pembelajaran;"
+         },
+         {
+          "no": "h)",
+          "page": 34,
+          "text": "penguatan/pengembangan pembelajaran literasi dan numerasi;"
+         },
+         {
+          "no": "i)",
+          "page": 34,
+          "text": "penguatan pendidikan karakter dan penumbuhan budi pekerti, termasuk pencegahan dan penanggulangan tindak kekerasan, dan penguatan kebinekaan di lingkungan Satuan Pendidikan;"
+         },
+         {
+          "no": "j)",
+          "page": 34,
+          "text": "pengembangan pembelajaran berbasis proyek; dan/atau"
+         },
+         {
+          "no": "k)",
+          "page": 34,
+          "text": "pembiayaan kegiatan pembelajaran lain yang relevan dalam rangka menunjang proses pembelajaran termasuk untuk pembelajaran Murid berkebutuhan khusus;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 34,
+        "text": "kegiatan ekstrakurikuler, seperti:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 34,
+          "text": "penyelenggaraan ekstrakurikuler yang sesuai dengan kebutuhan sekolah seperti kepanduan (pramuka, hizbul wathan, dan kegiatan kepanduan lainnya), olahraga, seni, keagamaan/kerohanian, sains, penguatan pendidikan karakter dan penumbuhan budi pekerti, pencegahan dan penanggulangan tindak kekerasan, dan penguatan kebinekaan di lingkungan Satuan Pendidikan;"
+         },
+         {
+          "no": "b)",
+          "page": 34,
+          "text": "pembiayaan dalam rangka mengikuti kegiatan/lomba di dalam negeri; dan/atau"
+         },
+         {
+          "no": "c)",
+          "page": 34,
+          "text": "pembiayaan lain yang relevan dalam rangka menunjang operasional kegiatan ekstrakurikuler termasuk untuk ekstrakurikuler Murid berkebutuhan khusus."
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "no": "d",
+     "label": "pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "ref": "Pasal 42 ayat (1) huruf d",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf d",
+      "page": 34,
+      "label": "Pelaksanaan evaluasi dan asesmen pembelajaran",
+      "text": "Pelaksanaan evaluasi dan asesmen pembelajaran merupakan komponen yang digunakan untuk pembiayaan dalam pelaksanaan evaluasi dan/atau asesmen dalam rangka peningkatan mutu Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 34,
+        "text": "penyelenggaraan ulangan harian, ulangan tengah semester, ulangan akhir semester, dan ulangan kenaikan kelas;"
+       },
+       {
+        "no": "2)",
+        "page": 34,
+        "text": "pengadaan perangkat asesmen dan buku evaluasi pembelajaran;"
+       },
+       {
+        "no": "3)",
+        "page": 34,
+        "text": "dukungan partisipasi dalam pelaksanaan asesmen Satuan Pendidikan dan/atau asesmen lainnya;"
+       },
+       {
+        "no": "4)",
+        "page": 34,
+        "text": "tes kemampuan akademik Murid;"
+       },
+       {
+        "no": "5)",
+        "page": 34,
+        "text": "pelaksanaan refleksi pembelajaran dalam rangka pengidentifikasian tantangan dalam pembelajaran; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 34,
+        "text": "pembiayaan lain yang relevan untuk kegiatan asesmen dan evaluasi pembelajaran termasuk untuk Murid berkebutuhan khusus."
+       }
+      ]
+     }
+    },
+    {
+     "no": "e",
+     "label": "pelaksanaan administrasi kegiatan sekolah",
+     "ref": "Pasal 42 ayat (1) huruf e",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf e",
+      "page": 34,
+      "label": "Pelaksanaan administrasi kegiatan Satuan Pendidikan",
+      "text": "Pelaksanaan administrasi kegiatan Satuan Pendidikan merupakan komponen yang digunakan untuk pembiayaan dalam pemenuhan kebutuhan administrasi Satuan Pendidikan dan penguatan tata kelola Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 34,
+        "text": "pengelolaan dan operasional rutin sekolah baik dalam rangka pembelajaran tatap muka dan/atau pembelajaran jarak jauh;"
+       },
+       {
+        "no": "2)",
+        "page": 35,
+        "text": "penyusunan perencanaan, pelaksanaan pengawasan, pelaksanaan evaluasi, dan penyusunan tata tertib Satuan Pendidikan dalam rangka penguatan tata kelola Satuan Pendidikan;"
+       },
+       {
+        "no": "3)",
+        "page": 35,
+        "text": "pencetakan ijazah dan pengesahan fotokopi ijazah; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 35,
+        "text": "pembiayaan lainnya yang relevan dalam rangka pemenuhan administrasi kegiatan sekolah."
+       }
+      ]
+     }
+    },
+    {
+     "no": "f",
+     "label": "pengembangan profesi guru dan tenaga kependidikan",
+     "ref": "Pasal 42 ayat (1) huruf f",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf f",
+      "page": 35,
+      "label": "Pengembangan profesi pendidik dan tenaga kependidikan",
+      "text": "Pengembangan profesi pendidik dan tenaga kependidikan merupakan komponen yang digunakan untuk pembiayaan dalam meningkatkan mutu pendidik dan tenaga kependidikan, baik secara mandiri maupun dengan berpartisipasi pada kelompok kerja/komunitas belajar dalam rangka mendukung program penguatan baca tulis, pendidikan sains, teknologi, rekayasa, seni, dan matematika, serta tujuh kebiasaan anak Indonesia hebat, serta penerapan pembelajaran mendalam, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 35,
+        "text": "pengembangan/peningkatan kompetensi pendidik dan tenaga kependidikan;"
+       },
+       {
+        "no": "2)",
+        "page": 35,
+        "text": "pengembangan/peningkatan kompetensi pendidik dan tenaga kependidikan yang menangani Murid berkebutuhan khusus;"
+       },
+       {
+        "no": "3)",
+        "page": 35,
+        "text": "pelatihan pembelajaran mendalam;"
+       },
+       {
+        "no": "4)",
+        "page": 35,
+        "text": "pelatihan pembelajaran koding dan kecerdasan artifisial;"
+       },
+       {
+        "no": "5)",
+        "page": 35,
+        "text": "pelatihan implementasi digitalisasi pembelajaran;"
+       },
+       {
+        "no": "6)",
+        "page": 35,
+        "text": "pengembangan pendidik dan tenaga kependidikan terkait kapasitas perencanaan pembelajaran;"
+       },
+       {
+        "no": "7)",
+        "page": 35,
+        "text": "pengembangan inovasi terkait konten pembelajaran dan metode pembelajaran;"
+       },
+       {
+        "no": "8)",
+        "page": 35,
+        "text": "partisipasi di kelompok kerja/komunitas belajar dalam rangka kolaborasi antara Satuan Pendidikan untuk peningkatan mutu pendidikan; dan/atau"
+       },
+       {
+        "no": "9)",
+        "page": 35,
+        "text": "kegiatan lain yang relevan dalam rangka pengembangan profesi pendidik dan tenaga kependidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "g",
+     "label": "pembiayaan langganan daya dan jasa",
+     "ref": "Pasal 42 ayat (1) huruf g",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf g",
+      "page": 35,
+      "label": "Pembiayaan langganan daya dan jasa",
+      "text": "Pembiayaan langganan daya dan jasa merupakan komponen yang digunakan untuk pembiayaan dalam menyediakan daya dan jasa untuk mendukung operasional rutin Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 35,
+        "text": "menyewa atau membeli genset atau panel surya, termasuk peralatan/bahan pendukungnya sesuai dengan kebutuhan, biaya perawatan dan/atau perbaikan bagi sekolah yang belum ada jaringan listrik atau kondisi listrik tidak stabil;"
+       },
+       {
+        "no": "2)",
+        "page": 35,
+        "text": "pembiayaan langganan daya dan jasa dapat digunakan untuk pembelian pulsa, paket data, dan/atau layanan pendidikan daring berbayar bagi pendidik dan/atau Murid dalam rangka pelaksanaan pembelajaran jarak jauh; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 35,
+        "text": "pembiayaan dalam rangka pembayaran daya dan/atau jasa yang mendukung operasional sekolah, meliputi: pemasangan baru, penambahan kapasitas, pembayaran langganan rutin listrik, air, telepon, internet, atau pembiayaan langganan daya dan jasa lain yang relevan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "h",
+     "label": "pemeliharaan sarana dan prasarana sekolah",
+     "ref": "Pasal 42 ayat (1) huruf h",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf h",
+      "page": 35,
+      "label": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+      "text": "Pemeliharaan sarana dan prasarana Satuan Pendidikan merupakan komponen yang digunakan untuk pembiayaan kegiatan dalam memelihara prasarana Satuan Pendidikan dan menyediakan atau memelihara sarana Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 36,
+        "text": "perbaikan kerusakan ringan pada komponen nonstruktural bangunan sekolah seperti:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 36,
+          "text": "penutup atap;"
+         },
+         {
+          "no": "b)",
+          "page": 36,
+          "text": "penutup plafon;"
+         },
+         {
+          "no": "c)",
+          "page": 36,
+          "text": "kelistrikan;"
+         },
+         {
+          "no": "d)",
+          "page": 36,
+          "text": "pintu, jendela dan aksesoris lainnya;"
+         },
+         {
+          "no": "e)",
+          "page": 36,
+          "text": "pengecatan; dan/atau"
+         },
+         {
+          "no": "f)",
+          "page": 36,
+          "text": "penutup lantai;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 36,
+        "text": "perbaikan meubelair dan/atau pembelian meja dan/atau kursi Murid atau guru jika meja dan/atau kursi yang ada sudah tidak berfungsi dan/atau jumlahnya kurang mencukupi kebutuhan;"
+       },
+       {
+        "no": "3)",
+        "page": 36,
+        "text": "perbaikan toilet sekolah, tempat cuci tangan, saluran air kotor dan sanitasi lainnya;"
+       },
+       {
+        "no": "4)",
+        "page": 36,
+        "text": "penyediaan sumber air bersih termasuk pompa dan instalasinya bagi sekolah yang belum memiliki air bersih;"
+       },
+       {
+        "no": "5)",
+        "page": 36,
+        "text": "penyediaan sarana kesehatan sekolah, seperti: cairan atau sabun pembersih tangan, pembasmi kuman (disinfectant), masker atau penunjang kesehatan lainnya;"
+       },
+       {
+        "no": "6)",
+        "page": 36,
+        "text": "pemeliharaan dan/atau perbaikan komputer, printer, laptop, proyektor, dan/atau pendingin ruangan;"
+       },
+       {
+        "no": "7)",
+        "page": 36,
+        "text": "pemeliharaan dan/atau perbaikan peralatan praktikum;"
+       },
+       {
+        "no": "8)",
+        "page": 36,
+        "text": "pemeliharaan taman dan fasilitas sekolah lainnya;"
+       },
+       {
+        "no": "9)",
+        "page": 36,
+        "text": "penyediaan dan/atau pemeliharaan sarana/peralatan/fasilitas/aksesibilitas bagi Murid berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "10)",
+        "page": 36,
+        "text": "pembiayaan lain yang relevan dalam rangka pemeliharaan sarana dan prasarana sekolah."
+       }
+      ]
+     },
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 20,
+       "of": "keseluruhan jumlah alokasi Dana BOS Reguler yang diterima",
+       "ref": "Pasal 42 ayat (3)"
+      }
+     ]
+    },
+    {
+     "no": "i",
+     "label": "penyediaan alat multimedia pembelajaran",
+     "ref": "Pasal 42 ayat (1) huruf i",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf i",
+      "page": 36,
+      "label": "Penyediaan alat multimedia pembelajaran",
+      "text": "Penyediaan alat multimedia pembelajaran merupakan komponen yang digunakan untuk pembiayaan dalam menyediakan perangkat keras dan lunak untuk menunjang pembelajaran berbasis teknologi informasi dan komunikasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 36,
+        "text": "komputer desktop/workstation berupa personal computer (PC)/all in one computer untuk digunakan dalam proses pembelajaran;"
+       },
+       {
+        "no": "2)",
+        "page": 36,
+        "text": "printer atau printer plus scanner;"
+       },
+       {
+        "no": "3)",
+        "page": 36,
+        "text": "laptop;"
+       },
+       {
+        "no": "4)",
+        "page": 36,
+        "text": "LCD proyektor;"
+       },
+       {
+        "no": "5)",
+        "page": 36,
+        "text": "perangkat praktik pembelajaran tiga dimensi; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 36,
+        "text": "alat multimedia pembelajaran lainnya dalam rangka menunjang pembelajaran berbasis teknologi informasi dan komunikasi."
+       }
+      ]
+     }
+    },
+    {
+     "no": "j",
+     "label": "penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "ref": "Pasal 42 ayat (1) huruf j",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf j",
+      "page": 36,
+      "label": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian SMK dan SMA Luar Biasa (SMALB)",
+      "text": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian SMK dan SMA Luar Biasa (SMALB) merupakan komponen yang digunakan untuk pembiayaan kegiatan khusus bagi SMK dan SMALB dalam rangka menyelenggarakan kegiatan peningkatan kompetensi keahlian pendidik dan Murid, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 36,
+        "text": "penyelenggaraan kegiatan uji kompetensi keahlian, sertifikasi kejuruan Murid SMK atau SMALB;"
+       },
+       {
+        "no": "2)",
+        "page": 36,
+        "text": "penyelenggaraan kegiatan sertifikasi kompetensi Murid SMK atau SMALB;"
+       },
+       {
+        "no": "3)",
+        "page": 36,
+        "text": "penyelenggaraan kegiatan uji kompetensi kemampuan bahasa asing yang berstandar internasional yang diperuntukkan bagi kelas akhir SMK atau SMALB. Penyelenggaraan kegiatan uji kompetensi kemampuan bahasa asing yang berstandar internasional hanya dapat dilakukan oleh lembaga yang ditunjuk secara resmi;"
+       },
+       {
+        "no": "4)",
+        "page": 37,
+        "text": "penyelenggaraan praktik kerja industri atau lapangan bagi Murid SMK atau SMALB, termasuk perjalanan dinas pembimbing mencari tempat praktik, bimbingan, atau pemantauan Murid praktik;"
+       },
+       {
+        "no": "5)",
+        "page": 37,
+        "text": "kegiatan pemagangan guru dan/atau Murid di industri untuk masing-masing kompetensi keahlian yang dilaksanakan dalam bentuk:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 37,
+          "text": "pelatihan kerja di industri;"
+         },
+         {
+          "no": "b)",
+          "page": 37,
+          "text": "magang di industri untuk menghasilkan uji mutu produk atau jasa dalam merealisasi kesepakatan teaching factory;"
+         },
+         {
+          "no": "c)",
+          "page": 37,
+          "text": "magang di industri untuk menghasilkan bahan baku;"
+         },
+         {
+          "no": "d)",
+          "page": 37,
+          "text": "teaching factory;"
+         },
+         {
+          "no": "e)",
+          "page": 37,
+          "text": "mengikuti magang di industri dengan tujuan untuk kerja sama dalam rangka memperoleh lisensi;"
+         },
+         {
+          "no": "f)",
+          "page": 37,
+          "text": "mengikuti pelatihan mendapatkan sertifikasi dari industri atau lembaga sertifikasi; dan/atau"
+         },
+         {
+          "no": "g)",
+          "page": 37,
+          "text": "mengikuti magang kerja untuk menjalin kerja sama dengan industri;"
+         }
+        ]
+       },
+       {
+        "no": "6)",
+        "page": 37,
+        "text": "penyelenggaraan SMK atau SMALB sebagai lembaga sertifikasi profesi pihak pertama termasuk pendirian dan pengembangan ruang lingkup skema sertifikasi;"
+       },
+       {
+        "no": "7)",
+        "page": 37,
+        "text": "pengembangan kerja sama industri dalam rangka peningkatan kompetensi keahlian di SMK atau SMALB; dan/atau"
+       },
+       {
+        "no": "8)",
+        "page": 37,
+        "text": "biaya lain yang relevan dalam peningkatan kompetensi keahlian."
+       }
+      ]
+     },
+     "applies_to": [
+      "SMK",
+      "SMALB"
+     ],
+     "applies_to_basis": "Lampiran I huruf A angka 2 huruf j"
+    },
+    {
+     "no": "k",
+     "label": "penyelenggaraan kegiatan dalam mendukung keterserapan lulusan",
+     "ref": "Pasal 42 ayat (1) huruf k",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 2 huruf k",
+      "page": 37,
+      "label": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan SMK dan SMALB",
+      "text": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan SMK dan SMALB merupakan komponen yang digunakan untuk pembiayaan kegiatan khusus bagi SMK dan SMALB dalam menyelenggarakan kegiatan yang mendukung keterserapan lulusan Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 37,
+        "text": "penyelenggaraan bursa kerja khusus SMK atau SMALB termasuk perjalanan dinas pengelola bursa kerja khusus SMK atau SMALB untuk pengembangan kerja sama, verifikasi, pendampingan ke industri, dan/atau evaluasi;"
+       },
+       {
+        "no": "2)",
+        "page": 37,
+        "text": "pemantauan kebekerjaan lulusan (tracer study) SMK atau SMALB termasuk perjalanan dinas; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 37,
+        "text": "pembiayaan lain yang relevan dalam rangka menunjang penyelenggaraan kegiatan yang dapat mendukung keterserapan lulusan."
+       }
+      ]
+     },
+     "applies_to": [
+      "SMK",
+      "SMALB"
+     ],
+     "applies_to_basis": "Lampiran I huruf A angka 2 huruf k"
+    },
+    {
+     "no": "l",
+     "label": "pembayaran honor",
+     "ref": "Pasal 42 ayat (1) huruf l",
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 20,
+       "of": "keseluruhan jumlah alokasi Dana BOS Reguler yang diterima",
+       "applies_to": "Satuan Pendidikan negeri",
+       "ref": "Pasal 42 ayat (4) huruf a"
+      },
+      {
+       "kind": "max",
+       "percent": 40,
+       "of": "keseluruhan jumlah alokasi Dana BOS Reguler yang diterima",
+       "applies_to": "Satuan Pendidikan yang diselenggarakan oleh masyarakat",
+       "ref": "Pasal 42 ayat (4) huruf b"
+      }
+     ],
+     "requirements_ref": [
+      "Pasal 43",
+      "Pasal 44"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bos_kinerja_prestasi",
+   "fund": "bos",
+   "label": "Dana BOS Kinerja",
+   "kind": "Kinerja",
+   "recipient_group": "sekolah yang memiliki prestasi",
+   "definition": {
+    "ref": "Pasal 1 angka 15",
+    "text": "Dana Bantuan Operasional Sekolah Kinerja yang selanjutnya disebut Dana BOS Kinerja adalah Dana BOS yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan dasar dan pendidikan menengah yang dinilai berkinerja baik."
+   },
+   "components_ref": "Pasal 45 ayat (2)",
+   "lampiran_ref": "Lampiran I huruf B angka 2",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOS Kinerja Sekolah yang Memiliki Prestasi",
+   "components": [
+    {
+     "no": "a",
+     "label": "asesmen dan pemetaan talenta",
+     "ref": "Pasal 45 ayat (2) huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 2 huruf a",
+      "page": 41,
+      "label": "Asesmen dan pemetaan talenta",
+      "text": "Asesmen dan pemetaan talenta merupakan komponen yang digunakan untuk pembiayaan kegiatan pelaksanaan asesmen dan pemetaan talenta Murid, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 41,
+        "text": "penyelenggaraan asesmen talenta Murid;"
+       },
+       {
+        "no": "2)",
+        "page": 41,
+        "text": "evaluasi dan inovasi sistem asesmen talenta Murid; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 41,
+        "text": "kegiatan lainnya yang relevan dalam rangka pelaksanaan asesmen dan pemetaan talenta."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "pengembangan talenta dan aktualisasi prestasi",
+     "ref": "Pasal 45 ayat (2) huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 2 huruf b",
+      "page": 41,
+      "label": "Pengembangan talenta dan aktualisasi prestasi",
+      "text": "Pengembangan talenta dan aktualisasi prestasi merupakan komponen yang digunakan untuk pembiayaan kegiatan pelaksanaan pelatihan dan pengembangan talenta Murid, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 41,
+        "text": "peningkatan kapasitas Murid berprestasi;"
+       },
+       {
+        "no": "2)",
+        "page": 41,
+        "text": "peningkatan kapasitas bagi Murid berprestasi untuk melanjutkan karier belajar;"
+       },
+       {
+        "no": "3)",
+        "page": 41,
+        "text": "penyediaan sarana penunjang ketalentaan, seperti: alat olahraga, alat musik;"
+       },
+       {
+        "no": "4)",
+        "page": 41,
+        "text": "penyelenggaraan kompetisi internal sekolah;"
+       },
+       {
+        "no": "5)",
+        "page": 41,
+        "text": "pembinaan dan partisipasi kompetisi eksternal; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 41,
+        "text": "kegiatan lainnya yang relevan dalam rangka pelatihan dan pengembangan talenta."
+       }
+      ]
+     }
+    },
+    {
+     "no": "c",
+     "label": "pengelolaan manajemen dan ekosistem",
+     "ref": "Pasal 45 ayat (2) huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 2 huruf c",
+      "page": 41,
+      "label": "Pengembangan manajemen dan ekosistem",
+      "text": "Pengembangan manajemen dan ekosistem merupakan komponen yang digunakan untuk kegiatan pengembangan manajemen dan ekosistem sekolah, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 41,
+        "text": "peningkatan kapasitas guru dalam rangka asesmen dan pemetaan talenta;"
+       },
+       {
+        "no": "2)",
+        "page": 41,
+        "text": "pengembangan kemitraan;"
+       },
+       {
+        "no": "3)",
+        "page": 41,
+        "text": "pengembangan strategi manajemen talenta sekolah;"
+       },
+       {
+        "no": "4)",
+        "page": 41,
+        "text": "perencanaan berbasis potensi ketalentaan sekolah;"
+       },
+       {
+        "no": "5)",
+        "page": 41,
+        "text": "pengelolaan data dan informasi talenta; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 41,
+        "text": "kegiatan lainnya yang relevan dalam rangka pengembangan manajemen dan ekosistem."
+       }
+      ]
+     }
+    },
+    {
+     "no": null,
+     "label": "pembinaan dan pengembangan prestasi",
+     "ref": "Pasal 45 ayat (3)",
+     "required_for": "sekolah pengimbas",
+     "required_for_ref": "Pasal 45 ayat (4)",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 2 huruf d",
+      "page": 41,
+      "label": "Pembinaan dan pengembangan prestasi Satuan Pendidikan melalui program pengimbasan untuk sekolah pengimbas",
+      "text": "Pembinaan dan pengembangan prestasi Satuan Pendidikan melalui program pengimbasan untuk sekolah pengimbas merupakan komponen yang digunakan untuk pembiayaan kegiatan pembinaan dan pengembangan kepada Satuan Pendidikan yang belum berprestasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 42,
+        "text": "pengembangan kapasitas sumber daya manusia talenta sekolah imbas;"
+       },
+       {
+        "no": "2)",
+        "page": 42,
+        "text": "kegiatan pemberian pendampingan dan layanan konsultasi pelaksanaan pengembangan program manajemen talenta bagi sekolah imbas;"
+       },
+       {
+        "no": "3)",
+        "page": 42,
+        "text": "pengembangan talenta sekolah imbas melalui kemitraan;"
+       },
+       {
+        "no": "4)",
+        "page": 42,
+        "text": "penyelenggaraan kompetisi lokal antarsekolah bersama sekolah imbas; dan/atau"
+       },
+       {
+        "no": "5)",
+        "page": 42,
+        "text": "kegiatan lain yang relevan dalam rangka pembinaan dan pengembangan prestasi sekolah imbas."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "bos_kinerja_terbaik",
+   "fund": "bos",
+   "label": "Dana BOS Kinerja",
+   "kind": "Kinerja",
+   "recipient_group": "sekolah yang memiliki kinerja terbaik",
+   "definition": {
+    "ref": "Pasal 1 angka 15",
+    "text": "Dana Bantuan Operasional Sekolah Kinerja yang selanjutnya disebut Dana BOS Kinerja adalah Dana BOS yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan dasar dan pendidikan menengah yang dinilai berkinerja baik."
+   },
+   "components_ref": "Pasal 45 ayat (5)",
+   "lampiran_ref": "Lampiran I huruf B angka 3",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOS Kinerja Sekolah yang Memiliki Kinerja Terbaik",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan literasi dan numerasi",
+     "ref": "Pasal 45 ayat (5) huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 3 huruf a",
+      "page": 42,
+      "label": "Penguatan literasi dan numerasi",
+      "text": "Penguatan literasi dan numerasi merupakan komponen yang digunakan untuk pembiayaan yang mendukung penguatan kemampuan dasar literasi dan numerasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 42,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 42,
+        "text": "penyediaan perangkat dan bahan ajar penunjang; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 42,
+        "text": "kegiatan perlombaan dan kompetensi literasi dan numerasi."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan implementasi digitalisasi pembelajaran",
+     "ref": "Pasal 45 ayat (5) huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 3 huruf b",
+      "page": 42,
+      "label": "Penguatan implementasi digitalisasi pembelajaran",
+      "text": "Penguatan implementasi digitalisasi pembelajaran merupakan komponen yang digunakan untuk pembiayaan yang mendukung optimalisasi pemanfaatan teknologi dalam pembelajaran, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 42,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 42,
+        "text": "penyusunan dan pengembangan konten pembelajaran;"
+       },
+       {
+        "no": "3)",
+        "page": 42,
+        "text": "pengembangan digitalisasi pembelajaran untuk mendukung pemanfaatan Papan Interaktif Digital (PID);"
+       },
+       {
+        "no": "4)",
+        "page": 42,
+        "text": "pengadaan buku digital berbasis sains, teknologi, rekayasa, seni, dan matematika termasuk pembelajaran koding dan kecerdasan artifisial; dan/atau"
+       },
+       {
+        "no": "5)",
+        "page": 42,
+        "text": "pengadaan platform pembelajaran digital (Learning Management System/LMS) yang terintegrasi dengan konten pembelajaran, perangkat asesmen, dan analisis belajar dan/atau langganan konten multimedia pembelajaran berupa video, animasi, audio interaktif, dan bahan ajar digital lainnya termasuk untuk mendukung PID."
+       }
+      ]
+     }
+    },
+    {
+     "no": "c",
+     "label": "penguatan tata kelola Satuan Pendidikan",
+     "ref": "Pasal 45 ayat (5) huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 3 huruf c",
+      "page": 42,
+      "label": "Penguatan tata kelola Satuan Pendidikan",
+      "text": "Penguatan tata kelola Satuan Pendidikan merupakan komponen penggunaan untuk mendukung peningkatan kualitas pengelolaan sumber daya di Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 42,
+        "text": "perencanaan berbasis data;"
+       },
+       {
+        "no": "2)",
+        "page": 42,
+        "text": "implementasi sistem penjaminan mutu internal Satuan Pendidikan;"
+       },
+       {
+        "no": "3)",
+        "page": 42,
+        "text": "kemitraan sekolah; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 42,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan tata kelola Satuan Pendidikan."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "bos_afirmasi",
+   "fund": "bos",
+   "label": "Dana BOS Afirmasi",
+   "kind": "Afirmasi",
+   "definition": {
+    "ref": "Pasal 1 angka 18",
+    "text": "Dana Bantuan Operasional Sekolah Afirmasi yang selanjutnya disebut Dana BOS Afirmasi adalah Dana BOS yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan pendidikan dasar dan pendidikan menengah yang berada di daerah khusus."
+   },
+   "components_ref": "Pasal 46",
+   "lampiran_ref": "Lampiran I huruf C angka 2",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOS Afirmasi",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan akses Satuan Pendidikan",
+     "ref": "Pasal 46 huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 2 huruf a",
+      "page": 43,
+      "label": "Penguatan akses Satuan Pendidikan",
+      "text": "Penguatan akses Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "langganan daya dan jasa;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "fasilitasi transportasi Murid dan guru;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "sanitasi dan penyediaan air bersih; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan akses Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan mutu Satuan Pendidikan",
+     "ref": "Pasal 46 huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 2 huruf b",
+      "page": 43,
+      "label": "Penguatan mutu Satuan Pendidikan",
+      "text": "Penguatan mutu Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "layanan pojok baca;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "kegiatan pembelajaran dan ekstrakurikuler; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan mutu Satuan Pendidikan."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "bop_kesetaraan_reguler",
+   "fund": "bop_kesetaraan",
+   "label": "Dana BOP Kesetaraan Reguler",
+   "kind": "Reguler",
+   "definition": {
+    "ref": "Pasal 1 angka 13",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Reguler yang selanjutnya disebut Dana BOP Kesetaraan Reguler adalah Dana BOP Kesetaraan yang digunakan untuk membiayai kegiatan operasional rutin Satuan Pendidikan dalam menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C."
+   },
+   "components_ref": "Pasal 48 ayat (1)",
+   "lampiran_ref": "Lampiran I huruf A angka 3",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP Kesetaraan Reguler",
+   "components": [
+    {
+     "no": "a",
+     "label": "penerimaan Murid baru",
+     "ref": "Pasal 48 ayat (1) huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf a",
+      "page": 37,
+      "label": "Penerimaan Murid baru",
+      "text": "Penerimaan Murid baru merupakan komponen yang digunakan untuk pembiayaan dalam mendukung kegiatan-kegiatan pelaksanaan rangkaian penerimaan Murid baru, mulai dari persiapan penerimaan sampai dengan pasca penerimaan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 37,
+        "text": "penggandaan formulir dan publikasi atau pengumuman penerimaan Murid baru, dan biaya layanan penerimaan Murid baru daring;"
+       },
+       {
+        "no": "2)",
+        "page": 37,
+        "text": "biaya kegiatan pengenalan lingkungan sekolah;"
+       },
+       {
+        "no": "3)",
+        "page": 37,
+        "text": "penentuan peminatan bagi sekolah yang diselenggarakan oleh Pemerintah Daerah dan tes bakat skolastik atau tes potensi akademik bagi sekolah yang diselenggarakan oleh masyarakat;"
+       },
+       {
+        "no": "4)",
+        "page": 38,
+        "text": "pendataan ulang bagi Murid lama;"
+       },
+       {
+        "no": "5)",
+        "page": 38,
+        "text": "pendataan atau proses identifikasi Murid berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 38,
+        "text": "kegiatan lainnya dalam rangka pelaksanaan penerimaan Murid baru yang relevan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "pengembangan perpustakaan",
+     "ref": "Pasal 48 ayat (1) huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf b",
+      "page": 38,
+      "label": "Pengembangan perpustakaan",
+      "text": "Pengembangan perpustakaan merupakan komponen yang digunakan untuk pembiayaan pengembangan perpustakaan dalam hal sarana kualitas manajemen operasional perpustakaan, maupun kegiatan terkait dalam rangka meningkatkan minat baca, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 38,
+        "text": "penyediaan buku teks utama dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 38,
+          "text": "buku yang dibeli sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan;"
+         },
+         {
+          "no": "b)",
+          "page": 38,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/;"
+         },
+         {
+          "no": "c)",
+          "page": 38,
+          "text": "memenuhi rasio 1 (satu) buku untuk setiap Murid pada setiap tema atau mata pelajaran;"
+         },
+         {
+          "no": "d)",
+          "page": 38,
+          "text": "memenuhi kebutuhan buku untuk guru pada setiap tema atau mata pelajaran yang diajarkan; dan/atau"
+         },
+         {
+          "no": "e)",
+          "page": 38,
+          "text": "buku yang dibeli oleh sekolah harus dijadikan pegangan dalam proses pembelajaran di sekolah;"
+         }
+        ]
+       },
+       {
+        "no": "2)",
+        "page": 38,
+        "text": "penyediaan buku nonteks untuk mendukung program penguatan baca tulis, program tujuh kebiasaan anak Indonesia hebat, dan penerapan pembelajaran mendalam dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 38,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/; dan/atau"
+         },
+         {
+          "no": "b)",
+          "page": 38,
+          "text": "judul buku yang diadakan harus sesuai dengan jenjang peruntukan;"
+         }
+        ]
+       },
+       {
+        "no": "3)",
+        "page": 38,
+        "text": "penyediaan buku teks pendamping sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan, termasuk buku digital dengan ketentuan:",
+        "items": [
+         {
+          "no": "a)",
+          "page": 38,
+          "text": "buku yang dibeli sesuai dengan kurikulum yang diselenggarakan oleh Satuan Pendidikan;"
+         },
+         {
+          "no": "b)",
+          "page": 38,
+          "text": "buku yang dibeli merupakan buku yang telah dinilai dan ditetapkan oleh Kementerian sebagaimana tersedia pada https://buku.kemendikdasmen.go.id/;"
+         },
+         {
+          "no": "c)",
+          "page": 38,
+          "text": "memenuhi rasio 1 (satu) buku untuk setiap Murid pada setiap tema atau mata pelajaran; dan/atau"
+         },
+         {
+          "no": "d)",
+          "page": 38,
+          "text": "memenuhi kebutuhan buku untuk guru pada setiap tema atau mata pelajaran yang diajarkan;"
+         }
+        ]
+       },
+       {
+        "no": "4)",
+        "page": 38,
+        "text": "peningkatan minat baca Murid; dan/atau"
+       },
+       {
+        "no": "5)",
+        "page": 38,
+        "text": "kegiatan lainnya dalam rangka pelaksanaan pengembangan perpustakaan yang relevan termasuk pemenuhan buku untuk Murid berkebutuhan khusus."
+       }
+      ]
+     },
+     "mandatory": true,
+     "mandatory_ref": "Pasal 48 ayat (2)",
+     "limits": [
+      {
+       "kind": "min",
+       "percent": 10,
+       "of": "keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima",
+       "for": "penyediaan buku",
+       "ref": "Pasal 48 ayat (2)"
+      }
+     ]
+    },
+    {
+     "no": "c",
+     "label": "pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "ref": "Pasal 48 ayat (1) huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf c",
+      "page": 38,
+      "label": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+      "text": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler merupakan komponen yang digunakan untuk pembiayaan dalam kegiatan pembelajaran sesuai dengan konteks tematik program Kementerian baik berbasis teknologi maupun nonteknologi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 38,
+        "text": "penyusunan analisis konteks pendidikan kesetaraan;"
+       },
+       {
+        "no": "2)",
+        "page": 38,
+        "text": "pengembangan silabus dan penyusunan rencana program pembelajaran;"
+       },
+       {
+        "no": "3)",
+        "page": 39,
+        "text": "penyusunan dan pencetakan/pengadaan modul interaktif dan media pembelajaran;"
+       },
+       {
+        "no": "4)",
+        "page": 39,
+        "text": "pengadaan alat keterampilan dan bahan praktik keterampilan;"
+       },
+       {
+        "no": "5)",
+        "page": 39,
+        "text": "kegiatan pembelajaran luar kelas;"
+       },
+       {
+        "no": "6)",
+        "page": 39,
+        "text": "penguatan/pengembangan pembelajaran literasi dan numerasi;"
+       },
+       {
+        "no": "7)",
+        "page": 39,
+        "text": "penguatan/pengembangan berpikir komputasional berbasis sains, teknologi, rekayasa, seni, dan matematika;"
+       },
+       {
+        "no": "8)",
+        "page": 39,
+        "text": "penyediaan dan/atau pengembangan konten pembelajaran;"
+       },
+       {
+        "no": "9)",
+        "page": 39,
+        "text": "penguatan pendidikan karakter dan penumbuhan budi pekerti, termasuk pencegahan dan penanggulangan tindak kekerasan, dan penguatan kebinekaan di lingkungan Satuan Pendidikan; dan/atau"
+       },
+       {
+        "no": "10)",
+        "page": 39,
+        "text": "pembiayaan kegiatan lain yang relevan dalam pelaksanaan pembelajaran dan ekstrakurikuler termasuk untuk pembelajaran Murid berkebutuhan khusus."
+       }
+      ]
+     }
+    },
+    {
+     "no": "d",
+     "label": "pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "ref": "Pasal 48 ayat (1) huruf d",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf d",
+      "page": 39,
+      "label": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain",
+      "text": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain merupakan komponen yang digunakan untuk pembiayaan dalam pelaksanaan evaluasi dan/atau asesmen dalam rangka peningkatan mutu Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 39,
+        "text": "penyelenggaraan ujian modul/sumatif;"
+       },
+       {
+        "no": "2)",
+        "page": 39,
+        "text": "penyelenggaraan ujian pendidikan kesetaraan;"
+       },
+       {
+        "no": "3)",
+        "page": 39,
+        "text": "penyelenggaraan asesmen, survei karakter, survei lingkungan belajar, dan/atau asesmen lainnya;"
+       },
+       {
+        "no": "4)",
+        "page": 39,
+        "text": "pelaksanaan refleksi pembelajaran dalam rangka pengidentifikasian tantangan dalam pembelajaran;"
+       },
+       {
+        "no": "5)",
+        "page": 39,
+        "text": "penyediaan laporan hasil ujian/asesmen; dan/atau"
+       },
+       {
+        "no": "6)",
+        "page": 39,
+        "text": "kegiatan lain yang relevan dalam pelaksanaan asesmen dan evaluasi pembelajaran di Satuan Pendidikan termasuk untuk Murid berkebutuhan khusus."
+       }
+      ]
+     }
+    },
+    {
+     "no": "e",
+     "label": "pelaksanaan administrasi kegiatan Satuan Pendidikan",
+     "ref": "Pasal 48 ayat (1) huruf e",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf e",
+      "page": 39,
+      "label": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+      "text": "Pelaksanaan administrasi kegiatan satuan pendidikan merupakan komponen yang digunakan untuk pembiayaan dalam pemenuhan kebutuhan administrasi Satuan Pendidikan dan penguatan tata kelola Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 39,
+        "text": "pendataan Murid program pendidikan kesetaraan;"
+       },
+       {
+        "no": "2)",
+        "page": 39,
+        "text": "pembelian alat tulis kantor dan bahan habis pakai lainnya;"
+       },
+       {
+        "no": "3)",
+        "page": 39,
+        "text": "penyusunan perencanaan, pelaksanaan pengawasan, pelaksanaan evaluasi, dan penyusunan tata tertib Satuan Pendidikan dalam rangka penguatan tata kelola Satuan Pendidikan; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 39,
+        "text": "kegiatan pelaksanaan administrasi kegiatan Satuan Pendidikan lainnya."
+       }
+      ]
+     }
+    },
+    {
+     "no": "f",
+     "label": "pengembangan profesi pendidik dan tenaga kependidikan",
+     "ref": "Pasal 48 ayat (1) huruf f",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf f",
+      "page": 39,
+      "label": "Pengembangan profesi pendidik dan tenaga kependidikan",
+      "text": "Pengembangan profesi pendidik dan tenaga kependidikan merupakan komponen yang digunakan untuk pembiayaan dalam meningkatkan kualitas pendidik dan tenaga kependidikan sesuai dengan konteks tematik program Kementerian, baik secara mandiri maupun dengan berpartisipasi pada kelompok kerja/komunitas belajar, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 39,
+        "text": "pembiayaan dalam rangka mengikuti atau menyelenggarakan kegiatan dalam rangka pengembangan/peningkatan kompetensi pendidik dan tenaga kependidikan termasuk untuk pendidik dan tenaga kependidikan yang menangani Murid yang berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "2)",
+        "page": 40,
+        "text": "pembiayaan lain yang relevan dalam rangka menunjang pengembangan profesi pendidik dan tenaga kependidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "g",
+     "label": "pembiayaan langganan daya dan jasa",
+     "ref": "Pasal 48 ayat (1) huruf g",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf g",
+      "page": 40,
+      "label": "Pembiayaan langganan daya dan jasa",
+      "text": "Pembiayaan langganan daya dan jasa merupakan komponen yang digunakan untuk pembiayaan dalam menyediakan daya dan jasa untuk mendukung operasional rutin Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 40,
+        "text": "pembiayaan listrik, internet, dan air;"
+       },
+       {
+        "no": "2)",
+        "page": 40,
+        "text": "pembiayaan dalam rangka pembayaran daya dan/atau jasa yang mendukung operasional sekolah, meliputi: pemasangan baru, penambahan kapasitas, pembayaran langganan rutin listrik, air, telepon, internet, atau pembiayaan langganan daya dan jasa lain yang relevan; dan/atau"
+       },
+       {
+        "no": "3)",
+        "page": 40,
+        "text": "pembiayaan lain yang relevan dalam rangka pemenuhan kebutuhan daya dan/atau jasa Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "h",
+     "label": "pemeliharaan sarana dan prasarana",
+     "ref": "Pasal 48 ayat (1) huruf h",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf h",
+      "page": 40,
+      "label": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+      "text": "Pemeliharaan sarana dan prasarana Satuan Pendidikan merupakan komponen yang digunakan untuk pembiayaan kegiatan dalam memelihara prasarana Satuan Pendidikan dan menyediakan atau memelihara sarana Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 40,
+        "text": "pemeliharaan alat pembelajaran;"
+       },
+       {
+        "no": "2)",
+        "page": 40,
+        "text": "pemeliharaan alat peraga pendidikan;"
+       },
+       {
+        "no": "3)",
+        "page": 40,
+        "text": "penyediaan obat-obatan, peralatan kebersihan atau peralatan kesehatan lainnya dalam rangka menjaga kesehatan Murid dan pendidik baik dalam upaya mencegah atau menanggulangi;"
+       },
+       {
+        "no": "4)",
+        "page": 40,
+        "text": "Penyediaan dan/atau pemeliharaan sarana/peralatan/fasilitas/aksesibilitas bagi Murid berkebutuhan khusus; dan/atau"
+       },
+       {
+        "no": "5)",
+        "page": 40,
+        "text": "pembiayaan lain yang relevan dalam rangka pemeliharaan sarana dan prasarana Satuan Pendidikan."
+       }
+      ]
+     },
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 20,
+       "of": "keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima",
+       "ref": "Pasal 48 ayat (3)"
+      }
+     ]
+    },
+    {
+     "no": "i",
+     "label": "penyediaan alat multimedia pembelajaran",
+     "ref": "Pasal 48 ayat (1) huruf i",
+     "lampiran": {
+      "ref": "Lampiran I huruf A angka 3 huruf i",
+      "page": 40,
+      "label": "Penyediaan alat multimedia pembelajaran",
+      "text": "Penyediaan alat multimedia pembelajaran merupakan komponen yang digunakan untuk pembiayaan dalam menyediakan perangkat keras dan lunak untuk menunjang pembelajaran berbasis teknologi informasi dan komunikasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 40,
+        "text": "komputer desktop dan/atau laptop untuk digunakan dalam proses pembelajaran;"
+       },
+       {
+        "no": "2)",
+        "page": 40,
+        "text": "printer dan/atau scanner;"
+       },
+       {
+        "no": "3)",
+        "page": 40,
+        "text": "LCD proyektor; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 40,
+        "text": "alat multimedia pembelajaran lainnya yang relevan dalam rangka menunjang pembelajaran berbasis teknologi informasi dan komunikasi."
+       }
+      ]
+     }
+    },
+    {
+     "no": "j",
+     "label": "pembayaran honor",
+     "ref": "Pasal 48 ayat (1) huruf j",
+     "limits": [
+      {
+       "kind": "max",
+       "percent": 40,
+       "of": "keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima",
+       "ref": "Pasal 48 ayat (4)"
+      }
+     ],
+     "requirements_ref": [
+      "Pasal 48 ayat (5)"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bop_kesetaraan_kinerja",
+   "fund": "bop_kesetaraan",
+   "label": "Dana BOP Kesetaraan Kinerja",
+   "kind": "Kinerja",
+   "definition": {
+    "ref": "Pasal 1 angka 16",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Kinerja yang selanjutnya disebut Dana BOP Kesetaraan Kinerja adalah yang digunakan untuk peningkatan mutu pendidikan Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C yang dinilai berkinerja baik."
+   },
+   "components_ref": "Pasal 49",
+   "lampiran_ref": "Lampiran I huruf B angka 4",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP Kesetaraan Kinerja Sekolah yang Memiliki Kinerja Terbaik",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan literasi dan numerasi",
+     "ref": "Pasal 49 huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 4 huruf a",
+      "page": 42,
+      "label": "Penguatan literasi dan numerasi",
+      "text": "Penguatan literasi dan numerasi merupakan komponen yang digunakan untuk pembiayaan yang mendukung penguatan kemampuan dasar literasi dan numerasi, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 42,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 42,
+        "text": "penyediaan perangkat dan bahan ajar penunjang;"
+       },
+       {
+        "no": "3)",
+        "page": 42,
+        "text": "kegiatan perlombaan dan kompetensi literasi dan numerasi; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 42,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan literasi dan numerasi."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan implementasi digitalisasi pembelajaran",
+     "ref": "Pasal 49 huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 4 huruf b",
+      "page": 43,
+      "label": "Penguatan implementasi digitalisasi pembelajaran",
+      "text": "Penguatan implementasi digitalisasi pembelajaran merupakan komponen yang digunakan untuk pembiayaan yang mendukung optimalisasi pemanfaatan teknologi dalam pembelajaran, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "penyusunan dan pengembangan konten pembelajaran;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "langganan konten; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan implementasi digitalisasi pembelajaran."
+       }
+      ]
+     }
+    },
+    {
+     "no": "c",
+     "label": "penguatan tata kelola Satuan Pendidikan",
+     "ref": "Pasal 49 huruf c",
+     "lampiran": {
+      "ref": "Lampiran I huruf B angka 4 huruf c",
+      "page": 43,
+      "label": "Penguatan tata kelola Satuan Pendidikan",
+      "text": "Penguatan tata kelola Satuan Pendidikan merupakan komponen penggunaan untuk mendukung peningkatan kualitas pengelolaan sumber daya di Satuan Pendidikan, seperti:",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "perencanaan berbasis data;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "implementasi sistem penjaminan mutu internal Satuan Pendidikan;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "kemitraan sekolah; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan tata kelola Satuan Pendidikan."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "bop_kesetaraan_afirmasi",
+   "fund": "bop_kesetaraan",
+   "label": "Dana BOP Kesetaraan Afirmasi",
+   "kind": "Afirmasi",
+   "definition": {
+    "ref": "Pasal 1 angka 19",
+    "text": "Dana Bantuan Operasional Penyelenggaraan Pendidikan Kesetaraan Afirmasi yang selanjutnya disebut Dana BOP Kesetaraan Afirmasi adalah Dana BOP Kesetaraan yang dialokasikan untuk mendukung operasional Satuan Pendidikan yang menyelenggarakan pendidikan kesetaraan program paket A, paket B, dan paket C yang berada di daerah khusus."
+   },
+   "components_ref": "Pasal 50",
+   "lampiran_ref": "Lampiran I huruf C angka 3",
+   "lampiran_title": "Rincian Komponen Penggunaan Dana BOP Kesetaraan Afirmasi",
+   "components": [
+    {
+     "no": "a",
+     "label": "penguatan akses Satuan Pendidikan",
+     "ref": "Pasal 50 huruf a",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 3 huruf a",
+      "page": 43,
+      "label": "Penguatan akses Satuan Pendidikan",
+      "text": "Penguatan akses Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 43,
+        "text": "langganan daya dan jasa;"
+       },
+       {
+        "no": "2)",
+        "page": 43,
+        "text": "fasilitasi transportasi Murid dan guru;"
+       },
+       {
+        "no": "3)",
+        "page": 43,
+        "text": "sanitasi dan penyediaan air bersih; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 43,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan akses Satuan Pendidikan."
+       }
+      ]
+     }
+    },
+    {
+     "no": "b",
+     "label": "penguatan mutu Satuan Pendidikan",
+     "ref": "Pasal 50 huruf b",
+     "lampiran": {
+      "ref": "Lampiran I huruf C angka 3 huruf b",
+      "page": 44,
+      "label": "Penguatan mutu Satuan Pendidikan",
+      "text": "Penguatan mutu Satuan Pendidikan",
+      "items": [
+       {
+        "no": "1)",
+        "page": 44,
+        "text": "pelatihan;"
+       },
+       {
+        "no": "2)",
+        "page": 44,
+        "text": "layanan pojok baca;"
+       },
+       {
+        "no": "3)",
+        "page": 44,
+        "text": "kegiatan pembelajaran dan ekstrakurikuler; dan/atau"
+       },
+       {
+        "no": "4)",
+        "page": 44,
+        "text": "kegiatan lainnya yang relevan dalam mendukung penguatan mutu Satuan Pendidikan."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "reporting": {
+  "deadlines": [
+   {
+    "key": "tahap_1",
+    "report": "laporan realisasi penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, atau Dana BOP Kesetaraan Reguler tahap I yang ada di Satuan Pendidikan",
+    "month": 7,
+    "day": 31,
+    "year": "tahun anggaran berkenaan",
+    "funds": [
+     "bop_paud_reguler",
+     "bos_reguler",
+     "bop_kesetaraan_reguler"
+    ],
+    "ref": "Pasal 56 ayat (2) huruf a",
+    "basis_for": "Laporan realisasi penggunaan dana tahap I sebagaimana dimaksud pada ayat (2) huruf a digunakan sebagai dasar penyaluran tahap II tahun anggaran berkenaan.",
+    "basis_for_ref": "Pasal 56 ayat (3)"
+   },
+   {
+    "key": "tahunan",
+    "report": "laporan realisasi keseluruhan penggunaan Dana BOSP yang diterima dalam satu tahun anggaran",
+    "month": 1,
+    "day": 31,
+    "year": "tahun anggaran berikutnya",
+    "funds": "all",
+    "ref": "Pasal 56 ayat (2) huruf b",
+    "basis_for": "Laporan realisasi penggunaan Dana BOSP tahun sebelumnya digunakan sebagai dasar penyaluran tahap I tahun berkenaan.",
+    "basis_for_ref": "Pasal 58 ayat (1)",
+    "contents": [
+     "laporan realisasi penggunaan dana dalam satu tahun anggaran",
+     "laporan sisa dana",
+     "laporan hasil penyelesaian pelaksanaan pengadaan barang/jasa Satuan Pendidikan"
+    ],
+    "contents_ref": "Pasal 57"
+   }
+  ],
+  "tahap_2_minimum": {
+   "percent": 50,
+   "text": "Laporan realisasi keseluruhan sebagaimana dimaksud dalam Pasal 57 dan laporan realisasi minimal 50% (lima puluh persen) penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, atau Dana BOP Kesetaraan Reguler yang diterima pada tahap I menjadi dasar penyaluran tahap II tahun anggaran berkenaan.",
+   "ref": "Pasal 58 ayat (2)"
+  },
+  "late_reductions": [
+   {
+    "stage": "I",
+    "percent": 2,
+    "from": {
+     "month": 2,
+     "day": 1
+    },
+    "to": {
+     "month": 2,
+     "day": "last"
+    },
+    "text": "2% (dua persen) apabila laporan disampaikan pada tanggal 1 bulan Februari sampai dengan tanggal terakhir bulan Februari tahun berkenaan;",
+    "ref": "Pasal 59 ayat (2) huruf a"
+   },
+   {
+    "stage": "I",
+    "percent": 3,
+    "from": {
+     "month": 3,
+     "day": 1
+    },
+    "to": {
+     "month": 3,
+     "day": 31
+    },
+    "text": "3% (tiga persen) apabila laporan disampaikan pada tanggal 1 bulan Maret sampai dengan tanggal 31 bulan Maret tahun berkenaan; dan",
+    "ref": "Pasal 59 ayat (2) huruf b"
+   },
+   {
+    "stage": "I",
+    "percent": 4,
+    "from": {
+     "month": 4,
+     "day": 1
+    },
+    "to": {
+     "month": 6,
+     "day": 25
+    },
+    "text": "4% (empat persen) apabila laporan pada tanggal 1 bulan April sampai dengan tanggal 25 bulan Juni tahun berkenaan.",
+    "ref": "Pasal 59 ayat (2) huruf c"
+   },
+   {
+    "stage": "II",
+    "percent": 2,
+    "from": {
+     "month": 8,
+     "day": 1
+    },
+    "to": {
+     "month": 8,
+     "day": 31
+    },
+    "text": "2% (dua persen) apabila laporan disampaikan pada tanggal 1 bulan Agustus sampai dengan tanggal 31 bulan Agustus tahun berkenaan;",
+    "ref": "Pasal 59 ayat (3) huruf a"
+   },
+   {
+    "stage": "II",
+    "percent": 3,
+    "from": {
+     "month": 9,
+     "day": 1
+    },
+    "to": {
+     "month": 9,
+     "day": 30
+    },
+    "text": "3% (tiga persen) apabila laporan disampaikan pada tanggal 1 bulan September sampai dengan tanggal 30 bulan September tahun berkenaan; dan",
+    "ref": "Pasal 59 ayat (3) huruf b"
+   },
+   {
+    "stage": "II",
+    "percent": 4,
+    "from": {
+     "month": 10,
+     "day": 1
+    },
+    "to": {
+     "month": 10,
+     "day": 25
+    },
+    "text": "4% (empat persen) apabila laporan pada tanggal 1 bulan Oktober sampai dengan tanggal 25 bulan Oktober tahun berkenaan.",
+    "ref": "Pasal 59 ayat (3) huruf c"
+   }
+  ],
+  "late_reductions_note": "Pasal 59 ayat (1): reductions apply to the next stage of Dana BOP PAUD Reguler, Dana BOS Reguler and Dana BOP Kesetaraan Reguler. The text does not name which report each window follows; by its dates, stage I windows follow the annual report (due 31 January) and stage II windows the stage I report (due 31 July).",
+  "cutoffs": [
+   {
+    "report": "tahap_1",
+    "month": 10,
+    "day": 25,
+    "year": "tahun berkenaan",
+    "consequence": "tidak dapat menerima Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap II tahun berkenaan",
+    "ref": "Pasal 60 ayat (1)"
+   },
+   {
+    "report": "tahunan",
+    "month": 6,
+    "day": 25,
+    "year": "tahun berkenaan",
+    "consequence": "tidak dapat menerima Dana BOSP tahun berkenaan",
+    "ref": "Pasal 60 ayat (2)"
+   }
+  ]
+ },
+ "prohibitions": [
+  {
+   "key": "satuan_pendidikan",
+   "who": "kepala Satuan Pendidikan dan tim BOS sekolah",
+   "ref": "Pasal 66 ayat (1)",
+   "text": "Dalam pengelolaan Dana BOSP, kepala Satuan Pendidikan dan tim BOS sekolah dilarang:",
+   "items": [
+    {
+     "no": "a",
+     "text": "melakukan transfer Dana BOSP ke rekening pribadi atau lainnya untuk kepentingan selain penggunaan dana;",
+     "label": "melakukan transfer Dana BOSP ke rekening pribadi atau lainnya untuk kepentingan selain penggunaan dana"
+    },
+    {
+     "no": "b",
+     "text": "membungakan untuk kepentingan pribadi;",
+     "label": "membungakan untuk kepentingan pribadi"
+    },
+    {
+     "no": "c",
+     "text": "meminjamkan kepada pihak lain;",
+     "label": "meminjamkan kepada pihak lain"
+    },
+    {
+     "no": "d",
+     "text": "membeli perangkat lunak untuk pelaporan keuangan Dana BOSP atau perangkat lunak lainnya yang sejenis;",
+     "label": "membeli perangkat lunak untuk pelaporan keuangan Dana BOSP atau perangkat lunak lainnya yang sejenis"
+    },
+    {
+     "no": "e",
+     "text": "menyewa aplikasi pendataan atau aplikasi daring penerimaan Murid baru;",
+     "label": "menyewa aplikasi pendataan atau aplikasi daring penerimaan Murid baru"
+    },
+    {
+     "no": "f",
+     "text": "membiayai kegiatan yang tidak menjadi prioritas Satuan Pendidikan;",
+     "label": "membiayai kegiatan yang tidak menjadi prioritas Satuan Pendidikan"
+    },
+    {
+     "no": "g",
+     "text": "membiayai kegiatan dengan mekanisme iuran;",
+     "label": "membiayai kegiatan dengan mekanisme iuran"
+    },
+    {
+     "no": "h",
+     "text": "membiayai kebutuhan pribadi pendidik, tenaga kependidikan, dan/atau Murid;",
+     "label": "membiayai kebutuhan pribadi pendidik, tenaga kependidikan, dan/atau Murid"
+    },
+    {
+     "no": "i",
+     "text": "memelihara prasarana Satuan Pendidikan dengan kategori kerusakan sedang dan berat;",
+     "label": "memelihara prasarana Satuan Pendidikan dengan kategori kerusakan sedang dan berat"
+    },
+    {
+     "no": "j",
+     "text": "membangun gedung atau ruangan baru;",
+     "label": "membangun gedung atau ruangan baru"
+    },
+    {
+     "no": "k",
+     "text": "membeli instrumen investasi;",
+     "label": "membeli instrumen investasi"
+    },
+    {
+     "no": "l",
+     "text": "membiayai kegiatan untuk mengikuti pelatihan, sosialisasi, dan pendampingan terkait program Dana BOSP yang diselenggarakan oleh pihak lain selain Dinas dan/atau Kementerian;",
+     "label": "membiayai kegiatan untuk mengikuti pelatihan, sosialisasi, dan pendampingan terkait program Dana BOSP yang diselenggarakan oleh pihak lain selain Dinas dan/atau Kementerian"
+    },
+    {
+     "no": "m",
+     "text": "membiayai kegiatan yang telah dibiayai secara penuh oleh Pemerintah Pusat, Pemerintah Daerah, atau sumber lain yang sah;",
+     "label": "membiayai kegiatan yang telah dibiayai secara penuh oleh Pemerintah Pusat, Pemerintah Daerah, atau sumber lain yang sah"
+    },
+    {
+     "no": "n",
+     "text": "menggunakan Dana BOSP untuk kepentingan pribadi atau kelompok tertentu; dan/atau",
+     "label": "menggunakan Dana BOSP untuk kepentingan pribadi atau kelompok tertentu"
+    },
+    {
+     "no": "o",
+     "text": "menjadi distributor atau pengecer bahan pembelajaran, buku, alat permainan edukatif, dan/atau peralatan lainnya kepada Satuan Pendidikan dan/atau Murid.",
+     "label": "menjadi distributor atau pengecer bahan pembelajaran, buku, alat permainan edukatif, dan/atau peralatan lainnya kepada Satuan Pendidikan dan/atau Murid"
+    }
+   ],
+   "sanction_ref": "Pasal 66 ayat (2)",
+   "sanction": "Kepala Satuan Pendidikan yang melanggar ketentuan larangan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan."
+  },
+  {
+   "key": "pemerintah_daerah",
+   "who": "Pemerintah Daerah",
+   "ref": "Pasal 69 ayat (1)",
+   "text": "Dalam melaksanakan pembinaan dan pengawasan sebagaimana dimaksud dalam Pasal 68, Pemerintah Daerah dilarang:",
+   "items": [
+    {
+     "no": "a",
+     "text": "melakukan pungutan dalam bentuk apapun kepada Satuan Pendidikan;",
+     "label": "melakukan pungutan dalam bentuk apapun kepada Satuan Pendidikan"
+    },
+    {
+     "no": "b",
+     "text": "melakukan pemaksaan atau mengatur pembelian barang dan/atau jasa dalam pemanfaatan Dana BOSP untuk keuntungan pribadi atau keuntungan pihak lain;",
+     "label": "melakukan pemaksaan atau mengatur pembelian barang dan/atau jasa dalam pemanfaatan Dana BOSP untuk keuntungan pribadi atau keuntungan pihak lain"
+    },
+    {
+     "no": "c",
+     "text": "memengaruhi dan/atau memerintahkan Satuan Pendidikan untuk melakukan pelanggaran ketentuan penggunaan Dana BOSP;",
+     "label": "memengaruhi dan/atau memerintahkan Satuan Pendidikan untuk melakukan pelanggaran ketentuan penggunaan Dana BOSP"
+    },
+    {
+     "no": "d",
+     "text": "menjadi distributor, pengecer, mengarahkan pembelian kepada distributor, pengecer dalam proses pembelian, pengadaan buku, atau barang melalui Dana BOSP; dan/atau",
+     "label": "menjadi distributor, pengecer, mengarahkan pembelian kepada distributor, pengecer dalam proses pembelian, pengadaan buku, atau barang melalui Dana BOSP"
+    },
+    {
+     "no": "e",
+     "text": "menghambat proses pencairan dan penggunaan Dana BOSP.",
+     "label": "menghambat proses pencairan dan penggunaan Dana BOSP"
+    }
+   ],
+   "sanction_ref": "Pasal 69 ayat (2)",
+   "sanction": "Pemerintah Daerah yang melanggar larangan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang- undangan."
+  }
+ ],
+ "management": {
+  "ref": "Lampiran II",
+  "page": 45,
+  "stages": [
+   {
+    "no": "A",
+    "page": 45,
+    "text": "Tahapan Perencanaan dan Penganggaran Dana BOS",
+    "items": [
+     {
+      "no": "1",
+      "page": 45,
+      "text": "Perencanaan dan penganggaran Dana BOSP dilakukan sebelum Satuan Pendidikan menggunakan Dana BOSP."
+     },
+     {
+      "no": "2",
+      "page": 45,
+      "text": "Perencanaan dan penganggaran Dana BOSP disusun untuk 1 (satu) tahun anggaran dalam bentuk dokumen RKAS."
+     },
+     {
+      "no": "3",
+      "page": 45,
+      "text": "Penyusunan dokumen RKAS dilakukan berdasarkan:",
+      "items": [
+       {
+        "no": "a",
+        "page": 45,
+        "text": "kebutuhan Satuan Pendidikan; dan"
+       },
+       {
+        "no": "b",
+        "page": 45,
+        "text": "hasil evaluasi diri pada profil Satuan Pendidikan."
+       }
+      ]
+     },
+     {
+      "no": "4",
+      "page": 45,
+      "text": "Penyusunan dokumen RKAS dilakukan untuk menentukan:",
+      "items": [
+       {
+        "no": "a",
+        "page": 45,
+        "text": "komponen penggunaan Dana BOSP yang digunakan;"
+       },
+       {
+        "no": "b",
+        "page": 45,
+        "text": "rincian komponen pembiayaan yang dibutuhkan;"
+       },
+       {
+        "no": "c",
+        "page": 45,
+        "text": "rincian barang/jasa kebutuhan; dan"
+       },
+       {
+        "no": "d",
+        "page": 45,
+        "text": "satuan harga dan volume yang menjadi basis penganggaran."
+       }
+      ]
+     },
+     {
+      "no": "5",
+      "page": 45,
+      "text": "Penyusunan dokumen RKAS dilakukan melalui rapat penyusunan dokumen RKAS dengan melibatkan warga Satuan Pendidikan dan Komite Sekolah."
+     },
+     {
+      "no": "6",
+      "page": 45,
+      "text": "Hasil penyusunan dokumen RKAS diinput ke dalam aplikasi kegiatan dan anggaran Satuan Pendidikan yang disediakan oleh Kementerian."
+     }
+    ]
+   },
+   {
+    "no": "B",
+    "page": 45,
+    "text": "Tahapan Pelaksanaan Penatausahaan Dana BOSP",
+    "items": [
+     {
+      "no": "1",
+      "page": 45,
+      "text": "Penggunaan dana dilaksanakan oleh Satuan Pendidikan sesuai dengan dokumen perencanaan dan penganggaran Dana BOSP yang telah diinput pada sistem aplikasi yang disediakan oleh Kementerian."
+     },
+     {
+      "no": "2",
+      "page": 45,
+      "text": "Setiap penggunaan Dana BOSP oleh Satuan Pendidikan dicatat secara lengkap yang disertai dengan bukti-bukti pendukung, termasuk dokumentasi pelaksanaan pengadaan barang/jasa sesuai dengan ketentuan peraturan perundang-undangan mengenai pengadaan barang/jasa oleh Satuan Pendidikan."
+     },
+     {
+      "no": "3",
+      "page": 45,
+      "text": "Setiap penggunaan dana yang telah dilakukan oleh Satuan Pendidikan diinput ke dalam sistem aplikasi rencana kegiatan dan anggaran Satuan Pendidikan yang disediakan oleh Kementerian."
+     },
+     {
+      "no": "4",
+      "page": 45,
+      "text": "Penginputan penggunaan dana dalam sistem aplikasi rencana kegiatan dan anggaran Satuan Pendidikan sebagaimana dimaksud pada angka 3 dapat dilakukan setiap waktu oleh Satuan Pendidikan."
+     }
+    ]
+   },
+   {
+    "no": "C",
+    "page": 45,
+    "text": "Tahapan Pelaporan dan Pertanggungjawaban Dana BOSP",
+    "items": [
+     {
+      "no": "1",
+      "page": 45,
+      "text": "Pelaporan dan pertanggungjawaban Dana BOSP disusun berdasarkan hasil pelaksanaan penatausahaan Dana BOSP."
+     },
+     {
+      "no": "2",
+      "page": 45,
+      "text": "Pelaporan dan pertanggungjawaban termasuk pemeriksaan dan verifikasi atas penyelesaian pengadaan barang/jasa dan penggunaan dana tahun berkenaan."
+     },
+     {
+      "no": "3",
+      "page": 46,
+      "text": "Bentuk dokumen laporan dan pertanggungjawaban tercantum dalam sistem aplikasi rencana kegiatan dan anggaran Satuan Pendidikan yang diselenggarakan oleh Kementerian."
+     },
+     {
+      "no": "4",
+      "page": 46,
+      "text": "Laporan dan pertanggungjawaban Dana BOSP sebagaimana dimaksud pada angka 1 diverifikasi, divalidasi, dan disampaikan oleh Satuan Pendidikan melalui sistem aplikasi rencana kegiatan dan anggaran Satuan Pendidikan yang disediakan oleh Kementerian."
+     },
+     {
+      "no": "5",
+      "page": 46,
+      "text": "Satuan Pendidikan bersedia diaudit sesuai dengan ketentuan peraturan perundang-undangan terhadap laporan dan pertanggungjawaban dana Satuan Pendidikan."
+     }
+    ]
+   }
+  ]
+ },
+ "articles": [
+  {
+   "ref": "Pasal 2",
+   "page": 5,
+   "text": "Pengelolaan Dana BOSP dilakukan berdasarkan prinsip:",
+   "items": [
+    {
+     "no": "a",
+     "page": 5,
+     "text": "fleksibel yaitu pengelolaan dana dilakukan sesuai dengan kebutuhan Satuan Pendidikan berdasarkan komponen penggunaan dana;"
+    },
+    {
+     "no": "b",
+     "page": 5,
+     "text": "efektif yaitu pengelolaan dana diupayakan dapat memberikan hasil, pengaruh, dan daya guna untuk mencapai tujuan pendidikan di Satuan Pendidikan;"
+    },
+    {
+     "no": "c",
+     "page": 5,
+     "text": "efisien yaitu pengelolaan dana diupayakan untuk meningkatkan kualitas belajar Murid dengan biaya seminimal mungkin dengan hasil yang optimal;"
+    },
+    {
+     "no": "d",
+     "page": 6,
+     "text": "akuntabel yaitu pengelolaan dana dapat dipertanggungjawabkan secara keseluruhan berdasarkan pertimbangan yang logis sesuai dengan ketentuan peraturan perundang-undangan; dan"
+    },
+    {
+     "no": "e",
+     "page": 6,
+     "text": "transparan yaitu pengelolaan dana dikelola secara terbuka dan mengakomodir aspirasi pemangku kepentingan sesuai dengan kebutuhan Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 3",
+   "page": 6,
+   "text": "Ruang lingkup Dana BOSP terdiri atas:",
+   "items": [
+    {
+     "no": "a",
+     "page": 6,
+     "text": "Dana BOP PAUD;"
+    },
+    {
+     "no": "b",
+     "page": 6,
+     "text": "Dana BOS; dan"
+    },
+    {
+     "no": "c",
+     "page": 6,
+     "text": "Dana BOP Kesetaraan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 4",
+   "page": 6,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 6,
+     "text": "Dana BOP PAUD diberikan kepada Satuan Pendidikan yang menyelenggarakan layanan PAUD."
+    },
+    {
+     "no": "(2)",
+     "page": 6,
+     "text": "Satuan Pendidikan sebagaimana dimaksud pada ayat (1) meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 6,
+       "text": "taman kanak-kanak;"
+      },
+      {
+       "no": "b",
+       "page": 6,
+       "text": "kelompok bermain;"
+      },
+      {
+       "no": "c",
+       "page": 6,
+       "text": "taman penitipan anak;"
+      },
+      {
+       "no": "d",
+       "page": 6,
+       "text": "satuan PAUD sejenis;"
+      },
+      {
+       "no": "e",
+       "page": 6,
+       "text": "sanggar kegiatan belajar; dan"
+      },
+      {
+       "no": "f",
+       "page": 6,
+       "text": "pusat kegiatan belajar masyarakat."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 6,
+     "text": "Dana BOP PAUD sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 6,
+       "text": "Dana BOP PAUD Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 6,
+       "text": "Dana BOP PAUD Kinerja; dan"
+      },
+      {
+       "no": "c",
+       "page": 6,
+       "text": "Dana BOP PAUD Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 8",
+   "page": 7,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 7,
+     "text": "Satuan Pendidikan penerima Dana BOS meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 7,
+       "text": "SD;"
+      },
+      {
+       "no": "b",
+       "page": 7,
+       "text": "SMP;"
+      },
+      {
+       "no": "c",
+       "page": 7,
+       "text": "SMA;"
+      },
+      {
+       "no": "d",
+       "page": 7,
+       "text": "SLB; dan"
+      },
+      {
+       "no": "e",
+       "page": 7,
+       "text": "SMK."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 7,
+     "text": "Dana BOS sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 7,
+       "text": "Dana BOS Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 7,
+       "text": "Dana BOS Kinerja; dan"
+      },
+      {
+       "no": "c",
+       "page": 7,
+       "text": "Dana BOS Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 14",
+   "page": 9,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 9,
+     "text": "Satuan Pendidikan penerima Dana BOP Kesetaraan merupakan Satuan Pendidikan kesetaraan yang menyelenggarakan program paket A, paket B, dan paket C meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 9,
+       "text": "sanggar kegiatan belajar; dan"
+      },
+      {
+       "no": "b",
+       "page": 9,
+       "text": "pusat kegiatan belajar masyarakat."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 9,
+     "text": "Dana BOP Kesetaraan sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 9,
+       "text": "Dana BOP Kesetaraan Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 9,
+       "text": "Dana BOP Kesetaraan Kinerja;.dan"
+      },
+      {
+       "no": "c",
+       "page": 9,
+       "text": "Dana BOP Kesetaraan Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 36",
+   "page": 13,
+   "text": "Satuan Pendidikan penerima Dana BOSP dapat langsung menggunakan Dana BOSP setelah dana yang disalurkan masuk ke Rekening Satuan Pendidikan."
+  },
+  {
+   "ref": "Pasal 37",
+   "page": 13,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 13,
+     "text": "Dana BOP PAUD digunakan untuk membiayai operasional penyelenggaraan PAUD sesuai dengan komponen penggunaan Dana BOP PAUD."
+    },
+    {
+     "no": "(2)",
+     "page": 13,
+     "text": "Komponen penggunaan Dana BOP PAUD sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 13,
+       "text": "komponen Dana BOP PAUD Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 13,
+       "text": "komponen Dana BOP PAUD Kinerja; dan"
+      },
+      {
+       "no": "c",
+       "page": 13,
+       "text": "komponen Dana BOP PAUD Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 38",
+   "page": 14,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 14,
+     "text": "Komponen penggunaan Dana BOP PAUD Reguler sebagaimana dimaksud dalam Pasal 37 ayat (2) huruf a meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 14,
+       "text": "penerimaan Murid baru;"
+      },
+      {
+       "no": "b",
+       "page": 14,
+       "text": "pengembangan perpustakaan dan/atau layanan pojok baca;"
+      },
+      {
+       "no": "c",
+       "page": 14,
+       "text": "pelaksanaan kegiatan pembelajaran dan bermain;"
+      },
+      {
+       "no": "d",
+       "page": 14,
+       "text": "pelaksanaan kegiatan evaluasi/asesmen pembelajaran dan bermain;"
+      },
+      {
+       "no": "e",
+       "page": 14,
+       "text": "pelaksanaan administrasi kegiatan Satuan Pendidikan;"
+      },
+      {
+       "no": "f",
+       "page": 14,
+       "text": "pengembangan profesi pendidik dan tenaga kependidikan;"
+      },
+      {
+       "no": "g",
+       "page": 14,
+       "text": "pembiayaan langganan daya dan jasa;"
+      },
+      {
+       "no": "h",
+       "page": 14,
+       "text": "pemeliharaan sarana dan prasarana;"
+      },
+      {
+       "no": "i",
+       "page": 14,
+       "text": "penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan; dan/atau"
+      },
+      {
+       "no": "j",
+       "page": 14,
+       "text": "pembayaran honor."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 14,
+     "text": "Pengembangan perpustakaan dan/atau layanan pojok baca sebagaimana dimaksud pada ayat (1) huruf b merupakan komponen wajib dalam penggunaan Dana BOP PAUD Reguler dengan paling sedikit 5% (lima persen) dari keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima oleh Satuan Pendidikan untuk penyediaan buku."
+    },
+    {
+     "no": "(3)",
+     "page": 14,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pemeliharaan sarana dan prasarana sebagaimana dimaksud pada ayat (1) huruf h, penggunaannya paling banyak 20% (dua puluh persen) dari keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima oleh Satuan Pendidikan."
+    },
+    {
+     "no": "(4)",
+     "page": 14,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pembayaran honor sebagaimana dimaksud pada ayat (1) huruf j, penggunaannya paling banyak 40% (empat puluh persen) dari keseluruhan jumlah alokasi Dana BOP PAUD Reguler yang diterima oleh Satuan Pendidikan."
+    },
+    {
+     "no": "(5)",
+     "page": 14,
+     "text": "Komponen pembayaran honor sebagaimana dimaksud pada ayat (4) merupakan pembayaran honor bulanan untuk pendidik dan/atau tenaga kependidikan yang harus memenuhi persyaratan:",
+     "items": [
+      {
+       "no": "a",
+       "page": 14,
+       "text": "tercatat pada Aplikasi Dapodik;"
+      },
+      {
+       "no": "b",
+       "page": 14,
+       "text": "ditugaskan oleh kepala Satuan Pendidikan yang dibuktikan dengan surat penugasan;"
+      },
+      {
+       "no": "c",
+       "page": 14,
+       "text": "aktif melaksanakan tugas di satuan PAUD; dan"
+      },
+      {
+       "no": "d",
+       "page": 14,
+       "text": "belum memiliki gaji pokok sesuai dengan ketentuan peraturan perundang-undangan bagi pendidik atau tenaga kependidikan dalam melaksanakan tugas dari Satuan Pendidikan yang bersangkutan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 39",
+   "page": 14,
+   "text": "Komponen penggunaan Dana BOP PAUD Kinerja sebagaimana dimaksud dalam Pasal 37 ayat (2) huruf b meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 14,
+     "text": "penguatan literasi dan numerasi;"
+    },
+    {
+     "no": "b",
+     "page": 14,
+     "text": "penguatan implementasi digitalisasi pembelajaran; dan"
+    },
+    {
+     "no": "c",
+     "page": 14,
+     "text": "penguatan tata kelola Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 40",
+   "page": 15,
+   "text": "Komponen penggunaan Dana BOP PAUD Afirmasi sebagaimana dimaksud dalam Pasal 37 ayat (2) huruf c meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 15,
+     "text": "penguatan akses Satuan Pendidikan; dan"
+    },
+    {
+     "no": "b",
+     "page": 15,
+     "text": "penguatan mutu Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 41",
+   "page": 15,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 15,
+     "text": "Dana BOS digunakan untuk membiayai operasional penyelenggaraan pendidikan pada Satuan Pendidikan sesuai dengan komponen penggunaan Dana BOS."
+    },
+    {
+     "no": "(2)",
+     "page": 15,
+     "text": "Komponen penggunaan Dana BOS sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 15,
+       "text": "komponen Dana BOS Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 15,
+       "text": "komponen Dana BOS Kinerja; dan"
+      },
+      {
+       "no": "c",
+       "page": 15,
+       "text": "komponen Dana BOS Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 42",
+   "page": 15,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 15,
+     "text": "Komponen penggunaan Dana BOS Reguler sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf a meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 15,
+       "text": "penerimaan Murid baru;"
+      },
+      {
+       "no": "b",
+       "page": 15,
+       "text": "pengembangan perpustakaan;"
+      },
+      {
+       "no": "c",
+       "page": 15,
+       "text": "pelaksanaan kegiatan pembelajaran dan ekstrakurikuler;"
+      },
+      {
+       "no": "d",
+       "page": 15,
+       "text": "pelaksanaan kegiatan asesmen dan evaluasi pembelajaran;"
+      },
+      {
+       "no": "e",
+       "page": 15,
+       "text": "pelaksanaan administrasi kegiatan sekolah;"
+      },
+      {
+       "no": "f",
+       "page": 15,
+       "text": "pengembangan profesi guru dan tenaga kependidikan;"
+      },
+      {
+       "no": "g",
+       "page": 15,
+       "text": "pembiayaan langganan daya dan jasa;"
+      },
+      {
+       "no": "h",
+       "page": 15,
+       "text": "pemeliharaan sarana dan prasarana sekolah;"
+      },
+      {
+       "no": "i",
+       "page": 15,
+       "text": "penyediaan alat multimedia pembelajaran;"
+      },
+      {
+       "no": "j",
+       "page": 15,
+       "text": "penyelenggaraan kegiatan peningkatan kompetensi keahlian;"
+      },
+      {
+       "no": "k",
+       "page": 15,
+       "text": "penyelenggaraan kegiatan dalam mendukung keterserapan lulusan; dan/atau"
+      },
+      {
+       "no": "l",
+       "page": 15,
+       "text": "pembayaran honor."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 15,
+     "text": "Pengembangan perpustakaan sebagaimana dimaksud pada ayat (1) huruf b merupakan komponen wajib dalam penggunaan Dana BOS Reguler dengan paling sedikit 10% (sepuluh persen) dari keseluruhan jumlah alokasi Dana BOS Reguler yang diterima oleh Satuan Pendidikan untuk penyediaan buku."
+    },
+    {
+     "no": "(3)",
+     "page": 15,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pemeliharaan sarana dan prasarana sekolah sebagaimana dimaksud pada ayat (1) huruf h, penggunaannya paling banyak 20% (dua puluh persen) dari keseluruhan jumlah alokasi Dana BOS Reguler yang diterima oleh Satuan Pendidikan."
+    },
+    {
+     "no": "(4)",
+     "page": 16,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pembayaran honor sebagaimana dimaksud pada ayat (1) huruf l, penggunaannya paling banyak:",
+     "items": [
+      {
+       "no": "a",
+       "page": 16,
+       "text": "20% (dua puluh persen) dari keseluruhan jumlah alokasi Dana BOS Reguler yang diterima untuk Satuan Pendidikan negeri; dan"
+      },
+      {
+       "no": "b",
+       "page": 16,
+       "text": "40% (empat puluh persen) dari keseluruhan jumlah alokasi Dana BOS Reguler yang diterima untuk Satuan Pendidikan yang diselenggarakan oleh masyarakat."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 43",
+   "page": 16,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 16,
+     "text": "Komponen pembayaran honor sebagaimana dimaksud dalam Pasal 42 ayat (4) merupakan pembayaran honor bulanan untuk guru dan/atau tenaga kependidikan yang memenuhi persyaratan."
+    },
+    {
+     "no": "(2)",
+     "page": 16,
+     "text": "Guru yang dapat diberikan honor sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan:",
+     "items": [
+      {
+       "no": "a",
+       "page": 16,
+       "text": "berstatus bukan aparatur sipil negara;"
+      },
+      {
+       "no": "b",
+       "page": 16,
+       "text": "tercatat pada Aplikasi Dapodik;"
+      },
+      {
+       "no": "c",
+       "page": 16,
+       "text": "memiliki nomor unik pendidik dan tenaga kependidikan; dan"
+      },
+      {
+       "no": "d",
+       "page": 16,
+       "text": "belum mendapatkan tunjangan profesi guru."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 16,
+     "text": "Tenaga kependidikan yang dapat diberikan honor sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan:",
+     "items": [
+      {
+       "no": "a",
+       "page": 16,
+       "text": "berstatus bukan aparatur sipil negara; dan"
+      },
+      {
+       "no": "b",
+       "page": 16,
+       "text": "ditugaskan oleh kepala sekolah/penyelenggara Satuan Pendidikan yang dibuktikan dengan surat penugasan atau surat keputusan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 44",
+   "page": 16,
+   "text": "Ketentuan penggunaan pembayaran honor sebagaimana dimaksud dalam Pasal 42 ayat (4) dan persyaratan memiliki nomor unik pendidik dan tenaga kependidikan sebagaimana dimaksud dalam Pasal 43 ayat (2) huruf c dapat dikecualikan pada masa penetapan status bencana alam/nonalam yang ditetapkan oleh Pemerintah Pusat dan/atau Pemerintah Daerah."
+  },
+  {
+   "ref": "Pasal 45",
+   "page": 16,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 16,
+     "text": "Komponen penggunaan Dana BOS Kinerja sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf b terdiri atas komponen penggunaan Dana BOS Kinerja bagi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 16,
+       "text": "sekolah yang memiliki prestasi; dan"
+      },
+      {
+       "no": "b",
+       "page": 16,
+       "text": "sekolah yang memiliki kinerja terbaik."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 16,
+     "text": "Komponen penggunaan Dana BOS Kinerja bagi sekolah yang memiliki prestasi sebagaimana dimaksud pada ayat (1) huruf a meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 16,
+       "text": "asesmen dan pemetaan talenta;"
+      },
+      {
+       "no": "b",
+       "page": 16,
+       "text": "pengembangan talenta dan aktualisasi prestasi; dan/atau"
+      },
+      {
+       "no": "c",
+       "page": 16,
+       "text": "pengelolaan manajemen dan ekosistem."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 17,
+     "text": "Bagi sekolah yang memiliki prestasi yang ditetapkan sebagai sekolah pengimbas, selain komponen penggunaan Dana BOS Kinerja sebagaimana dimaksud pada ayat (2) juga harus melaksanakan komponen pembinaan dan pengembangan prestasi."
+    },
+    {
+     "no": "(4)",
+     "page": 17,
+     "text": "Sekolah pengimbas sebagaimana dimaksud pada ayat (3) merupakan sekolah yang memiliki prestasi penerima Dana BOS Kinerja yang memenuhi kriteria:",
+     "items": [
+      {
+       "no": "a",
+       "page": 17,
+       "text": "memiliki prestasi tingkat nasional: dan"
+      },
+      {
+       "no": "b",
+       "page": 17,
+       "text": "masuk dalam 5 (lima) sekolah yang memiliki prestasi terbaik di wilayah provinsi."
+      }
+     ]
+    },
+    {
+     "no": "(5)",
+     "page": 17,
+     "text": "Komponen penggunaan Dana BOS Kinerja bagi sekolah yang memiliki kinerja terbaik sebagaimana dimaksud pada ayat (1) huruf b meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 17,
+       "text": "penguatan literasi dan numerasi;"
+      },
+      {
+       "no": "b",
+       "page": 17,
+       "text": "penguatan implementasi digitalisasi pembelajaran; dan"
+      },
+      {
+       "no": "c",
+       "page": 17,
+       "text": "penguatan tata kelola Satuan Pendidikan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 46",
+   "page": 17,
+   "text": "Komponen penggunaan Dana BOS Afirmasi sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf c meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 17,
+     "text": "penguatan akses Satuan Pendidikan; dan"
+    },
+    {
+     "no": "b",
+     "page": 17,
+     "text": "penguatan mutu Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 47",
+   "page": 17,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 17,
+     "text": "Dana BOP Kesetaraan digunakan untuk membiayai operasional penyelenggaraan pendidikan kesetaraan pada Satuan Pendidikan sesuai dengan komponen penggunaan Dana BOP Kesetaraan."
+    },
+    {
+     "no": "(2)",
+     "page": 17,
+     "text": "Komponen penggunaan Dana BOP Kesetaraan sebagaimana dimaksud pada ayat (1) terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 17,
+       "text": "komponen Dana BOP Kesetaraan Reguler;"
+      },
+      {
+       "no": "b",
+       "page": 17,
+       "text": "komponen Dana BOP Kesetaraan Kinerja; dan"
+      },
+      {
+       "no": "c",
+       "page": 17,
+       "text": "komponen Dana BOP Kesetaraan Afirmasi."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 48",
+   "page": 17,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 17,
+     "text": "Komponen penggunaan Dana BOP Kesetaraan Reguler sebagaimana dimaksud dalam Pasal 47 ayat (2) huruf a meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 17,
+       "text": "penerimaan Murid baru;"
+      },
+      {
+       "no": "b",
+       "page": 17,
+       "text": "pengembangan perpustakaan;"
+      },
+      {
+       "no": "c",
+       "page": 17,
+       "text": "pelaksanaan kegiatan pembelajaran dan ekstrakurikuler;"
+      },
+      {
+       "no": "d",
+       "page": 17,
+       "text": "pelaksanaan kegiatan asesmen dan evaluasi pembelajaran;"
+      },
+      {
+       "no": "e",
+       "page": 17,
+       "text": "pelaksanaan administrasi kegiatan Satuan Pendidikan;"
+      },
+      {
+       "no": "f",
+       "page": 17,
+       "text": "pengembangan profesi pendidik dan tenaga kependidikan;"
+      },
+      {
+       "no": "g",
+       "page": 17,
+       "text": "pembiayaan langganan daya dan jasa;"
+      },
+      {
+       "no": "h",
+       "page": 17,
+       "text": "pemeliharaan sarana dan prasarana;"
+      },
+      {
+       "no": "i",
+       "page": 17,
+       "text": "penyediaan alat multimedia pembelajaran; dan"
+      },
+      {
+       "no": "j",
+       "page": 18,
+       "text": "pembayaran honor."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 18,
+     "text": "Pengembangan perpustakaan sebagaimana dimaksud pada ayat (1) huruf b merupakan komponen wajib dalam penggunaan Dana BOP Kesetaraan Reguler dengan paling sedikit 10% (sepuluh persen) dari keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima oleh Satuan Pendidikan untuk penyediaan buku."
+    },
+    {
+     "no": "(3)",
+     "page": 18,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pemeliharaan sarana dan prasarana sebagaimana dimaksud pada ayat (1) huruf h, penggunaannya paling banyak 20% (dua puluh persen) dari keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima oleh Satuan Pendidikan."
+    },
+    {
+     "no": "(4)",
+     "page": 18,
+     "text": "Dalam hal Satuan Pendidikan menggunakan komponen pembayaran honor sebagaimana dimaksud pada ayat (1) huruf j, penggunaannya paling banyak 40% (empat puluh persen) dari keseluruhan jumlah alokasi Dana BOP Kesetaraan Reguler yang diterima untuk Satuan Pendidikan kesetaraan."
+    },
+    {
+     "no": "(5)",
+     "page": 18,
+     "text": "Komponen pembayaran honor sebagaimana dimaksud pada ayat (4) merupakan pembayaran honor bulanan untuk pendidik dan/atau tenaga kependidikan yang memenuhi persyaratan:",
+     "items": [
+      {
+       "no": "a",
+       "page": 18,
+       "text": "tercatat pada Aplikasi Dapodik;"
+      },
+      {
+       "no": "b",
+       "page": 18,
+       "text": "ditugaskan oleh kepala Satuan Pendidikan/penyelenggara Satuan Pendidikan yang dibuktikan dengan surat penugasan atau surat keputusan;"
+      },
+      {
+       "no": "c",
+       "page": 18,
+       "text": "aktif melaksanakan tugas di Satuan Pendidikan kesetaraan; dan"
+      },
+      {
+       "no": "d",
+       "page": 18,
+       "text": "belum memiliki gaji pokok sesuai dengan ketentuan peraturan perundang-undangan bagi pendidik atau tenaga kependidikan dalam melaksanakan tugas dari Satuan Pendidikan yang bersangkutan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 49",
+   "page": 18,
+   "text": "Komponen penggunaan Dana BOP Kesetaraan Kinerja sebagaimana dimaksud dalam Pasal 47 ayat (2) huruf b meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 18,
+     "text": "penguatan literasi dan numerasi;"
+    },
+    {
+     "no": "b",
+     "page": 18,
+     "text": "penguatan implementasi digitalisasi pembelajaran; dan"
+    },
+    {
+     "no": "c",
+     "page": 18,
+     "text": "penguatan tata kelola Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 50",
+   "page": 18,
+   "text": "Komponen penggunaan Dana BOP Kesetaraan Afirmasi sebagaimana dimaksud dalam Pasal pasal 47 ayat (2) huruf c meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 18,
+     "text": "penguatan akses Satuan Pendidikan; dan"
+    },
+    {
+     "no": "b",
+     "page": 18,
+     "text": "penguatan mutu Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 51",
+   "page": 19,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 19,
+     "text": "Satuan Pendidikan penerima Dana BOSP menentukan komponen penggunaan dana sesuai dengan kebutuhan Satuan Pendidikan."
+    },
+    {
+     "no": "(2)",
+     "page": 19,
+     "text": "Kebutuhan Satuan Pendidikan sebagaimana dimaksud pada ayat (1) harus dituangkan dalam dokumen perencanaan Satuan Pendidikan yang disertai dengan rincian komponen penggunaan dana."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 52",
+   "page": 19,
+   "text": "Ketentuan mengenai rincian komponen penggunaan Dana BOSP sebagaimana dimaksud dalam Pasal 51 ayat (2) tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini."
+  },
+  {
+   "ref": "Pasal 53",
+   "page": 19,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 19,
+     "text": "Penggunaan Dana BOSP untuk pengadaan barang/jasa dilaksanakan sesuai mekanisme pengadaan barang/jasa oleh Satuan Pendidikan sesuai dengan ketentuan peraturan perundang-undangan mengenai pengadaan barang/jasa oleh Satuan Pendidikan."
+    },
+    {
+     "no": "(2)",
+     "page": 19,
+     "text": "Penggunaan Dana BOSP tidak dapat digunakan untuk membiayai belanja dan kegiatan yang sudah dibiayai secara penuh oleh sumber lain yang sah dan tidak mengikat sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 54",
+   "page": 19,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 19,
+     "text": "Dalam hal terdapat sisa Dana BOSP pada tahun anggaran sebelumnya, penggunaan sisa Dana BOSP dilakukan setelah sisa Dana BOSP dicatatkan dalam RKAS."
+    },
+    {
+     "no": "(2)",
+     "page": 19,
+     "text": "Komponen penggunaan sisa Dana BOSP sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan petunjuk teknis Dana BOSP tahun anggaran berkenaan."
+    },
+    {
+     "no": "(3)",
+     "page": 19,
+     "text": "Sisa Dana BOSP yang telah dicatatkan oleh Satuan Pendidikan dalam RKAS:",
+     "items": [
+      {
+       "no": "a",
+       "page": 19,
+       "text": "divalidasi dan diverifikasi oleh Pemerintah Daerah sesuai dengan ketentuan peraturan menteri yang menyelenggarakan urusan pemerintahan dalam negeri mengenai pengelolaan Dana BOSP pada Pemerintah Daerah; dan"
+      },
+      {
+       "no": "b",
+       "page": 19,
+       "text": "diperhitungkan dalam penyaluran Dana BOSP tahun anggaran berikutnya sesuai dengan ketentuan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan mengenai penyaluran dana alokasi khusus nonfisik."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 55",
+   "page": 20,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 20,
+     "text": "Dalam hal Satuan Pendidikan penerima Dana BOP PAUD Reguler, Dana BOS Reguler, dan/atau Dana BOP Kesetaraan Reguler:",
+     "items": [
+      {
+       "no": "a",
+       "page": 20,
+       "text": "mengalami penutupan;"
+      },
+      {
+       "no": "b",
+       "page": 20,
+       "text": "tidak bersedia menerima dana; atau"
+      },
+      {
+       "no": "c",
+       "page": 20,
+       "text": "sebagai Satuan Pendidikan kerja sama atau dikelola oleh kementerian/lembaga lain,"
+      }
+     ],
+     "text_after": "pada tahun anggaran berkenaan, Satuan Pendidikan atau penyelenggara Satuan Pendidikan harus melakukan pengembalian dana yang diterima ke rekening kas umum daerah dan menyampaikan laporan penggunaan dana kepada Kementerian dan Pemerintah Daerah."
+    },
+    {
+     "no": "(2)",
+     "page": 20,
+     "text": "Dalam hal Satuan Pendidikan penerima Dana BOP PAUD Reguler, Dana BOS Reguler, dan/atau Dana BOP Kesetaraan Reguler ditutup karena mengalami penggabungan Satuan Pendidikan, Dana BOP PAUD Reguler, Dana BOS Reguler, dan/atau Dana BOP Kesetaraan Reguler yang tersisa pada Satuan Pendidikan yang ditutup dapat dimanfaatkan oleh Satuan Pendidikan yang menerima penggabungan setelah mendapatkan persetujuan Pemerintah Daerah."
+    },
+    {
+     "no": "(3)",
+     "page": 20,
+     "text": "Dalam hal Satuan Pendidikan penerima Dana BOP PAUD Kinerja, Dana BOS Kinerja, dan/atau Dana BOP Kesetaraan Kinerja:",
+     "items": [
+      {
+       "no": "a",
+       "page": 20,
+       "text": "tidak bersedia menerima dana; dan/atau"
+      },
+      {
+       "no": "b",
+       "page": 20,
+       "text": "tidak memenuhi persyaratan penerima dana,"
+      }
+     ],
+     "text_after": "pada tahun anggaran berkenaan, Satuan Pendidikan atau penyelenggara Satuan Pendidikan harus melakukan pengembalian dana yang diterima ke rekening kas umum daerah."
+    },
+    {
+     "no": "(4)",
+     "page": 20,
+     "text": "Teknis pengembalian dana sebagaimana dimaksud pada ayat (1) dan ayat (3) dilakukan sesuai dengan ketentuan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan mengenai penyaluran dana alokasi khusus nonfisik."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 56",
+   "page": 20,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 20,
+     "text": "Kepala Satuan Pendidikan penerima Dana BOSP harus menyampaikan laporan realisasi penggunaan Dana BOSP melalui sistem aplikasi yang disediakan oleh Kementerian."
+    },
+    {
+     "no": "(2)",
+     "page": 20,
+     "text": "Penyampaian laporan realisasi penggunaan Dana BOSP sebagaimana dimaksud pada ayat (1) dilaksanakan paling lambat:",
+     "items": [
+      {
+       "no": "a",
+       "page": 20,
+       "text": "tanggal 31 Juli tahun anggaran berkenaan untuk laporan realisasi penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, atau Dana BOP Kesetaraan Reguler tahap I yang ada di Satuan Pendidikan; dan"
+      },
+      {
+       "no": "b",
+       "page": 20,
+       "text": "tanggal 31 Januari tahun anggaran berikutnya untuk laporan realisasi keseluruhan penggunaan Dana BOSP yang diterima dalam satu tahun anggaran."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 21,
+     "text": "Laporan realisasi penggunaan dana tahap I sebagaimana dimaksud pada ayat (2) huruf a digunakan sebagai dasar penyaluran tahap II tahun anggaran berkenaan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 57",
+   "page": 21,
+   "text": "Laporan realisasi keseluruhan penggunaan Dana BOSP sebagaimana dimaksud dalam Pasal 56 ayat (2) huruf b meliputi:",
+   "items": [
+    {
+     "no": "a",
+     "page": 21,
+     "text": "laporan realisasi penggunaan dana dalam satu tahun anggaran;"
+    },
+    {
+     "no": "b",
+     "page": 21,
+     "text": "laporan sisa dana; dan"
+    },
+    {
+     "no": "c",
+     "page": 21,
+     "text": "laporan hasil penyelesaian pelaksanaan pengadaan barang/jasa Satuan Pendidikan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 58",
+   "page": 21,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 21,
+     "text": "Laporan realisasi penggunaan Dana BOSP tahun sebelumnya digunakan sebagai dasar penyaluran tahap I tahun berkenaan."
+    },
+    {
+     "no": "(2)",
+     "page": 21,
+     "text": "Laporan realisasi keseluruhan sebagaimana dimaksud dalam Pasal 57 dan laporan realisasi minimal 50% (lima puluh persen) penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, atau Dana BOP Kesetaraan Reguler yang diterima pada tahap I menjadi dasar penyaluran tahap II tahun anggaran berkenaan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 59",
+   "page": 21,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 21,
+     "text": "Dalam hal Satuan Pendidikan penerima Dana BOSP menyampaikan laporan melewati batas waktu paling lambat sebagaimana dimaksud dalam Pasal 56 ayat (2), penyaluran Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap berikutnya dilakukan pengurangan."
+    },
+    {
+     "no": "(2)",
+     "page": 21,
+     "text": "Pengurangan penyaluran Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap I dilakukan sebesar:",
+     "items": [
+      {
+       "no": "a",
+       "page": 21,
+       "text": "2% (dua persen) apabila laporan disampaikan pada tanggal 1 bulan Februari sampai dengan tanggal terakhir bulan Februari tahun berkenaan;"
+      },
+      {
+       "no": "b",
+       "page": 21,
+       "text": "3% (tiga persen) apabila laporan disampaikan pada tanggal 1 bulan Maret sampai dengan tanggal 31 bulan Maret tahun berkenaan; dan"
+      },
+      {
+       "no": "c",
+       "page": 21,
+       "text": "4% (empat persen) apabila laporan pada tanggal 1 bulan April sampai dengan tanggal 25 bulan Juni tahun berkenaan."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 21,
+     "text": "Pengurangan penyaluran Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap II dilakukan sebesar:",
+     "items": [
+      {
+       "no": "a",
+       "page": 21,
+       "text": "2% (dua persen) apabila laporan disampaikan pada tanggal 1 bulan Agustus sampai dengan tanggal 31 bulan Agustus tahun berkenaan;"
+      },
+      {
+       "no": "b",
+       "page": 21,
+       "text": "3% (tiga persen) apabila laporan disampaikan pada tanggal 1 bulan September sampai dengan tanggal 30 bulan September tahun berkenaan; dan"
+      },
+      {
+       "no": "c",
+       "page": 21,
+       "text": "4% (empat persen) apabila laporan pada tanggal 1 bulan Oktober sampai dengan tanggal 25 bulan Oktober tahun berkenaan."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 60",
+   "page": 22,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 22,
+     "text": "Dalam hal Satuan Pendidikan tidak menyampaikan laporan realisasi penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap I tahun berkenaan sampai dengan batas waktu tanggal 25 Oktober tahun berkenaan, Satuan Pendidikan tidak dapat menerima Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahap II tahun berkenaan."
+    },
+    {
+     "no": "(2)",
+     "page": 22,
+     "text": "Dalam hal Satuan Pendidikan tidak menyampaikan laporan realisasi penggunaan Dana BOSP tahun sebelumnya sampai dengan batas waktu tanggal 25 Juni tahun berkenaan, Satuan Pendidikan tidak dapat menerima Dana BOSP tahun berkenaan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 61",
+   "page": 22,
+   "text": "Pengelolaan Dana BOSP meliputi pengelolaan pada:",
+   "items": [
+    {
+     "no": "a",
+     "page": 22,
+     "text": "Satuan Pendidikan; dan"
+    },
+    {
+     "no": "b",
+     "page": 22,
+     "text": "Pemerintah Daerah."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 62",
+   "page": 22,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 22,
+     "text": "Pengelolaan Dana BOSP pada Satuan Pendidikan meliputi:",
+     "items": [
+      {
+       "no": "a",
+       "page": 22,
+       "text": "perencanaan dan penganggaran;"
+      },
+      {
+       "no": "b",
+       "page": 22,
+       "text": "pelaksanaan penatausahaan; dan"
+      },
+      {
+       "no": "c",
+       "page": 22,
+       "text": "pelaporan dan pertanggungjawaban."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 22,
+     "text": "Pengelolaan Dana BOSP sebagaimana dimaksud pada ayat (1) dilaksanakan melalui sistem aplikasi pengelolaan Dana BOSP yang disediakan oleh Kementerian."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 63",
+   "page": 22,
+   "text": "Ketentuan mengenai teknis pengelolaan Dana BOSP sebagaimana dimaksud dalam Pasal 62 tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Menteri ini."
+  },
+  {
+   "ref": "Pasal 64",
+   "page": 22,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 22,
+     "text": "Pengelolaan Dana BOSP dilakukan oleh kepala Satuan Pendidikan."
+    },
+    {
+     "no": "(2)",
+     "page": 22,
+     "text": "Kepala Satuan Pendidikan dalam pengelolaan Dana BOSP sebagaimana dimaksud pada ayat (1) bertugas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 22,
+       "text": "mengisi dan memutakhirkan data Satuan Pendidikan secara lengkap dan valid ke dalam Aplikasi Dapodik sesuai dengan kondisi riil di Satuan Pendidikan;"
+      },
+      {
+       "no": "b",
+       "page": 22,
+       "text": "melakukan verifikasi dan validasi isian data Satuan Pendidikan yang masuk dalam Aplikasi Dapodik;"
+      },
+      {
+       "no": "c",
+       "page": 23,
+       "text": "menyusun rencana kegiatan dan anggaran Satuan Pendidikan;"
+      },
+      {
+       "no": "d",
+       "page": 23,
+       "text": "melakukan konfirmasi penerimaan Dana BOSP sudah diterima melalui sistem aplikasi yang disediakan oleh Kementerian;"
+      },
+      {
+       "no": "e",
+       "page": 23,
+       "text": "melakukan penatausahaan Dana BOSP;"
+      },
+      {
+       "no": "f",
+       "page": 23,
+       "text": "menggunakan Dana BOSP sesuai rencana kegiatan dan anggaran Satuan Pendidikan;"
+      },
+      {
+       "no": "g",
+       "page": 23,
+       "text": "melaksanakan pengadaan barang/jasa dalam penggunaan Dana BOSP;"
+      },
+      {
+       "no": "h",
+       "page": 23,
+       "text": "menyampaikan laporan realisasi penggunaan Dana BOSP; dan"
+      },
+      {
+       "no": "i",
+       "page": 23,
+       "text": "memberikan pelayanan dan penanganan pengaduan masyarakat terhadap pengelolaan Dana BOSP."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 23,
+     "text": "Kepala Satuan Pendidikan dalam melaksanakan tugas sebagaimana dimaksud pada ayat (2) bertanggung jawab terhadap:",
+     "items": [
+      {
+       "no": "a",
+       "page": 23,
+       "text": "penyediaan data Satuan Pendidikan pada Aplikasi Dapodik secara benar dan akuntabel;"
+      },
+      {
+       "no": "b",
+       "page": 23,
+       "text": "perencanaan kegiatan dan anggaran Satuan Pendidikan yang terkait dengan Dana BOSP yang diterima;"
+      },
+      {
+       "no": "c",
+       "page": 23,
+       "text": "penggunaan Dana BOSP yang diterima; dan"
+      },
+      {
+       "no": "d",
+       "page": 23,
+       "text": "pelaporan penggunaan Dana BOSP."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 65",
+   "page": 23,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 23,
+     "text": "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 64, kepala Satuan Pendidikan penerima Dana BOP PAUD dan/atau Dana BOP Kesetaraan dapat membentuk tim."
+    },
+    {
+     "no": "(2)",
+     "page": 23,
+     "text": "Dalam melaksanakan tugas dan tanggung jawab sebagaimana dimaksud dalam Pasal 64, kepala Satuan Pendidikan penerima Dana BOS membentuk tim BOS sekolah yang terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 23,
+       "text": "kepala sekolah sebagai penanggung jawab;"
+      },
+      {
+       "no": "b",
+       "page": 23,
+       "text": "bendahara sekolah; dan"
+      },
+      {
+       "no": "c",
+       "page": 23,
+       "text": "anggota."
+      }
+     ]
+    },
+    {
+     "no": "(3)",
+     "page": 23,
+     "text": "Anggota sebagaimana dimaksud pada ayat (2) huruf c terdiri atas:",
+     "items": [
+      {
+       "no": "a",
+       "page": 23,
+       "text": "1 (satu) orang dari unsur guru;"
+      },
+      {
+       "no": "b",
+       "page": 23,
+       "text": "1 (satu) orang dari unsur Komite Sekolah; dan"
+      },
+      {
+       "no": "c",
+       "page": 23,
+       "text": "1 (satu) orang dari unsur orang tua/wali Murid."
+      }
+     ]
+    },
+    {
+     "no": "(4)",
+     "page": 23,
+     "text": "Unsur orang tua/wali Murid sebagaimana dimaksud pada ayat (3) huruf c merupakan orang tua/wali selain Komite Sekolah yang dipilih oleh kepala sekolah dan Komite Sekolah dengan mempertimbangkan kredibilitas dan tidak memiliki konflik kepentingan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 66",
+   "page": 23,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 23,
+     "text": "Dalam pengelolaan Dana BOSP, kepala Satuan Pendidikan dan tim BOS sekolah dilarang:",
+     "items": [
+      {
+       "no": "a",
+       "page": 23,
+       "text": "melakukan transfer Dana BOSP ke rekening pribadi atau lainnya untuk kepentingan selain penggunaan dana;"
+      },
+      {
+       "no": "b",
+       "page": 23,
+       "text": "membungakan untuk kepentingan pribadi;"
+      },
+      {
+       "no": "c",
+       "page": 23,
+       "text": "meminjamkan kepada pihak lain;"
+      },
+      {
+       "no": "d",
+       "page": 24,
+       "text": "membeli perangkat lunak untuk pelaporan keuangan Dana BOSP atau perangkat lunak lainnya yang sejenis;"
+      },
+      {
+       "no": "e",
+       "page": 24,
+       "text": "menyewa aplikasi pendataan atau aplikasi daring penerimaan Murid baru;"
+      },
+      {
+       "no": "f",
+       "page": 24,
+       "text": "membiayai kegiatan yang tidak menjadi prioritas Satuan Pendidikan;"
+      },
+      {
+       "no": "g",
+       "page": 24,
+       "text": "membiayai kegiatan dengan mekanisme iuran;"
+      },
+      {
+       "no": "h",
+       "page": 24,
+       "text": "membiayai kebutuhan pribadi pendidik, tenaga kependidikan, dan/atau Murid;"
+      },
+      {
+       "no": "i",
+       "page": 24,
+       "text": "memelihara prasarana Satuan Pendidikan dengan kategori kerusakan sedang dan berat;"
+      },
+      {
+       "no": "j",
+       "page": 24,
+       "text": "membangun gedung atau ruangan baru;"
+      },
+      {
+       "no": "k",
+       "page": 24,
+       "text": "membeli instrumen investasi;"
+      },
+      {
+       "no": "l",
+       "page": 24,
+       "text": "membiayai kegiatan untuk mengikuti pelatihan, sosialisasi, dan pendampingan terkait program Dana BOSP yang diselenggarakan oleh pihak lain selain Dinas dan/atau Kementerian;"
+      },
+      {
+       "no": "m",
+       "page": 24,
+       "text": "membiayai kegiatan yang telah dibiayai secara penuh oleh Pemerintah Pusat, Pemerintah Daerah, atau sumber lain yang sah;"
+      },
+      {
+       "no": "n",
+       "page": 24,
+       "text": "menggunakan Dana BOSP untuk kepentingan pribadi atau kelompok tertentu; dan/atau"
+      },
+      {
+       "no": "o",
+       "page": 24,
+       "text": "menjadi distributor atau pengecer bahan pembelajaran, buku, alat permainan edukatif, dan/atau peralatan lainnya kepada Satuan Pendidikan dan/atau Murid."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 24,
+     "text": "Kepala Satuan Pendidikan yang melanggar ketentuan larangan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 69",
+   "page": 25,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 25,
+     "text": "Dalam melaksanakan pembinaan dan pengawasan sebagaimana dimaksud dalam Pasal 68, Pemerintah Daerah dilarang:",
+     "items": [
+      {
+       "no": "a",
+       "page": 25,
+       "text": "melakukan pungutan dalam bentuk apapun kepada Satuan Pendidikan;"
+      },
+      {
+       "no": "b",
+       "page": 25,
+       "text": "melakukan pemaksaan atau mengatur pembelian barang dan/atau jasa dalam pemanfaatan Dana BOSP untuk keuntungan pribadi atau keuntungan pihak lain;"
+      },
+      {
+       "no": "c",
+       "page": 25,
+       "text": "memengaruhi dan/atau memerintahkan Satuan Pendidikan untuk melakukan pelanggaran ketentuan penggunaan Dana BOSP;"
+      },
+      {
+       "no": "d",
+       "page": 26,
+       "text": "menjadi distributor, pengecer, mengarahkan pembelian kepada distributor, pengecer dalam proses pembelian, pengadaan buku, atau barang melalui Dana BOSP; dan/atau"
+      },
+      {
+       "no": "e",
+       "page": 26,
+       "text": "menghambat proses pencairan dan penggunaan Dana BOSP."
+      }
+     ]
+    },
+    {
+     "no": "(2)",
+     "page": 26,
+     "text": "Pemerintah Daerah yang melanggar larangan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang- undangan."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 72",
+   "page": 26,
+   "text": "Pada saat Peraturan Menteri ini mulai belaku, satuan biaya, penerima dana, dan besaran alokasi Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler tahun anggaran 2026 yang telah ditetapkan oleh Menteri, dinyatakan tetap berlaku."
+  },
+  {
+   "ref": "Pasal 73",
+   "page": 26,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 26,
+     "text": "Biaya operasional bagi Satuan Pendidikan yang diselenggarakan oleh Pemerintah Daerah yang tidak ditetapkan sebagai penerima dan/atau tidak menerima Dana BOSP menjadi tanggung jawab Pemerintah Daerah."
+    },
+    {
+     "no": "(2)",
+     "page": 27,
+     "text": "Biaya operasional bagi Satuan Pendidikan yang diselenggarakan oleh masyarakat yang tidak ditetapkan sebagai penerima dan/atau tidak menerima Dana BOSP, menjadi tanggung jawab badan hukum penyelenggara."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 74",
+   "page": 27,
+   "items": [
+    {
+     "no": "(1)",
+     "page": 27,
+     "text": "Dalam hal penerima Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler berada pada wilayah bencana sesuai dengan ketentuan peraturan perundang-undangan, penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler dapat disesuaikan sesuai dengan kondisi dan kebutuhan Satuan Pendidikan."
+    },
+    {
+     "no": "(2)",
+     "page": 27,
+     "text": "Penggunaan Dana BOP PAUD Reguler, Dana BOS Reguler, dan Dana BOP Kesetaraan Reguler sebagaimana dimaksud pada ayat (1) dilakukan setelah mendapatkan persetujuan Menteri berdasarkan usulan Pemerintah Daerah."
+    }
+   ]
+  },
+  {
+   "ref": "Pasal 75",
+   "page": 27,
+   "text": "Pada saat Peraturan Menteri ini mulai berlaku, Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2025 tentang Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Satuan Pendidikan (Berita Negara Republik Indonesia Tahun 2025 Nomor 325) dicabut dan dinyatakan tidak berlaku."
+  },
+  {
+   "ref": "Pasal 76",
+   "page": 27,
+   "text": "Peraturan Menteri ini mulai berlaku pada tanggal diundangkan."
+  }
+ ],
+ "notes": [
+  "Lampiran I gives no details for the component 'pembayaran honor'; its conditions are in Pasal 38 ayat (5) (BOP PAUD Reguler), Pasal 43 and 44 (BOS Reguler) and Pasal 48 ayat (5) (BOP Kesetaraan Reguler).",
+  "Component names in the Pasal and in Lampiran I differ in wording in several places (e.g. 'sekolah' and 'Satuan Pendidikan'); label keeps the Pasal, lampiran.label the Lampiran heading, both as printed.",
+  "Percentages are of the whole Reguler allocation the unit receives in the year (as printed), not of the spending so far.",
+  "Pasal 44: the honor limit of Pasal 42 ayat (4) and the NUPTK requirement of Pasal 43 ayat (2) huruf c may be waived while a natural or non-natural disaster status is in force. Pasal 74: in disaster areas the use of Reguler funds may be adjusted with the Minister's approval.",
+  "Disbursement stages (tahap I, tahap II) and their shares follow the finance minister's regulation on non-physical DAK (Pasal 32 ayat (2)); this regulation prints no shares."
+ ],
+ "errata": [
+  {
+   "ref": "Pasal 1 angka 16",
+   "printed": "Kesetaraan Kinerja adalah yang digunakan",
+   "reason": "the defined term is missing after 'adalah' (the other definitions read 'adalah Dana BOP Kesetaraan yang')",
+   "resolved": true
+  },
+  {
+   "ref": "Pasal 45 ayat (2) huruf c and Lampiran I huruf B angka 2 huruf c",
+   "printed": "Pengembangan manajemen dan ekosistem",
+   "reason": "the Pasal prints 'pengelolaan manajemen dan ekosistem', the Lampiran 'Pengembangan manajemen dan ekosistem'; which is meant is not settled: label keeps the Pasal, lampiran.label the Lampiran",
+   "resolved": false
+  },
+  {
+   "ref": "Pasal 14 ayat (2) huruf b",
+   "printed": "Dana BOP Kesetaraan Kinerja;.dan",
+   "reason": "';.' for ';'",
+   "resolved": true
+  },
+  {
+   "ref": "Pasal 45 ayat (4) huruf a",
+   "printed": "memiliki prestasi tingkat nasional: dan",
+   "reason": "':' for ';'",
+   "resolved": true
+  },
+  {
+   "ref": "Pasal 50",
+   "printed": "dalam Pasal pasal 47",
+   "reason": "'Pasal' printed twice",
+   "resolved": true
+  },
+  {
+   "ref": "Pasal 59 ayat (2) huruf c and ayat (3) huruf c",
+   "printed": "apabila laporan pada tanggal 1",
+   "reason": "'disampaikan' is missing ('apabila laporan disampaikan pada tanggal 1', as in huruf a and b)",
+   "resolved": true
+  },
+  {
+   "ref": "Pasal 72",
+   "printed": "mulai belaku",
+   "reason": "'belaku' for 'berlaku'",
+   "resolved": true
+  },
+  {
+   "ref": "Lampiran I huruf A angka 1 huruf b",
+   "printed": "pada pada https://buku.kemendikdasmen.go.id/",
+   "reason": "'pada' printed twice",
+   "resolved": true
+  },
+  {
+   "ref": "Lampiran I huruf A angka 3 huruf d",
+   "printed": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain",
+   "reason": "BOP Kesetaraan: the Lampiran label repeats the BOP PAUD wording ('dan bermain'); Pasal 48 ayat (1) huruf d prints 'pelaksanaan kegiatan asesmen dan evaluasi pembelajaran'",
+   "resolved": true
+  },
+  {
+   "ref": "Lampiran I huruf B angka 1 huruf d",
+   "printed": "Kegiatan lainnya yang relevan dalam mendukung pelaksanaan penguatan tata kelola Satuan Pendidikan",
+   "reason": "BOP PAUD Kinerja: printed as a fourth lettered component, but Pasal 39 has three; it reads as the last example of huruf c (as in angka 3 and 4 huruf c); kept in lampiran_unplaced",
+   "resolved": false
+  },
+  {
+   "ref": "Lampiran II huruf A",
+   "printed": "Tahapan Perencanaan dan Penganggaran Dana BOS",
+   "reason": "the heading says 'Dana BOS' while the text and the other headings cover Dana BOSP",
+   "resolved": false
+  },
+  {
+   "ref": "Lampiran II huruf A angka 6",
+   "printed": "aplikasi kegiatan dan anggaran Satuan Pendidikan",
+   "reason": "'rencana' is missing (elsewhere 'aplikasi rencana kegiatan dan anggaran Satuan Pendidikan')",
+   "resolved": true
+  }
+ ]
+}

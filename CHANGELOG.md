@@ -5,6 +5,13 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `komponen-bosp` 2026-02-05 (F-042; ADM-29): Dana BOSP components from Permendikdasmen 8/2026 (Juknis BOSP, revokes
+  8/2025). 3 funds, 10 component sets, 51 components with 239 Lampiran I examples; the book share (min 5 %/10 %),
+  maintenance (max 20 %) and honor limits (negeri/swasta) with their conditions; report deadlines, late-report cuts
+  and cut-offs; 15 + 5 prohibitions; Lampiran II stages; 42 articles as printed; 12 errata (3 unresolved). No
+  account codes (the regulation prints none). Source: the Biro Hukum SALINAN as a regency education office
+  publishes it, since the ministry's copy is not reachable from the cloud; byte comparison and ARKAS lists in R-19.
+  `tools/converters/komponen-bosp.py` checks every count and re-reads the text with pdfplumber.
 - `skema-ptk` 2026-11-29 (F-041; ADM-02, ADM-25): staff data schema like `skema-siswa`. 89 fields in 12 groups, 23
   detail tables aligned with the 21 Dapodik GTK categories plus teaching and documents, sensitivity per field, each
   field mapped to the Dapodik PTK form, the Daftar Guru/Tendik and Rekap Pembelajaran columns and getGtk;

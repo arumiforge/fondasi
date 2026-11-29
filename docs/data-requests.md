@@ -26,6 +26,7 @@ browser session only **collects raw files**; a cloud session converts and checks
 | R-10 | `atletik-nomor`, `atletik-kelompok-umur`, `atletik-hasil` | World Athletics Competition and Technical Rules (current edition, PDF), scoring tables for combined events; PASI rules for age groups; O2SN/POPNAS technical handbooks (juknis) for athletics | `worldathletics.org` (reachable), PASI site, Puspresnas/Kemenpora pages | **World Athletics part done 2026-11-26**; O2SN 2026 done 2026-11-26; **R-10b delivered 2026-11-27**: POPDA Jateng 2026 juknis converted, POPNAS age rule (secondary); PASI U14/U16 and the POPNAS handbook not found on any reachable official site; **2026-11-28**: PASI's own site `www.pbpasi.org` (reachable from the cloud) publishes no U14/U16 rule or Kejurnas handbook, only result books, whose Kejurnas 2024/2025 programmes are now in `atletik-nomor` (`sources/atletik/pasi-kejurnas/SOURCE.txt`) — the U14/U16 rules need the user or Pengprov PASI |
 | R-11 | `atletik-rekor` | Current national records (senior, U-20, U-18) and the championships the user runs | PASI announcements; organisers' result books | **done 2026-11-28** by a cloud session: PASI tables at `www.pbpasi.org` (reachable from the cloud) and World Athletics lists (F-037). Championship records wait for the organisers or the user's list |
 | R-18 | `batas-wilayah` | Village and district boundaries | `geoservices.big.go.id` REST service (reachable from the cloud; `drive.big.go.id` with the full geodatabases resets connections) | **Kudus done 2026-11-27** by a cloud session (`tools/converters/batas-wilayah.py`); other regencies on demand |
+| R-19 | `komponen-bosp` | Permendikdasmen 8/2026 (Juknis BOSP) as the ministry publishes it, to compare with the copy in `sources/komponen-bosp/`; the official ARKAS account codes (kode rekening / kegiatan) for BOS, BOP PAUD and BOP Kesetaraan TA 2026 | `ditsd.kemendikdasmen.go.id`, `jdih.kemendikdasmen.go.id` (both reset from the cloud), `arkas.kemendikdasmen.go.id`, `pusatinformasi.rumahpendidikan.kemendikdasmen.go.id` | open — browser (brief R-19) |
 | R-14 | `wilayah`, `kodepos` | Kepmendagri No 300.2.2-2430 Tahun 2025 on region codes and data (the decree and every attachment: regions per province, islands) | `jdih.kemendagri.go.id` (no answer from the cloud), `kemendagri.go.id`, Ditjen Bina Administrasi Kewilayahan | **done 2026-11-26**: the user uploaded the decree; it changes only island data of Aceh and Sumatera Utara, `data/wilayah` already matches (`sources/wilayah/SOURCE.txt`) |
 
 When a brief is delivered, the converting session updates its status here and the set in `data/README.md`.
@@ -140,3 +141,18 @@ The cloud session then:
    code is new get no postal code (null) rather than a guessed one. It also re-runs the `sekolah` build so its
    region codes follow, and records every changed count in the manifests and the changelog.
 
+## Brief R-19
+
+> 1. Download `https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf` and, if it
+>    opens, the copy of Permendikdasmen Nomor 8 Tahun 2026 on `jdih.kemendikdasmen.go.id`. Do not rename them.
+> 2. On `arkas.kemendikdasmen.go.id` or `pusatinformasi.rumahpendidikan.kemendikdasmen.go.id`, look for the official
+>    list of account codes (kode rekening belanja, kode kegiatan/komponen) for Dana BOS, BOP PAUD and BOP Kesetaraan,
+>    tahun anggaran 2026: a PDF or spreadsheet the ministry publishes, with its date. Download it unchanged.
+> 3. Do **not** use blogs, school sites, or lists copied from the ARKAS application screens; write their URLs in
+>    `SOURCE.txt` only if they link to an official file.
+> 4. Write `SOURCE.txt`: page URL, file URL, title and date as printed, download time (UTC), size, SHA-256 and page
+>    count for each file. Zip the folder `R-19-komponen-bosp/` and give it to the user.
+
+The cloud session then compares the regulation with the kept copy (SHA-256
+`f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c`, 46 pages; if the bytes differ, compares the
+text) and builds the account codes as a separate field or set (F-042).

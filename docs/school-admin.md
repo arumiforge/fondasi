@@ -104,7 +104,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADM-29 | Kas dan laporan BOSP | Cash book, bank book, spending by component, BOSP reports with receipts attached | bendahara, kepala sekolah | R | components and codes still missing (follow-up 2); see "Money" | Lanjutan | Pr P-01 |
+| ADM-29 | Kas dan laporan BOSP | Cash book, bank book, spending by component, BOSP reports with receipts attached | bendahara, kepala sekolah | R | `komponen-bosp`; see "Money" | Lanjutan | Pr P-01 |
 | ADM-30 | Tagihan siswa | Fees agreed by the school committee, bills per student, payments, receipts, reminders to parents | bendahara, orang tua | **S** | `school-data.md`; see "Money" | Lanjutan | Pr P-01 |
 | ADM-31 | Tabungan siswa | Deposits and withdrawals per student, passbook print, parents can see the balance | bendahara, wali kelas, orang tua | **S** | `school-data.md`; see "Money" | Tambahan | Pr P-01 |
 | ADM-32 | Gaji dan honor | Pay and honoraria for non-civil-servant staff, deductions, pay slips | bendahara, kepala sekolah | **S** | see "Money" | Lanjutan | Pr P-01 |
@@ -168,7 +168,8 @@ Gaps the catalog shows. Each one becomes its own PR, with a decision when it nee
 
 1. **`skema-ptk`**: done 2026-11-29 (F-041). Still open: its pending option lists (R-07) and pangkat/golongan from
    BKN (ADM-02, ADM-25).
-2. **BOSP components and codes**: from the official BOSP technical guideline (ADM-29).
+2. **BOSP components**: done 2026-11-29 (`komponen-bosp`, Permendikdasmen 8/2026, F-042). Still open: the ARKAS
+   account codes from an official list and a byte comparison with the ministry's copy (R-19) (ADM-29).
 3. **Archive classification codes** for letter numbers: from the official classification for the education
    ministry or the regional government (ADM-24).
 4. **Character habits**: the 7 Kebiasaan Anak Indonesia Hebat with their indicators, from the ministry's official

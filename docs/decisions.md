@@ -237,3 +237,17 @@ official labels and codes are in Fondasi (R-07, web service `*_id_str`); pangkat
 Apps never invent official-looking values or codes. Form conditions ("Jika PNS"…) become `hide_if` when those lists
 are filled. App-only fields (titles, WhatsApp, teaching year and semester, document archive) have no Dapodik mapping.
 Open: a doubled "Pangkat Golongan" column in RIWAYAT KEPANGKATAN (kept as `kolom_z`, unresolved erratum).
+
+## F-042 — `komponen-bosp`: the juknis in force, one version per guideline, no invented codes (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-29 (F-040) classifies BOSP spending and produces the reports. The guideline in force is Permendikdasmen
+8/2026 (set 2026-02-05; revokes 8/2025; no amendment found on 2026-11-29). It names components by letter but prints
+no account codes; ARKAS keeps its own lists. The ministry's own copy (ditsd, JDIH) does not answer from the cloud.
+Decision: `komponen-bosp` stores one guideline per version (the date the regulation was set). A component is
+identified by its set key and printed letter; apps store that pair and the guideline version on each spending entry
+and show the version on reports. When a new juknis appears, a new version is built and existing entries keep the
+version they were recorded under. Account codes enter only from an official published list, as a separate field or
+set, never derived from component names. The source copy is the Biro Hukum SALINAN ("sesuai dengan aslinya") that
+Dinas Pendidikan Kabupaten Lebak publishes, cross-checked against the ministry's Buku Saku BOP PAUD 2026; a byte
+comparison with the ministry's copy and the ARKAS code lists are requested in R-19. Printing errors are kept as
+printed (F-031). Tahap I/II payment shares are in PMK 119/2025 and not in this set.
