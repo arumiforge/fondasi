@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `docs/typing-practice.md` (F-041): typing practice module *Latihan mengetik* (catalog `ADM-39`, source `Pr P-02`
+  typing.com public pages). Eight skill levels independent of class, presentation by age group (SD awal, SD atas,
+  SMP), pass criteria per level and age group (starting values), placement test, shared measurement rules, server
+  checks, charts for students, teachers, headteachers and parents, assignments, targets and a grade formula with
+  export to ADM-11, lab sessions with class code and PIN, data tables and retention, phases, minimum tests; follow-up
+  content set `latihan-mengetik`. Linked from `CLAUDE.md`, `docs/README.md` and `docs/school-admin.md`.
 - `docs/school-admin.md` (F-040): school administration feature catalog. 38 features (`ADM-01`…ADM-38) in six
   groups (data induk, kurikulum dan pembelajaran, kesiswaan, tata usaha, keuangan, komunikasi), each with users,
   data sensitivity, Fondasi rules and data sets, a priority and its basis (online services, field observation,
