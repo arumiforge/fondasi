@@ -1,0 +1,23 @@
+skema-ptk is written by Arumi Studios (2026-11-29); data/skema-ptk/skema-ptk.txt is its source. Nothing was
+downloaded for it. Its Dapodik mapping is checked by tools/converters/skema-ptk.py against these Fondasi data sets
+(read as data, never executed), at the versions and SHA-256 used for this build:
+
+set                 file                                   version     SHA-256
+ekspor-dapodik      data/ekspor-dapodik/ekspor-dapodik.json  2026-10-20  5001c5faeaac1ad1668605e22f88b8c2bd0a1208fc41eac3e73f5d3b1512b90c
+referensi-dapodik   data/referensi-dapodik/referensi-dapodik.json  2026-10-13  84cf8c0fdd3d09adada36c4fbc0659c8ede114eb9bd6fca8a700cd6bff3dd902
+skema-siswa         data/skema-siswa/skema-siswa.json      2026-11-25  7e86939bdd1242486949d33fbd7ca153faf9df79b66f8879a05725b070e08f23
+tahun-ajaran        data/tahun-ajaran/rules.json           2026-11-25  e5638d4e8084862feb8588eab46e408814bc1628bfd6e7e21d0a04e5326848e3
+
+What each gives:
+- ekspor-dapodik (F-038): the PTK form of Aplikasi Dapodik versi 2027 (sections, 54 field labels, 18 tables with their
+  column headers) and the columns of Daftar Guru / Daftar Tenaga Kependidikan (51, identical) and Rekap Pembelajaran
+  (17). Headers and labels only; the filled PTK form a school sent is not in the repository and was not used.
+- referensi-dapodik (F-039): option labels observed in the Dapodik interface (agama, pekerjaan, pendidikan,
+  kebutuhan khusus are referenced, not copied; codes still null), the 21 GTK detail categories, the getGtk fields.
+- skema-siswa, tahun-ajaran: the lists this schema shares (jk, ya_tidak; semesters), checked to be equal.
+
+Formats not in docs/web-baseline.md section 5 yet (nip 18 digits, nuptk 16 digits, npwp 15 or 16 digits) are general
+knowledge of Indonesian identity numbers, written as rules of this schema.
+
+When a basis set gets a new version, rerun the converter: it fails if a mapped form field, column or web service field
+disappeared or a new one appeared without being mapped or listed under NOT MAPPED.

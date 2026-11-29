@@ -57,7 +57,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-01 | Data induk siswa | Student records, filled by staff or by parents, imported from Excel or a Dapodik export | operator, TU, wali kelas, orang tua | S | `skema-siswa`, `referensi-dapodik`, `ekspor-dapodik`, `wilayah`, `school-data.md` | Inti | Pr P-01; Re `referensi-dapodik` |
-| ADM-02 | Data guru dan tenaga kependidikan | Staff records: identity, employment, education, assignments | operator, TU, kepala sekolah | P | `ekspor-dapodik` (PTK form); schema still missing (follow-up 1) | Inti | Pr P-01; Re `ekspor-dapodik` |
+| ADM-02 | Data guru dan tenaga kependidikan | Staff records: identity, employment, education, assignments | operator, TU, kepala sekolah | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-03 | Kelas dan rombongan belajar | Classes, homeroom teachers, students per class per school year, moving up a grade | operator, wakasek | P | `tahun-ajaran`, `ekspor-dapodik` | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-04 | Mutasi siswa | Students joining, leaving and transferring, with letters and the origin or destination school | operator, TU | P | `sekolah`, `referensi-dapodik` (jenis pendaftaran) | Tambahan | usulan |
 | ADM-05 | Data alumni | Graduates and where they continue (school, university, work) | TU, BK | P | `sekolah`, `perguruan-tinggi` (planned, R-09) | Tambahan | usulan |
@@ -95,7 +95,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `web-baseline.md` §11 (A4/F4, QR); classification codes still missing (follow-up 3) | Inti | Pr P-01 |
-| ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `ekspor-dapodik` (PTK form) | Tambahan | usulan |
+| ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Tambahan | usulan |
 | ADM-26 | Sarana dan prasarana | Inventory of rooms and goods, condition checks, borrowing and repairs | TU, wakasek sarpras | R | — | Tambahan | usulan |
 | ADM-27 | Perpustakaan | Catalogue, loans and returns, overdue notices, visit log | pustakawan, siswa, guru | P | — | Tambahan | usulan |
 | ADM-28 | Rapat dan notulen | Meeting invitations, attendance, minutes, decisions and who follows them up | kepala sekolah, guru | R | — | Tambahan | usulan |
@@ -166,8 +166,8 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 Gaps the catalog shows. Each one becomes its own PR, with a decision when it needs one:
 
-1. **`skema-ptk`**: a schema for staff data like `skema-siswa`, based on the Dapodik PTK form (`ekspor-dapodik`)
-   (ADM-02, ADM-25).
+1. **`skema-ptk`**: done 2026-11-29 (F-041). Still open: its pending option lists (R-07) and pangkat/golongan from
+   BKN (ADM-02, ADM-25).
 2. **BOSP components and codes**: from the official BOSP technical guideline (ADM-29).
 3. **Archive classification codes** for letter numbers: from the official classification for the education
    ministry or the regional government (ADM-24).

@@ -220,3 +220,20 @@ Dapodik, money, notifications. Fondasi holds the catalog and the rules; features
 each app records in its own `D-…` which ones it builds. IDs stay stable. Gaps become data or schema work in Fondasi
 from official sources only: `skema-ptk`, BOSP components, archive classification codes, the 7 Kebiasaan Anak
 Indonesia Hebat, assessment and report rules.
+
+## F-041 — `skema-ptk`: staff schema on the Dapodik PTK form, mapped and checked, lists pending until R-07 (2026-11-29)
+Status: accepted (user, 2026-11-29: "mulai skema-ptk")
+Context: ADM-02 and ADM-25 (F-040) need a staff record like `skema-siswa`. Fondasi holds the structure of the Dapodik
+2027 PTK form and exports (F-038) and the option labels, GTK categories and web service fields (F-039), but not the
+labels of most staff option lists.
+Decision: `skema-ptk` is a schema written by Arumi Studios in the `skema-siswa` format (text source, generated JSON,
+version = authoring date; basis versions in `basis`). Each field records the PTK form field, export column and getGtk
+field it maps to, and each detail table its GTK category; the converter refuses to build unless every item of the
+form, the exports, getGtk and the GTK categories is mapped or listed as not mapped with a reason. Every field has a
+sensitivity (R/P/S, `docs/school-admin.md`); groups are the need-to-know permission units of `docs/school-data.md`
+(F-023). Option lists are written only where generic and already shared (jenis kelamin, ya/tidak, semester), are
+referenced in `referensi-dapodik` where labels exist (codes null), and otherwise stay empty and pending until their
+official labels and codes are in Fondasi (R-07, web service `*_id_str`); pangkat/golongan comes later from BKN.
+Apps never invent official-looking values or codes. Form conditions ("Jika PNS"…) become `hide_if` when those lists
+are filled. App-only fields (titles, WhatsApp, teaching year and semester, document archive) have no Dapodik mapping.
+Open: a doubled "Pangkat Golongan" column in RIWAYAT KEPANGKATAN (kept as `kolom_z`, unresolved erratum).

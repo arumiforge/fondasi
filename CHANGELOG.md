@@ -5,6 +5,11 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `skema-ptk` 2026-11-29 (F-041; ADM-02, ADM-25): staff data schema like `skema-siswa`. 89 fields in 12 groups, 23
+  detail tables aligned with the 21 Dapodik GTK categories plus teaching and documents, sensitivity per field, each
+  field mapped to the Dapodik PTK form, the Daftar Guru/Tendik and Rekap Pembelajaran columns and getGtk;
+  `tools/converters/skema-ptk.py` refuses to build unless every Dapodik item is mapped or listed as not mapped. 30 of
+  37 option lists wait for R-07 (pangkat/golongan from BKN later).
 - `docs/school-admin.md` (F-040): school administration feature catalog. 38 features (`ADM-01`…ADM-38) in six
   groups (data induk, kurikulum dan pembelajaran, kesiswaan, tata usaha, keuangan, komunikasi), each with users,
   data sensitivity, Fondasi rules and data sets, a priority and its basis (online services, field observation,
