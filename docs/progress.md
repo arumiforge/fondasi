@@ -31,6 +31,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 | `nty/magical-ramanujan-54d9nu` | session data-round 7 (account A) | R-10b delivery (POPDA Jateng 2026 juknis, POPNAS age rule) into `atletik-*`; R-06/R-14 search records | PRs #34, #35 merged |
 | `pw/practical-thompson-r2to0p` | session data-round 8 | R-11 `atletik-rekor` (PR #36); PASI Kejurnas programmes (PR #37); `ekspor-dapodik` (PR #38); `referensi-dapodik` labels (PR #39) | all merged; session ended 2026-11-28 |
 | `pw/dazzling-curie-jk6us8` | session admin-catalog | F-040 `docs/school-admin.md`: school administration feature catalog (38 features, basis per source) | PR #41; filling deferred |
+| `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | Catalog follow-ups in parallel sub-agents: `skema-ptk`, `kebiasaan-anak-hebat`, `komponen-bosp`, `klasifikasi-arsip`, `asesmen-rapor` (each only its own `data/`, `sources/`, converter) | in progress |
 | `pw/exciting-goldberg-mqpkx5` | akun-2 | R-18 support: `tools/checks/batas-wilayah.py` (coverage, areas, cross-regency arcs, `--big`, `--render`), docs/data.md "Using boundaries in apps", `fondasi-data` line. Does not touch the converter or `data/batas-wilayah/` | PR #29 merged |
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
@@ -122,6 +123,9 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
   - `perguruan-tinggi`: the full PDDikti list (R-09; BIMA's e-catalog is partial; pddikti/sinta answer 403).
   - PASI U14/U16 rules (age limits, implements, hurdle heights): a document from the user or a Pengprov PASI
     (pbpasi.org has none; R-10b).
+  - New shared rules proposed on 2026-11-28 (user, 2026-11-29: "tunda"): several schools in one app (tenancy),
+    incident and data breach response, legal page texts and the school–parent agreement template. Also not now:
+    building `batas-wilayah` in GitHub CI ("tidak perlu dulu").
   - School administration catalog (F-040): more online services and field observations ("bisa ditunda dulu",
     2026-11-28). The framework in `docs/school-admin.md` stays; continue from its registers.
 - Hosts blocked from cloud sessions: `jateng.kemenag.go.id` (times out since 2026-11-25; R-06 brief), `kemenag.go.id` (refused), `jdih.kemendagri.go.id` (no answer, 2026-11-26), `emis.kemenag.go.id`, `pddikti.kemdiktisaintek.go.id`, `kurikulum.kemendikdasmen.go.id`
