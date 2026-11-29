@@ -5,6 +5,15 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `docs/school-library.md` (F-047; ADM-27): rules for the library feature of school apps, first for SD negeri where a
+  teacher runs the library: cataloguing by ISBN scan, inventory and call numbers, reading levels, labels, loans with
+  children's data kept short, stock-taking and weeding as proposals for the regional removal process, the BOSP
+  book check, reports, KIB E export for the regional asset application, INLISLite import/export, the assistant.
+- `standar-perpustakaan` 2024-05-22 (F-046; ADM-27): school library standards from Peraturan Perpustakaan Nasional
+  4/2024 (all three levels, parsed in full) with 41 checked facts per level, the SD/MI accreditation instrument
+  (Kepka Perpusnas 157/2025, in force 2026-01-02: 6 components, 41 indicators, score key, bands, profile), UU 43/2007
+  and PP 24/2014 school-library articles; what each school decides; 14 errata. Partial: the library staff standard
+  (Permendiknas 25/2008) and the teacher workload credit (Permendikdasmen 11/2025) wait for a browser run (R-24).
 - `asesmen-rapor` 2025-09-22 (F-045; ADM-11): assessment and report-card rules from Panduan Pembelajaran dan Asesmen
   Edisi Revisi 2025 (BSKAP), Permendikbudristek 21/2022, Permendikdasmen 10/2025 (SKL) and 13/2025, KMA 1503/2025:
   the 8 profile dimensions with SKL per level, formatif/sumatif rules, achievement criteria, final-grade options with

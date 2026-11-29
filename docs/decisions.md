@@ -295,3 +295,39 @@ it follows. Madrasah apps use the same structure until the Ditjen Pendis guideli
 from JDIH Kota Surabaya because the ministry's Ruang GTK entry links the wrong file. The guide's worked examples keep
 their invented pupil names as printed (fictional, not personal data). Version = the newest dated source (KMA
 1503/2025), as in `mapel`.
+
+## F-046 — `standar-perpustakaan`: the standard as rules, the accreditation instrument as self-assessment (2026-11-30)
+Status: accepted (user, 2026-11-29: "perpustakaan dulu"; details chosen conservatively by the session)
+Context: ADM-27 serves SD teachers who run the library (O-01). The standard in force is Peraturan Perpustakaan
+Nasional 4/2024 (revokes Perka 10, 11, 12/2017) for SD/MI, SMP/MTs and SMA/SMK/MA/MAK. SD/MI libraries are accredited
+with Kepka Perpusnas 157/2025 from 2026-01-02; its instrument and description parts disagree on some thresholds,
+and it prints no formula from scores to the final grade. Perpusnas hosts answer 403 from the cloud.
+Decision: Apps check a library against the facts of its level and quote the printed rule with its Lampiran
+reference. Loan period, loan limits, fines, opening hours above the minimum, weeding criteria and programmes are
+`school_decides` with editable defaults. A self-assessment uses the instrument part's options (the form that is
+filled in), shows the description part where they differ, and labels any total as an estimate, never as an
+accreditation result. Loan and visit logs are personal data about children; reports use counts. Version = the date
+Perpusnas 4/2024 was set (2024-05-22). Sources: the e-signed original of Perpusnas 4/2024 as Dinas Kearsipan dan
+Perpustakaan Kabupaten Kendal publishes it; Kepka 157/2025 from the host of FPPTI Jawa Tengah (an association),
+accepted because the file carries the valid e-signature of the Kepala Perpusnas; a government copy is requested
+(R-24). The staff standard and the workload credit wait for R-24.
+
+## F-047 — School library feature: numbers only for Dewey, children's loans kept short, weeding as a proposal (2026-11-30)
+Status: accepted (user, 2026-11-29: "SD negeri, pakai aplikasi aset pemda, perpustakaan dulu"); the Dewey licence
+question is open for the user
+Context: Teachers at SD negeri run the library besides teaching (O-01); assets are reported in the regional
+government's asset application. Dewey (DDC) is © OCLC: its terms let records show DDC numbers but not captions,
+and shipping even the summaries in a product needs a paid commercial licence. Library books of a public school are
+regional assets (Aset Tetap Lainnya — Bahan Perpustakaan); removal goes through the regional process. UU 27/2022
+makes children's data specific personal data.
+Decision: `docs/school-library.md` holds the rules. Apps store the class number the teacher types and never ship
+Dewey captions until the user decides on a licence. The official reading level (`jenjang-buku`) is a catalogue
+field; apps draw their own symbols. Inventory numbers follow an editable pattern (running number / code / year)
+and are never reused. Call numbers follow the Perpusnas cataloguing guide. Loan details are kept only while a loan
+is open or a fine unpaid, then reduced to counts per title and class by the end of the school year; personal
+reading histories only for a reading programme with parental consent. Weeding produces a proposal list for the
+regional removal process, never a deletion. Asset exports come in two layouts (per copy; per title, date, source
+and price) because regions differ; the asset code and capitalisation threshold are settings per school until the
+national tables are in Fondasi (R-23). The pemda application stays the official record. INLISLite interchange uses
+MARC and its Excel template. Book purchases with BOSP are checked against `buku-teks` (Permendikdasmen 8/2026
+requires assessed books listed on the ministry's portal).

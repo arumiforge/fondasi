@@ -1,0 +1,70 @@
+`standar-perpustakaan` — official standards and rules for school libraries for ADM-27 (built into
+data/standar-perpustakaan by tools/converters/standar-perpustakaan.py). Downloaded 2026-11-29 by a cloud session; files
+unchanged. Public government documents. Personal names of signing officials appear in the PDFs; the data set does not
+copy them.
+
+Perpusnas_No_4_Tahun_2024_Standar_Nasional_Perpustakaan_Sekolah_Madrasah.pdf  53 pages, 814,432 bytes
+  SHA-256 12e741a0a9caf7894412bb5f9ff0092280d5be684cd02833e35d6e7b6c4f566f
+  Peraturan Perpustakaan Nasional Republik Indonesia Nomor 4 Tahun 2024 tentang Standar Nasional Perpustakaan
+  Sekolah/Madrasah; set 2024-05-22, promulgated 2024-06-04, BN 2024 Nomor 296, in force on promulgation (Pasal 7).
+  Revokes Perka Perpusnas 10/2017 (SD/MI), 11/2017 (SMP/MTs) and 12/2017 (SMA/MA). Lampiran I SD/MI (pp. 6–21),
+  II SMP/MTs (pp. 22–37), III SMA/SMK/MA/MAK (pp. 38–53).
+  E-signed original (Word export, born-digital text layer) with four PKCS#7 signatures that pdfsig reports valid:
+  the Kepala Perpustakaan Nasional and three of Kemenkumham (Ditjen Peraturan Perundang-undangan), all 2024-06-04;
+  the last covers the whole file. The promulgation date and BN number are printed by the signature stamps (page 5,
+  read on the page image); the text layer shows placeholder glyphs there.
+  URL  https://dinarpus.kendalkab.go.id/assets/upload/pf/02cff57fb47db3edd37e2be740f37d79.pdf
+  (via https://dinarpus.kendalkab.go.id/konten/detailpost/ZkMveUNjSWZKT2VrOFRKNVYzTk9Pdz09/... , Dinas Kearsipan
+  dan Perpustakaan Kabupaten Kendal, regional government; its "download lampiran" link names the same file
+  PERKA_4_2024_SNP_SEKOLAH_MADRASAH.pdf). JDIH BPK lists it (Details/297048, Download/356526, BN 2024 (296),
+  53 hlm) but answered 403 from this cloud, as did jdih.perpusnas.go.id (Cloudflare).
+  Status 2026-11-29: no amendment or replacement found (searches for "Perubahan atas Peraturan Perpustakaan
+  Nasional Nomor 4 Tahun 2024" return none; K157 of 2025 cites it as the standard in force).
+
+Kepka_Perpusnas_No_157_Tahun_2025_Instrumen_Akreditasi_Perpustakaan_SD_MI.pdf  36 pages, 460,792 bytes
+  SHA-256 7297ee12abc2f71cb966fe6ab835fa3a3d4b6186783925a13977d436d35a3fb4
+  Keputusan Kepala Perpustakaan Nasional Republik Indonesia Nomor 157 Tahun 2025 tentang Instrumen Akreditasi
+  Perpustakaan Sekolah Dasar/Madrasah Ibtidaiyah; set 2025-07-17, in force 2026-01-02 (KETIGA); revokes Kepka
+  300/2022. E-signed original (TCPDF): one CAdES signature of the Kepala Perpustakaan Nasional (BSrE), signing time
+  2025-08-22, reported valid by pdfsig; the bytes after the signed range are only the LTV validation data (DSS).
+  URL  https://akreditasi.fppti-jateng.or.id/downloads/sekolah-sd.pdf
+  Published by FPPTI Jawa Tengah (Forum Perpustakaan Perguruan Tinggi Indonesia, an association, not a government
+  body). Accepted because the signature proves the document is the one Perpusnas signed; no government host with
+  the file was reachable (jdih.perpusnas.go.id and akreditasi.perpusnas.go.id: 403). See "Decisions" in the report.
+
+UU_No_43_Tahun_2007_Perpustakaan.pdf  43 pages, 211,840 bytes
+  SHA-256 b56194f311f85f0a5d73b52dbc9a891a06ec0dd77e249731ac66a648e22ec5b9
+  Undang-Undang Nomor 43 Tahun 2007 tentang Perpustakaan; set and promulgated 2007-11-01, LN 2007/129, TLN 4774.
+  SALINAN "sesuai dengan aslinya" of the Sekretariat Negara (born-digital, Acrobat Distiller).
+  URL  https://jdih.bkn.go.id/common/dokumen/UU%20NOMOR%2043%20TAHUN%202007@PERPUSTAKAAN.pdf (JDIH Badan
+  Kepegawaian Negara). Also seen: a scanned SALINAN at jdih.kemenkoinfra.go.id (not used).
+
+PP_No_24_Tahun_2014_Pelaksanaan_UU_43_2007.htm  311,219 bytes (HTML, windows-1252)
+  SHA-256 af7050e3031220acd1fbf650bbdd7a74029048bbe4a1222a0cce7d0d6d5f89ed
+  Peraturan Pemerintah Nomor 24 Tahun 2014 tentang Pelaksanaan UU 43/2007; set and promulgated 2014-04-14,
+  LN 2014/76. Full text as published by JDIH Kementerian Keuangan.
+  URL  https://jdih.kemenkeu.go.id/api/download/fulltext/2014/24TAHUN2014PP.htm
+PP_No_24_Tahun_2014_Penjelasan.pdf  16 pages, 164,232 bytes
+  SHA-256 7ca7291914a4361e2ba55e17661515fdbceded97838c7672b2d3331b02f37cd7
+  Penjelasan of PP 24/2014 (TLN 5531), JDIH Kementerian Keuangan.
+  URL  https://jdih.kemenkeu.go.id/api/download/fullText/2014/24TAHUN2014PPPenjel.pdf
+  peraturan.go.id (pp24-2014bt.pdf) did not answer from this cloud.
+
+Referenced, not kept (not used for data; for the proposed `perjenjangan-buku` set):
+  Kepmendikdasmen_No_225_Tahun_2026.pdf  84 pages, 8,131,467 bytes, scanned SALINAN (Biro Hukum)
+    SHA-256 62da01d40482177daa6959bb3c038ccdd3b04dfc3cb7d1f02cd73ac9786f10d0
+    Keputusan Menteri Pendidikan Dasar dan Menengah Nomor 225 Tahun 2026 tentang Pedoman Perjenjangan Buku, set
+    2026-07-15. URL https://static.sc.cloudapp.web.id/content/undang-undang/Kepmendikdasmen_No_225_Tahun_2026.pdf
+    as linked by the ministry's SIBI portal (https://app.buku.kemendikdasmen.go.id/kebijakan; listing API
+    https://api.buku.kemendikdasmen.go.id/api/post/552).
+  No_030_P_2022.pdf  49 pages, 659,268 bytes
+    SHA-256 d601fecdaae03d5a925abad6d0a3a449d551d61f27810b28486bc6b34f69c2d2
+    Peraturan Kepala BSKAP Nomor 030/P/2022 tentang Pedoman Perjenjangan Buku (SALINAN); still listed "Berlaku" on
+    SIBI (api/post/405). URL https://static.sc.cloudapp.web.id/content/undang-undang/No_030_P_2022.pdf
+
+Tried and not reached: jdih.perpusnas.go.id, www.perpusnas.go.id, pusdiklat.perpusnas.go.id (403, Cloudflare);
+peraturan.bpk.go.id (403, also with a browser); peraturan.go.id (connection reset); jdih.kemdikbud.go.id,
+sma.kemdikbud.go.id (gone), sma/ditsma.kemendikdasmen.go.id, lmsspada.kemdikbud.go.id (no answer) — so Permendiknas
+25/2008 (Standar Tenaga Perpustakaan Sekolah/Madrasah) and Permendikdasmen 11/2025 (beban kerja guru) are pending.
+Blogs and aggregators (regulasip.id, sodiqi.com, ainamulyana, paralegal.id, pasal.id, deepublish, tentangguru) were
+used only to locate documents.
