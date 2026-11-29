@@ -279,3 +279,19 @@ categories are used only for export to the RCHK workbook. Journals are personal 
 (`docs/school-data.md`). Version = the SEB's date (2025-01-16), since the guides are dated only "Maret 2025". The
 guides are large, so they are pinned by SHA-256 and fetched by the converter instead of kept. Per-habit tips for
 teachers and parents are left for a later version.
+
+## F-045 — `asesmen-rapor`: regulations are rules, the guide's options are school defaults (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-11 (F-040) needs the official report structure and grading rules. The binding rules are
+Permendikbudristek 21/2022 (Standar Penilaian, not replaced as of 2026-11-29), Permendikdasmen 10/2025 (SKL) and
+13/2025, and KMA 1503/2025 for madrasah. The details are in BSKAP's Panduan Pembelajaran dan Asesmen (Juli 2025), a
+guide that leaves most choices to the school.
+Decision: Apps follow the regulations as rules and treat the guide's format and processing options as defaults the
+school can change (`school_decides`): achievement criteria (KKTP) and intervals, the final-grade method (pembobotan,
+persentase, rata-rata or another), Fase A with or without numbers, attendance limits, promotion and graduation
+criteria, the ijazah grade. Formatif results never enter the final grade. No national predicate is shown, because
+none exists. The report carries at least the 12 components (SD–SMK) or 8 (PAUD), and the app shows the set version
+it follows. Madrasah apps use the same structure until the Ditjen Pendis guideline is in (R-22). The SKL copy comes
+from JDIH Kota Surabaya because the ministry's Ruang GTK entry links the wrong file. The guide's worked examples keep
+their invented pupil names as printed (fictional, not personal data). Version = the newest dated source (KMA
+1503/2025), as in `mapel`.

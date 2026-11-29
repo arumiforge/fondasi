@@ -71,7 +71,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-08 | Jurnal mengajar | What was taught in each lesson, filled from the timetable, with student attendance for that lesson | guru, wakasek, kepala sekolah | P | `mapel`, `capaian-pembelajaran` | Inti | Pr P-01 |
 | ADM-09 | Perangkat ajar | Help for teachers to write modul ajar, ATP, LKPD and assessments from the official learning outcomes; the teacher decides and edits; export to Word with letterhead | guru | R | `capaian-pembelajaran`, `mapel`, `ai-assistant.md` (if AI helps) | Lanjutan | Pr P-01; Re `capaian-pembelajaran` |
 | ADM-10 | Ujian daring (CBT) | Question banks, scheduled tests, automatic marking of objective questions, import from Word | guru, siswa, proktor | P | `kerangka-tka`, `capaian-pembelajaran` | Lanjutan | Pr P-01 |
-| ADM-11 | Nilai dan rapor | Grades per learning goal, report descriptions, report PDF with QR verification, export for the official e-Rapor | guru, wali kelas, kepala sekolah, orang tua | P | `mapel`, `capaian-pembelajaran`, `web-baseline.md` §11 | Lanjutan | Pr P-01 |
+| ADM-11 | Nilai dan rapor | Grades per learning goal, report descriptions, report PDF with QR verification, export for the official e-Rapor | guru, wali kelas, kepala sekolah, orang tua | P | `asesmen-rapor` (F-045), `mapel`, `capaian-pembelajaran`, `web-baseline.md` §11 | Lanjutan | Pr P-01 |
 | ADM-12 | Kalender pendidikan | School calendar on top of the national and provincial layers: holidays, exams, report days, school events | wakasek, semua | R | `tahun-ajaran`, `libur-nasional`, `kaldik-jateng`, `kaldik-madrasah-jateng` | Inti | Re `kaldik-jateng`, `kaldik-madrasah-jateng` |
 | ADM-13 | Supervisi dan kinerja guru | Classroom supervision schedules, observation notes, follow-up, teacher performance records | kepala sekolah, wakasek, guru | P | — | Tambahan | usulan |
 | ADM-14 | Latihan soal untuk siswa | Public or class practice questions, no login needed for public sets | siswa | R | `kerangka-tka` (sample questions) | Tambahan | Pr P-01; Re `kerangka-tka` |
@@ -175,8 +175,8 @@ Gaps the catalog shows. Each one becomes its own PR, with a decision when it nee
    retention schedules (JRA) (ADM-24).
 4. **Character habits**: done 2026-11-29 (`kebiasaan-anak-hebat`, SEB 1/2025 and the six guides, F-044). Still
    open: SE Sesjen 14/2025 (R-21) and the per-habit tips (ADM-17).
-5. **Assessment and report rules**: the parts of the official assessment guideline that a report tool needs, such as
-   the report's sections and the description rules (ADM-11).
+5. **Assessment and report rules**: done 2026-11-29 (`asesmen-rapor`, F-045), partial. Still open: the madrasah
+   report guideline of Ditjen Pendis and the Panduan Kokurikuler 2025 (R-22) (ADM-11).
 
 Official sources only. If a source is blocked from cloud sessions, it goes through a browser brief in
 `data-requests.md`.

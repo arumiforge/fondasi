@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `asesmen-rapor` 2025-09-22 (F-045; ADM-11): assessment and report-card rules from Panduan Pembelajaran dan Asesmen
+  Edisi Revisi 2025 (BSKAP), Permendikbudristek 21/2022, Permendikdasmen 10/2025 (SKL) and 13/2025, KMA 1503/2025:
+  the 8 profile dimensions with SKL per level, formatif/sumatif rules, achievement criteria, final-grade options with
+  recomputed worked examples, rapor minimum components (12 SD–SMK, 8 PAUD), numbered format and templates per level,
+  promotion and graduation, the 12 things each school decides; 5 errata. Partial: madrasah report details and the
+  Panduan Kokurikuler 2025 wait for a browser run (R-22).
 - `kebiasaan-anak-hebat` 2025-01-16 (F-044; ADM-17): Gerakan 7 Kebiasaan Anak Indonesia Hebat from SEB 1/2025 (three
   ministers) and the six Kemendikdasmen guides (PAUD, SD, SMP, SMA/SMK, SLB, Orang Tua/Wali; Maret 2025): 7 habits
   with every printed definition variant, wake-up and sleep times, Catatan Harian rules per level, the 7-step

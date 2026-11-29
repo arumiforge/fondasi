@@ -1,0 +1,50 @@
+`asesmen-rapor` — assessment and report-card rules for ADM-11 (built into data/asesmen-rapor by
+tools/converters/asesmen-rapor.py). Downloaded 2026-11-29 by a cloud session; files unchanged. Public government
+documents.
+
+Panduan_Pembelajaran_dan_Asesmen_Edisi_Revisi_2025.pdf  159 pages, 12,681,207 bytes
+  SHA-256 922cfc46ad344a02dbaf836aa5295c4ecc83e9c6fd408710363d450810d2eb59
+  Panduan Pembelajaran dan Asesmen Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan
+  Menengah, Edisi Revisi Tahun 2025 ("Edisi Revisi Ke-3, Juli 2025"), Badan Standar, Kurikulum, dan Asesmen Pendidikan
+  (BSKAP), Kemendikdasmen. Born-digital, clean text layer. PDF page = printed page + 8.
+  URL  https://uploads.belajar.id/document/files/Pembelajaran_dan_Asesmen_2025_01k17ee2v8pqwqybn0y9n8pcd1.pdf
+  Listed on the ministry's Ruang GTK: https://guru.kemendikdasmen.go.id/dokumen/P3J9R5eDYQ
+  ("Panduan Pembelajaran dan Asesmen 2025", category Panduan Umum dan Regulasi Pelaksanaan Pembelajaran).
+  The 2024 edition at the same host (Panduan_Pembelajaran_dan_Asesmen_01j1z0waaj2pwy101n8qn148fv.pdf, SHA-256
+  23b726b0bd2504dedd19040b76008dd596cb64001e78639467340b27f1014931) is superseded and not kept.
+
+Permendikbudristek_No_21_Tahun_2022_Standar_Penilaian_Pendidikan.pdf  9 pages, 141,651 bytes
+  SHA-256 cd412d083cf5dbfe7dc0b05c41f536d378d7fcaa9fc2421b92f2124e7b732fc9
+  Permendikbudristek 21/2022, Standar Penilaian Pendidikan pada PAUD, Jenjang Pendidikan Dasar, dan Jenjang
+  Pendidikan Menengah; set 2022-04-26, promulgated 2022-04-28 (BN 2022/460). SALINAN (jdih.kemdikbud.go.id footer).
+  URL  https://uploads.belajar.id/document/files/Salinan_Permendikbudristek_Nomor_21_Tahun_2022_tentang_Standar_Penilaian_Pendidikan_01hy7mtx5v76745hfcqwyb4mdw.pdf
+  Listed on Ruang GTK: https://guru.kemendikdasmen.go.id/dokumen/JovDnPe0jY
+  Still in force on 2026-11-29 as far as could be checked: no Permendikdasmen replacing it was found;
+  Permendikdasmen 1/2026 replaces only the process standard (Permendikbudristek 16/2022).
+
+Permendikdasmen_No_10_Tahun_2025_Standar_Kompetensi_Lulusan.pdf  12 pages, 828,687 bytes
+  SHA-256 08a07d2facbdb41a134a054b033e7eb6890e81d59c90299cc00c1f04b949c1ad
+  Permendikdasmen 10/2025, Standar Kompetensi Lulusan pada PAUD, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan
+  Menengah; set 2025-06-10; revokes Permendikbudristek 5/2022. E-signed original: promulgation date and BN number are
+  blank in the PDF; JDIH Kota Surabaya lists promulgation 2025-06-13, BN 2025/410, 12 pages.
+  URL  https://jdih.surabaya.go.id/uploads/peraturan/2025permen3578010.pdf
+  (via https://jdih.surabaya.go.id/peraturan/4688, JDIH of the Surabaya city government, part of JDIHN).
+  Ruang GTK lists "Permendikdasmen Nomor 10 Tahun 2025 Tentang Standar Kompetensi Lulusan"
+  (https://guru.kemendikdasmen.go.id/dokumen/pyl6pXP6wA), but its file is Permendikdasmen 12/2025 (Standar Isi),
+  SHA-256 184497add24f2baaf72e94d1fddfd842d1e3656d8bb37bb222bd41eaa7dbdd16: mislabelled there, not used.
+
+Reused from sources/mapel/ (not copied; the converter checks their SHA-256):
+  Permendikdasmen_No_13_Tahun_2025_Perubahan_Permendikbudristek_12_2024_Kurikulum.pdf
+    SHA-256 2fab2e91fc07efd3243b83c6bec383b6997083079fcada9b13359f4aff357325 — Pasal 16, 17 (kokurikuler) and the
+    Lampiran on ekstrakurikuler assessment (PDF p. 74).
+  KMA_No_1503_Tahun_2025_Pedoman_Implementasi_Kurikulum_Madrasah.pdf
+    SHA-256 3d523b12ed975efefe3c9b90fd9a9765bc58c2d1996ae7318fbc009544d25527 — Lampiran I p. 13 (dimensions) and
+    Lampiran II BAB IV C Asesmen, p. 67. Scanned: read on page images.
+
+Tried and not used:
+  jdih.kemendikdasmen.go.id, peraturan.go.id, kurikulum.kemdikbud.go.id, kurikulum.kemendikdasmen.go.id,
+  repositori.kemendikdasmen.go.id, ppid.kemendagri.go.id, static.buku.kemdikbud.go.id, erapor*.kemendikdasmen.go.id,
+  ditpsd/ditsma/ditsmk subdomains, pendis.kemenag.go.id: no answer from this cloud. Blogs and shops that offer copies
+  (kurikulummerdeka.com, bukuyunandra.com, bloggeografi.id, komunitasbelajar.id, datadikdasmen.com) were used only to
+  locate documents. Not found on a reachable official host: the madrasah Panduan Pembelajaran dan Asesmen (Ditjen
+  Pendidikan Islam, letter B-572/Dt.I.I/PP.00/11/2025), Panduan Kokurikuler 2025, e-Rapor documentation.
