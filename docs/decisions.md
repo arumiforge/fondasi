@@ -220,3 +220,78 @@ Dapodik, money, notifications. Fondasi holds the catalog and the rules; features
 each app records in its own `D-…` which ones it builds. IDs stay stable. Gaps become data or schema work in Fondasi
 from official sources only: `skema-ptk`, BOSP components, archive classification codes, the 7 Kebiasaan Anak
 Indonesia Hebat, assessment and report rules.
+
+## F-041 — `skema-ptk`: staff schema on the Dapodik PTK form, mapped and checked, lists pending until R-07 (2026-11-29)
+Status: accepted (user, 2026-11-29: "mulai skema-ptk")
+Context: ADM-02 and ADM-25 (F-040) need a staff record like `skema-siswa`. Fondasi holds the structure of the Dapodik
+2027 PTK form and exports (F-038) and the option labels, GTK categories and web service fields (F-039), but not the
+labels of most staff option lists.
+Decision: `skema-ptk` is a schema written by Arumi Studios in the `skema-siswa` format (text source, generated JSON,
+version = authoring date; basis versions in `basis`). Each field records the PTK form field, export column and getGtk
+field it maps to, and each detail table its GTK category; the converter refuses to build unless every item of the
+form, the exports, getGtk and the GTK categories is mapped or listed as not mapped with a reason. Every field has a
+sensitivity (R/P/S, `docs/school-admin.md`); groups are the need-to-know permission units of `docs/school-data.md`
+(F-023). Option lists are written only where generic and already shared (jenis kelamin, ya/tidak, semester), are
+referenced in `referensi-dapodik` where labels exist (codes null), and otherwise stay empty and pending until their
+official labels and codes are in Fondasi (R-07, web service `*_id_str`); pangkat/golongan comes later from BKN.
+Apps never invent official-looking values or codes. Form conditions ("Jika PNS"…) become `hide_if` when those lists
+are filled. App-only fields (titles, WhatsApp, teaching year and semester, document archive) have no Dapodik mapping.
+Open: a doubled "Pangkat Golongan" column in RIWAYAT KEPANGKATAN (kept as `kolom_z`, unresolved erratum).
+
+## F-042 — `komponen-bosp`: the juknis in force, one version per guideline, no invented codes (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-29 (F-040) classifies BOSP spending and produces the reports. The guideline in force is Permendikdasmen
+8/2026 (set 2026-02-05; revokes 8/2025; no amendment found on 2026-11-29). It names components by letter but prints
+no account codes; ARKAS keeps its own lists. The ministry's own copy (ditsd, JDIH) does not answer from the cloud.
+Decision: `komponen-bosp` stores one guideline per version (the date the regulation was set). A component is
+identified by its set key and printed letter; apps store that pair and the guideline version on each spending entry
+and show the version on reports. When a new juknis appears, a new version is built and existing entries keep the
+version they were recorded under. Account codes enter only from an official published list, as a separate field or
+set, never derived from component names. The source copy is the Biro Hukum SALINAN ("sesuai dengan aslinya") that
+Dinas Pendidikan Kabupaten Lebak publishes, cross-checked against the ministry's Buku Saku BOP PAUD 2026; a byte
+comparison with the ministry's copy and the ARKAS code lists are requested in R-19. Printing errors are kept as
+printed (F-031). Tahap I/II payment shares are in PMK 119/2025 and not in this set.
+
+## F-043 — `klasifikasi-arsip`: which classification each school uses (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-24 (F-040) numbers letters with an archive classification code. Public schools are units of the
+regional government's education office (UU 23/2014), madrasah negeri are units of Kemenag, and Kemendikdasmen's own
+archive rules (Permendikdasmen 7/2026) cover only the ministry's work units.
+Decision: Apps choose the scheme from `sekolah` (status and form). Public SD, SMP, SMA, SMK, SLB, TK and SKB use
+Permendagri 83/2022 Lampiran B (education under 400.3), or their region's Perkada where it re-issues or adds codes.
+Madrasah negeri (RA, MI, MTs, MA, MAK) use KMA 44/2010 until a newer KMA is found (R-20). Private schools and
+madrasah are not regulated: they default to the scheme of their supervising office and may keep their own codes.
+Printed code errors that break the printed hierarchy are stored as the code the structure requires, with the
+printed one kept in `printed_code` and the reason in `errata` (a resolved erratum, F-031); labels stay as printed.
+Section A (Kemendagri itself) is kept for completeness. Letter-number layout (tata naskah dinas) and retention
+schedules (JRA) are separate follow-ups.
+
+## F-044 — `kebiasaan-anak-hebat`: every printed variant kept; the guides' 2/3 rule by default (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-17 (F-040) records the 7 habits. The SEB and the six guides name two habits Beribadah and
+Bermasyarakat; the recap forms and the ministry's RCHK workbook print Taat Beribadah and Aktif Bermasyarakat.
+Definitions differ slightly between guides. The guides call a month "sudah terbiasa" at ≥ 2/3 of its days; RCHK uses
+three categories (> 20, 11–20, < 11 days).
+Decision: The set stores every printed variant with its documents and picks none. Apps show `label` and the
+definition of the child's level (the parents' guide on parent screens) and use `label_recap` in recap exports.
+Monthly conclusions use the guides' rule (two categories, ≥ 2/3 of the days of that month) by default; the RCHK
+categories are used only for export to the RCHK workbook. Journals are personal data about a child
+(`docs/school-data.md`). Version = the SEB's date (2025-01-16), since the guides are dated only "Maret 2025". The
+guides are large, so they are pinned by SHA-256 and fetched by the converter instead of kept. Per-habit tips for
+teachers and parents are left for a later version.
+
+## F-045 — `asesmen-rapor`: regulations are rules, the guide's options are school defaults (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-11 (F-040) needs the official report structure and grading rules. The binding rules are
+Permendikbudristek 21/2022 (Standar Penilaian, not replaced as of 2026-11-29), Permendikdasmen 10/2025 (SKL) and
+13/2025, and KMA 1503/2025 for madrasah. The details are in BSKAP's Panduan Pembelajaran dan Asesmen (Juli 2025), a
+guide that leaves most choices to the school.
+Decision: Apps follow the regulations as rules and treat the guide's format and processing options as defaults the
+school can change (`school_decides`): achievement criteria (KKTP) and intervals, the final-grade method (pembobotan,
+persentase, rata-rata or another), Fase A with or without numbers, attendance limits, promotion and graduation
+criteria, the ijazah grade. Formatif results never enter the final grade. No national predicate is shown, because
+none exists. The report carries at least the 12 components (SD–SMK) or 8 (PAUD), and the app shows the set version
+it follows. Madrasah apps use the same structure until the Ditjen Pendis guideline is in (R-22). The SKL copy comes
+from JDIH Kota Surabaya because the ministry's Ruang GTK entry links the wrong file. The guide's worked examples keep
+their invented pupil names as printed (fictional, not personal data). Version = the newest dated source (KMA
+1503/2025), as in `mapel`.

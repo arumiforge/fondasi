@@ -1,0 +1,401 @@
+STAFF DATA SCHEMA (PTK / GTK) - FIELDS, DETAIL TABLES AND OPTION LISTS (schools in Indonesia)
+
+HOW TO READ
+- Same format and vocabulary as data/skema-siswa/skema-siswa.txt, plus the attributes marked (new) below.
+- Field line: NN. key | label | type | attributes
+- key: suggested column/property name (snake_case). label: text shown to users (Indonesian).
+- Types: text, integer, date (YYYY-MM-DD), select (one option), multiselect (several options),
+  table (repeating rows with sub-columns: the detail tables of a staff record),
+  region (cascading picker: province > regency/city > district > village > postal code),
+  class (pick from the school's class list), and (new) decimal (number with decimals),
+  subject (pick a subject from data set mapel), file (an uploaded file, docs/web-baseline.md section 2).
+- required: must be filled. range=[min, max]. max_len: max characters. min_items/max_items: for table.
+- options=KEY: values come from [KEY] in OPTION LISTS. Store the exact option text.
+- hide_if(cond): hide the field (and clear it) when cond is true. required_if(cond): required when cond is true.
+  In a sub-column, cond names a sibling sub-column.
+- auto: not a visible input; filled by the picker of the field with the same unit, or by a Dapodik import.
+- unit=NAME: fields with the same unit are edited/approved together as one block.
+- (new) sens=R|P|S: sensitivity per docs/school-admin.md (R rendah, P pribadi, S spesifik). Every field has one;
+  a sub-column takes its table's unless it has its own. A group's sensitivity is the highest of its fields.
+- (new) Dapodik mapping, checked by the converter against data/ekspor-dapodik and data/referensi-dapodik:
+  form="SECTION > NN. Label" (or "SECTION > Label" when the form prints no number): the field of the PTK form
+    (Formulir PTK) as printed. On a table: form="SECTION" (the form's table); on its sub-columns: form="COL: Label".
+  export="guru/COL: Label": the column of the Daftar Guru export, which Daftar Tenaga Kependidikan repeats column
+    for column; export="pembelajaran/COL: Label": the column of the Rekap Pembelajaran export.
+  ws=FIELD: the field of the Dapodik local web service (getGtk) that carries the value (its *_str twin is the label).
+  gtk=RESOURCE: on a table, the GTK detail category of Dapodik (referensi-dapodik gtk_details).
+- (new) pending: on a table, its Dapodik columns are not in Fondasi's sources yet; only what is known is listed.
+
+SUMMARY: 12 groups, 89 fields (23 of them detail tables, 3 auto-filled), 37 option lists (30 pending).
+
+=== GROUP: identitas - Identitas Diri (14 fields) ===
+01. nama | Nama Lengkap | text | required; max_len=150; format=kapital; sens=P; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 4. Nama Lengkap"; export="guru/B: Nama"; ws=nama
+    hint: Tulis tanpa singkatan dan tanpa gelar, sama dengan KTP.
+02. gelar_depan | Gelar Depan | text | max_len=30; sens=R
+    hint: Contoh: Dr. atau Drs. Kosongkan kalau tidak ada.
+03. gelar_belakang | Gelar Belakang | text | max_len=60; sens=R
+    hint: Contoh: S.Pd., M.Pd. Dipakai di surat dan SK.
+04. nik | NIK | text | required; max_len=16; format=nik; sens=P; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 5. N I K"; export="guru/AS: NIK"; ws=nik
+05. jk | Jenis Kelamin | select | required; options=jk; sens=R; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 6. Jenis Kelamin"; export="guru/D: JK"; ws=jenis_kelamin
+06. tempat_lahir | Tempat Lahir | text | required; max_len=100; format=proper; sens=P; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 7. Tempat, Tanggal Lahir"; export="guru/E: Tempat Lahir"; ws=tempat_lahir
+07. tanggal_lahir | Tanggal Lahir | date | required; format=tanggal; range=[-80 tahun, -17 tahun]; sens=P; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 7. Tempat, Tanggal Lahir"; export="guru/F: Tanggal Lahir"; ws=tanggal_lahir
+08. nama_ibu_kandung | Nama Ibu Kandung | text | required; max_len=150; format=kapital; sens=P; form="A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN > 8. Nama Ibu Kandung"; export="guru/AC: Nama Ibu Kandung"
+09. agama | Agama | select | required; options=agama; sens=S; form="DATA PRIBADI > 10. Agama"; export="guru/J: Agama"; ws=agama_id
+10. kewarganegaraan | Kewarganegaraan | select | required; options=kewarganegaraan; sens=P; form="DATA PRIBADI > 13. Kewarganegaraan"; export="guru/AO: Kewarganegaraan"
+11. no_kk | Nomor KK | text | max_len=16; format=kk; sens=P; export="guru/AT: No KK"
+12. kitas | KITAS | table | sens=P; gtk=KitasPtk; pending; max_items=5
+    hint: Hanya untuk warga negara asing.
+    sub-column: no_kitas | Nomor KITAS | text | required; max_len=30
+13. paspor | Paspor | table | sens=P; gtk=PasporPtk; pending; max_items=5
+    hint: Hanya untuk warga negara asing.
+    sub-column: no_paspor | Nomor Paspor | text | required; max_len=30
+14. dapodik_ptk_id | ID PTK Dapodik | text | auto; max_len=36; sens=R; ws=ptk_id
+
+=== GROUP: kepegawaian - Kepegawaian & Penugasan (23 fields) ===
+15. status_kepegawaian | Status Kepegawaian | select | required; options=status_kepegawaian; sens=P; form="KEPEGAWAIAN > 16. Status Pegawai"; export="guru/H: Status Kepegawaian"; ws=status_kepegawaian_id
+16. nip | NIP | text | max_len=18; format=nip; sens=P; form="KEPEGAWAIAN > 17. Jika PNS, N I P"; export="guru/G: NIP"; ws=nip
+    hint: Diisi kalau Anda PNS.
+17. niy_nigk | NIY/NIGK | text | max_len=30; sens=P; form="KEPEGAWAIAN > 18. N I Y / N I G K"
+18. nigb | NIGB | text | max_len=30; sens=P; form="KEPEGAWAIAN > 19. N I G B"
+19. nuptk | NUPTK | text | max_len=16; format=nuptk; sens=P; form="KEPEGAWAIAN > 20. N U P T K"; export="guru/C: NUPTK"; ws=nuptk
+20. jenis_ptk | Jenis PTK | select | required; options=jenis_ptk; sens=R; form="KEPEGAWAIAN > 21. Jenis PTK"; export="guru/I: Jenis PTK"; ws=jenis_ptk_id
+21. status_aktif | Status Aktif | select | options=status_aktif; sens=R; form="KEPEGAWAIAN > 22. Status Aktif"
+22. sk_pengangkatan | SK Pengangkatan | text | max_len=100; sens=P; unit=pengangkatan; form="KEPEGAWAIAN > 23. SK Pengangkatan"; export="guru/X: SK Pengangkatan"
+23. tmt_pengangkatan | TMT Pengangkatan | date | format=tanggal; sens=P; unit=pengangkatan; form="KEPEGAWAIAN > 24. TMT Pengangkatan"; export="guru/Y: TMT Pengangkatan"
+24. lembaga_pengangkat | Lembaga Pengangkat | select | options=lembaga_pengangkat; sens=P; unit=pengangkatan; form="KEPEGAWAIAN > 25. Lembaga Pengangkat"; export="guru/Z: Lembaga Pengangkatan"
+25. sk_cpns | SK CPNS | text | max_len=100; sens=P; unit=cpns; form="KEPEGAWAIAN > 26. S K C P N S"; export="guru/V: SK CPNS"
+    hint: Diisi kalau Anda PNS.
+26. tmt_cpns | TMT CPNS | date | format=tanggal; sens=P; unit=cpns; form="KEPEGAWAIAN > 27. T M T C P N S"; export="guru/W: Tanggal CPNS"
+27. tmt_pns | TMT PNS | date | format=tanggal; sens=P; unit=cpns; form="KEPEGAWAIAN > 28. T M T P N S"; export="guru/AH: TMT PNS"
+28. pangkat_golongan | Pangkat/Golongan | select | options=pangkat_golongan; sens=P; form="KEPEGAWAIAN > 29. Pangkat / Golongan"; export="guru/AA: Pangkat Golongan"; ws=pangkat_golongan_terakhir
+29. sumber_gaji | Sumber Gaji | select | options=sumber_gaji; sens=P; form="KEPEGAWAIAN > 30. Sumber Gaji"; export="guru/AB: Sumber Gaji"
+30. karpeg | Nomor Kartu Pegawai (Karpeg) | text | max_len=30; sens=P; form="KEPEGAWAIAN > 31. Kartu Pegawai"; export="guru/AU: Karpeg"
+31. karis_karsu | Nomor Karis/Karsu | text | max_len=30; sens=P; form="KEPEGAWAIAN > 32. Karis / Karsu"; export="guru/AV: Karis/Karsu"
+    hint: Kartu istri (Karis) atau kartu suami (Karsu) PNS.
+32. nuks | NUKS | text | max_len=30; sens=P; export="guru/AY: NUKS"
+    hint: Nomor Unik Kepala Sekolah. Diisi kalau Anda kepala sekolah.
+33. no_surat_tugas | Nomor Surat Tugas | text | max_len=100; sens=P; unit=penugasan; form="Penugasan > 33. No Surat Tugas"
+34. tgl_surat_tugas | Tanggal Surat Tugas | date | format=tanggal; sens=P; unit=penugasan; form="Penugasan > 34. Tgl Surat Tugas"; ws=tanggal_surat_tugas
+35. tmt_tugas | TMT Tugas | date | format=tanggal; sens=P; unit=penugasan; form="Penugasan > 35. TMT Tugas"
+36. sekolah_induk | Sekolah Induk | select | options=ya_tidak; sens=R; unit=penugasan; form="Penugasan > 36. Sekolah Induk"; ws=ptk_induk
+    hint: Pilih Ya kalau sekolah ini sekolah induk Anda.
+37. dapodik_ptk_terdaftar_id | ID Registrasi PTK Dapodik | text | auto; max_len=36; sens=R; unit=penugasan; ws=ptk_terdaftar_id
+
+=== GROUP: kompetensi_khusus - Kompetensi Khusus (7 fields) ===
+38. lisensi_kepsek | Sudah Lisensi Kepala Sekolah | select | options=ya_tidak; sens=R; form="KOMPETENSI KHUSUS > Lisensi Kepala Sekolah"; export="guru/AI: Sudah Lisensi Kepala Sekolah"
+    hint: Diisi kalau jabatan Anda kepala sekolah.
+39. diklat_kepengawasan | Pernah Diklat Kepengawasan | select | options=ya_tidak; sens=R; export="guru/AJ: Pernah Diklat Kepengawasan"
+40. kode_program_keahlian | Kode Program Keahlian | text | max_len=20; sens=R; form="KOMPETENSI KHUSUS > Kode Program Keahlian"
+    hint: Diisi kalau Anda teknisi laboratorium atau laboran yang punya program keahlian.
+41. ketunaan_ditangani | Jenis Ketunaan yang Ditangani | multiselect | options=kebutuhan_khusus; sens=R; form="KOMPETENSI KHUSUS > 1. Jika Anda guru yang menangani siswa berkebutuhan khusus, jenis ketunaan apa saja yang ditangani"
+    hint: Diisi kalau Anda guru yang menangani siswa berkebutuhan khusus.
+42. spesialisasi_kk | Spesialisasi Kebutuhan Khusus | multiselect | options=spesialisasi_kk; sens=R; form="KOMPETENSI KHUSUS > 2. Spesialisasi apa yang dimiliki untuk menangani kebutuhan khusus"
+43. keahlian_braille | Keahlian Braille | select | options=ya_tidak; sens=R; form="KOMPETENSI KHUSUS > Braille"; export="guru/AK: Keahlian Braille"
+44. keahlian_bahasa_isyarat | Keahlian Bahasa Isyarat | select | options=ya_tidak; sens=R; export="guru/AL: Keahlian Bahasa Isyarat"
+
+=== GROUP: kontak - Alamat & Kontak (15 fields) ===
+45. alamat_jalan | Alamat (Jalan/Gang/No. Rumah) | text | required; max_len=150; format=proper; sens=P; form="DATA PRIBADI > 9. Alamat Tempat Tinggal"; export="guru/K: Alamat Jalan"
+46. rt | RT | integer | required; range=[1, 20]; sens=P; export="guru/L: RT"
+47. rw | RW | integer | required; range=[1, 20]; sens=P; export="guru/M: RW"
+48. dusun | Dusun | text | max_len=100; format=proper; sens=P; form="DATA PRIBADI > Dusun"; export="guru/N: Nama Dusun"
+49. provinsi | Provinsi | region | required; format=proper; sens=P; unit=wilayah; form="DATA PRIBADI > Propinsi"
+50. kabupaten | Kabupaten/Kota | region | required; format=proper; sens=P; unit=wilayah; form="DATA PRIBADI > Kabupaten / Kota"
+51. kecamatan | Kecamatan | region | required; format=proper; sens=P; unit=wilayah; form="DATA PRIBADI > Kecamatan"; export="guru/P: Kecamatan"
+52. desa | Desa/Kelurahan | region | required; format=proper; sens=P; unit=wilayah; form="DATA PRIBADI > Kelurahan / Desa"; export="guru/O: Desa/Kelurahan"
+53. kode_pos | Kode Pos | region | required; format=kode_pos; sens=P; unit=wilayah; export="guru/Q: Kode Pos"
+54. kode_wilayah | Kode Wilayah | text | auto; max_len=13; sens=P; unit=wilayah
+55. lintang | Lintang | decimal | range=[-11.5, 6.5]; sens=P; unit=koordinat; form="DATA PRIBADI > Lintang"; export="guru/AW: Lintang"
+    hint: Titik lokasi rumah. Boleh dikosongkan.
+56. bujur | Bujur | decimal | range=[94.5, 141.5]; sens=P; unit=koordinat; export="guru/AX: Bujur"
+57. telepon | Telepon Rumah | text | max_len=30; format=telepon; sens=P; form="KONTAK > No. Telepon"; export="guru/R: Telepon"
+58. hp | Nomor HP/WhatsApp | text | required; max_len=30; format=wa; sens=P; export="guru/S: HP"
+59. email | Email | text | max_len=100; format=email; sens=P; form="KONTAK > E-Mail"; export="guru/T: Email"
+
+=== GROUP: keluarga - Keluarga (5 fields) ===
+60. status_kawin | Status Perkawinan | select | options=status_kawin; sens=P; unit=pasangan; form="DATA PRIBADI > 14. Status Kawin"; export="guru/AD: Status Perkawinan"
+61. nama_pasangan | Nama Suami/Istri | text | max_len=150; format=kapital; sens=P; unit=pasangan; form="DATA PRIBADI > 15. Nama Suami / Istri"; export="guru/AE: Nama Suami/Istri"
+62. pekerjaan_pasangan | Pekerjaan Suami/Istri | select | options=pekerjaan; sens=P; unit=pasangan; form="DATA PRIBADI > Pekerjaan Suami / Istri"; export="guru/AG: Pekerjaan Suami/Istri"
+63. nip_pasangan | NIP Suami/Istri | text | max_len=18; format=nip; sens=P; unit=pasangan; form="DATA PRIBADI > Jika PNS, N I P"; export="guru/AF: NIP Suami/Istri"
+    hint: Diisi kalau suami atau istri Anda PNS.
+64. anak | Anak | table | sens=S; gtk=Anak; form="ANAK"; max_items=15
+    sub-column: status | Status | select | options=status_anak; form="C: Status"
+    sub-column: jenjang | Jenjang Pendidikan | select | options=pendidikan; form="G: Jenjang"
+    sub-column: nisn | NISN | text | max_len=10; format=nisn; form="L: NISN"
+    sub-column: nama | Nama Anak | text | required; max_len=150; format=kapital; form="Q: Nama Anak"
+    sub-column: jk | Jenis Kelamin | select | options=jk; form="AA: L/P"
+    sub-column: tempat_lahir | Tempat Lahir | text | max_len=100; format=proper; form="AC: Tempat Lahir"
+    sub-column: tanggal_lahir | Tanggal Lahir | date | format=tanggal; form="AI: Tanggal Lahir"
+    sub-column: tahun_masuk | Tahun Masuk | integer | format=tahun; range=[1960, tahun_ini]; form="AM: Tahun Masuk"
+
+=== GROUP: keuangan - Pajak & Rekening (5 fields) ===
+65. npwp | NPWP | text | max_len=16; format=npwp; sens=P; unit=pajak; form="DATA PRIBADI > 11. N P W P"; export="guru/AM: NPWP"
+66. nama_wajib_pajak | Nama Wajib Pajak | text | max_len=150; format=kapital; sens=P; unit=pajak; form="DATA PRIBADI > 12. Nama Wajib Pajak"; export="guru/AN: Nama Wajib Pajak"
+67. bank | Bank | select | options=bank; sens=S; unit=rekening; export="guru/AP: Bank"
+68. no_rekening | Nomor Rekening | text | max_len=30; format=digit; sens=S; unit=rekening; export="guru/AQ: Nomor Rekening Bank"
+69. rekening_atas_nama | Rekening Atas Nama | text | max_len=150; format=kapital; sens=S; unit=rekening; export="guru/AR: Rekening Atas Nama"
+
+=== GROUP: pendidikan - Pendidikan & Kompetensi (6 fields) ===
+70. riwayat_pendidikan | Riwayat Pendidikan Formal | table | sens=P; gtk=RwyPendFormal; form="RIWAYAT PENDIDIKAN FORMAL"; ws=rwy_pend_formal; max_items=10
+    sub-column: bidang_studi | Bidang Studi | select | options=bidang_studi; form="C: Bidang Studi"
+    sub-column: jenjang | Jenjang | select | required; options=pendidikan; form="G: Jenjang"
+    sub-column: gelar | Gelar | text | max_len=30; form="K: Gelar"
+    sub-column: satuan | Satuan Pendidikan | text | max_len=150; format=proper; form="N: Satuan"
+    sub-column: fakultas | Fakultas | text | max_len=150; format=proper; form="R: Fakultas"
+    sub-column: kependidikan | Kependidikan | select | options=kependidikan; form="U: Kependidikan"
+    sub-column: tahun_masuk | Tahun Masuk | integer | format=tahun; range=[1960, tahun_ini]; form="Z: Tahun Masuk"
+    sub-column: masih | Masih Studi | select | options=ya_tidak; form="AI: Masih"
+    sub-column: tahun_lulus | Tahun Lulus | integer | format=tahun; range=[1960, tahun_ini]; hide_if(masih = "Ya"); form="AC: Tahun Lulus"
+    sub-column: nim | NIM | text | max_len=30; form="AF: NIM"
+    sub-column: semester | Semester | integer | range=[1, 14]; hide_if(masih != "Ya"); required_if(masih = "Ya"); form="AK: Smt"
+    sub-column: ipk | IPK | decimal | range=[0, 4]; form="AN: IPK"
+71. sertifikasi | Riwayat Sertifikasi | table | sens=P; gtk=RwySertifikasi; form="RIWAYAT SERTIFIKASI"; max_items=10
+    sub-column: jenis | Jenis Sertifikasi | select | required; options=jenis_sertifikasi; form="C: Jenis Sertifikasi"
+    sub-column: no_sertifikasi | Nomor Sertifikat | text | max_len=50; form="J: No. Sertifikasi"
+    sub-column: tahun | Tahun Sertifikasi | integer | format=tahun; range=[2006, tahun_ini]; form="Q: Tahun Sertifikasi"
+    sub-column: bidang_studi | Bidang Studi | select | options=bidang_studi; form="U: Bidang Studi"
+    sub-column: no_registrasi | Nomor Registrasi | text | max_len=50; form="AC: No Registrasi"
+    sub-column: no_peserta | Nomor Peserta | text | max_len=50; form="AJ: No. Peserta"
+72. bidang_sdm | Kompetensi (Bidang Studi) | table | sens=R; gtk=BidangSdm; form="Kompetensi / Bidang SDM"; max_items=10
+    sub-column: bidang_studi | Bidang Studi | select | required; options=bidang_studi; form="C: Bidang Studi"
+    sub-column: urutan | Urutan | integer | range=[1, 10]; form="AI: Urutan"
+73. diklat | Diklat | table | sens=R; gtk=Diklat; form="DIKLAT"
+    sub-column: jenis | Jenis Diklat | select | options=jenis_diklat; form="C: Jenis Diklat"
+    sub-column: nama | Nama Diklat | text | required; max_len=200; form="M: Nama"
+    sub-column: penyelenggara | Penyelenggara | text | max_len=150; form="W: Penyelenggara"
+    sub-column: tahun | Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AF: Tahun"
+    sub-column: peran | Peran | select | options=peran_diklat; form="AJ: Peran"
+74. nilai_tes | Nilai Tes | table | sens=P; gtk=NilaiTest; form="NILAI TES"
+    sub-column: jenis | Jenis Tes | select | options=jenis_tes; form="C: Jenis Tes"
+    sub-column: nama | Nama Tes | text | required; max_len=150; form="K: Nama"
+    sub-column: penyelenggara | Penyelenggara | text | max_len=150; form="U: Penyelenggara"
+    sub-column: tahun | Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AC: Tahun"
+    sub-column: skor | Skor | decimal | form="AG: Skor"
+75. beasiswa | Beasiswa | table | sens=P; gtk=BeasiswaPtk; form="BEASISWA"; max_items=20
+    sub-column: jenis | Jenis Beasiswa | select | options=jenis_beasiswa; form="C: Jenis"
+    sub-column: penyelenggara | Penyelenggara | text | max_len=150; form="R: Penyelenggara"
+    sub-column: dari_tahun | Dari Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AC: Dari Tahun"
+    sub-column: masih_menerima | Masih Menerima | select | options=ya_tidak; form="AK: Masih Menerima"
+    sub-column: sampai_tahun | Sampai Tahun | integer | format=tahun; range=[1960, tahun_ini]; hide_if(masih_menerima = "Ya"); form="AG: Sampai Tahun"
+
+=== GROUP: riwayat - Riwayat Kepegawaian (5 fields) ===
+76. riwayat_kepangkatan | Riwayat Kepangkatan | table | sens=P; gtk=RwyKepangkatan; form="RIWAYAT KEPANGKATAN"; ws=rwy_kepangkatan
+    sub-column: pangkat_golongan | Pangkat/Golongan | select | required; options=pangkat_golongan; form="C: Pangkat Golongan"
+    sub-column: no_sk | Nomor SK | text | max_len=100; form="J: No SK"
+    sub-column: tanggal_sk | Tanggal SK | date | format=tanggal; form="S: Tanggal SK"
+    sub-column: kolom_z | Pangkat Golongan (kolom kedua) | text | max_len=100; form="Z: Pangkat Golongan"
+    sub-column: masa_kerja_tahun | Masa Kerja (Tahun) | integer | range=[0, 50]; form="AF: Masa Kerja Tahun"
+    sub-column: masa_kerja_bulan | Masa Kerja (Bulan) | integer | range=[0, 11]; form="AK: Masa Kerja Bulan"
+77. riwayat_jabatan_fungsional | Riwayat Jabatan Fungsional | table | sens=P; gtk=RwyFungsional; form="RIWAYAT JABATAN FUNGSIONAL"
+    sub-column: jabatan_fungsional | Jabatan Fungsional | select | required; options=jabatan_fungsional; form="C: Jabatan Fungsional"
+    sub-column: sk | SK Jabatan Fungsional | text | max_len=100; form="P: SK Jabatan Fungsional"
+    sub-column: tmt | TMT Jabatan | date | format=tanggal; form="AD: TMT Jabatan"
+78. riwayat_jabatan_struktural | Riwayat Jabatan Struktural | table | sens=P; gtk=RwyStruktural; form="RIWAYAT JABATAN STRUKTURAL"
+    sub-column: jabatan | Jabatan PTK | select | required; options=jabatan_ptk; form="C: Jabatan PTK"
+    sub-column: sk | SK Jabatan | text | max_len=100; form="N: SK Struktural"
+    sub-column: tmt | TMT Jabatan | date | format=tanggal; form="AB: TMT Jabatan"
+79. riwayat_karier | Riwayat Karier | table | sens=P; gtk=RwyKerja; form="RIWAYAT KARIR GURU"
+    sub-column: jenjang | Jenjang | select | options=jenjang_lembaga; form="C: Jenjang"
+    sub-column: jenis_lembaga | Jenis Lembaga | select | options=jenis_lembaga; form="F: Jenis Lembaga"
+    sub-column: status_kepegawaian | Status Kepegawaian | select | options=status_kepegawaian; form="I: Sts Kepegawaian"
+    sub-column: jenis_ptk | Jenis PTK | select | options=jenis_ptk; form="L: Jenis PTK"
+    sub-column: lembaga_pengangkat | Lembaga Pengangkat | select | options=lembaga_pengangkat; form="O: Lembaga Pengangkat"
+    sub-column: no_sk | Nomor SK Kerja | text | max_len=100; form="R: No SK Kerja"
+    sub-column: tgl_sk | Tanggal SK Kerja | date | format=tanggal; form="U: Tgl SK Kerja"
+    sub-column: tmt | TMT Kerja | date | format=tanggal; form="X: TMT Kerja"
+    sub-column: tst | TST Kerja | date | format=tanggal; form="AA: TST Kerja"
+    sub-column: tempat_kerja | Tempat Kerja | text | max_len=150; format=proper; form="AD: Tempat Kerja"
+    sub-column: ttd_sk | Penanda Tangan SK | text | max_len=150; form="AG: TTD SK Kerja"
+    sub-column: mapel | Mata Pelajaran yang Diajarkan | text | max_len=150; form="AJ: Mapel Diajarkan"
+80. inpassing | Inpassing Non PNS | table | sens=P; gtk=Inpassing; pending
+
+=== GROUP: tugas - Tugas Tambahan & Mengajar (2 fields) ===
+81. tugas_tambahan | Tugas Tambahan | table | sens=R; gtk=TugasTambahan; form="TUGAS TAMBAHAN"
+    sub-column: jabatan | Jabatan PTK | select | required; options=jabatan_ptk; form="C: Jabatan PTK"; ws=jabatan_ptk_id
+    sub-column: jam_per_minggu | Jam per Minggu | integer | range=[0, 40]; form="K: Jam Per Minggu"
+    sub-column: no_sk | Nomor SK | text | max_len=100; form="P: Nomor SK"
+    sub-column: tmt | TMT Tugas Tambahan | date | format=tanggal; form="AA: TMT Tambahan"
+    sub-column: tst | TST Tugas Tambahan | date | format=tanggal; form="AI: TST Tambahan"
+82. mengajar | Pembelajaran (Mengajar) | table | sens=R
+    sub-column: tahun_ajaran | Tahun Ajaran | text | required; max_len=9; format=tahun_ajaran
+    sub-column: semester | Semester | select | required; options=semester
+    sub-column: rombel | Rombel | class | required; export="pembelajaran/D: Nama Rombel"
+    sub-column: mapel | Mata Pelajaran | subject | required; export="pembelajaran/K: Nama Matpel"
+    sub-column: kode_mapel | Kode Mata Pelajaran Dapodik | text | max_len=20; export="pembelajaran/L: Kode Matpel"
+    sub-column: jjm | Jam per Minggu (JJM) | integer | required; range=[1, 50]; export="pembelajaran/M: JJM"
+    sub-column: sk_mengajar | SK Mengajar | text | max_len=100; export="pembelajaran/P: SK Mengajar"
+    sub-column: tgl_sk_mengajar | Tanggal SK Mengajar | date | format=tanggal; export="pembelajaran/O: Tgl SK Mengajar"
+    sub-column: status_di_kurikulum | Status di Kurikulum | select | options=status_di_kurikulum; export="pembelajaran/Q: Status di Kurikulum"
+
+=== GROUP: kesejahteraan - Gaji, Tunjangan & Kesejahteraan (3 fields) ===
+83. riwayat_gaji_berkala | Riwayat Gaji Berkala | table | sens=S; gtk=RiwayatGajiBerkala; form="RIWAYAT GAJI BERKALA"
+    sub-column: pangkat_golongan | Pangkat/Golongan | select | options=pangkat_golongan; form="C: Pangkat Golongan"
+    sub-column: no_sk | Nomor SK | text | max_len=100; form="G: No SK"
+    sub-column: tanggal_sk | Tanggal SK | date | format=tanggal; form="Q: Tanggal SK"
+    sub-column: tmt_kgb | TMT KGB | date | required; format=tanggal; form="W: TMT KGB"
+    sub-column: masa_kerja_tahun | Masa Kerja (Tahun) | integer | range=[0, 50]; form="AC: Masa Kerja Tahun"
+    sub-column: masa_kerja_bulan | Masa Kerja (Bulan) | integer | range=[0, 11]; form="AG: Masa Kerja Bulan"
+    sub-column: gaji_pokok | Gaji Pokok | integer | format=rupiah; form="AK: Gaji Pokok"
+84. tunjangan | Tunjangan | table | sens=S; gtk=Tunjangan; form="TUNJANGAN"
+    sub-column: jenis | Jenis Tunjangan | select | options=jenis_tunjangan; form="C: Jenis"
+    sub-column: nama | Nama Tunjangan | text | max_len=150; form="I: Nama"
+    sub-column: instansi | Instansi | text | max_len=150; form="O: Instansi"
+    sub-column: sumber_dana | Sumber Dana | select | options=sumber_dana; form="U: Sumber Dana"
+    sub-column: dari_tahun | Dari Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AA: Dari Tahun"
+    sub-column: sampai_tahun | Sampai Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AE: Sampai Tahun"
+    sub-column: nominal | Nominal | integer | format=rupiah; form="AI: Nominal"
+    sub-column: status | Status | select | options=status_tunjangan; form="AM: Status"
+85. kesejahteraan | Kesejahteraan | table | sens=S; gtk=Kesejahteraan; form="KESEJAHTERAAN"
+    sub-column: jenis | Jenis Kesejahteraan | select | options=jenis_kesejahteraan; form="C: Jenis Kesejahteraan"
+    sub-column: nama | Nama | text | max_len=150; form="N: Nama"
+    sub-column: penyelenggara | Penyelenggara | text | max_len=150; form="V: Penyelenggara"
+    sub-column: dari_tahun | Dari Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AC: Dari Tahun"
+    sub-column: sampai_tahun | Sampai Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AG: Sampai Tahun"
+    sub-column: status | Status | select | options=status_kesejahteraan; form="AK: Status"
+
+=== GROUP: karya - Karya & Penghargaan (3 fields) ===
+86. buku | Buku yang Pernah Ditulis | table | sens=R; gtk=BukuPtk; form="BUKU"
+    sub-column: judul | Judul Buku | text | required; max_len=200; form="C: Judul Buku"
+    sub-column: tahun | Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="T: Tahun"
+    sub-column: penerbit | Penerbit | text | max_len=150; form="X: Penerbit"
+87. karya_tulis | Karya Tulis | table | sens=R; gtk=KaryaTulis; form="KARYA TULIS"
+    sub-column: judul | Judul | text | required; max_len=200; form="C: Judul"
+    sub-column: tahun | Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="S: Tahun"
+    sub-column: publikasi | Publikasi | text | max_len=200; form="W: Publikasi"
+    sub-column: keterangan | Keterangan | text | max_len=200; form="AG: Keterangan"
+88. penghargaan | Penghargaan | table | sens=R; gtk=Penghargaan; form="PENGHARGAAN"
+    sub-column: tingkat | Tingkat Penghargaan | select | options=tingkat_penghargaan; form="C: Tingkat Penghargaan"
+    sub-column: jenis | Jenis Penghargaan | select | options=jenis_penghargaan; form="K: Jenis Penghargaan"
+    sub-column: nama | Nama Penghargaan | text | required; max_len=200; form="U: Nama"
+    sub-column: tahun | Tahun | integer | format=tahun; range=[1960, tahun_ini]; form="AC: Tahun"
+    sub-column: instansi | Instansi Pemberi | text | max_len=150; form="AG: Instansi"
+
+=== GROUP: arsip - Arsip Dokumen (1 fields) ===
+89. dokumen | Arsip Dokumen | table | sens=S; max_items=200
+    hint: Contoh: SK pengangkatan, surat tugas, ijazah, sertifikat pendidik.
+    sub-column: judul | Nama Dokumen | text | required; max_len=150
+    sub-column: nomor | Nomor Dokumen | text | max_len=100
+    sub-column: tanggal | Tanggal Dokumen | date | format=tanggal
+    sub-column: berkas | Berkas | file | required
+
+=== NOT MAPPED ===
+- form: A. IDENTITAS SEKOLAH > 1. Nama Sekolah | describes the school, not the person: from the app's school settings (data set sekolah)
+- form: A. IDENTITAS SEKOLAH > 2. N S S | describes the school (app's school settings)
+- form: A. IDENTITAS SEKOLAH > 3. Alamat Sekolah | describes the school (app's school settings)
+- form: KOMPETENSI KHUSUS > Jika Jabatan Anda Kepala Sekolah | lead-in of Lisensi Kepala Sekolah (field lisensi_kepsek, its hint)
+- form: KOMPETENSI KHUSUS > Jika jabatan Anda teknisi laboratorium atau laboran yang memiliki program keahlian | lead-in of Kode Program Keahlian (field kode_program_keahlian, its hint)
+- form: KOMPETENSI KHUSUS > 3. Keahlian khusus apa saja yang dimiliki untuk menangani kebutuhan khusus | question answered by Braille (keahlian_braille) and Bahasa Isyarat (keahlian_bahasa_isyarat, export only)
+- export: guru/U: Tugas Tambahan | the current rows of table tugas_tambahan (no TST, or TST after today)
+- export: pembelajaran/B: Jenis Rombel | attribute of the class (rombel), from the app's class list
+- export: pembelajaran/C: Tingkat | attribute of the class (rombel)
+- export: pembelajaran/E: Kurikulum | attribute of the class (rombel)
+- export: pembelajaran/F: Program/Kompetensi Keahlian | attribute of the class (rombel)
+- export: pembelajaran/G: Nama PTK | the staff record itself (nama)
+- export: pembelajaran/H: NUPTK | the staff record itself (nuptk)
+- export: pembelajaran/I: PTK Induk | the staff record itself (sekolah_induk)
+- export: pembelajaran/J: Kepegawaian | the staff record itself (status_kepegawaian)
+- export: pembelajaran/N: Jml Siswa | attribute of the class (its member count)
+- ws: getGtk.bidang_studi_terakhir | derived: bidang_studi of the latest row of riwayat_pendidikan
+- ws: getGtk.pendidikan_terakhir | derived: jenjang of the latest row of riwayat_pendidikan
+- ws: getGtk.tahun_ajaran_id | the school year of the pull, not a field of the person
+- ws: getGtk.is_sync_to_server_ptk | Dapodik's own sync flag
+- ws: getGtk.is_sync_to_server_ptk_terdaftar | Dapodik's own sync flag
+
+=== ERRATA ===
+- unresolved | RIWAYAT KEPANGKATAN > Z: Pangkat Golongan | the table prints "Pangkat Golongan" twice (C and Z); column Z sits between Tanggal SK and Masa Kerja and may be the TMT of the rank; kept as text (kolom_z) until the form or the web service shows its meaning
+- resolved | DATA PRIBADI > Propinsi | printed "Propinsi"; the schema's label uses the standard spelling "Provinsi"
+- resolved | RIWAYAT KARIR GURU | printed "KARIR"; the schema's label uses the standard spelling "Riwayat Karier"
+
+=== NOTES ===
+- Basis: the PTK form (Formulir PTK) and the Daftar Guru / Daftar Tenaga Kependidikan and Rekap Pembelajaran
+  exports of Aplikasi Dapodik versi 2027 (data set ekspor-dapodik, F-038), the 21 GTK detail categories, web service
+  fields and option labels of data set referensi-dapodik (F-039). Every form field, form table column, export column,
+  getGtk field and GTK category is either mapped above or listed under NOT MAPPED (checked by the converter).
+- Fields without form/export/ws are the app's own: gelar_depan, gelar_belakang (letters and SK need the name with
+  titles; Dapodik keeps the name without them), hp, mengajar.tahun_ajaran and semester, arsip dokumen.
+- Groups are the unit of need-to-know permissions (docs/school-data.md). Suggested: every staff member sees and asks to
+  correct their own record; operator and TU see identitas, kepegawaian, kompetensi_khusus, kontak, pendidikan,
+  riwayat, tugas, karya; keluarga (children's data), keuangan, kesejahteraan and arsip only for the roles the school
+  names (TU kepegawaian, bendahara); kepala sekolah sees a summary. NIK, NIP, NUPTK, NPWP, KK, account and phone
+  numbers are masked in lists and exports that do not need them (docs/web-baseline.md section 3).
+- Conditions the form prints ("Jika PNS", "Jika jabatan Anda kepala sekolah", laboran, guru of special-needs students)
+  are hints, not hide_if, because the lists they depend on (status_kepegawaian, jenis_ptk, jabatan_ptk) have no
+  labels in Fondasi yet; add hide_if/required_if when those lists are filled.
+- Current value and history: pangkat_golongan is the rank of the latest row of riwayat_kepangkatan; the Tugas
+  Tambahan export column holds the current rows of tugas_tambahan; an app keeps them in step.
+- Form "7. Tempat, Tanggal Lahir" is one printed field split into tempat_lahir and tanggal_lahir.
+- Form "KONTAK > No. Telepon" is mapped to telepon; the export has Telepon and HP: recheck which one the form shows.
+- Export "Tanggal CPNS" (W) is the form's "T M T C P N S" (27); export "Lembaga Pengangkatan" (Z) is the form's
+  "Lembaga Pengangkat" (25).
+- mengajar follows the Rekap Pembelajaran export, one row per class, subject and semester; class attributes (jenis
+  rombel, tingkat, kurikulum, program keahlian, jumlah siswa) come from the app's class list.
+- Format codes: kapital=UPPERCASE, proper=Proper Case, digit=digits only, nik/kk=16 digits, nisn=10 digits,
+  wa=WhatsApp phone number, telepon=phone number (stored and shown as in docs/web-baseline.md section 5),
+  email=e-mail address, kode_pos=5 digits, tahun=4-digit year, tanggal=date, tahun_ajaran=YYYY/YYYY (data set
+  tahun-ajaran), rupiah=whole rupiah, nip=18 digits, nuptk=16 digits, npwp=15 digits (old format) or 16 digits.
+- tanggal_lahir range is relative: age between 17 and 80 years. 'tahun_ini' = current year.
+- Option lists: "same_as" lists are written here and must equal the named list; "by reference" lists take their
+  labels from referensi-dapodik (labels as Dapodik shows them, codes still null, F-039); "pending" lists are offered
+  by Dapodik but their labels are not in Fondasi's sources yet. Until R-07 fills them, an app stores the label as
+  Dapodik's export or web service gives it (or free text), and never invents official-looking values or codes.
+- Nothing in this schema is personal data: it holds field names, labels and rules only.
+- Out of scope: staff attendance, leave and permits, performance appraisal (ADM-25) are event records of the app,
+  not fields of the staff record; their documents can go to arsip dokumen.
+
+=== OPTION LISTS ===
+[jk] (2 options; used by: jk, anak.jk) - same_as=skema-siswa/jk
+  1. Laki-laki
+  2. Perempuan
+
+[ya_tidak] (2 options; used by: sekolah_induk, lisensi_kepsek, diklat_kepengawasan, keahlian_braille, keahlian_bahasa_isyarat, riwayat_pendidikan.masih, beasiswa.masih_menerima) - same_as=skema-siswa/ya_tidak
+  1. Ya
+  2. Tidak
+
+[semester] (2 options; used by: mengajar.semester) - same_as=tahun-ajaran/semesters
+  1. Semester Ganjil
+  2. Semester Genap
+
+[agama] (by reference; used by: agama) - ref=referensi-dapodik/agama
+
+[pekerjaan] (by reference; used by: pekerjaan_pasangan) - ref=referensi-dapodik/pekerjaan
+  note: Observed in Dapodik for parents and guardians; recheck that the spouse field offers the same list.
+
+[pendidikan] (by reference; used by: anak.jenjang, riwayat_pendidikan.jenjang) - ref=referensi-dapodik/pendidikan
+  note: Observed in Dapodik for parents and guardians; recheck that the PTK tables offer the same list.
+
+[kebutuhan_khusus] (by reference; used by: ketunaan_ditangani) - ref=referensi-dapodik/kebutuhan_khusus
+  note: Observed in Dapodik for students and parents; recheck that the PTK form offers the same list.
+
+[kewarganegaraan] (pending; used by: kewarganegaraan)
+[status_kepegawaian] (pending; used by: status_kepegawaian, riwayat_karier.status_kepegawaian)
+  note: Read with its codes from the web service (status_kepegawaian_id_str), R-07.
+[jenis_ptk] (pending; used by: jenis_ptk, riwayat_karier.jenis_ptk)
+  note: Read with its codes from the web service (jenis_ptk_id_str), R-07.
+[status_aktif] (pending; used by: status_aktif)
+[lembaga_pengangkat] (pending; used by: lembaga_pengangkat, riwayat_karier.lembaga_pengangkat)
+[pangkat_golongan] (pending; used by: pangkat_golongan, riwayat_kepangkatan.pangkat_golongan, riwayat_gaji_berkala.pangkat_golongan)
+  note: Civil-service ranks and grades: list them from BKN's official regulation in a later version, with the labels Dapodik shows (R-07).
+[sumber_gaji] (pending; used by: sumber_gaji)
+[spesialisasi_kk] (pending; used by: spesialisasi_kk)
+[status_kawin] (pending; used by: status_kawin)
+[bank] (pending; used by: bank)
+[status_anak] (pending; used by: anak.status)
+[bidang_studi] (pending; used by: riwayat_pendidikan.bidang_studi, sertifikasi.bidang_studi, bidang_sdm.bidang_studi)
+[kependidikan] (pending; used by: riwayat_pendidikan.kependidikan)
+[jenis_sertifikasi] (pending; used by: sertifikasi.jenis)
+[jenis_diklat] (pending; used by: diklat.jenis)
+[peran_diklat] (pending; used by: diklat.peran)
+[jenis_tes] (pending; used by: nilai_tes.jenis)
+[jenis_beasiswa] (pending; used by: beasiswa.jenis)
+[jabatan_fungsional] (pending; used by: riwayat_jabatan_fungsional.jabatan_fungsional)
+[jabatan_ptk] (pending; used by: riwayat_jabatan_struktural.jabatan, tugas_tambahan.jabatan)
+  note: Read with its codes from the web service (jabatan_ptk_id_str), R-07.
+[jenjang_lembaga] (pending; used by: riwayat_karier.jenjang)
+[jenis_lembaga] (pending; used by: riwayat_karier.jenis_lembaga)
+[status_di_kurikulum] (pending; used by: mengajar.status_di_kurikulum)
+[jenis_tunjangan] (pending; used by: tunjangan.jenis)
+[sumber_dana] (pending; used by: tunjangan.sumber_dana)
+[status_tunjangan] (pending; used by: tunjangan.status)
+[jenis_kesejahteraan] (pending; used by: kesejahteraan.jenis)
+[status_kesejahteraan] (pending; used by: kesejahteraan.status)
+[tingkat_penghargaan] (pending; used by: penghargaan.tingkat)
+[jenis_penghargaan] (pending; used by: penghargaan.jenis)

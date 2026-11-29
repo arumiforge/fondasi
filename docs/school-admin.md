@@ -57,7 +57,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-01 | Data induk siswa | Student records, filled by staff or by parents, imported from Excel or a Dapodik export | operator, TU, wali kelas, orang tua | S | `skema-siswa`, `referensi-dapodik`, `ekspor-dapodik`, `wilayah`, `school-data.md` | Inti | Pr P-01; Re `referensi-dapodik` |
-| ADM-02 | Data guru dan tenaga kependidikan | Staff records: identity, employment, education, assignments | operator, TU, kepala sekolah | P | `ekspor-dapodik` (PTK form); schema still missing (follow-up 1) | Inti | Pr P-01; Re `ekspor-dapodik` |
+| ADM-02 | Data guru dan tenaga kependidikan | Staff records: identity, employment, education, assignments | operator, TU, kepala sekolah | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-03 | Kelas dan rombongan belajar | Classes, homeroom teachers, students per class per school year, moving up a grade | operator, wakasek | P | `tahun-ajaran`, `ekspor-dapodik` | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-04 | Mutasi siswa | Students joining, leaving and transferring, with letters and the origin or destination school | operator, TU | P | `sekolah`, `referensi-dapodik` (jenis pendaftaran) | Tambahan | usulan |
 | ADM-05 | Data alumni | Graduates and where they continue (school, university, work) | TU, BK | P | `sekolah`, `perguruan-tinggi` (planned, R-09) | Tambahan | usulan |
@@ -71,7 +71,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-08 | Jurnal mengajar | What was taught in each lesson, filled from the timetable, with student attendance for that lesson | guru, wakasek, kepala sekolah | P | `mapel`, `capaian-pembelajaran` | Inti | Pr P-01 |
 | ADM-09 | Perangkat ajar | Help for teachers to write modul ajar, ATP, LKPD and assessments from the official learning outcomes; the teacher decides and edits; export to Word with letterhead | guru | R | `capaian-pembelajaran`, `mapel`, `ai-assistant.md` (if AI helps) | Lanjutan | Pr P-01; Re `capaian-pembelajaran` |
 | ADM-10 | Ujian daring (CBT) | Question banks, scheduled tests, automatic marking of objective questions, import from Word | guru, siswa, proktor | P | `kerangka-tka`, `capaian-pembelajaran` | Lanjutan | Pr P-01 |
-| ADM-11 | Nilai dan rapor | Grades per learning goal, report descriptions, report PDF with QR verification, export for the official e-Rapor | guru, wali kelas, kepala sekolah, orang tua | P | `mapel`, `capaian-pembelajaran`, `web-baseline.md` §11 | Lanjutan | Pr P-01 |
+| ADM-11 | Nilai dan rapor | Grades per learning goal, report descriptions, report PDF with QR verification, export for the official e-Rapor | guru, wali kelas, kepala sekolah, orang tua | P | `asesmen-rapor` (F-045), `mapel`, `capaian-pembelajaran`, `web-baseline.md` §11 | Lanjutan | Pr P-01 |
 | ADM-12 | Kalender pendidikan | School calendar on top of the national and provincial layers: holidays, exams, report days, school events | wakasek, semua | R | `tahun-ajaran`, `libur-nasional`, `kaldik-jateng`, `kaldik-madrasah-jateng` | Inti | Re `kaldik-jateng`, `kaldik-madrasah-jateng` |
 | ADM-13 | Supervisi dan kinerja guru | Classroom supervision schedules, observation notes, follow-up, teacher performance records | kepala sekolah, wakasek, guru | P | — | Tambahan | usulan |
 | ADM-14 | Latihan soal untuk siswa | Public or class practice questions, no login needed for public sets | siswa | R | `kerangka-tka` (sample questions) | Tambahan | Pr P-01; Re `kerangka-tka` |
@@ -82,7 +82,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-15 | Presensi siswa | Daily and per-lesson attendance: by the teacher, by QR card, or by face recognition; recap per class and per month; notice to parents | guru, wali kelas, piket, orang tua | P, **S** with face recognition | `school-data.md`; see "Attendance with biometrics" | Inti | Pr P-01 |
 | ADM-16 | Poin pelanggaran dan prestasi | Rule breaches and achievements as points, thresholds that trigger a warning letter or a call to parents | wali kelas, BK, wakasek kesiswaan, orang tua | S | `school-data.md` | Inti | Pr P-01 |
-| ADM-17 | Pembiasaan karakter | Daily habits (for example the 7 Kebiasaan Anak Indonesia Hebat) filled or signed by parents, recap per class | orang tua, wali kelas | P | list of habits still missing (follow-up 4) | Inti | Pr P-01 |
+| ADM-17 | Pembiasaan karakter | Daily habits (for example the 7 Kebiasaan Anak Indonesia Hebat) filled or signed by parents, recap per class | orang tua, wali kelas | P | `kebiasaan-anak-hebat` (F-044) | Inti | Pr P-01 |
 | ADM-18 | Piket guru | Duty roster, duty log: late students, permits to leave, incidents | guru piket, wakasek | P | — | Lanjutan | Pr P-01 |
 | ADM-19 | Ekstrakurikuler dan OSIS | Groups, members, schedules, attendance, grades for the report, certificates with QR | pembina, siswa | P | `web-baseline.md` §11 (QR) | Lanjutan | Pr P-01 |
 | ADM-20 | Pemilihan OSIS | Candidates and voting for the student council, one vote per student, results after closing | siswa, pembina OSIS | P | `web-baseline.md` (permissions, audit log) | Tambahan | Pr P-01 |
@@ -94,8 +94,8 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `web-baseline.md` §11 (A4/F4, QR); classification codes still missing (follow-up 3) | Inti | Pr P-01 |
-| ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `ekspor-dapodik` (PTK form) | Tambahan | usulan |
+| ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `klasifikasi-arsip` (F-043), `web-baseline.md` §11 (A4/F4, QR) | Inti | Pr P-01 |
+| ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Tambahan | usulan |
 | ADM-26 | Sarana dan prasarana | Inventory of rooms and goods, condition checks, borrowing and repairs | TU, wakasek sarpras | R | — | Tambahan | usulan |
 | ADM-27 | Perpustakaan | Catalogue, loans and returns, overdue notices, visit log | pustakawan, siswa, guru | P | — | Tambahan | usulan |
 | ADM-28 | Rapat dan notulen | Meeting invitations, attendance, minutes, decisions and who follows them up | kepala sekolah, guru | R | — | Tambahan | usulan |
@@ -104,7 +104,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADM-29 | Kas dan laporan BOSP | Cash book, bank book, spending by component, BOSP reports with receipts attached | bendahara, kepala sekolah | R | components and codes still missing (follow-up 2); see "Money" | Lanjutan | Pr P-01 |
+| ADM-29 | Kas dan laporan BOSP | Cash book, bank book, spending by component, BOSP reports with receipts attached | bendahara, kepala sekolah | R | `komponen-bosp`; see "Money" | Lanjutan | Pr P-01 |
 | ADM-30 | Tagihan siswa | Fees agreed by the school committee, bills per student, payments, receipts, reminders to parents | bendahara, orang tua | **S** | `school-data.md`; see "Money" | Lanjutan | Pr P-01 |
 | ADM-31 | Tabungan siswa | Deposits and withdrawals per student, passbook print, parents can see the balance | bendahara, wali kelas, orang tua | **S** | `school-data.md`; see "Money" | Tambahan | Pr P-01 |
 | ADM-32 | Gaji dan honor | Pay and honoraria for non-civil-servant staff, deductions, pay slips | bendahara, kepala sekolah | **S** | see "Money" | Lanjutan | Pr P-01 |
@@ -166,15 +166,17 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 Gaps the catalog shows. Each one becomes its own PR, with a decision when it needs one:
 
-1. **`skema-ptk`**: a schema for staff data like `skema-siswa`, based on the Dapodik PTK form (`ekspor-dapodik`)
-   (ADM-02, ADM-25).
-2. **BOSP components and codes**: from the official BOSP technical guideline (ADM-29).
-3. **Archive classification codes** for letter numbers: from the official classification for the education
-   ministry or the regional government (ADM-24).
-4. **Character habits**: the 7 Kebiasaan Anak Indonesia Hebat with their indicators, from the ministry's official
-   guideline (ADM-17).
-5. **Assessment and report rules**: the parts of the official assessment guideline that a report tool needs, such as
-   the report's sections and the description rules (ADM-11).
+1. **`skema-ptk`**: done 2026-11-29 (F-041). Still open: its pending option lists (R-07) and pangkat/golongan from
+   BKN (ADM-02, ADM-25).
+2. **BOSP components**: done 2026-11-29 (`komponen-bosp`, Permendikdasmen 8/2026, F-042). Still open: the ARKAS
+   account codes from an official list and a byte comparison with the ministry's copy (R-19) (ADM-29).
+3. **Archive classification codes**: done 2026-11-29 (`klasifikasi-arsip`, Permendagri 83/2022 and KMA 44/2010,
+   F-043). Still open: a newer Kemenag KMA if one exists (R-20), the letter-number layout (tata naskah dinas) and
+   retention schedules (JRA) (ADM-24).
+4. **Character habits**: done 2026-11-29 (`kebiasaan-anak-hebat`, SEB 1/2025 and the six guides, F-044). Still
+   open: SE Sesjen 14/2025 (R-21) and the per-habit tips (ADM-17).
+5. **Assessment and report rules**: done 2026-11-29 (`asesmen-rapor`, F-045), partial. Still open: the madrasah
+   report guideline of Ditjen Pendis and the Panduan Kokurikuler 2025 (R-22) (ADM-11).
 
 Official sources only. If a source is blocked from cloud sessions, it goes through a browser brief in
 `data-requests.md`.

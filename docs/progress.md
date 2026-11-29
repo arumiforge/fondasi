@@ -31,6 +31,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 | `nty/magical-ramanujan-54d9nu` | session data-round 7 (account A) | R-10b delivery (POPDA Jateng 2026 juknis, POPNAS age rule) into `atletik-*`; R-06/R-14 search records | PRs #34, #35 merged |
 | `pw/practical-thompson-r2to0p` | session data-round 8 | R-11 `atletik-rekor` (PR #36); PASI Kejurnas programmes (PR #37); `ekspor-dapodik` (PR #38); `referensi-dapodik` labels (PR #39) | all merged; session ended 2026-11-28 |
 | `pw/dazzling-curie-jk6us8` | session admin-catalog | F-040 `docs/school-admin.md`: school administration feature catalog (38 features, basis per source) | PR #41; filling deferred |
+| `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | Catalog follow-ups in parallel sub-agents: `skema-ptk`, `kebiasaan-anak-hebat`, `komponen-bosp`, `klasifikasi-arsip`, `asesmen-rapor` (each only its own `data/`, `sources/`, converter) | all five built; PR #42 |
 | `pw/exciting-goldberg-mqpkx5` | akun-2 | R-18 support: `tools/checks/batas-wilayah.py` (coverage, areas, cross-regency arcs, `--big`, `--render`), docs/data.md "Using boundaries in apps", `fondasi-data` line. Does not touch the converter or `data/batas-wilayah/` | PR #29 merged |
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
@@ -107,9 +108,13 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 8. **School administration catalog** (F-040, `docs/school-admin.md`): the framework is in place (catalog, basis per
    source, registers, observation guide). Filling it is **deferred** (see Blockers). When the user resumes: read the
    public pages of more online services (register `Pr`), record the user's field observations (register `La`, no
-   personal data), find the official documents (register `Re`), and update each feature's Basis. Then the follow-ups listed there: `skema-ptk`, BOSP components,
-   archive classification codes, 7 Kebiasaan Anak Indonesia Hebat, assessment and report rules — official sources
-   only, one PR each.
+   personal data), find the official documents (register `Re`), and update each feature's Basis. The five data
+   follow-ups are built (2026-11-29, PR #42): `skema-ptk` (F-041), `komponen-bosp` (F-042), `klasifikasi-arsip`
+   (F-043), `kebiasaan-anak-hebat` (F-044), `asesmen-rapor` (F-045, partial). Their open ends are browser briefs
+   R-19 (BOSP: ministry copy and ARKAS codes), R-20 (newer Kemenag archive KMA, optional), R-21 (SE Sesjen 14/2025,
+   optional), R-22 (madrasah report guideline, Panduan Kokurikuler 2025), plus the R-07 codes for `skema-ptk`'s 30
+   pending lists and pangkat/golongan from BKN. Possible next: tata naskah dinas (letter layout) and JRA retention
+   schedules for ADM-24; per-habit tips for `kebiasaan-anak-hebat`.
 9. Later (in app repositories, not here): SPMB `check-app` adapter, SPMB income list migration (F-024), SPMB data
    via `fondasi-sync`.
 
@@ -122,6 +127,9 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
   - `perguruan-tinggi`: the full PDDikti list (R-09; BIMA's e-catalog is partial; pddikti/sinta answer 403).
   - PASI U14/U16 rules (age limits, implements, hurdle heights): a document from the user or a Pengprov PASI
     (pbpasi.org has none; R-10b).
+  - New shared rules proposed on 2026-11-28 (user, 2026-11-29: "tunda"): several schools in one app (tenancy),
+    incident and data breach response, legal page texts and the school–parent agreement template. Also not now:
+    building `batas-wilayah` in GitHub CI ("tidak perlu dulu").
   - School administration catalog (F-040): more online services and field observations ("bisa ditunda dulu",
     2026-11-28). The framework in `docs/school-admin.md` stays; continue from its registers.
 - Hosts blocked from cloud sessions: `jateng.kemenag.go.id` (times out since 2026-11-25; R-06 brief), `kemenag.go.id` (refused), `jdih.kemendagri.go.id` (no answer, 2026-11-26), `emis.kemenag.go.id`, `pddikti.kemdiktisaintek.go.id`, `kurikulum.kemendikdasmen.go.id`
@@ -133,6 +141,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-11-29 · session admin-data · `pw/dazzling-curie-jk6us8` — Five catalog data sets built by parallel sub-agents and checked here (rebuild byte-identical, checksums, no personal data): `skema-ptk` (89 fields on the Dapodik PTK form), `komponen-bosp` (Permendikdasmen 8/2026), `klasifikasi-arsip` (Permendagri 83/2022, KMA 44/2010), `kebiasaan-anak-hebat` (SEB 1/2025 + six guides), `asesmen-rapor` (Panduan 2025, SPP, SKL; partial); F-041…F-045; briefs R-19…R-22. User deferred tenancy, incident response, legal texts and CI maps.
 - 2026-11-28 · session admin-catalog · `pw/dazzling-curie-jk6us8` — F-040: `docs/school-admin.md`, a map of school administration needs from three sources (public pages of online services, field observation, official documents); 38 features with sensitivity, Fondasi rules and data, priority and basis; situntas.id read as the first service.
 - 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #39 merged (`referensi-dapodik` labels). Session ended at the user's request; Dapodik codes, PDDikti list and PASI U14/U16 rules deferred (Blockers).
 - 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #38 merged (`ekspor-dapodik`). `referensi-dapodik` 2026-10-13 from the user's read-only Dapodik tool: 11 option lists (labels only), GTK detail categories, web service fields (F-039); codes still to come.
@@ -142,4 +151,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-27 · session data-round 7 (account A) · `nty/magical-ramanujan-54d9nu` — PR #31: `batas-wilayah` stays at Jawa Tengah (user). Next step R-10b checked from the cloud: official PASI/POPDA/POPNAS sources not reachable or not published there; waits for the user's browser run of brief R-10b.
 - 2026-11-27 · session data-round 7 (account A) · `nty/magical-ramanujan-54d9nu` — R-18 Jawa Tengah: 35 regencies fetched (4 workers, outside the repo), blocker solved (34 rings crossed only after rounding to 6 decimals, none in BIG; the halving refined whole rings and pass 2 ping-ponged border arcs), converter refines only crossing arcs, carries refinements between rounds, checks collapsed rings and arc-vs-arc crossings, extra decimals for arcs and junctions, parallel build; `batas-wilayah` covers 8,563 villages. Session 2 (account B) works on the checker.
 - 2026-11-27 · akun-2 · `pw/exciting-goldberg-mqpkx5` — R-18 support: `tools/checks/batas-wilayah.py` (coverage, district = union of villages, holes, cross-regency borders, `--big` district areas, `--render` SVG; parallel per regency) tested on Kudus and on Kudus+Pati+Jepara built outside the repo (simplified and full precision; BIG's own full-precision borders differ by < 0.5 m at two tri-junctions, reported as notes); docs/data.md "Using boundaries in apps"; `fondasi-data` line. For the Jateng build: run the check on the output with `--big --render`.
-- 2026-11-27 · session data-round 6 · `nty/eloquent-davinci-myz72i` — PR #28: `presisi` (servers fetch full precision from BIG, user's choice), merged main (PR #27, F-036). Jawa Tengah started: 35 regencies fetched (65 MB, outside the repo), converter got cross-regency topology and crossing refinement; build blocked by a ring that crosses itself at full precision. Handed over.

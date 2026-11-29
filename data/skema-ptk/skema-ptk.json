@@ -1,0 +1,4163 @@
+{
+ "name": "Data PTK (schema, detail tables and option lists)",
+ "basis": {
+  "ekspor-dapodik": "2026-10-20",
+  "referensi-dapodik": "2026-10-13",
+  "skema-siswa": "2026-11-25",
+  "tahun-ajaran": "2026-11-25"
+ },
+ "groups": [
+  {
+   "key": "identitas",
+   "label": "Identitas Diri",
+   "sensitivity": "S",
+   "fields": [
+    {
+     "no": 1,
+     "key": "nama",
+     "label": "Nama Lengkap",
+     "type": "text",
+     "required": true,
+     "max_len": "150",
+     "format": "kapital",
+     "sens": "P",
+     "hint": "Tulis tanpa singkatan dan tanpa gelar, sama dengan KTP.",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 4,
+       "label": "Nama Lengkap"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "B",
+       "label": "Nama"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "nama"
+      }
+     }
+    },
+    {
+     "no": 2,
+     "key": "gelar_depan",
+     "label": "Gelar Depan",
+     "type": "text",
+     "max_len": "30",
+     "sens": "R",
+     "hint": "Contoh: Dr. atau Drs. Kosongkan kalau tidak ada."
+    },
+    {
+     "no": 3,
+     "key": "gelar_belakang",
+     "label": "Gelar Belakang",
+     "type": "text",
+     "max_len": "60",
+     "sens": "R",
+     "hint": "Contoh: S.Pd., M.Pd. Dipakai di surat dan SK."
+    },
+    {
+     "no": 4,
+     "key": "nik",
+     "label": "NIK",
+     "type": "text",
+     "required": true,
+     "max_len": "16",
+     "format": "nik",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 5,
+       "label": "N I K"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AS",
+       "label": "NIK"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "nik"
+      }
+     }
+    },
+    {
+     "no": 5,
+     "key": "jk",
+     "label": "Jenis Kelamin",
+     "type": "select",
+     "required": true,
+     "options": "jk",
+     "sens": "R",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 6,
+       "label": "Jenis Kelamin"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "D",
+       "label": "JK"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "jenis_kelamin"
+      }
+     }
+    },
+    {
+     "no": 6,
+     "key": "tempat_lahir",
+     "label": "Tempat Lahir",
+     "type": "text",
+     "required": true,
+     "max_len": "100",
+     "format": "proper",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 7,
+       "label": "Tempat, Tanggal Lahir"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "E",
+       "label": "Tempat Lahir"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "tempat_lahir"
+      }
+     }
+    },
+    {
+     "no": 7,
+     "key": "tanggal_lahir",
+     "label": "Tanggal Lahir",
+     "type": "date",
+     "required": true,
+     "format": "tanggal",
+     "range": "[-80 tahun, -17 tahun]",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 7,
+       "label": "Tempat, Tanggal Lahir"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "F",
+       "label": "Tanggal Lahir"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "tanggal_lahir"
+      }
+     }
+    },
+    {
+     "no": 8,
+     "key": "nama_ibu_kandung",
+     "label": "Nama Ibu Kandung",
+     "type": "text",
+     "required": true,
+     "max_len": "150",
+     "format": "kapital",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "A. IDENTITAS PENDIDIK DAN TENAGA KEPENDIDIKAN",
+       "no": 8,
+       "label": "Nama Ibu Kandung"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AC",
+       "label": "Nama Ibu Kandung"
+      }
+     }
+    },
+    {
+     "no": 9,
+     "key": "agama",
+     "label": "Agama",
+     "type": "select",
+     "required": true,
+     "options": "agama",
+     "sens": "S",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 10,
+       "label": "Agama"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "J",
+       "label": "Agama"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "agama_id",
+       "label_field": "agama_id_str"
+      }
+     }
+    },
+    {
+     "no": 10,
+     "key": "kewarganegaraan",
+     "label": "Kewarganegaraan",
+     "type": "select",
+     "required": true,
+     "options": "kewarganegaraan",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 13,
+       "label": "Kewarganegaraan"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AO",
+       "label": "Kewarganegaraan"
+      }
+     }
+    },
+    {
+     "no": 11,
+     "key": "no_kk",
+     "label": "Nomor KK",
+     "type": "text",
+     "max_len": "16",
+     "format": "kk",
+     "sens": "P",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AT",
+       "label": "No KK"
+      }
+     }
+    },
+    {
+     "no": 12,
+     "key": "kitas",
+     "label": "KITAS",
+     "type": "table",
+     "sens": "P",
+     "pending": true,
+     "max_items": "5",
+     "hint": "Hanya untuk warga negara asing.",
+     "columns": [
+      {
+       "key": "no_kitas",
+       "label": "Nomor KITAS",
+       "type": "text",
+       "required": true,
+       "max_len": "30",
+       "sens": "P"
+      }
+     ],
+     "dapodik": {
+      "gtk": {
+       "resource": "KitasPtk",
+       "label": "KITAS",
+       "label_printed": "KITAS"
+      }
+     }
+    },
+    {
+     "no": 13,
+     "key": "paspor",
+     "label": "Paspor",
+     "type": "table",
+     "sens": "P",
+     "pending": true,
+     "max_items": "5",
+     "hint": "Hanya untuk warga negara asing.",
+     "columns": [
+      {
+       "key": "no_paspor",
+       "label": "Nomor Paspor",
+       "type": "text",
+       "required": true,
+       "max_len": "30",
+       "sens": "P"
+      }
+     ],
+     "dapodik": {
+      "gtk": {
+       "resource": "PasporPtk",
+       "label": "Paspor",
+       "label_printed": "PASPOR"
+      }
+     }
+    },
+    {
+     "no": 14,
+     "key": "dapodik_ptk_id",
+     "label": "ID PTK Dapodik",
+     "type": "text",
+     "auto": true,
+     "max_len": "36",
+     "sens": "R",
+     "dapodik": {
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "ptk_id"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "kepegawaian",
+   "label": "Kepegawaian & Penugasan",
+   "sensitivity": "P",
+   "fields": [
+    {
+     "no": 15,
+     "key": "status_kepegawaian",
+     "label": "Status Kepegawaian",
+     "type": "select",
+     "required": true,
+     "options": "status_kepegawaian",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 16,
+       "label": "Status Pegawai"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "H",
+       "label": "Status Kepegawaian"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "status_kepegawaian_id",
+       "label_field": "status_kepegawaian_id_str"
+      }
+     }
+    },
+    {
+     "no": 16,
+     "key": "nip",
+     "label": "NIP",
+     "type": "text",
+     "max_len": "18",
+     "format": "nip",
+     "sens": "P",
+     "hint": "Diisi kalau Anda PNS.",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 17,
+       "label": "Jika PNS, N I P"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "G",
+       "label": "NIP"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "nip"
+      }
+     }
+    },
+    {
+     "no": 17,
+     "key": "niy_nigk",
+     "label": "NIY/NIGK",
+     "type": "text",
+     "max_len": "30",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 18,
+       "label": "N I Y / N I G K"
+      }
+     }
+    },
+    {
+     "no": 18,
+     "key": "nigb",
+     "label": "NIGB",
+     "type": "text",
+     "max_len": "30",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 19,
+       "label": "N I G B"
+      }
+     }
+    },
+    {
+     "no": 19,
+     "key": "nuptk",
+     "label": "NUPTK",
+     "type": "text",
+     "max_len": "16",
+     "format": "nuptk",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 20,
+       "label": "N U P T K"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "C",
+       "label": "NUPTK"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "nuptk"
+      }
+     }
+    },
+    {
+     "no": 20,
+     "key": "jenis_ptk",
+     "label": "Jenis PTK",
+     "type": "select",
+     "required": true,
+     "options": "jenis_ptk",
+     "sens": "R",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 21,
+       "label": "Jenis PTK"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "I",
+       "label": "Jenis PTK"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "jenis_ptk_id",
+       "label_field": "jenis_ptk_id_str"
+      }
+     }
+    },
+    {
+     "no": 21,
+     "key": "status_aktif",
+     "label": "Status Aktif",
+     "type": "select",
+     "options": "status_aktif",
+     "sens": "R",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 22,
+       "label": "Status Aktif"
+      }
+     }
+    },
+    {
+     "no": 22,
+     "key": "sk_pengangkatan",
+     "label": "SK Pengangkatan",
+     "type": "text",
+     "max_len": "100",
+     "sens": "P",
+     "unit": "pengangkatan",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 23,
+       "label": "SK Pengangkatan"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "X",
+       "label": "SK Pengangkatan"
+      }
+     }
+    },
+    {
+     "no": 23,
+     "key": "tmt_pengangkatan",
+     "label": "TMT Pengangkatan",
+     "type": "date",
+     "format": "tanggal",
+     "sens": "P",
+     "unit": "pengangkatan",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 24,
+       "label": "TMT Pengangkatan"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "Y",
+       "label": "TMT Pengangkatan"
+      }
+     }
+    },
+    {
+     "no": 24,
+     "key": "lembaga_pengangkat",
+     "label": "Lembaga Pengangkat",
+     "type": "select",
+     "options": "lembaga_pengangkat",
+     "sens": "P",
+     "unit": "pengangkatan",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 25,
+       "label": "Lembaga Pengangkat"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "Z",
+       "label": "Lembaga Pengangkatan"
+      }
+     }
+    },
+    {
+     "no": 25,
+     "key": "sk_cpns",
+     "label": "SK CPNS",
+     "type": "text",
+     "max_len": "100",
+     "sens": "P",
+     "unit": "cpns",
+     "hint": "Diisi kalau Anda PNS.",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 26,
+       "label": "S K C P N S"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "V",
+       "label": "SK CPNS"
+      }
+     }
+    },
+    {
+     "no": 26,
+     "key": "tmt_cpns",
+     "label": "TMT CPNS",
+     "type": "date",
+     "format": "tanggal",
+     "sens": "P",
+     "unit": "cpns",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 27,
+       "label": "T M T C P N S"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "W",
+       "label": "Tanggal CPNS"
+      }
+     }
+    },
+    {
+     "no": 27,
+     "key": "tmt_pns",
+     "label": "TMT PNS",
+     "type": "date",
+     "format": "tanggal",
+     "sens": "P",
+     "unit": "cpns",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 28,
+       "label": "T M T P N S"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AH",
+       "label": "TMT PNS"
+      }
+     }
+    },
+    {
+     "no": 28,
+     "key": "pangkat_golongan",
+     "label": "Pangkat/Golongan",
+     "type": "select",
+     "options": "pangkat_golongan",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 29,
+       "label": "Pangkat / Golongan"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AA",
+       "label": "Pangkat Golongan"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "pangkat_golongan_terakhir"
+      }
+     }
+    },
+    {
+     "no": 29,
+     "key": "sumber_gaji",
+     "label": "Sumber Gaji",
+     "type": "select",
+     "options": "sumber_gaji",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 30,
+       "label": "Sumber Gaji"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AB",
+       "label": "Sumber Gaji"
+      }
+     }
+    },
+    {
+     "no": 30,
+     "key": "karpeg",
+     "label": "Nomor Kartu Pegawai (Karpeg)",
+     "type": "text",
+     "max_len": "30",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 31,
+       "label": "Kartu Pegawai"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AU",
+       "label": "Karpeg"
+      }
+     }
+    },
+    {
+     "no": 31,
+     "key": "karis_karsu",
+     "label": "Nomor Karis/Karsu",
+     "type": "text",
+     "max_len": "30",
+     "sens": "P",
+     "hint": "Kartu istri (Karis) atau kartu suami (Karsu) PNS.",
+     "dapodik": {
+      "form": {
+       "section": "KEPEGAWAIAN",
+       "no": 32,
+       "label": "Karis / Karsu"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AV",
+       "label": "Karis/Karsu"
+      }
+     }
+    },
+    {
+     "no": 32,
+     "key": "nuks",
+     "label": "NUKS",
+     "type": "text",
+     "max_len": "30",
+     "sens": "P",
+     "hint": "Nomor Unik Kepala Sekolah. Diisi kalau Anda kepala sekolah.",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AY",
+       "label": "NUKS"
+      }
+     }
+    },
+    {
+     "no": 33,
+     "key": "no_surat_tugas",
+     "label": "Nomor Surat Tugas",
+     "type": "text",
+     "max_len": "100",
+     "sens": "P",
+     "unit": "penugasan",
+     "dapodik": {
+      "form": {
+       "section": "Penugasan",
+       "no": 33,
+       "label": "No Surat Tugas"
+      }
+     }
+    },
+    {
+     "no": 34,
+     "key": "tgl_surat_tugas",
+     "label": "Tanggal Surat Tugas",
+     "type": "date",
+     "format": "tanggal",
+     "sens": "P",
+     "unit": "penugasan",
+     "dapodik": {
+      "form": {
+       "section": "Penugasan",
+       "no": 34,
+       "label": "Tgl Surat Tugas"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "tanggal_surat_tugas"
+      }
+     }
+    },
+    {
+     "no": 35,
+     "key": "tmt_tugas",
+     "label": "TMT Tugas",
+     "type": "date",
+     "format": "tanggal",
+     "sens": "P",
+     "unit": "penugasan",
+     "dapodik": {
+      "form": {
+       "section": "Penugasan",
+       "no": 35,
+       "label": "TMT Tugas"
+      }
+     }
+    },
+    {
+     "no": 36,
+     "key": "sekolah_induk",
+     "label": "Sekolah Induk",
+     "type": "select",
+     "options": "ya_tidak",
+     "sens": "R",
+     "unit": "penugasan",
+     "hint": "Pilih Ya kalau sekolah ini sekolah induk Anda.",
+     "dapodik": {
+      "form": {
+       "section": "Penugasan",
+       "no": 36,
+       "label": "Sekolah Induk"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "ptk_induk"
+      }
+     }
+    },
+    {
+     "no": 37,
+     "key": "dapodik_ptk_terdaftar_id",
+     "label": "ID Registrasi PTK Dapodik",
+     "type": "text",
+     "auto": true,
+     "max_len": "36",
+     "sens": "R",
+     "unit": "penugasan",
+     "dapodik": {
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "ptk_terdaftar_id"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "kompetensi_khusus",
+   "label": "Kompetensi Khusus",
+   "sensitivity": "R",
+   "fields": [
+    {
+     "no": 38,
+     "key": "lisensi_kepsek",
+     "label": "Sudah Lisensi Kepala Sekolah",
+     "type": "select",
+     "options": "ya_tidak",
+     "sens": "R",
+     "hint": "Diisi kalau jabatan Anda kepala sekolah.",
+     "dapodik": {
+      "form": {
+       "section": "KOMPETENSI KHUSUS",
+       "label": "Lisensi Kepala Sekolah"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AI",
+       "label": "Sudah Lisensi Kepala Sekolah"
+      }
+     }
+    },
+    {
+     "no": 39,
+     "key": "diklat_kepengawasan",
+     "label": "Pernah Diklat Kepengawasan",
+     "type": "select",
+     "options": "ya_tidak",
+     "sens": "R",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AJ",
+       "label": "Pernah Diklat Kepengawasan"
+      }
+     }
+    },
+    {
+     "no": 40,
+     "key": "kode_program_keahlian",
+     "label": "Kode Program Keahlian",
+     "type": "text",
+     "max_len": "20",
+     "sens": "R",
+     "hint": "Diisi kalau Anda teknisi laboratorium atau laboran yang punya program keahlian.",
+     "dapodik": {
+      "form": {
+       "section": "KOMPETENSI KHUSUS",
+       "label": "Kode Program Keahlian"
+      }
+     }
+    },
+    {
+     "no": 41,
+     "key": "ketunaan_ditangani",
+     "label": "Jenis Ketunaan yang Ditangani",
+     "type": "multiselect",
+     "options": "kebutuhan_khusus",
+     "sens": "R",
+     "hint": "Diisi kalau Anda guru yang menangani siswa berkebutuhan khusus.",
+     "dapodik": {
+      "form": {
+       "section": "KOMPETENSI KHUSUS",
+       "label": "1. Jika Anda guru yang menangani siswa berkebutuhan khusus, jenis ketunaan apa saja yang ditangani"
+      }
+     }
+    },
+    {
+     "no": 42,
+     "key": "spesialisasi_kk",
+     "label": "Spesialisasi Kebutuhan Khusus",
+     "type": "multiselect",
+     "options": "spesialisasi_kk",
+     "sens": "R",
+     "dapodik": {
+      "form": {
+       "section": "KOMPETENSI KHUSUS",
+       "label": "2. Spesialisasi apa yang dimiliki untuk menangani kebutuhan khusus"
+      }
+     }
+    },
+    {
+     "no": 43,
+     "key": "keahlian_braille",
+     "label": "Keahlian Braille",
+     "type": "select",
+     "options": "ya_tidak",
+     "sens": "R",
+     "dapodik": {
+      "form": {
+       "section": "KOMPETENSI KHUSUS",
+       "label": "Braille"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AK",
+       "label": "Keahlian Braille"
+      }
+     }
+    },
+    {
+     "no": 44,
+     "key": "keahlian_bahasa_isyarat",
+     "label": "Keahlian Bahasa Isyarat",
+     "type": "select",
+     "options": "ya_tidak",
+     "sens": "R",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AL",
+       "label": "Keahlian Bahasa Isyarat"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "kontak",
+   "label": "Alamat & Kontak",
+   "sensitivity": "P",
+   "fields": [
+    {
+     "no": 45,
+     "key": "alamat_jalan",
+     "label": "Alamat (Jalan/Gang/No. Rumah)",
+     "type": "text",
+     "required": true,
+     "max_len": "150",
+     "format": "proper",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 9,
+       "label": "Alamat Tempat Tinggal"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "K",
+       "label": "Alamat Jalan"
+      }
+     }
+    },
+    {
+     "no": 46,
+     "key": "rt",
+     "label": "RT",
+     "type": "integer",
+     "required": true,
+     "range": "[1, 20]",
+     "sens": "P",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "L",
+       "label": "RT"
+      }
+     }
+    },
+    {
+     "no": 47,
+     "key": "rw",
+     "label": "RW",
+     "type": "integer",
+     "required": true,
+     "range": "[1, 20]",
+     "sens": "P",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "M",
+       "label": "RW"
+      }
+     }
+    },
+    {
+     "no": 48,
+     "key": "dusun",
+     "label": "Dusun",
+     "type": "text",
+     "max_len": "100",
+     "format": "proper",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Dusun"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "N",
+       "label": "Nama Dusun"
+      }
+     }
+    },
+    {
+     "no": 49,
+     "key": "provinsi",
+     "label": "Provinsi",
+     "type": "region",
+     "required": true,
+     "format": "proper",
+     "sens": "P",
+     "unit": "wilayah",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Propinsi"
+      }
+     }
+    },
+    {
+     "no": 50,
+     "key": "kabupaten",
+     "label": "Kabupaten/Kota",
+     "type": "region",
+     "required": true,
+     "format": "proper",
+     "sens": "P",
+     "unit": "wilayah",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Kabupaten / Kota"
+      }
+     }
+    },
+    {
+     "no": 51,
+     "key": "kecamatan",
+     "label": "Kecamatan",
+     "type": "region",
+     "required": true,
+     "format": "proper",
+     "sens": "P",
+     "unit": "wilayah",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Kecamatan"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "P",
+       "label": "Kecamatan"
+      }
+     }
+    },
+    {
+     "no": 52,
+     "key": "desa",
+     "label": "Desa/Kelurahan",
+     "type": "region",
+     "required": true,
+     "format": "proper",
+     "sens": "P",
+     "unit": "wilayah",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Kelurahan / Desa"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "O",
+       "label": "Desa/Kelurahan"
+      }
+     }
+    },
+    {
+     "no": 53,
+     "key": "kode_pos",
+     "label": "Kode Pos",
+     "type": "region",
+     "required": true,
+     "format": "kode_pos",
+     "sens": "P",
+     "unit": "wilayah",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "Q",
+       "label": "Kode Pos"
+      }
+     }
+    },
+    {
+     "no": 54,
+     "key": "kode_wilayah",
+     "label": "Kode Wilayah",
+     "type": "text",
+     "auto": true,
+     "max_len": "13",
+     "sens": "P",
+     "unit": "wilayah"
+    },
+    {
+     "no": 55,
+     "key": "lintang",
+     "label": "Lintang",
+     "type": "decimal",
+     "range": "[-11.5, 6.5]",
+     "sens": "P",
+     "unit": "koordinat",
+     "hint": "Titik lokasi rumah. Boleh dikosongkan.",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Lintang"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AW",
+       "label": "Lintang"
+      }
+     }
+    },
+    {
+     "no": 56,
+     "key": "bujur",
+     "label": "Bujur",
+     "type": "decimal",
+     "range": "[94.5, 141.5]",
+     "sens": "P",
+     "unit": "koordinat",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AX",
+       "label": "Bujur"
+      }
+     }
+    },
+    {
+     "no": 57,
+     "key": "telepon",
+     "label": "Telepon Rumah",
+     "type": "text",
+     "max_len": "30",
+     "format": "telepon",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KONTAK",
+       "label": "No. Telepon"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "R",
+       "label": "Telepon"
+      }
+     }
+    },
+    {
+     "no": 58,
+     "key": "hp",
+     "label": "Nomor HP/WhatsApp",
+     "type": "text",
+     "required": true,
+     "max_len": "30",
+     "format": "wa",
+     "sens": "P",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "S",
+       "label": "HP"
+      }
+     }
+    },
+    {
+     "no": 59,
+     "key": "email",
+     "label": "Email",
+     "type": "text",
+     "max_len": "100",
+     "format": "email",
+     "sens": "P",
+     "dapodik": {
+      "form": {
+       "section": "KONTAK",
+       "label": "E-Mail"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "T",
+       "label": "Email"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "keluarga",
+   "label": "Keluarga",
+   "sensitivity": "S",
+   "fields": [
+    {
+     "no": 60,
+     "key": "status_kawin",
+     "label": "Status Perkawinan",
+     "type": "select",
+     "options": "status_kawin",
+     "sens": "P",
+     "unit": "pasangan",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 14,
+       "label": "Status Kawin"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AD",
+       "label": "Status Perkawinan"
+      }
+     }
+    },
+    {
+     "no": 61,
+     "key": "nama_pasangan",
+     "label": "Nama Suami/Istri",
+     "type": "text",
+     "max_len": "150",
+     "format": "kapital",
+     "sens": "P",
+     "unit": "pasangan",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 15,
+       "label": "Nama Suami / Istri"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AE",
+       "label": "Nama Suami/Istri"
+      }
+     }
+    },
+    {
+     "no": 62,
+     "key": "pekerjaan_pasangan",
+     "label": "Pekerjaan Suami/Istri",
+     "type": "select",
+     "options": "pekerjaan",
+     "sens": "P",
+     "unit": "pasangan",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Pekerjaan Suami / Istri"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AG",
+       "label": "Pekerjaan Suami/Istri"
+      }
+     }
+    },
+    {
+     "no": 63,
+     "key": "nip_pasangan",
+     "label": "NIP Suami/Istri",
+     "type": "text",
+     "max_len": "18",
+     "format": "nip",
+     "sens": "P",
+     "unit": "pasangan",
+     "hint": "Diisi kalau suami atau istri Anda PNS.",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "label": "Jika PNS, N I P"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AF",
+       "label": "NIP Suami/Istri"
+      }
+     }
+    },
+    {
+     "no": 64,
+     "key": "anak",
+     "label": "Anak",
+     "type": "table",
+     "sens": "S",
+     "max_items": "15",
+     "columns": [
+      {
+       "key": "status",
+       "label": "Status",
+       "type": "select",
+       "options": "status_anak",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "C",
+         "label": "Status"
+        }
+       }
+      },
+      {
+       "key": "jenjang",
+       "label": "Jenjang Pendidikan",
+       "type": "select",
+       "options": "pendidikan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "G",
+         "label": "Jenjang"
+        }
+       }
+      },
+      {
+       "key": "nisn",
+       "label": "NISN",
+       "type": "text",
+       "max_len": "10",
+       "format": "nisn",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "L",
+         "label": "NISN"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama Anak",
+       "type": "text",
+       "required": true,
+       "max_len": "150",
+       "format": "kapital",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "Q",
+         "label": "Nama Anak"
+        }
+       }
+      },
+      {
+       "key": "jk",
+       "label": "Jenis Kelamin",
+       "type": "select",
+       "options": "jk",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "AA",
+         "label": "L/P"
+        }
+       }
+      },
+      {
+       "key": "tempat_lahir",
+       "label": "Tempat Lahir",
+       "type": "text",
+       "max_len": "100",
+       "format": "proper",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "AC",
+         "label": "Tempat Lahir"
+        }
+       }
+      },
+      {
+       "key": "tanggal_lahir",
+       "label": "Tanggal Lahir",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "AI",
+         "label": "Tanggal Lahir"
+        }
+       }
+      },
+      {
+       "key": "tahun_masuk",
+       "label": "Tahun Masuk",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "ANAK",
+         "col": "AM",
+         "label": "Tahun Masuk"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "ANAK"
+      },
+      "gtk": {
+       "resource": "Anak",
+       "label": "Anak",
+       "label_printed": "Anak"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "keuangan",
+   "label": "Pajak & Rekening",
+   "sensitivity": "S",
+   "fields": [
+    {
+     "no": 65,
+     "key": "npwp",
+     "label": "NPWP",
+     "type": "text",
+     "max_len": "16",
+     "format": "npwp",
+     "sens": "P",
+     "unit": "pajak",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 11,
+       "label": "N P W P"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AM",
+       "label": "NPWP"
+      }
+     }
+    },
+    {
+     "no": 66,
+     "key": "nama_wajib_pajak",
+     "label": "Nama Wajib Pajak",
+     "type": "text",
+     "max_len": "150",
+     "format": "kapital",
+     "sens": "P",
+     "unit": "pajak",
+     "dapodik": {
+      "form": {
+       "section": "DATA PRIBADI",
+       "no": 12,
+       "label": "Nama Wajib Pajak"
+      },
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AN",
+       "label": "Nama Wajib Pajak"
+      }
+     }
+    },
+    {
+     "no": 67,
+     "key": "bank",
+     "label": "Bank",
+     "type": "select",
+     "options": "bank",
+     "sens": "S",
+     "unit": "rekening",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AP",
+       "label": "Bank"
+      }
+     }
+    },
+    {
+     "no": 68,
+     "key": "no_rekening",
+     "label": "Nomor Rekening",
+     "type": "text",
+     "max_len": "30",
+     "format": "digit",
+     "sens": "S",
+     "unit": "rekening",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AQ",
+       "label": "Nomor Rekening Bank"
+      }
+     }
+    },
+    {
+     "no": 69,
+     "key": "rekening_atas_nama",
+     "label": "Rekening Atas Nama",
+     "type": "text",
+     "max_len": "150",
+     "format": "kapital",
+     "sens": "S",
+     "unit": "rekening",
+     "dapodik": {
+      "export": {
+       "exports": [
+        "guru",
+        "tendik"
+       ],
+       "col": "AR",
+       "label": "Rekening Atas Nama"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "pendidikan",
+   "label": "Pendidikan & Kompetensi",
+   "sensitivity": "P",
+   "fields": [
+    {
+     "no": 70,
+     "key": "riwayat_pendidikan",
+     "label": "Riwayat Pendidikan Formal",
+     "type": "table",
+     "sens": "P",
+     "max_items": "10",
+     "columns": [
+      {
+       "key": "bidang_studi",
+       "label": "Bidang Studi",
+       "type": "select",
+       "options": "bidang_studi",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "C",
+         "label": "Bidang Studi"
+        }
+       }
+      },
+      {
+       "key": "jenjang",
+       "label": "Jenjang",
+       "type": "select",
+       "required": true,
+       "options": "pendidikan",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "G",
+         "label": "Jenjang"
+        }
+       }
+      },
+      {
+       "key": "gelar",
+       "label": "Gelar",
+       "type": "text",
+       "max_len": "30",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "K",
+         "label": "Gelar"
+        }
+       }
+      },
+      {
+       "key": "satuan",
+       "label": "Satuan Pendidikan",
+       "type": "text",
+       "max_len": "150",
+       "format": "proper",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "N",
+         "label": "Satuan"
+        }
+       }
+      },
+      {
+       "key": "fakultas",
+       "label": "Fakultas",
+       "type": "text",
+       "max_len": "150",
+       "format": "proper",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "R",
+         "label": "Fakultas"
+        }
+       }
+      },
+      {
+       "key": "kependidikan",
+       "label": "Kependidikan",
+       "type": "select",
+       "options": "kependidikan",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "U",
+         "label": "Kependidikan"
+        }
+       }
+      },
+      {
+       "key": "tahun_masuk",
+       "label": "Tahun Masuk",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "Z",
+         "label": "Tahun Masuk"
+        }
+       }
+      },
+      {
+       "key": "masih",
+       "label": "Masih Studi",
+       "type": "select",
+       "options": "ya_tidak",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "AI",
+         "label": "Masih"
+        }
+       }
+      },
+      {
+       "key": "tahun_lulus",
+       "label": "Tahun Lulus",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "hide_if": "masih = \"Ya\"",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "AC",
+         "label": "Tahun Lulus"
+        }
+       }
+      },
+      {
+       "key": "nim",
+       "label": "NIM",
+       "type": "text",
+       "max_len": "30",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "AF",
+         "label": "NIM"
+        }
+       }
+      },
+      {
+       "key": "semester",
+       "label": "Semester",
+       "type": "integer",
+       "range": "[1, 14]",
+       "hide_if": "masih != \"Ya\"",
+       "required_if": "masih = \"Ya\"",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "AK",
+         "label": "Smt"
+        }
+       }
+      },
+      {
+       "key": "ipk",
+       "label": "IPK",
+       "type": "decimal",
+       "range": "[0, 4]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT PENDIDIKAN FORMAL",
+         "col": "AN",
+         "label": "IPK"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT PENDIDIKAN FORMAL"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "rwy_pend_formal"
+      },
+      "gtk": {
+       "resource": "RwyPendFormal",
+       "label": "Riwayat pendidikan formal",
+       "label_printed": "Rwy.Pendidikan Formal"
+      }
+     }
+    },
+    {
+     "no": 71,
+     "key": "sertifikasi",
+     "label": "Riwayat Sertifikasi",
+     "type": "table",
+     "sens": "P",
+     "max_items": "10",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Sertifikasi",
+       "type": "select",
+       "required": true,
+       "options": "jenis_sertifikasi",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "C",
+         "label": "Jenis Sertifikasi"
+        }
+       }
+      },
+      {
+       "key": "no_sertifikasi",
+       "label": "Nomor Sertifikat",
+       "type": "text",
+       "max_len": "50",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "J",
+         "label": "No. Sertifikasi"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun Sertifikasi",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[2006, tahun_ini]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "Q",
+         "label": "Tahun Sertifikasi"
+        }
+       }
+      },
+      {
+       "key": "bidang_studi",
+       "label": "Bidang Studi",
+       "type": "select",
+       "options": "bidang_studi",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "U",
+         "label": "Bidang Studi"
+        }
+       }
+      },
+      {
+       "key": "no_registrasi",
+       "label": "Nomor Registrasi",
+       "type": "text",
+       "max_len": "50",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "AC",
+         "label": "No Registrasi"
+        }
+       }
+      },
+      {
+       "key": "no_peserta",
+       "label": "Nomor Peserta",
+       "type": "text",
+       "max_len": "50",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT SERTIFIKASI",
+         "col": "AJ",
+         "label": "No. Peserta"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT SERTIFIKASI"
+      },
+      "gtk": {
+       "resource": "RwySertifikasi",
+       "label": "Riwayat sertifikasi",
+       "label_printed": "Rwy.Sertifikasi"
+      }
+     }
+    },
+    {
+     "no": 72,
+     "key": "bidang_sdm",
+     "label": "Kompetensi (Bidang Studi)",
+     "type": "table",
+     "sens": "R",
+     "max_items": "10",
+     "columns": [
+      {
+       "key": "bidang_studi",
+       "label": "Bidang Studi",
+       "type": "select",
+       "required": true,
+       "options": "bidang_studi",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "Kompetensi / Bidang SDM",
+         "col": "C",
+         "label": "Bidang Studi"
+        }
+       }
+      },
+      {
+       "key": "urutan",
+       "label": "Urutan",
+       "type": "integer",
+       "range": "[1, 10]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "Kompetensi / Bidang SDM",
+         "col": "AI",
+         "label": "Urutan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "Kompetensi / Bidang SDM"
+      },
+      "gtk": {
+       "resource": "BidangSdm",
+       "label": "Kompetensi",
+       "label_printed": "Kompetensi"
+      }
+     }
+    },
+    {
+     "no": 73,
+     "key": "diklat",
+     "label": "Diklat",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Diklat",
+       "type": "select",
+       "options": "jenis_diklat",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "DIKLAT",
+         "col": "C",
+         "label": "Jenis Diklat"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama Diklat",
+       "type": "text",
+       "required": true,
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "DIKLAT",
+         "col": "M",
+         "label": "Nama"
+        }
+       }
+      },
+      {
+       "key": "penyelenggara",
+       "label": "Penyelenggara",
+       "type": "text",
+       "max_len": "150",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "DIKLAT",
+         "col": "W",
+         "label": "Penyelenggara"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "DIKLAT",
+         "col": "AF",
+         "label": "Tahun"
+        }
+       }
+      },
+      {
+       "key": "peran",
+       "label": "Peran",
+       "type": "select",
+       "options": "peran_diklat",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "DIKLAT",
+         "col": "AJ",
+         "label": "Peran"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "DIKLAT"
+      },
+      "gtk": {
+       "resource": "Diklat",
+       "label": "Diklat",
+       "label_printed": "Diklat"
+      }
+     }
+    },
+    {
+     "no": 74,
+     "key": "nilai_tes",
+     "label": "Nilai Tes",
+     "type": "table",
+     "sens": "P",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Tes",
+       "type": "select",
+       "options": "jenis_tes",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "NILAI TES",
+         "col": "C",
+         "label": "Jenis Tes"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama Tes",
+       "type": "text",
+       "required": true,
+       "max_len": "150",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "NILAI TES",
+         "col": "K",
+         "label": "Nama"
+        }
+       }
+      },
+      {
+       "key": "penyelenggara",
+       "label": "Penyelenggara",
+       "type": "text",
+       "max_len": "150",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "NILAI TES",
+         "col": "U",
+         "label": "Penyelenggara"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "NILAI TES",
+         "col": "AC",
+         "label": "Tahun"
+        }
+       }
+      },
+      {
+       "key": "skor",
+       "label": "Skor",
+       "type": "decimal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "NILAI TES",
+         "col": "AG",
+         "label": "Skor"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "NILAI TES"
+      },
+      "gtk": {
+       "resource": "NilaiTest",
+       "label": "Nilai tes",
+       "label_printed": "Nilai Test"
+      }
+     }
+    },
+    {
+     "no": 75,
+     "key": "beasiswa",
+     "label": "Beasiswa",
+     "type": "table",
+     "sens": "P",
+     "max_items": "20",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Beasiswa",
+       "type": "select",
+       "options": "jenis_beasiswa",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "BEASISWA",
+         "col": "C",
+         "label": "Jenis"
+        }
+       }
+      },
+      {
+       "key": "penyelenggara",
+       "label": "Penyelenggara",
+       "type": "text",
+       "max_len": "150",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "BEASISWA",
+         "col": "R",
+         "label": "Penyelenggara"
+        }
+       }
+      },
+      {
+       "key": "dari_tahun",
+       "label": "Dari Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "BEASISWA",
+         "col": "AC",
+         "label": "Dari Tahun"
+        }
+       }
+      },
+      {
+       "key": "masih_menerima",
+       "label": "Masih Menerima",
+       "type": "select",
+       "options": "ya_tidak",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "BEASISWA",
+         "col": "AK",
+         "label": "Masih Menerima"
+        }
+       }
+      },
+      {
+       "key": "sampai_tahun",
+       "label": "Sampai Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "hide_if": "masih_menerima = \"Ya\"",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "BEASISWA",
+         "col": "AG",
+         "label": "Sampai Tahun"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "BEASISWA"
+      },
+      "gtk": {
+       "resource": "BeasiswaPtk",
+       "label": "Beasiswa",
+       "label_printed": "Beasiswa"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "riwayat",
+   "label": "Riwayat Kepegawaian",
+   "sensitivity": "P",
+   "fields": [
+    {
+     "no": 76,
+     "key": "riwayat_kepangkatan",
+     "label": "Riwayat Kepangkatan",
+     "type": "table",
+     "sens": "P",
+     "columns": [
+      {
+       "key": "pangkat_golongan",
+       "label": "Pangkat/Golongan",
+       "type": "select",
+       "required": true,
+       "options": "pangkat_golongan",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "C",
+         "label": "Pangkat Golongan"
+        }
+       }
+      },
+      {
+       "key": "no_sk",
+       "label": "Nomor SK",
+       "type": "text",
+       "max_len": "100",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "J",
+         "label": "No SK"
+        }
+       }
+      },
+      {
+       "key": "tanggal_sk",
+       "label": "Tanggal SK",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "S",
+         "label": "Tanggal SK"
+        }
+       }
+      },
+      {
+       "key": "kolom_z",
+       "label": "Pangkat Golongan (kolom kedua)",
+       "type": "text",
+       "max_len": "100",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "Z",
+         "label": "Pangkat Golongan"
+        }
+       }
+      },
+      {
+       "key": "masa_kerja_tahun",
+       "label": "Masa Kerja (Tahun)",
+       "type": "integer",
+       "range": "[0, 50]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "AF",
+         "label": "Masa Kerja Tahun"
+        }
+       }
+      },
+      {
+       "key": "masa_kerja_bulan",
+       "label": "Masa Kerja (Bulan)",
+       "type": "integer",
+       "range": "[0, 11]",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KEPANGKATAN",
+         "col": "AK",
+         "label": "Masa Kerja Bulan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT KEPANGKATAN"
+      },
+      "webservice": {
+       "endpoint": "getGtk",
+       "field": "rwy_kepangkatan"
+      },
+      "gtk": {
+       "resource": "RwyKepangkatan",
+       "label": "Riwayat kepangkatan",
+       "label_printed": "Rwy.Kepangkatan"
+      }
+     }
+    },
+    {
+     "no": 77,
+     "key": "riwayat_jabatan_fungsional",
+     "label": "Riwayat Jabatan Fungsional",
+     "type": "table",
+     "sens": "P",
+     "columns": [
+      {
+       "key": "jabatan_fungsional",
+       "label": "Jabatan Fungsional",
+       "type": "select",
+       "required": true,
+       "options": "jabatan_fungsional",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN FUNGSIONAL",
+         "col": "C",
+         "label": "Jabatan Fungsional"
+        }
+       }
+      },
+      {
+       "key": "sk",
+       "label": "SK Jabatan Fungsional",
+       "type": "text",
+       "max_len": "100",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN FUNGSIONAL",
+         "col": "P",
+         "label": "SK Jabatan Fungsional"
+        }
+       }
+      },
+      {
+       "key": "tmt",
+       "label": "TMT Jabatan",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN FUNGSIONAL",
+         "col": "AD",
+         "label": "TMT Jabatan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT JABATAN FUNGSIONAL"
+      },
+      "gtk": {
+       "resource": "RwyFungsional",
+       "label": "Riwayat jabatan fungsional",
+       "label_printed": "Rwy.Jab.Fungsional"
+      }
+     }
+    },
+    {
+     "no": 78,
+     "key": "riwayat_jabatan_struktural",
+     "label": "Riwayat Jabatan Struktural",
+     "type": "table",
+     "sens": "P",
+     "columns": [
+      {
+       "key": "jabatan",
+       "label": "Jabatan PTK",
+       "type": "select",
+       "required": true,
+       "options": "jabatan_ptk",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN STRUKTURAL",
+         "col": "C",
+         "label": "Jabatan PTK"
+        }
+       }
+      },
+      {
+       "key": "sk",
+       "label": "SK Jabatan",
+       "type": "text",
+       "max_len": "100",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN STRUKTURAL",
+         "col": "N",
+         "label": "SK Struktural"
+        }
+       }
+      },
+      {
+       "key": "tmt",
+       "label": "TMT Jabatan",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT JABATAN STRUKTURAL",
+         "col": "AB",
+         "label": "TMT Jabatan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT JABATAN STRUKTURAL"
+      },
+      "gtk": {
+       "resource": "RwyStruktural",
+       "label": "Riwayat jabatan struktural",
+       "label_printed": "Rwy.Jab.Pendidk / Tenaga Kependidikan"
+      }
+     }
+    },
+    {
+     "no": 79,
+     "key": "riwayat_karier",
+     "label": "Riwayat Karier",
+     "type": "table",
+     "sens": "P",
+     "columns": [
+      {
+       "key": "jenjang",
+       "label": "Jenjang",
+       "type": "select",
+       "options": "jenjang_lembaga",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "C",
+         "label": "Jenjang"
+        }
+       }
+      },
+      {
+       "key": "jenis_lembaga",
+       "label": "Jenis Lembaga",
+       "type": "select",
+       "options": "jenis_lembaga",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "F",
+         "label": "Jenis Lembaga"
+        }
+       }
+      },
+      {
+       "key": "status_kepegawaian",
+       "label": "Status Kepegawaian",
+       "type": "select",
+       "options": "status_kepegawaian",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "I",
+         "label": "Sts Kepegawaian"
+        }
+       }
+      },
+      {
+       "key": "jenis_ptk",
+       "label": "Jenis PTK",
+       "type": "select",
+       "options": "jenis_ptk",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "L",
+         "label": "Jenis PTK"
+        }
+       }
+      },
+      {
+       "key": "lembaga_pengangkat",
+       "label": "Lembaga Pengangkat",
+       "type": "select",
+       "options": "lembaga_pengangkat",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "O",
+         "label": "Lembaga Pengangkat"
+        }
+       }
+      },
+      {
+       "key": "no_sk",
+       "label": "Nomor SK Kerja",
+       "type": "text",
+       "max_len": "100",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "R",
+         "label": "No SK Kerja"
+        }
+       }
+      },
+      {
+       "key": "tgl_sk",
+       "label": "Tanggal SK Kerja",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "U",
+         "label": "Tgl SK Kerja"
+        }
+       }
+      },
+      {
+       "key": "tmt",
+       "label": "TMT Kerja",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "X",
+         "label": "TMT Kerja"
+        }
+       }
+      },
+      {
+       "key": "tst",
+       "label": "TST Kerja",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "AA",
+         "label": "TST Kerja"
+        }
+       }
+      },
+      {
+       "key": "tempat_kerja",
+       "label": "Tempat Kerja",
+       "type": "text",
+       "max_len": "150",
+       "format": "proper",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "AD",
+         "label": "Tempat Kerja"
+        }
+       }
+      },
+      {
+       "key": "ttd_sk",
+       "label": "Penanda Tangan SK",
+       "type": "text",
+       "max_len": "150",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "AG",
+         "label": "TTD SK Kerja"
+        }
+       }
+      },
+      {
+       "key": "mapel",
+       "label": "Mata Pelajaran yang Diajarkan",
+       "type": "text",
+       "max_len": "150",
+       "sens": "P",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT KARIR GURU",
+         "col": "AJ",
+         "label": "Mapel Diajarkan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT KARIR GURU"
+      },
+      "gtk": {
+       "resource": "RwyKerja",
+       "label": "Riwayat karier guru",
+       "label_printed": "Rwy.Karir Guru"
+      }
+     }
+    },
+    {
+     "no": 80,
+     "key": "inpassing",
+     "label": "Inpassing Non PNS",
+     "type": "table",
+     "sens": "P",
+     "pending": true,
+     "dapodik": {
+      "gtk": {
+       "resource": "Inpassing",
+       "label": "Inpassing Non PNS",
+       "label_printed": "Inpassing Non PNS"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "tugas",
+   "label": "Tugas Tambahan & Mengajar",
+   "sensitivity": "R",
+   "fields": [
+    {
+     "no": 81,
+     "key": "tugas_tambahan",
+     "label": "Tugas Tambahan",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "jabatan",
+       "label": "Jabatan PTK",
+       "type": "select",
+       "required": true,
+       "options": "jabatan_ptk",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "TUGAS TAMBAHAN",
+         "col": "C",
+         "label": "Jabatan PTK"
+        },
+        "webservice": {
+         "endpoint": "getGtk",
+         "field": "jabatan_ptk_id",
+         "label_field": "jabatan_ptk_id_str"
+        }
+       }
+      },
+      {
+       "key": "jam_per_minggu",
+       "label": "Jam per Minggu",
+       "type": "integer",
+       "range": "[0, 40]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "TUGAS TAMBAHAN",
+         "col": "K",
+         "label": "Jam Per Minggu"
+        }
+       }
+      },
+      {
+       "key": "no_sk",
+       "label": "Nomor SK",
+       "type": "text",
+       "max_len": "100",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "TUGAS TAMBAHAN",
+         "col": "P",
+         "label": "Nomor SK"
+        }
+       }
+      },
+      {
+       "key": "tmt",
+       "label": "TMT Tugas Tambahan",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "TUGAS TAMBAHAN",
+         "col": "AA",
+         "label": "TMT Tambahan"
+        }
+       }
+      },
+      {
+       "key": "tst",
+       "label": "TST Tugas Tambahan",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "TUGAS TAMBAHAN",
+         "col": "AI",
+         "label": "TST Tambahan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "TUGAS TAMBAHAN"
+      },
+      "gtk": {
+       "resource": "TugasTambahan",
+       "label": "Tugas Tambahan",
+       "label_printed": "Tugas Tambahan"
+      }
+     }
+    },
+    {
+     "no": 82,
+     "key": "mengajar",
+     "label": "Pembelajaran (Mengajar)",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "tahun_ajaran",
+       "label": "Tahun Ajaran",
+       "type": "text",
+       "required": true,
+       "max_len": "9",
+       "format": "tahun_ajaran",
+       "sens": "R"
+      },
+      {
+       "key": "semester",
+       "label": "Semester",
+       "type": "select",
+       "required": true,
+       "options": "semester",
+       "sens": "R"
+      },
+      {
+       "key": "rombel",
+       "label": "Rombel",
+       "type": "class",
+       "required": true,
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "D",
+         "label": "Nama Rombel"
+        }
+       }
+      },
+      {
+       "key": "mapel",
+       "label": "Mata Pelajaran",
+       "type": "subject",
+       "required": true,
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "K",
+         "label": "Nama Matpel"
+        }
+       }
+      },
+      {
+       "key": "kode_mapel",
+       "label": "Kode Mata Pelajaran Dapodik",
+       "type": "text",
+       "max_len": "20",
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "L",
+         "label": "Kode Matpel"
+        }
+       }
+      },
+      {
+       "key": "jjm",
+       "label": "Jam per Minggu (JJM)",
+       "type": "integer",
+       "required": true,
+       "range": "[1, 50]",
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "M",
+         "label": "JJM"
+        }
+       }
+      },
+      {
+       "key": "sk_mengajar",
+       "label": "SK Mengajar",
+       "type": "text",
+       "max_len": "100",
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "P",
+         "label": "SK Mengajar"
+        }
+       }
+      },
+      {
+       "key": "tgl_sk_mengajar",
+       "label": "Tanggal SK Mengajar",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "O",
+         "label": "Tgl SK Mengajar"
+        }
+       }
+      },
+      {
+       "key": "status_di_kurikulum",
+       "label": "Status di Kurikulum",
+       "type": "select",
+       "options": "status_di_kurikulum",
+       "sens": "R",
+       "dapodik": {
+        "export": {
+         "exports": [
+          "pembelajaran"
+         ],
+         "col": "Q",
+         "label": "Status di Kurikulum"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "kesejahteraan",
+   "label": "Gaji, Tunjangan & Kesejahteraan",
+   "sensitivity": "S",
+   "fields": [
+    {
+     "no": 83,
+     "key": "riwayat_gaji_berkala",
+     "label": "Riwayat Gaji Berkala",
+     "type": "table",
+     "sens": "S",
+     "columns": [
+      {
+       "key": "pangkat_golongan",
+       "label": "Pangkat/Golongan",
+       "type": "select",
+       "options": "pangkat_golongan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "C",
+         "label": "Pangkat Golongan"
+        }
+       }
+      },
+      {
+       "key": "no_sk",
+       "label": "Nomor SK",
+       "type": "text",
+       "max_len": "100",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "G",
+         "label": "No SK"
+        }
+       }
+      },
+      {
+       "key": "tanggal_sk",
+       "label": "Tanggal SK",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "Q",
+         "label": "Tanggal SK"
+        }
+       }
+      },
+      {
+       "key": "tmt_kgb",
+       "label": "TMT KGB",
+       "type": "date",
+       "required": true,
+       "format": "tanggal",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "W",
+         "label": "TMT KGB"
+        }
+       }
+      },
+      {
+       "key": "masa_kerja_tahun",
+       "label": "Masa Kerja (Tahun)",
+       "type": "integer",
+       "range": "[0, 50]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "AC",
+         "label": "Masa Kerja Tahun"
+        }
+       }
+      },
+      {
+       "key": "masa_kerja_bulan",
+       "label": "Masa Kerja (Bulan)",
+       "type": "integer",
+       "range": "[0, 11]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "AG",
+         "label": "Masa Kerja Bulan"
+        }
+       }
+      },
+      {
+       "key": "gaji_pokok",
+       "label": "Gaji Pokok",
+       "type": "integer",
+       "format": "rupiah",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "RIWAYAT GAJI BERKALA",
+         "col": "AK",
+         "label": "Gaji Pokok"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "RIWAYAT GAJI BERKALA"
+      },
+      "gtk": {
+       "resource": "RiwayatGajiBerkala",
+       "label": "Riwayat gaji berkala",
+       "label_printed": "Rwy.Gaji Berkala"
+      }
+     }
+    },
+    {
+     "no": 84,
+     "key": "tunjangan",
+     "label": "Tunjangan",
+     "type": "table",
+     "sens": "S",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Tunjangan",
+       "type": "select",
+       "options": "jenis_tunjangan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "C",
+         "label": "Jenis"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama Tunjangan",
+       "type": "text",
+       "max_len": "150",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "I",
+         "label": "Nama"
+        }
+       }
+      },
+      {
+       "key": "instansi",
+       "label": "Instansi",
+       "type": "text",
+       "max_len": "150",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "O",
+         "label": "Instansi"
+        }
+       }
+      },
+      {
+       "key": "sumber_dana",
+       "label": "Sumber Dana",
+       "type": "select",
+       "options": "sumber_dana",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "U",
+         "label": "Sumber Dana"
+        }
+       }
+      },
+      {
+       "key": "dari_tahun",
+       "label": "Dari Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "AA",
+         "label": "Dari Tahun"
+        }
+       }
+      },
+      {
+       "key": "sampai_tahun",
+       "label": "Sampai Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "AE",
+         "label": "Sampai Tahun"
+        }
+       }
+      },
+      {
+       "key": "nominal",
+       "label": "Nominal",
+       "type": "integer",
+       "format": "rupiah",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "AI",
+         "label": "Nominal"
+        }
+       }
+      },
+      {
+       "key": "status",
+       "label": "Status",
+       "type": "select",
+       "options": "status_tunjangan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "TUNJANGAN",
+         "col": "AM",
+         "label": "Status"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "TUNJANGAN"
+      },
+      "gtk": {
+       "resource": "Tunjangan",
+       "label": "Tunjangan",
+       "label_printed": "Tunjangan"
+      }
+     }
+    },
+    {
+     "no": 85,
+     "key": "kesejahteraan",
+     "label": "Kesejahteraan",
+     "type": "table",
+     "sens": "S",
+     "columns": [
+      {
+       "key": "jenis",
+       "label": "Jenis Kesejahteraan",
+       "type": "select",
+       "options": "jenis_kesejahteraan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "C",
+         "label": "Jenis Kesejahteraan"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama",
+       "type": "text",
+       "max_len": "150",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "N",
+         "label": "Nama"
+        }
+       }
+      },
+      {
+       "key": "penyelenggara",
+       "label": "Penyelenggara",
+       "type": "text",
+       "max_len": "150",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "V",
+         "label": "Penyelenggara"
+        }
+       }
+      },
+      {
+       "key": "dari_tahun",
+       "label": "Dari Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "AC",
+         "label": "Dari Tahun"
+        }
+       }
+      },
+      {
+       "key": "sampai_tahun",
+       "label": "Sampai Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "AG",
+         "label": "Sampai Tahun"
+        }
+       }
+      },
+      {
+       "key": "status",
+       "label": "Status",
+       "type": "select",
+       "options": "status_kesejahteraan",
+       "sens": "S",
+       "dapodik": {
+        "form": {
+         "section": "KESEJAHTERAAN",
+         "col": "AK",
+         "label": "Status"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "KESEJAHTERAAN"
+      },
+      "gtk": {
+       "resource": "Kesejahteraan",
+       "label": "Kesejahteraan",
+       "label_printed": "Kesejahteraan"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "karya",
+   "label": "Karya & Penghargaan",
+   "sensitivity": "R",
+   "fields": [
+    {
+     "no": 86,
+     "key": "buku",
+     "label": "Buku yang Pernah Ditulis",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "judul",
+       "label": "Judul Buku",
+       "type": "text",
+       "required": true,
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "BUKU",
+         "col": "C",
+         "label": "Judul Buku"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "BUKU",
+         "col": "T",
+         "label": "Tahun"
+        }
+       }
+      },
+      {
+       "key": "penerbit",
+       "label": "Penerbit",
+       "type": "text",
+       "max_len": "150",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "BUKU",
+         "col": "X",
+         "label": "Penerbit"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "BUKU"
+      },
+      "gtk": {
+       "resource": "BukuPtk",
+       "label": "Buku yang Pernah Ditulis",
+       "label_printed": "Buku yang Pernah Ditulis"
+      }
+     }
+    },
+    {
+     "no": 87,
+     "key": "karya_tulis",
+     "label": "Karya Tulis",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "judul",
+       "label": "Judul",
+       "type": "text",
+       "required": true,
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "KARYA TULIS",
+         "col": "C",
+         "label": "Judul"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "KARYA TULIS",
+         "col": "S",
+         "label": "Tahun"
+        }
+       }
+      },
+      {
+       "key": "publikasi",
+       "label": "Publikasi",
+       "type": "text",
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "KARYA TULIS",
+         "col": "W",
+         "label": "Publikasi"
+        }
+       }
+      },
+      {
+       "key": "keterangan",
+       "label": "Keterangan",
+       "type": "text",
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "KARYA TULIS",
+         "col": "AG",
+         "label": "Keterangan"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "KARYA TULIS"
+      },
+      "gtk": {
+       "resource": "KaryaTulis",
+       "label": "Karya Tulis",
+       "label_printed": "Karya Tulis"
+      }
+     }
+    },
+    {
+     "no": 88,
+     "key": "penghargaan",
+     "label": "Penghargaan",
+     "type": "table",
+     "sens": "R",
+     "columns": [
+      {
+       "key": "tingkat",
+       "label": "Tingkat Penghargaan",
+       "type": "select",
+       "options": "tingkat_penghargaan",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "PENGHARGAAN",
+         "col": "C",
+         "label": "Tingkat Penghargaan"
+        }
+       }
+      },
+      {
+       "key": "jenis",
+       "label": "Jenis Penghargaan",
+       "type": "select",
+       "options": "jenis_penghargaan",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "PENGHARGAAN",
+         "col": "K",
+         "label": "Jenis Penghargaan"
+        }
+       }
+      },
+      {
+       "key": "nama",
+       "label": "Nama Penghargaan",
+       "type": "text",
+       "required": true,
+       "max_len": "200",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "PENGHARGAAN",
+         "col": "U",
+         "label": "Nama"
+        }
+       }
+      },
+      {
+       "key": "tahun",
+       "label": "Tahun",
+       "type": "integer",
+       "format": "tahun",
+       "range": "[1960, tahun_ini]",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "PENGHARGAAN",
+         "col": "AC",
+         "label": "Tahun"
+        }
+       }
+      },
+      {
+       "key": "instansi",
+       "label": "Instansi Pemberi",
+       "type": "text",
+       "max_len": "150",
+       "sens": "R",
+       "dapodik": {
+        "form": {
+         "section": "PENGHARGAAN",
+         "col": "AG",
+         "label": "Instansi"
+        }
+       }
+      }
+     ],
+     "dapodik": {
+      "form": {
+       "section": "PENGHARGAAN"
+      },
+      "gtk": {
+       "resource": "Penghargaan",
+       "label": "Penghargaan",
+       "label_printed": "Penghargaan"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "arsip",
+   "label": "Arsip Dokumen",
+   "sensitivity": "S",
+   "fields": [
+    {
+     "no": 89,
+     "key": "dokumen",
+     "label": "Arsip Dokumen",
+     "type": "table",
+     "sens": "S",
+     "max_items": "200",
+     "hint": "Contoh: SK pengangkatan, surat tugas, ijazah, sertifikat pendidik.",
+     "columns": [
+      {
+       "key": "judul",
+       "label": "Nama Dokumen",
+       "type": "text",
+       "required": true,
+       "max_len": "150",
+       "sens": "S"
+      },
+      {
+       "key": "nomor",
+       "label": "Nomor Dokumen",
+       "type": "text",
+       "max_len": "100",
+       "sens": "S"
+      },
+      {
+       "key": "tanggal",
+       "label": "Tanggal Dokumen",
+       "type": "date",
+       "format": "tanggal",
+       "sens": "S"
+      },
+      {
+       "key": "berkas",
+       "label": "Berkas",
+       "type": "file",
+       "required": true,
+       "sens": "S"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "options": {
+  "jk": {
+   "used_by": [
+    "jk",
+    "anak.jk"
+   ],
+   "editable": false,
+   "source": "authored",
+   "values": [
+    "Laki-laki",
+    "Perempuan"
+   ],
+   "same_as": {
+    "set": "skema-siswa",
+    "list": "jk",
+    "version": "2026-11-25"
+   }
+  },
+  "ya_tidak": {
+   "used_by": [
+    "sekolah_induk",
+    "lisensi_kepsek",
+    "diklat_kepengawasan",
+    "keahlian_braille",
+    "keahlian_bahasa_isyarat",
+    "riwayat_pendidikan.masih",
+    "beasiswa.masih_menerima"
+   ],
+   "editable": false,
+   "source": "authored",
+   "values": [
+    "Ya",
+    "Tidak"
+   ],
+   "same_as": {
+    "set": "skema-siswa",
+    "list": "ya_tidak",
+    "version": "2026-11-25"
+   }
+  },
+  "semester": {
+   "used_by": [
+    "mengajar.semester"
+   ],
+   "editable": false,
+   "source": "authored",
+   "values": [
+    "Semester Ganjil",
+    "Semester Genap"
+   ],
+   "same_as": {
+    "set": "tahun-ajaran",
+    "list": "semesters",
+    "version": "2026-11-25"
+   }
+  },
+  "agama": {
+   "used_by": [
+    "agama"
+   ],
+   "editable": false,
+   "source": "referensi-dapodik",
+   "values": [],
+   "ref": {
+    "set": "referensi-dapodik",
+    "list": "agama",
+    "version": "2026-10-13",
+    "title": "Agama",
+    "labels_observed": 8,
+    "codes": null
+   }
+  },
+  "pekerjaan": {
+   "used_by": [
+    "pekerjaan_pasangan"
+   ],
+   "editable": false,
+   "source": "referensi-dapodik",
+   "values": [],
+   "notes": [
+    "Observed in Dapodik for parents and guardians; recheck that the spouse field offers the same list."
+   ],
+   "ref": {
+    "set": "referensi-dapodik",
+    "list": "pekerjaan",
+    "version": "2026-10-13",
+    "title": "Pekerjaan orang tua/wali",
+    "labels_observed": 19,
+    "codes": null
+   }
+  },
+  "pendidikan": {
+   "used_by": [
+    "anak.jenjang",
+    "riwayat_pendidikan.jenjang"
+   ],
+   "editable": false,
+   "source": "referensi-dapodik",
+   "values": [],
+   "notes": [
+    "Observed in Dapodik for parents and guardians; recheck that the PTK tables offer the same list."
+   ],
+   "ref": {
+    "set": "referensi-dapodik",
+    "list": "pendidikan",
+    "version": "2026-10-13",
+    "title": "Jenjang pendidikan orang tua/wali",
+    "labels_observed": 25,
+    "codes": null
+   }
+  },
+  "kebutuhan_khusus": {
+   "used_by": [
+    "ketunaan_ditangani"
+   ],
+   "editable": false,
+   "source": "referensi-dapodik",
+   "values": [],
+   "notes": [
+    "Observed in Dapodik for students and parents; recheck that the PTK form offers the same list."
+   ],
+   "ref": {
+    "set": "referensi-dapodik",
+    "list": "kebutuhan_khusus",
+    "version": "2026-10-13",
+    "title": "Kebutuhan khusus",
+    "labels_observed": 16,
+    "codes": null
+   }
+  },
+  "kewarganegaraan": {
+   "used_by": [
+    "kewarganegaraan"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_kepegawaian": {
+   "used_by": [
+    "status_kepegawaian",
+    "riwayat_karier.status_kepegawaian"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": [],
+   "notes": [
+    "Read with its codes from the web service (status_kepegawaian_id_str), R-07."
+   ]
+  },
+  "jenis_ptk": {
+   "used_by": [
+    "jenis_ptk",
+    "riwayat_karier.jenis_ptk"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": [],
+   "notes": [
+    "Read with its codes from the web service (jenis_ptk_id_str), R-07."
+   ]
+  },
+  "status_aktif": {
+   "used_by": [
+    "status_aktif"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "lembaga_pengangkat": {
+   "used_by": [
+    "lembaga_pengangkat",
+    "riwayat_karier.lembaga_pengangkat"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "pangkat_golongan": {
+   "used_by": [
+    "pangkat_golongan",
+    "riwayat_kepangkatan.pangkat_golongan",
+    "riwayat_gaji_berkala.pangkat_golongan"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": [],
+   "notes": [
+    "Civil-service ranks and grades: list them from BKN's official regulation in a later version, with the labels Dapodik shows (R-07)."
+   ]
+  },
+  "sumber_gaji": {
+   "used_by": [
+    "sumber_gaji"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "spesialisasi_kk": {
+   "used_by": [
+    "spesialisasi_kk"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_kawin": {
+   "used_by": [
+    "status_kawin"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "bank": {
+   "used_by": [
+    "bank"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_anak": {
+   "used_by": [
+    "anak.status"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "bidang_studi": {
+   "used_by": [
+    "riwayat_pendidikan.bidang_studi",
+    "sertifikasi.bidang_studi",
+    "bidang_sdm.bidang_studi"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "kependidikan": {
+   "used_by": [
+    "riwayat_pendidikan.kependidikan"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_sertifikasi": {
+   "used_by": [
+    "sertifikasi.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_diklat": {
+   "used_by": [
+    "diklat.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "peran_diklat": {
+   "used_by": [
+    "diklat.peran"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_tes": {
+   "used_by": [
+    "nilai_tes.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_beasiswa": {
+   "used_by": [
+    "beasiswa.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jabatan_fungsional": {
+   "used_by": [
+    "riwayat_jabatan_fungsional.jabatan_fungsional"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jabatan_ptk": {
+   "used_by": [
+    "riwayat_jabatan_struktural.jabatan",
+    "tugas_tambahan.jabatan"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": [],
+   "notes": [
+    "Read with its codes from the web service (jabatan_ptk_id_str), R-07."
+   ]
+  },
+  "jenjang_lembaga": {
+   "used_by": [
+    "riwayat_karier.jenjang"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_lembaga": {
+   "used_by": [
+    "riwayat_karier.jenis_lembaga"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_di_kurikulum": {
+   "used_by": [
+    "mengajar.status_di_kurikulum"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_tunjangan": {
+   "used_by": [
+    "tunjangan.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "sumber_dana": {
+   "used_by": [
+    "tunjangan.sumber_dana"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_tunjangan": {
+   "used_by": [
+    "tunjangan.status"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_kesejahteraan": {
+   "used_by": [
+    "kesejahteraan.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "status_kesejahteraan": {
+   "used_by": [
+    "kesejahteraan.status"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "tingkat_penghargaan": {
+   "used_by": [
+    "penghargaan.tingkat"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  },
+  "jenis_penghargaan": {
+   "used_by": [
+    "penghargaan.jenis"
+   ],
+   "editable": false,
+   "source": "pending",
+   "values": []
+  }
+ },
+ "not_mapped": [
+  {
+   "kind": "form",
+   "item": "A. IDENTITAS SEKOLAH > 1. Nama Sekolah",
+   "reason": "describes the school, not the person: from the app's school settings (data set sekolah)"
+  },
+  {
+   "kind": "form",
+   "item": "A. IDENTITAS SEKOLAH > 2. N S S",
+   "reason": "describes the school (app's school settings)"
+  },
+  {
+   "kind": "form",
+   "item": "A. IDENTITAS SEKOLAH > 3. Alamat Sekolah",
+   "reason": "describes the school (app's school settings)"
+  },
+  {
+   "kind": "form",
+   "item": "KOMPETENSI KHUSUS > Jika Jabatan Anda Kepala Sekolah",
+   "reason": "lead-in of Lisensi Kepala Sekolah (field lisensi_kepsek, its hint)"
+  },
+  {
+   "kind": "form",
+   "item": "KOMPETENSI KHUSUS > Jika jabatan Anda teknisi laboratorium atau laboran yang memiliki program keahlian",
+   "reason": "lead-in of Kode Program Keahlian (field kode_program_keahlian, its hint)"
+  },
+  {
+   "kind": "form",
+   "item": "KOMPETENSI KHUSUS > 3. Keahlian khusus apa saja yang dimiliki untuk menangani kebutuhan khusus",
+   "reason": "question answered by Braille (keahlian_braille) and Bahasa Isyarat (keahlian_bahasa_isyarat, export only)"
+  },
+  {
+   "kind": "export",
+   "item": "guru/U: Tugas Tambahan",
+   "reason": "the current rows of table tugas_tambahan (no TST, or TST after today)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/B: Jenis Rombel",
+   "reason": "attribute of the class (rombel), from the app's class list"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/C: Tingkat",
+   "reason": "attribute of the class (rombel)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/E: Kurikulum",
+   "reason": "attribute of the class (rombel)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/F: Program/Kompetensi Keahlian",
+   "reason": "attribute of the class (rombel)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/G: Nama PTK",
+   "reason": "the staff record itself (nama)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/H: NUPTK",
+   "reason": "the staff record itself (nuptk)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/I: PTK Induk",
+   "reason": "the staff record itself (sekolah_induk)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/J: Kepegawaian",
+   "reason": "the staff record itself (status_kepegawaian)"
+  },
+  {
+   "kind": "export",
+   "item": "pembelajaran/N: Jml Siswa",
+   "reason": "attribute of the class (its member count)"
+  },
+  {
+   "kind": "ws",
+   "item": "getGtk.bidang_studi_terakhir",
+   "reason": "derived: bidang_studi of the latest row of riwayat_pendidikan"
+  },
+  {
+   "kind": "ws",
+   "item": "getGtk.pendidikan_terakhir",
+   "reason": "derived: jenjang of the latest row of riwayat_pendidikan"
+  },
+  {
+   "kind": "ws",
+   "item": "getGtk.tahun_ajaran_id",
+   "reason": "the school year of the pull, not a field of the person"
+  },
+  {
+   "kind": "ws",
+   "item": "getGtk.is_sync_to_server_ptk",
+   "reason": "Dapodik's own sync flag"
+  },
+  {
+   "kind": "ws",
+   "item": "getGtk.is_sync_to_server_ptk_terdaftar",
+   "reason": "Dapodik's own sync flag"
+  }
+ ],
+ "errata": [
+  {
+   "status": "unresolved",
+   "where": "RIWAYAT KEPANGKATAN > Z: Pangkat Golongan",
+   "note": "the table prints \"Pangkat Golongan\" twice (C and Z); column Z sits between Tanggal SK and Masa Kerja and may be the TMT of the rank; kept as text (kolom_z) until the form or the web service shows its meaning"
+  },
+  {
+   "status": "resolved",
+   "where": "DATA PRIBADI > Propinsi",
+   "note": "printed \"Propinsi\"; the schema's label uses the standard spelling \"Provinsi\""
+  },
+  {
+   "status": "resolved",
+   "where": "RIWAYAT KARIR GURU",
+   "note": "printed \"KARIR\"; the schema's label uses the standard spelling \"Riwayat Karier\""
+  }
+ ],
+ "notes": [
+  "Basis: the PTK form (Formulir PTK) and the Daftar Guru / Daftar Tenaga Kependidikan and Rekap Pembelajaran exports of Aplikasi Dapodik versi 2027 (data set ekspor-dapodik, F-038), the 21 GTK detail categories, web service fields and option labels of data set referensi-dapodik (F-039). Every form field, form table column, export column, getGtk field and GTK category is either mapped above or listed under NOT MAPPED (checked by the converter).",
+  "Fields without form/export/ws are the app's own: gelar_depan, gelar_belakang (letters and SK need the name with titles; Dapodik keeps the name without them), hp, mengajar.tahun_ajaran and semester, arsip dokumen.",
+  "Groups are the unit of need-to-know permissions (docs/school-data.md). Suggested: every staff member sees and asks to correct their own record; operator and TU see identitas, kepegawaian, kompetensi_khusus, kontak, pendidikan, riwayat, tugas, karya; keluarga (children's data), keuangan, kesejahteraan and arsip only for the roles the school names (TU kepegawaian, bendahara); kepala sekolah sees a summary. NIK, NIP, NUPTK, NPWP, KK, account and phone numbers are masked in lists and exports that do not need them (docs/web-baseline.md section 3).",
+  "Conditions the form prints (\"Jika PNS\", \"Jika jabatan Anda kepala sekolah\", laboran, guru of special-needs students) are hints, not hide_if, because the lists they depend on (status_kepegawaian, jenis_ptk, jabatan_ptk) have no labels in Fondasi yet; add hide_if/required_if when those lists are filled.",
+  "Current value and history: pangkat_golongan is the rank of the latest row of riwayat_kepangkatan; the Tugas Tambahan export column holds the current rows of tugas_tambahan; an app keeps them in step.",
+  "Form \"7. Tempat, Tanggal Lahir\" is one printed field split into tempat_lahir and tanggal_lahir.",
+  "Form \"KONTAK > No. Telepon\" is mapped to telepon; the export has Telepon and HP: recheck which one the form shows.",
+  "Export \"Tanggal CPNS\" (W) is the form's \"T M T C P N S\" (27); export \"Lembaga Pengangkatan\" (Z) is the form's \"Lembaga Pengangkat\" (25).",
+  "mengajar follows the Rekap Pembelajaran export, one row per class, subject and semester; class attributes (jenis rombel, tingkat, kurikulum, program keahlian, jumlah siswa) come from the app's class list.",
+  "Format codes: kapital=UPPERCASE, proper=Proper Case, digit=digits only, nik/kk=16 digits, nisn=10 digits, wa=WhatsApp phone number, telepon=phone number (stored and shown as in docs/web-baseline.md section 5), email=e-mail address, kode_pos=5 digits, tahun=4-digit year, tanggal=date, tahun_ajaran=YYYY/YYYY (data set tahun-ajaran), rupiah=whole rupiah, nip=18 digits, nuptk=16 digits, npwp=15 digits (old format) or 16 digits.",
+  "tanggal_lahir range is relative: age between 17 and 80 years. 'tahun_ini' = current year.",
+  "Option lists: \"same_as\" lists are written here and must equal the named list; \"by reference\" lists take their labels from referensi-dapodik (labels as Dapodik shows them, codes still null, F-039); \"pending\" lists are offered by Dapodik but their labels are not in Fondasi's sources yet. Until R-07 fills them, an app stores the label as Dapodik's export or web service gives it (or free text), and never invents official-looking values or codes.",
+  "Nothing in this schema is personal data: it holds field names, labels and rules only.",
+  "Out of scope: staff attendance, leave and permits, performance appraisal (ADM-25) are event records of the app, not fields of the staff record; their documents can go to arsip dokumen."
+ ]
+}
