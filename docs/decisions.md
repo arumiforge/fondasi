@@ -251,3 +251,17 @@ set, never derived from component names. The source copy is the Biro Hukum SALIN
 Dinas Pendidikan Kabupaten Lebak publishes, cross-checked against the ministry's Buku Saku BOP PAUD 2026; a byte
 comparison with the ministry's copy and the ARKAS code lists are requested in R-19. Printing errors are kept as
 printed (F-031). Tahap I/II payment shares are in PMK 119/2025 and not in this set.
+
+## F-043 — `klasifikasi-arsip`: which classification each school uses (2026-11-29)
+Status: accepted (user, 2026-11-29: "Data rujukan administrasi"; details chosen conservatively by the session)
+Context: ADM-24 (F-040) numbers letters with an archive classification code. Public schools are units of the
+regional government's education office (UU 23/2014), madrasah negeri are units of Kemenag, and Kemendikdasmen's own
+archive rules (Permendikdasmen 7/2026) cover only the ministry's work units.
+Decision: Apps choose the scheme from `sekolah` (status and form). Public SD, SMP, SMA, SMK, SLB, TK and SKB use
+Permendagri 83/2022 Lampiran B (education under 400.3), or their region's Perkada where it re-issues or adds codes.
+Madrasah negeri (RA, MI, MTs, MA, MAK) use KMA 44/2010 until a newer KMA is found (R-20). Private schools and
+madrasah are not regulated: they default to the scheme of their supervising office and may keep their own codes.
+Printed code errors that break the printed hierarchy are stored as the code the structure requires, with the
+printed one kept in `printed_code` and the reason in `errata` (a resolved erratum, F-031); labels stay as printed.
+Section A (Kemendagri itself) is kept for completeness. Letter-number layout (tata naskah dinas) and retention
+schedules (JRA) are separate follow-ups.

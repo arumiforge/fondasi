@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `klasifikasi-arsip` 2022-09-12 (F-043; ADM-24): archive classification codes for letter numbers. Permendagri
+  83/2022 sections A and B (3,981 codes; B Pemerintah Daerah 2,988, education 400.3 with 78 codes; 10 printed code
+  errors resolved with `printed_code` kept, 3 labels kept as printed) and KMA 44/2010 Kemenag (174 codes, hand
+  transcribed from the official scan and checked against its OCR; 6 errata), with the scheme per school type in the
+  manifest. `tools/converters/klasifikasi-arsip.py` checks unique codes, parents, gapless numbering and the total
+  against an independent count of the text.
 - `komponen-bosp` 2026-02-05 (F-042; ADM-29): Dana BOSP components from Permendikdasmen 8/2026 (Juknis BOSP, revokes
   8/2025). 3 funds, 10 component sets, 51 components with 239 Lampiran I examples; the book share (min 5 %/10 %),
   maintenance (max 20 %) and honor limits (negeri/swasta) with their conditions; report deadlines, late-report cuts

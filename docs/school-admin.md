@@ -94,7 +94,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 
 | ID | Fitur | What it does | Users | Data | Fondasi | Priority | Basis |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `web-baseline.md` §11 (A4/F4, QR); classification codes still missing (follow-up 3) | Inti | Pr P-01 |
+| ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `klasifikasi-arsip` (F-043), `web-baseline.md` §11 (A4/F4, QR) | Inti | Pr P-01 |
 | ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Tambahan | usulan |
 | ADM-26 | Sarana dan prasarana | Inventory of rooms and goods, condition checks, borrowing and repairs | TU, wakasek sarpras | R | — | Tambahan | usulan |
 | ADM-27 | Perpustakaan | Catalogue, loans and returns, overdue notices, visit log | pustakawan, siswa, guru | P | — | Tambahan | usulan |
@@ -170,8 +170,9 @@ Gaps the catalog shows. Each one becomes its own PR, with a decision when it nee
    BKN (ADM-02, ADM-25).
 2. **BOSP components**: done 2026-11-29 (`komponen-bosp`, Permendikdasmen 8/2026, F-042). Still open: the ARKAS
    account codes from an official list and a byte comparison with the ministry's copy (R-19) (ADM-29).
-3. **Archive classification codes** for letter numbers: from the official classification for the education
-   ministry or the regional government (ADM-24).
+3. **Archive classification codes**: done 2026-11-29 (`klasifikasi-arsip`, Permendagri 83/2022 and KMA 44/2010,
+   F-043). Still open: a newer Kemenag KMA if one exists (R-20), the letter-number layout (tata naskah dinas) and
+   retention schedules (JRA) (ADM-24).
 4. **Character habits**: the 7 Kebiasaan Anak Indonesia Hebat with their indicators, from the ministry's official
    guideline (ADM-17).
 5. **Assessment and report rules**: the parts of the official assessment guideline that a report tool needs, such as

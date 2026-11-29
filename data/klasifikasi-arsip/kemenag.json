@@ -1,0 +1,1659 @@
+{
+ "scheme": "kemenag",
+ "title": "Pola klasifikasi surat (klasifikasi arsip) Kementerian Agama",
+ "regulation": {
+  "type": "Keputusan Menteri Agama",
+  "number": "44 Tahun 2010",
+  "title": "Pedoman Penataan Kearsipan di Lingkungan Kementerian Agama",
+  "set": "2010-04-23",
+  "in_force": "2010-04-23",
+  "replaces": "Keputusan Menteri Agama Nomor 10 Tahun 2005 tentang Petunjuk Pelaksanaan Sistem Kearsipan Dinamis di Lingkungan Departemen Agama (Diktum KETIGA)",
+  "part": "Lampiran BAB III B.2.a Klasifikasi, 'Rincian klasifikasi': 1) Klasifikasi arsip fasilitatif, 2) Klasifikasi Arsip Substantif",
+  "edition": "Ditjen Bimas Islam printing, 2011 (printed pages 35-67)"
+ },
+ "code_format": "Two capital letters for the main subject (pokok masalah), then a two-digit sub-subject from 00 (sub masalah) and a sub-sub-subject from 1 (sub-sub masalah), joined by dots: PP.00.5. How a letter number combines it with other parts is set by the Kemenag tata naskah dinas (PMA 12/2026), not by this classification.",
+ "transcription": "Read on the page images of a 100-dpi scan; headings as printed with word spacing normalised and words split over two lines joined. Descriptions only for PP.",
+ "retention": null,
+ "codes": [
+  {
+   "code": "KU",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "KEUANGAN",
+   "children": 6,
+   "page": 41
+  },
+  {
+   "code": "KU.00",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "RENCANA DAN PENYUSUNAN ANGGARAN",
+   "children": 3,
+   "page": 41
+  },
+  {
+   "code": "KU.00.1",
+   "level": 3,
+   "parent": "KU.00",
+   "group": "fasilitatif",
+   "label": "RENCANA ANGGARAN",
+   "children": 0,
+   "page": 41
+  },
+  {
+   "code": "KU.00.2",
+   "level": 3,
+   "parent": "KU.00",
+   "group": "fasilitatif",
+   "label": "PENYUSUNAN ANGGARAN",
+   "children": 0,
+   "page": 42
+  },
+  {
+   "code": "KU.00.3",
+   "level": 3,
+   "parent": "KU.00",
+   "group": "fasilitatif",
+   "label": "NON BUDGETER",
+   "children": 0,
+   "page": 42
+  },
+  {
+   "code": "KU.01",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "BELANJA",
+   "children": 2,
+   "page": 42
+  },
+  {
+   "code": "KU.01.1",
+   "level": 3,
+   "parent": "KU.01",
+   "group": "fasilitatif",
+   "label": "Surat Permintaan Pembayaran",
+   "children": 0,
+   "page": 42
+  },
+  {
+   "code": "KU.01.2",
+   "level": 3,
+   "parent": "KU.01",
+   "group": "fasilitatif",
+   "label": "SPJ",
+   "children": 0,
+   "page": 43
+  },
+  {
+   "code": "KU.02",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "SPJ",
+   "children": 2,
+   "page": 43
+  },
+  {
+   "code": "KU.02.1",
+   "level": 3,
+   "parent": "KU.02",
+   "group": "fasilitatif",
+   "label": "SPJ APBN",
+   "children": 0,
+   "page": 43
+  },
+  {
+   "code": "KU.02.2",
+   "level": 3,
+   "parent": "KU.02",
+   "group": "fasilitatif",
+   "label": "SPJ NON BUDGETER",
+   "children": 0,
+   "page": 43
+  },
+  {
+   "code": "KU.03",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "PENDAPATAN NEGARA",
+   "children": 2,
+   "page": 43
+  },
+  {
+   "code": "KU.03.1",
+   "level": 3,
+   "parent": "KU.03",
+   "group": "fasilitatif",
+   "label": "PAJAK",
+   "children": 0,
+   "page": 43
+  },
+  {
+   "code": "KU.03.2",
+   "level": 3,
+   "parent": "KU.03",
+   "group": "fasilitatif",
+   "label": "BUKAN PAJAK",
+   "children": 0,
+   "page": 44
+  },
+  {
+   "code": "KU.04",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "PERBANKAN",
+   "children": 2,
+   "page": 44
+  },
+  {
+   "code": "KU.04.1",
+   "level": 3,
+   "parent": "KU.04",
+   "group": "fasilitatif",
+   "label": "VALUTA ASING/TRANSFER",
+   "children": 0,
+   "page": 44
+  },
+  {
+   "code": "KU.04.2",
+   "level": 3,
+   "parent": "KU.04",
+   "group": "fasilitatif",
+   "label": "SURAT-SURAT YANG BERKENAAN DENGAN SALDO REKENING KORAN YANG ADA PADA BANK.",
+   "children": 0,
+   "page": 44
+  },
+  {
+   "code": "KU.05",
+   "level": 2,
+   "parent": "KU",
+   "group": "fasilitatif",
+   "label": "SUMBANGAN/BANTUAN",
+   "children": 0,
+   "page": 44
+  },
+  {
+   "code": "KP",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "KEPEGAWAIAN",
+   "children": 10,
+   "page": 45
+  },
+  {
+   "code": "KP.00",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "PENGADAAN",
+   "children": 3,
+   "page": 45
+  },
+  {
+   "code": "KP.00.1",
+   "level": 3,
+   "parent": "KP.00",
+   "group": "fasilitatif",
+   "label": "FORMASI",
+   "children": 0,
+   "page": 45
+  },
+  {
+   "code": "KP.00.2",
+   "level": 3,
+   "parent": "KP.00",
+   "group": "fasilitatif",
+   "label": "PENERIMAAN",
+   "children": 0,
+   "page": 45
+  },
+  {
+   "code": "KP.00.3",
+   "level": 3,
+   "parent": "KP.00",
+   "group": "fasilitatif",
+   "label": "PENGANGKATAN",
+   "children": 0,
+   "page": 45
+  },
+  {
+   "code": "KP.01",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "TATA USAHA KEPEGAWAIAN",
+   "children": 2,
+   "page": 45
+  },
+  {
+   "code": "KP.01.1",
+   "level": 3,
+   "parent": "KP.01",
+   "group": "fasilitatif",
+   "label": "IZIN/DISPENSASI",
+   "children": 0,
+   "page": 45
+  },
+  {
+   "code": "KP.01.2",
+   "level": 3,
+   "parent": "KP.01",
+   "group": "fasilitatif",
+   "label": "KETERANGAN",
+   "children": 0,
+   "page": 46
+  },
+  {
+   "code": "KP.02",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "PENDIDIKAN DAN PELATIHAN",
+   "children": 3,
+   "page": 46
+  },
+  {
+   "code": "KP.02.1",
+   "level": 3,
+   "parent": "KP.02",
+   "group": "fasilitatif",
+   "label": "DIKLAT PRAJABATAN",
+   "children": 0,
+   "page": 46
+  },
+  {
+   "code": "KP.02.2",
+   "level": 3,
+   "parent": "KP.02",
+   "group": "fasilitatif",
+   "label": "DIKLAT DALAM JABATAN",
+   "children": 0,
+   "page": 46
+  },
+  {
+   "code": "KP.02.3",
+   "level": 3,
+   "parent": "KP.02",
+   "group": "fasilitatif",
+   "label": "LATIHAN KURSUS",
+   "children": 0,
+   "page": 48
+  },
+  {
+   "code": "KP.03",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "KORPRI",
+   "children": 0,
+   "page": 49
+  },
+  {
+   "code": "KP.04",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "PENILAIAN DAN HUKUMAN",
+   "children": 2,
+   "page": 49
+  },
+  {
+   "code": "KP.04.1",
+   "level": 3,
+   "parent": "KP.04",
+   "group": "fasilitatif",
+   "label": "PENILAIAN",
+   "children": 0,
+   "page": 49
+  },
+  {
+   "code": "KP.04.2",
+   "level": 3,
+   "parent": "KP.04",
+   "group": "fasilitatif",
+   "label": "HUKUMAN",
+   "children": 0,
+   "page": 49
+  },
+  {
+   "code": "KP.05",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "SCREENING",
+   "children": 0,
+   "page": 50
+  },
+  {
+   "code": "KP.06",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "PEMBINAAN MENTAL",
+   "children": 0,
+   "page": 50
+  },
+  {
+   "code": "KP.07",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "MUTASI",
+   "children": 6,
+   "page": 50
+  },
+  {
+   "code": "KP.07.1",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "KEPANGKATAN",
+   "children": 0,
+   "page": 50
+  },
+  {
+   "code": "KP.07.2",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "KENAIKAN GAJI BERKALA",
+   "children": 0,
+   "page": 50
+  },
+  {
+   "code": "KP.07.3",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "PENYESUAIN MASA KERJA",
+   "children": 0,
+   "page": 50
+  },
+  {
+   "code": "KP.07.4",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "PENYESUAIAN TUNJANGAN KELUARGA",
+   "children": 0,
+   "page": 51
+  },
+  {
+   "code": "KP.07.5",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "ALIH TUGAS",
+   "children": 0,
+   "page": 51
+  },
+  {
+   "code": "KP.07.6",
+   "level": 3,
+   "parent": "KP.07",
+   "group": "fasilitatif",
+   "label": "JABATAN STRUKTURAL/FUNGSIONAL",
+   "children": 0,
+   "page": 51
+  },
+  {
+   "code": "KP.08",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "KESEJAHTERAAN",
+   "children": 8,
+   "page": 51
+  },
+  {
+   "code": "KP.08.1",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "KESEHATAN",
+   "children": 0,
+   "page": 51
+  },
+  {
+   "code": "KP.08.2",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "CUTI",
+   "children": 0,
+   "page": 51
+  },
+  {
+   "code": "KP.08.3",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "REKREASI",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.08.4",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "BANTUAN/SANTUAN SOSIAL",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.08.5",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "KOPERASI",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.08.6",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "PERUMAHAN",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.08.7",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "ANTAR JEMPUT/TRANSPORTASI",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.08.8",
+   "level": 3,
+   "parent": "KP.08",
+   "group": "fasilitatif",
+   "label": "PENGHARGAAN",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "KP.09",
+   "level": 2,
+   "parent": "KP",
+   "group": "fasilitatif",
+   "label": "PEMUTUSAN HUBUNGAN KERJA",
+   "children": 0,
+   "page": 52
+  },
+  {
+   "code": "OT",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Organisasi dan Tatalaksana",
+   "children": 2,
+   "page": 53
+  },
+  {
+   "code": "OT.00",
+   "level": 2,
+   "parent": "OT",
+   "group": "fasilitatif",
+   "label": "ORGANISASI",
+   "children": 0,
+   "page": 53
+  },
+  {
+   "code": "OT.01",
+   "level": 2,
+   "parent": "OT",
+   "group": "fasilitatif",
+   "label": "TATALAKSANA",
+   "children": 4,
+   "page": 53
+  },
+  {
+   "code": "OT.01.1",
+   "level": 3,
+   "parent": "OT.01",
+   "group": "fasilitatif",
+   "label": "PERENCANAAN",
+   "children": 0,
+   "page": 53
+  },
+  {
+   "code": "OT.01.2",
+   "level": 3,
+   "parent": "OT.01",
+   "group": "fasilitatif",
+   "label": "LAPORAN",
+   "children": 0,
+   "page": 53
+  },
+  {
+   "code": "OT.01.3",
+   "level": 3,
+   "parent": "OT.01",
+   "group": "fasilitatif",
+   "label": "PENYUSUNAN PROSEDUR KERJA",
+   "children": 0,
+   "page": 53
+  },
+  {
+   "code": "OT.01.4",
+   "level": 3,
+   "parent": "OT.01",
+   "group": "fasilitatif",
+   "label": "PELAYANAN MASYARAKAT",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Hukum",
+   "children": 5,
+   "page": 54
+  },
+  {
+   "code": "HK.00",
+   "level": 2,
+   "parent": "HK",
+   "group": "fasilitatif",
+   "label": "PERATURAN PERUNDANG-UNDANGAN",
+   "children": 9,
+   "page": 54
+  },
+  {
+   "code": "HK.00.1",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Undang-Undang termasuk perpu",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.2",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Peraturan Pemerintah",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.3",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Keputusan Presiden, Instruksi Presiden",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.4",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Peraturan Menteri, Instruksi Menteri",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.5",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Keputusan Menteri, Pimpinan Unit Eselon I",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.6",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "SKB Menteri-Menteri, Pimpinan Unit Eselon I/II",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.7",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Edaran Menteri/Pimpinan Unit Eselon I/II",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.8",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Peraturan Kantor Wilayah Kementerian Agama Provinsi dan Kantor Kementerian Agama Kabupaten/Kota",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.00.9",
+   "level": 3,
+   "parent": "HK.00",
+   "group": "fasilitatif",
+   "label": "Peraturan PEMDA Tk. I/PEMDA Tk. II",
+   "children": 0,
+   "page": 54
+  },
+  {
+   "code": "HK.01",
+   "level": 2,
+   "parent": "HK",
+   "group": "fasilitatif",
+   "label": "PIDANA",
+   "children": 2,
+   "page": 55
+  },
+  {
+   "code": "HK.01.1",
+   "level": 3,
+   "parent": "HK.01",
+   "group": "fasilitatif",
+   "label": "PENCURIAN",
+   "children": 0,
+   "page": 55
+  },
+  {
+   "code": "HK.01.2",
+   "level": 3,
+   "parent": "HK.01",
+   "group": "fasilitatif",
+   "label": "KORUPSI",
+   "children": 0,
+   "page": 55
+  },
+  {
+   "code": "HK.02",
+   "level": 2,
+   "parent": "HK",
+   "group": "fasilitatif",
+   "label": "PERDATA",
+   "children": 1,
+   "page": 55
+  },
+  {
+   "code": "HK.02.1",
+   "level": 3,
+   "parent": "HK.02",
+   "group": "fasilitatif",
+   "label": "PERIKATAN",
+   "children": 0,
+   "page": 55
+  },
+  {
+   "code": "HK.03",
+   "level": 2,
+   "parent": "HK",
+   "group": "fasilitatif",
+   "label": "HUKUM AGAMA",
+   "children": 3,
+   "page": 55
+  },
+  {
+   "code": "HK.03.1",
+   "level": 3,
+   "parent": "HK.03",
+   "group": "fasilitatif",
+   "label": "FATWA",
+   "children": 0,
+   "page": 55
+  },
+  {
+   "code": "HK.03.2",
+   "level": 3,
+   "parent": "HK.03",
+   "group": "fasilitatif",
+   "label": "RUKYAT/HISAB",
+   "children": 0,
+   "page": 55
+  },
+  {
+   "code": "HK.03.3",
+   "level": 3,
+   "parent": "HK.03",
+   "group": "fasilitatif",
+   "label": "HARI BESAR AGAMA",
+   "children": 0,
+   "page": 56
+  },
+  {
+   "code": "HK.04",
+   "level": 2,
+   "parent": "HK",
+   "group": "fasilitatif",
+   "label": "BANTUAN HUKUM",
+   "children": 4,
+   "page": 56
+  },
+  {
+   "code": "HK.04.1",
+   "level": 3,
+   "parent": "HK.04",
+   "group": "fasilitatif",
+   "label": "KASUS HUKUM PIDANA",
+   "children": 0,
+   "page": 56
+  },
+  {
+   "code": "HK.04.2",
+   "level": 3,
+   "parent": "HK.04",
+   "group": "fasilitatif",
+   "label": "KASUS HUKUM PERDATA",
+   "children": 0,
+   "page": 56
+  },
+  {
+   "code": "HK.04.3",
+   "level": 3,
+   "parent": "HK.04",
+   "group": "fasilitatif",
+   "label": "Kasus Hukum Tata Usaha Negara (TUN)",
+   "children": 0,
+   "page": 56
+  },
+  {
+   "code": "HK.04.4",
+   "level": 3,
+   "parent": "HK.04",
+   "group": "fasilitatif",
+   "label": "PENELAAHAN HUKUM",
+   "children": 0,
+   "page": 57
+  },
+  {
+   "code": "HM",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Kehumasan",
+   "children": 4,
+   "page": 57
+  },
+  {
+   "code": "HM.00",
+   "level": 2,
+   "parent": "HM",
+   "group": "fasilitatif",
+   "label": "PENERANGAN",
+   "children": 0,
+   "page": 57
+  },
+  {
+   "code": "HM.01",
+   "level": 2,
+   "parent": "HM",
+   "group": "fasilitatif",
+   "label": "HUBUNGAN",
+   "children": 0,
+   "page": 57
+  },
+  {
+   "code": "HM.02",
+   "level": 2,
+   "parent": "HM",
+   "group": "fasilitatif",
+   "label": "DOKUMENTASI DAN KEPUSTAKAAN",
+   "children": 2,
+   "page": 57
+  },
+  {
+   "code": "HM.02.1",
+   "level": 3,
+   "parent": "HM.02",
+   "group": "fasilitatif",
+   "label": "DOKUMENTASI",
+   "children": 0,
+   "page": 57
+  },
+  {
+   "code": "HM.02.2",
+   "level": 3,
+   "parent": "HM.02",
+   "group": "fasilitatif",
+   "label": "KEPUSTAKAAN",
+   "children": 0,
+   "page": 58
+  },
+  {
+   "code": "HM.03",
+   "level": 2,
+   "parent": "HM",
+   "group": "fasilitatif",
+   "label": "KEPROTOKOLAN",
+   "children": 0,
+   "page": 58
+  },
+  {
+   "code": "KS",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Kesekretariatan",
+   "children": 3,
+   "page": 58
+  },
+  {
+   "code": "KS.00",
+   "level": 2,
+   "parent": "KS",
+   "group": "fasilitatif",
+   "label": "KERUMAHTANGGAAN",
+   "children": 0,
+   "page": 58
+  },
+  {
+   "code": "KS.01",
+   "level": 2,
+   "parent": "KS",
+   "group": "fasilitatif",
+   "label": "PERLENGKAPAN",
+   "children": 7,
+   "page": 58
+  },
+  {
+   "code": "KS.01.1",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "GEDUNG",
+   "children": 0,
+   "page": 58
+  },
+  {
+   "code": "KS.01.2",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "ALAT KANTOR",
+   "children": 0,
+   "page": 59
+  },
+  {
+   "code": "KS.01.3",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "MESIN KANTOR/ALAT-ALAT ELEKTRONIK",
+   "children": 0,
+   "page": 59
+  },
+  {
+   "code": "KS.01.4",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "PERABOT KANTOR",
+   "children": 0,
+   "page": 60
+  },
+  {
+   "code": "KS.01.5",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "KENDARAAN",
+   "children": 0,
+   "page": 60
+  },
+  {
+   "code": "KS.01.6",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "INVENTARIS PERLENGKAPAN",
+   "children": 0,
+   "page": 60
+  },
+  {
+   "code": "KS.01.7",
+   "level": 3,
+   "parent": "KS.01",
+   "group": "fasilitatif",
+   "label": "PENAWARAN UMUM",
+   "children": 0,
+   "page": 60
+  },
+  {
+   "code": "KS.02",
+   "level": 2,
+   "parent": "KS",
+   "group": "fasilitatif",
+   "label": "KETATAUSAHAAN",
+   "children": 0,
+   "page": 60
+  },
+  {
+   "code": "TL",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Penelitian",
+   "children": 4,
+   "page": 61
+  },
+  {
+   "code": "TL.00",
+   "level": 2,
+   "parent": "TL",
+   "group": "fasilitatif",
+   "label": "PENELITIAN PENDIDIKAN",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "TL.01",
+   "level": 2,
+   "parent": "TL",
+   "group": "fasilitatif",
+   "label": "PENELITIAN KEAGAMAAN",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "TL.02",
+   "level": 2,
+   "parent": "TL",
+   "group": "fasilitatif",
+   "label": "PENELITIAN LEKTUR AGAMA",
+   "children": 2,
+   "page": 61
+  },
+  {
+   "code": "TL.02.1",
+   "level": 3,
+   "parent": "TL.02",
+   "group": "fasilitatif",
+   "label": "Surat-surat yang berhubungan dengan penelitian atas penerbitan, import dan penyebaran kitab-kitab suci agama",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "TL.02.2",
+   "level": 3,
+   "parent": "TL.02",
+   "group": "fasilitatif",
+   "label": "PENELITIAN BUKU-BUKU AGAMA",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "TL.03",
+   "level": 2,
+   "parent": "TL",
+   "group": "fasilitatif",
+   "label": "PENGEMBANGAN PENELITIAN",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "PS",
+   "level": 1,
+   "parent": null,
+   "group": "fasilitatif",
+   "label": "Pengawasan",
+   "children": 4,
+   "page": 61
+  },
+  {
+   "code": "PS.00",
+   "level": 2,
+   "parent": "PS",
+   "group": "fasilitatif",
+   "label": "ADMINISTRASI UMUM",
+   "children": 0,
+   "page": 61
+  },
+  {
+   "code": "PS.01",
+   "level": 2,
+   "parent": "PS",
+   "group": "fasilitatif",
+   "label": "TUGAS UMUM",
+   "children": 0,
+   "page": 62
+  },
+  {
+   "code": "PS.02",
+   "level": 2,
+   "parent": "PS",
+   "group": "fasilitatif",
+   "label": "PROYEK PEMBANGUNAN",
+   "children": 2,
+   "page": 62
+  },
+  {
+   "code": "PS.02.1",
+   "level": 3,
+   "parent": "PS.02",
+   "group": "fasilitatif",
+   "label": "FISIK",
+   "children": 0,
+   "page": 62
+  },
+  {
+   "code": "PS.02.2",
+   "level": 3,
+   "parent": "PS.02",
+   "group": "fasilitatif",
+   "label": "NON FISIK",
+   "children": 0,
+   "page": 62
+  },
+  {
+   "code": "PS.03",
+   "level": 2,
+   "parent": "PS",
+   "group": "fasilitatif",
+   "label": "PENGAWASAN EKSTERNAL",
+   "children": 4,
+   "page": 62
+  },
+  {
+   "code": "PS.03.1",
+   "level": 3,
+   "parent": "PS.03",
+   "group": "fasilitatif",
+   "label": "BPK RI",
+   "children": 0,
+   "page": 62
+  },
+  {
+   "code": "PS.03.2",
+   "level": 3,
+   "parent": "PS.03",
+   "group": "fasilitatif",
+   "label": "BADAN PENGAWASAN KEUANGAN DAN PEMBANGUNAN (BPKP)",
+   "children": 0,
+   "page": 63
+  },
+  {
+   "code": "PS.03.3",
+   "level": 3,
+   "parent": "PS.03",
+   "group": "fasilitatif",
+   "label": "PENGADUAN MASYARAKAT",
+   "children": 0,
+   "page": 63
+  },
+  {
+   "code": "PS.03.4",
+   "level": 3,
+   "parent": "PS.03",
+   "group": "fasilitatif",
+   "label": "Pengaduan Masyarakat (non TP 5000)",
+   "children": 0,
+   "page": 63
+  },
+  {
+   "code": "PW",
+   "level": 1,
+   "parent": null,
+   "group": "substantif",
+   "label": "PERKAWINAN",
+   "children": 3,
+   "page": 63
+  },
+  {
+   "code": "PW.00",
+   "level": 2,
+   "parent": "PW",
+   "group": "substantif",
+   "label": "PENYULUHAN",
+   "children": 0,
+   "page": 63
+  },
+  {
+   "code": "PW.01",
+   "level": 2,
+   "parent": "PW",
+   "group": "substantif",
+   "label": "PERKAWINAN",
+   "children": 0,
+   "page": 63
+  },
+  {
+   "code": "PW.02",
+   "level": 2,
+   "parent": "PW",
+   "group": "substantif",
+   "label": "CAMPURAN",
+   "children": 0,
+   "page": 64
+  },
+  {
+   "code": "HJ",
+   "level": 1,
+   "parent": null,
+   "group": "substantif",
+   "label": "HAJI",
+   "children": 10,
+   "page": 64
+  },
+  {
+   "code": "HJ.00",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "CALON HAJI",
+   "children": 0,
+   "page": 64
+  },
+  {
+   "code": "HJ.01",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "BIMBINGAN",
+   "children": 0,
+   "page": 64
+  },
+  {
+   "code": "HJ.02",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "PETUGAS HAJI",
+   "children": 0,
+   "page": 64
+  },
+  {
+   "code": "HJ.03",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "ONGKOS NAIK HAJI",
+   "children": 0,
+   "page": 65
+  },
+  {
+   "code": "HJ.04",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "JEMAAH HAJI",
+   "children": 0,
+   "page": 65
+  },
+  {
+   "code": "HJ.05",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "ANGKUTAN",
+   "children": 0,
+   "page": 65
+  },
+  {
+   "code": "HJ.06",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "PENGASRAMAAN",
+   "children": 0,
+   "page": 65
+  },
+  {
+   "code": "HJ.07",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "PEMBEKALAN",
+   "children": 0,
+   "page": 65
+  },
+  {
+   "code": "HJ.08",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "DISPENSASI / REKOMENDASI KHUSUS",
+   "children": 0,
+   "page": 66
+  },
+  {
+   "code": "HJ.09",
+   "level": 2,
+   "parent": "HJ",
+   "group": "substantif",
+   "label": "UMROH",
+   "children": 0,
+   "page": 66
+  },
+  {
+   "code": "BA",
+   "level": 1,
+   "parent": null,
+   "group": "substantif",
+   "label": "PEMBINAAN AGAMA",
+   "children": 6,
+   "page": 66
+  },
+  {
+   "code": "BA.00",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "PENYULUHAN",
+   "children": 0,
+   "page": 66
+  },
+  {
+   "code": "BA.01",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "BIMBINGAN",
+   "children": 2,
+   "page": 67
+  },
+  {
+   "code": "BA.01.1",
+   "level": 3,
+   "parent": "BA.01",
+   "group": "substantif",
+   "label": "LEMBAGA KEAGAMAAN",
+   "children": 0,
+   "page": 67
+  },
+  {
+   "code": "BA.01.2",
+   "level": 3,
+   "parent": "BA.01",
+   "group": "substantif",
+   "label": "ALIRAN KEROHANIAN/KEAGAMAAN",
+   "children": 0,
+   "page": 67
+  },
+  {
+   "code": "BA.02",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "KERUKUNAN HIDUP BERAGAMA",
+   "children": 0,
+   "page": 67
+  },
+  {
+   "code": "BA.03",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "IBADAH DAN IBADAH SOSIAL",
+   "children": 2,
+   "page": 68
+  },
+  {
+   "code": "BA.03.1",
+   "level": 3,
+   "parent": "BA.03",
+   "group": "substantif",
+   "label": "IBADAH",
+   "children": 0,
+   "page": 68
+  },
+  {
+   "code": "BA.03.2",
+   "level": 3,
+   "parent": "BA.03",
+   "group": "substantif",
+   "label": "IBADAH SOSIAL",
+   "children": 0,
+   "page": 68
+  },
+  {
+   "code": "BA.04",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "PENGEMBANGAN KEAGAMAAN",
+   "children": 0,
+   "page": 68
+  },
+  {
+   "code": "BA.05",
+   "level": 2,
+   "parent": "BA",
+   "group": "substantif",
+   "label": "ROHANIAWAN",
+   "children": 0,
+   "page": 68
+  },
+  {
+   "code": "PP",
+   "level": 1,
+   "parent": null,
+   "group": "substantif",
+   "label": "PENDIDIKAN DAN PENGAJARAN",
+   "children": 8,
+   "page": 69
+  },
+  {
+   "code": "PP.00",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "KURIKULUM, TENAGA EDUKATIF DAN SARANA",
+   "children": 11,
+   "page": 69
+  },
+  {
+   "code": "PP.00.1",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "SEKOLAH UMUM TINGKAT TAMAN KANAK-KANAK DAN SEKOLAH DASAR (TK DAN SD).",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada TK dan SD serta masalah - masalah yang menyangkut siswa.",
+   "children": 0,
+   "page": 69
+  },
+  {
+   "code": "PP.00.2",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "SEKOLAH LANJUTAN TINGKAT PERTAMA (SLTP)",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada tingkat SLTP serta masalah - masalah yang menyangkut siswa.",
+   "children": 0,
+   "page": 69
+  },
+  {
+   "code": "PP.00.3",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "SEKOLAH LANJUTAN TINGKAT ATAS (SLTA).",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dari bantuan pada tingkat SLTA serta masalah - masalah yang menyangkut siswa.",
+   "children": 0,
+   "page": 69
+  },
+  {
+   "code": "PP.00.4",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "RAUDHATUL ATHFAL DAN MADRASAH IBTIDAIYAH",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut siswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada perguruan agama tingkat RA dan Madrasah Ibtidaiyah (prasekolah dan pratama).",
+   "children": 0,
+   "page": 70
+  },
+  {
+   "code": "PP.00.5",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "MADRASAH TSANAWIYAH",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut siswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada Madrasah Tsanawiyah (menengah pertama).",
+   "children": 0,
+   "page": 70
+  },
+  {
+   "code": "PP.00.6",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "MADRASAH ALIYAH",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut siswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada Madrasah Aliyah baik Madrasah maupun PGA.",
+   "children": 0,
+   "page": 70
+  },
+  {
+   "code": "PP.00.7",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "PONDOK PESANTREN",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut santri, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada pondok pesantren.",
+   "children": 0,
+   "page": 70
+  },
+  {
+   "code": "PP.00.8",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "MADRASAH DINIYAH",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut mahasiswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran, termasuk subsidi dan bantuan pada madrasah diniyah.",
+   "children": 0,
+   "page": 70
+  },
+  {
+   "code": "PP.00.9",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "PERGURUAN TINGGI AGAMA",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut mahasiswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran termasuk subsidi dan bantuan pada perguruan tinggi agama termasuk program pasca purna sarjana.",
+   "children": 0,
+   "page": 71
+  },
+  {
+   "code": "PP.00.10",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "PERGURUAN TINGGI UMUM",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut mahasiswa, kurikulum, tenaga edukatif, sarana pendidikan dan pengajaran, termasuk subsidi dan bantuan pada perguruan tinggi umum termasuk program pasca purna sarjana.",
+   "children": 0,
+   "page": 71
+  },
+  {
+   "code": "PP.00.11",
+   "level": 3,
+   "parent": "PP.00",
+   "group": "substantif",
+   "label": "PENGEMBANGAN PENDIDIKAN",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah pengembangan kurikulum, tenaga edukatif dan sarana pendidikan di lingkungan Kementerian Agama. Ruang ini juga untuk menampung masalah PP 00.1 s/d PP 00.11 yang termuat secara kolektif dalam satu surat.",
+   "children": 0,
+   "page": 71
+  },
+  {
+   "code": "PP.01",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "EVALUASI DAN IJAZAH",
+   "children": 2,
+   "page": 71
+  },
+  {
+   "code": "PP.01.1",
+   "level": 3,
+   "parent": "PP.01",
+   "group": "substantif",
+   "label": "PENDIDIKAN AGAMA",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut soal evaluasi/ujian dan ijazah dari tingkat TK/RA. MI, MTsN, MA, Diniyah, Pondok Pesantren sampai Perguruan Tinggi Agama.",
+   "children": 0,
+   "page": 71
+  },
+  {
+   "code": "PP.01.2",
+   "level": 3,
+   "parent": "PP.01",
+   "group": "substantif",
+   "label": "PENDIDIKAN UMUM",
+   "description": "Surat-surat yang berkenaan dengan masalah-masalah yang menyangkut soal evaluasi/ujian dan ijazah tingkat TK, SD, SLTP, SLTA, dan perguruan tinggi umum.",
+   "children": 0,
+   "page": 72
+  },
+  {
+   "code": "PP.02",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "KEPENILIKAN, KEPENGAWASAN DAN PEMBINAAN",
+   "children": 3,
+   "page": 72
+  },
+  {
+   "code": "PP.02.1",
+   "level": 3,
+   "parent": "PP.02",
+   "group": "substantif",
+   "label": "KEPENILIKAN",
+   "description": "Surat.-surat yang berkenaan dengan kegiatan kepenilikan pada TK/RA, SD/Ibtidaiyah dan Diniyah Awaliyah",
+   "children": 0,
+   "page": 72
+  },
+  {
+   "code": "PP.02.2",
+   "level": 3,
+   "parent": "PP.02",
+   "group": "substantif",
+   "label": "KEPENGAWASAN",
+   "description": "Surat-surat yang berkenaan dengan kepengawasan pada SLTP/Tsanawiyah, SLTA/Aliyah, pondok pesantren dan Diniyah Wustho.",
+   "children": 0,
+   "page": 72
+  },
+  {
+   "code": "PP.02.3",
+   "level": 3,
+   "parent": "PP.02",
+   "group": "substantif",
+   "label": "PEMBINAAN",
+   "description": "Surat-surat yang berkenaan dengan kegiatan pembinaan pada perguruan tinggi agama dan perguruan tinggi umum di bidang keagamaan.",
+   "children": 0,
+   "page": 72
+  },
+  {
+   "code": "PP.03",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "KELEMBAGAAN",
+   "children": 2,
+   "page": 72
+  },
+  {
+   "code": "PP.03.1",
+   "level": 3,
+   "parent": "PP.03",
+   "group": "substantif",
+   "label": "ORGANISASI",
+   "description": "Surat-surat yang menyangkut masalah organisasi intra maupun ekstra sekolah/siswa/mahasiswa/guru maupun orang tua murid. Contoh: OSIS, MENWA, POMD, PGRI, Musyawarah guru mata pelajaran (MGMP) PAK, Kelompok Kerja Guru (KKG) dan sebagainya.",
+   "children": 0,
+   "page": 72
+  },
+  {
+   "code": "PP.03.2",
+   "level": 3,
+   "parent": "PP.03",
+   "group": "substantif",
+   "label": "PENGEMBANGAN",
+   "description": "Surat-surat yang menyangkut masalah pengembangan, relokasi, fisial/kelas jauh, perubahan/persamaan/penyesuaian status swasta-negeri pada perguruan agama.",
+   "children": 0,
+   "page": 73
+  },
+  {
+   "code": "PP.04",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "BEASISWA",
+   "description": "Surat-surat yang berkenaan dengan pemberian beasiswa baik dari pemerintah, swasta maupun dan luar negeri, termasuk anak asuh.",
+   "children": 0,
+   "page": 73
+  },
+  {
+   "code": "PP.05",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "SUMBANGAN",
+   "description": "Surat-surat yang berkenaan dengan:",
+   "items": [
+    "uang sekolah",
+    "uang ujian dan lain-lain yang sejenis."
+   ],
+   "children": 0,
+   "page": 73
+  },
+  {
+   "code": "PP.06",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "PENGABDIAN",
+   "description": "Surat-surat yang berkenaan dengan pengabdian terhadap masyarakat seperti:",
+   "items": [
+    "KKN (Kuliah Kerja Nyata)",
+    "Butsi (Badan Usaha Tenaga Sukarela Indonesia) dan kegiatan - kegiatan ektra kurikuler lainnya."
+   ],
+   "children": 0,
+   "page": 73
+  },
+  {
+   "code": "PP.07",
+   "level": 2,
+   "parent": "PP",
+   "group": "substantif",
+   "label": "PERIZINAN",
+   "description": "Surat-surat yang menyangkut masalah perizinan belajar/mengajar bagi lembaga/instansi/orang Indonesia ke luar negeri.",
+   "children": 0,
+   "page": 73
+  }
+ ],
+ "errata": [
+  {
+   "code": "PS.03.4",
+   "page": 63,
+   "printed": "1.4",
+   "status": "resolved",
+   "reason": "printed '1.4 Pengaduan Masyarakat (non TP 5000)' right after 03.3 PENGADUAN MASYARAKAT under 03 PENGAWASAN EKSTERNAL; the structure gives 03.4"
+  },
+  {
+   "code": "TL.02.1",
+   "page": 61,
+   "printed": "02.1 Surat-surat yang berhubungan dengan …",
+   "status": "kept_as_printed",
+   "reason": "no heading is printed for 02.1; the description stands in for it"
+  },
+  {
+   "code": "KP.07.3",
+   "page": 50,
+   "printed": "PENYESUAIN",
+   "status": "kept_as_printed",
+   "reason": "'PENYESUAIN' for 'PENYESUAIAN' (07.4 prints PENYESUAIAN)"
+  },
+  {
+   "code": "PP.02",
+   "page": 72,
+   "printed": "KEPENILIKAN",
+   "status": "unresolved",
+   "reason": "'KEPENILIKAN' in PP.02 and PP.02.1 (and in the description of PP.02.1); possibly 'KEPEMILIKAN', kept as printed"
+  },
+  {
+   "code": "PP.00.3",
+   "page": 69,
+   "printed": "subsidi dari bantuan",
+   "status": "kept_as_printed",
+   "reason": "description prints 'dari' where the sibling descriptions print 'subsidi dan bantuan'"
+  },
+  {
+   "code": "PP.00.8",
+   "page": 70,
+   "printed": "mahasiswa",
+   "status": "kept_as_printed",
+   "reason": "the description of MADRASAH DINIYAH speaks of 'mahasiswa'"
+  }
+ ]
+}
