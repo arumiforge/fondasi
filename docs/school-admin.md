@@ -96,8 +96,8 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ADM-24 | Surat masuk dan keluar | Letter register, automatic letter numbers, templates with letterhead, signature by the official, QR verification page, archive | TU, kepala sekolah | P | `klasifikasi-arsip` (F-043), `web-baseline.md` §11 (A4/F4, QR) | Inti | Pr P-01 |
 | ADM-25 | Kepegawaian | Staff attendance, leave and permits, duty letters (SK and surat tugas), file of each staff member | TU, kepala sekolah, guru | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Tambahan | usulan |
-| ADM-26 | Sarana dan prasarana | Inventory of rooms and goods, condition checks, borrowing and repairs | TU, wakasek sarpras | R | — | Tambahan | usulan |
-| ADM-27 | Perpustakaan | Catalogue, loans and returns, overdue notices, visit log | pustakawan, siswa, guru | P | — | Tambahan | usulan |
+| ADM-26 | Sarana dan prasarana | Inventory of rooms and goods, condition checks, borrowing and repairs; at public schools prepares the data for the regional government's asset application (Barang Milik Daerah), which stays the official record | TU, wakasek sarpras, guru (at SD) | R | `komponen-bosp` (purchases) | Lanjutan | La O-01 |
+| ADM-27 | Perpustakaan | Catalogue by ISBN scan, labels and barcodes, loans and returns, overdue notices, visit log, stock-taking, reports; help and guidance for teachers who run the library besides teaching | pustakawan, guru (at SD), siswa | P (loan history of children) | `komponen-bosp` (book share) | Lanjutan | La O-01 |
 | ADM-28 | Rapat dan notulen | Meeting invitations, attendance, minutes, decisions and who follows them up | kepala sekolah, guru | R | — | Tambahan | usulan |
 
 ### Keuangan
@@ -209,7 +209,7 @@ common and which are one vendor's idea.
 
 | ID | Date | Level, regency | Roles | Catalog IDs | Notes |
 | --- | --- | --- | --- | --- | --- |
-| — | | | | | none yet |
+| O-01 | 2026-11-29 | SD negeri (user's account of common practice) | guru | ADM-26, ADM-27 | Teachers often run the library and the asset records besides teaching: book list, catalogue, assets. Public schools already report assets in the regional government's asset application, but teachers still need guidance and an assistant to do it effectively, efficiently and fast. Library first, assets after. |
 
 ### Re — official documents
 

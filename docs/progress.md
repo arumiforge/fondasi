@@ -32,6 +32,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 | `pw/practical-thompson-r2to0p` | session data-round 8 | R-11 `atletik-rekor` (PR #36); PASI Kejurnas programmes (PR #37); `ekspor-dapodik` (PR #38); `referensi-dapodik` labels (PR #39) | all merged; session ended 2026-11-28 |
 | `pw/dazzling-curie-jk6us8` | session admin-catalog | F-040 `docs/school-admin.md`: school administration feature catalog (38 features, basis per source) | PR #41; filling deferred |
 | `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | Catalog follow-ups in parallel sub-agents: `skema-ptk`, `kebiasaan-anak-hebat`, `komponen-bosp`, `klasifikasi-arsip`, `asesmen-rapor` (each only its own `data/`, `sources/`, converter) | all five built; PR #42 |
+| `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | ADM-27 library for SD negeri (user: library first, assets later; assets in the pemda application): sub-agents `standar-perpustakaan`, `buku-teks` (SIBI ISBN list), research on classification, cataloguing and library books as BMD | in progress |
 | `pw/exciting-goldberg-mqpkx5` | akun-2 | R-18 support: `tools/checks/batas-wilayah.py` (coverage, areas, cross-regency arcs, `--big`, `--render`), docs/data.md "Using boundaries in apps", `fondasi-data` line. Does not touch the converter or `data/batas-wilayah/` | PR #29 merged |
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
