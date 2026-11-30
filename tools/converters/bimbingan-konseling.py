@@ -43,10 +43,14 @@ DOCS = {
     "p111": {
         "title": "Peraturan Menteri Pendidikan dan Kebudayaan Nomor 111 Tahun 2014 tentang Bimbingan dan Konseling pada "
                  "Pendidikan Dasar dan Pendidikan Menengah",
-        "date": "2014-10-08", "promulgated": "2014-10-14", "status": "berlaku (being reconceptualised, 2026)",
+        "date": "2014-10-08", "promulgated": "2014-10-14",
+        "status": "berlaku (JDIH Kemendikdasmen and peraturan.go.id, 2026-11-30: no amendment or revocation recorded; "
+                  "being reconceptualised, 2026)",
         "file": "Permendikbud_111_2014_Bimbingan_dan_Konseling.pdf",
         "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf",
-        "official": "https://peraturan.go.id/files/bn1544-2014.pdf (BN 2014/1544; unreachable from the cloud on 2026-11-29)",
+        "official": "https://peraturan.go.id/files/bn1544-2014.pdf (BN 2014/1544, body and Lampiran in one scan, 53 pages, "
+                    "43505683 bytes, sha256 17eafa64f634e120583f332b5290273a3bde41b1da86c8d2645f3ceed7c3534c, found by the "
+                    "R-23b browser run on 2026-11-30; not yet compared with this mirror)",
         "sha256": "5cea636ffc62f6787e8eed9235377e5894d71413fab49eaf9876f645fe21a5f4", "bytes": 64594, "pages": 7,
         "kept": True, "copy": "SALINAN (Biro Hukum dan Organisasi Kemendikbud), mirror",
     },

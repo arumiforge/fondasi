@@ -1506,11 +1506,11 @@
     "SMK"
    ],
    "doc_type": "Directorate letter (surat edaran/pemberitahuan direktur) with technical note",
-   "number": null,
+   "number": "KJ.02.02/B.III/1107/2025 (as cited by a journal and on Scribd copies; not seen on an official copy)",
    "issuer": "Direktorat Pelayanan Kesehatan Kelompok Rentan, Kementerian Kesehatan",
    "date_signed": "2025-07-10",
    "date_promulgated": null,
-   "status": "not obtained; existence supported by a journal reference and Scribd titles only",
+   "status": "not obtained; existence supported by a journal reference and Scribd titles only; not on any *.go.id host searched by the R-23b browser run (2026-11-30)",
    "revokes": [],
    "in_force_base": false,
    "operator": "Puskesmas / dinas kesehatan",
@@ -1542,7 +1542,8 @@
    ],
    "confidence": "low",
    "notes": [
-    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found."
+    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found.",
+    "R-23b browser run (2026-11-30): a web search limited to *.go.id for 'MMYS', 'Mini MindHEAR Youth Scale' and the letter number found only district news (Lumajang, Manggarai Barat, Jawa Timur) and a webinar page on lms.kemkes.go.id; the letter and its juknis are on no *.go.id host; copies exist only on Scribd and SlideShare (excluded). No *.go.id page names the developer or the licence of the MMYS; one non-government journal article cites a 'MindHEAR Institute' development report (not verified). keswa.kemkes.go.id, yankes.kemkes.go.id and Dinkes sites were not checked."
    ]
   },
   {
