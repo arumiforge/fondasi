@@ -3,134 +3,697 @@
  "agent": "lead (synthesis)",
  "about": "Candidate features of a counselling module (ADM-21) for SD/MI and SMP/MTs apps, derived from the other files of this set. Each feature lists the ids that support it in `basis` (`struktur:<key>` points into struktur-layanan.json). This is material for the review the user asked for (F-047), not a decision: nothing here binds an app until it is accepted into docs/school-admin.md.",
  "items": [
-  {"id": "FS-01", "title": "Peran BK menurut jenjang", "levels": ["SD", "MI", "SMP", "MTs"],
+  {
+   "id": "FS-01",
+   "title": "Peran BK menurut jenjang",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "The module sets roles per level instead of assuming every school has a guru BK. SD/MI: the guru kelas holds BK tasks for their class; a guru BK may serve one SD or a gugus of SD (shared counsellor across several schools). SMP/MTs: guru BK (ratio about 1:150-160, coordinator when more than one), guru wali per pupil, wali kelas per class, wakasek kesiswaan as coordinator of safety cases. One person may hold several roles in one school year.",
-   "roles": ["kepala sekolah", "guru BK", "guru kelas", "guru wali", "wali kelas", "wakasek kesiswaan"],
-   "sensitivity": "R", "priority": "Inti",
-   "basis": ["struktur:penyelenggara", "struktur:guru_wali", "RE-BSAN-P6-2026", "RE-BEBANKERJA-KM221-2025", "PN-01", "PN-02", "PN-13"],
-   "notes": ["Guru wali is hidden for SD/MI (KM 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar').", "A 'BK gugus' counsellor needs read access to several schools' BK records only, nothing else of those schools."]},
-  {"id": "FS-02", "title": "Asesmen kebutuhan peserta didik", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "kepala sekolah",
+    "guru BK",
+    "guru kelas",
+    "guru wali",
+    "wali kelas",
+    "wakasek kesiswaan"
+   ],
+   "sensitivity": "R",
+   "priority": "Inti",
+   "basis": [
+    "struktur:penyelenggara",
+    "struktur:guru_wali",
+    "RE-BSAN-P6-2026",
+    "RE-BEBANKERJA-KM221-2025",
+    "PN-01",
+    "PN-02",
+    "PN-13"
+   ],
+   "notes": [
+    "Guru wali is hidden for SD/MI (KM 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar').",
+    "A 'BK gugus' counsellor needs read access to several schools' BK records only, nothing else of those schools."
+   ]
+  },
+  {
+   "id": "FS-02",
+   "title": "Asesmen kebutuhan peserta didik",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Need assessment per class at the start of the year in the four bidang (pribadi, sosial, belajar, karier): Likert or checklist (AKPD/DCM-style) instruments the school is entitled to use, results per class and grade as share of pupils, item ranking per bidang. Sensitive items (family, home, health) are visible only to the guru BK (or guru kelas in SD without BK), and an individual tick on a high-risk item becomes a private follow-up task. Instrument name and version are stored with each round.",
-   "roles": ["guru BK", "guru kelas", "siswa"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["struktur:mekanisme_pengelolaan", "struktur:alokasi_waktu", "PN-03", "PN-04"]},
-  {"id": "FS-03", "title": "Program BK tahunan dan semesteran", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "guru kelas",
+    "siswa"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "struktur:mekanisme_pengelolaan",
+    "struktur:alokasi_waktu",
+    "PN-03",
+    "PN-04"
+   ]
+  },
+  {
+   "id": "FS-03",
+   "title": "Program BK tahunan dan semesteran",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Programme document with the official systematics (rasional, visi misi, deskripsi kebutuhan, tujuan, komponen, bidang, rencana operasional, tema/topik and RPLBK, evaluasi-pelaporan-tindak lanjut, anggaran), built from the need assessment. Time split per component with the official ranges per level as defaults the school adjusts (SD/MI layanan dasar 45-55%, SMP/MTs 35-45%, and so on). Calendar from the school's kalender pendidikan. A light one-page plan for SD class teachers.",
-   "roles": ["guru BK", "guru kelas", "kepala sekolah"],
-   "sensitivity": "R", "priority": "Inti",
-   "basis": ["struktur:sistematika_program", "struktur:alokasi_waktu", "struktur:komponen_layanan", "struktur:bidang_layanan", "PN-02"]},
-  {"id": "FS-04", "title": "Rencana dan jurnal layanan (RPLBK)", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "guru kelas",
+    "kepala sekolah"
+   ],
+   "sensitivity": "R",
+   "priority": "Inti",
+   "basis": [
+    "struktur:sistematika_program",
+    "struktur:alokasi_waktu",
+    "struktur:komponen_layanan",
+    "struktur:bidang_layanan",
+    "PN-02"
+   ]
+  },
+  {
+   "id": "FS-04",
+   "title": "Rencana dan jurnal layanan (RPLBK)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Plans and records of classical, group and individual guidance and of large-class sessions, with the ARKA steps (Aktivitas, Refleksi, Konseptualisasi, Aplikasi) as an optional template, a reflection field, attendance and a tag for the 7 Jurus BK Hebat theme. Classical sessions are not personal data beyond attendance; group sessions on personal topics are.",
-   "roles": ["guru BK", "guru kelas", "guru wali"],
-   "sensitivity": "P", "priority": "Inti",
-   "basis": ["struktur:strategi_layanan", "struktur:kegiatan_ekuivalensi", "struktur:kompetensi_2025", "PN-14", "PN-15", "PN-18"]},
-  {"id": "FS-05", "title": "Catatan konseling", "levels": ["SD", "MI", "SMP", "MTs"],
-   "summary": "Individual and group counselling notes owned by the counsellor who wrote them, following the asas kerahasiaan and kesukarelaan: visible to the writer and to whom the school agreement names, every view audited, homeroom and guru wali see only that a case exists and its status. Notes record observed behaviour and agreed steps, never diagnoses or labels.",
-   "roles": ["guru BK", "guru kelas (SD tanpa guru BK)"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["struktur:asas", "struktur:mekanisme_penyelesaian_masalah", "RE-BSAN-KM17-2026", "PN-09", "PN-13", "PN-17"]},
-  {"id": "FS-06", "title": "Ajukan pendampingan (rujukan internal)", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "guru kelas",
+    "guru wali"
+   ],
+   "sensitivity": "P",
+   "priority": "Inti",
+   "basis": [
+    "struktur:strategi_layanan",
+    "struktur:kegiatan_ekuivalensi",
+    "struktur:kompetensi_2025",
+    "PN-14",
+    "PN-15",
+    "PN-18",
+    "WB-03",
+    "WB-04",
+    "PB-04"
+   ]
+  },
+  {
+   "id": "FS-05",
+   "title": "Catatan konseling",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "summary": "Individual and group counselling notes owned by the counsellor who wrote them, following the asas kerahasiaan and kesukarelaan: visible to the writer and to whom the school agreement names, every view audited, homeroom and guru wali see only that a case exists and its status. Notes record observed behaviour and agreed steps, never diagnoses or labels. No advertising or third-party trackers in any screen that shows counselling data (one store app shows ads next to notes).",
+   "roles": [
+    "guru BK",
+    "guru kelas (SD tanpa guru BK)"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "struktur:asas",
+    "struktur:mekanisme_penyelesaian_masalah",
+    "RE-BSAN-KM17-2026",
+    "PN-09",
+    "PN-13",
+    "PN-17",
+    "PR-sibk-mkreatif",
+    "PR-situntas-epoin",
+    "PR-appso-bk"
+   ]
+  },
+  {
+   "id": "FS-06",
+   "title": "Ajukan pendampingan (rujukan internal)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "One-step referral from guru kelas, wali kelas, guru wali, guru piket, subject teachers or parents to the guru BK (or, in SD without BK, from any teacher to the guru kelas and the head), with a reason category and observed facts. The referrer sees only the status (diterima, ditangani, selesai). Timestamps on each handover make delays visible.",
-   "roles": ["semua guru", "orang tua", "guru BK"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["struktur:dukungan_bertingkat", "PN-07", "PN-13"]},
-  {"id": "FS-07", "title": "Dukungan bertingkat (Tier 1-3)", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "semua guru",
+    "orang tua",
+    "guru BK"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "struktur:dukungan_bertingkat",
+    "PN-07",
+    "PN-13"
+   ]
+  },
+  {
+   "id": "FS-07",
+   "title": "Dukungan bertingkat (Tier 1-3)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Each support plan carries a tier (1 universal, 2 terarah, 3 intensif) set at a case conference, goals, the people involved, a review date 6-8 weeks later and escalation to the next tier when it does not work. The collaboration-indicator checklist of the official module (repeated problem, several life areas, home and school, high risk factors, information needed from others) is offered at the conference. Parent involvement per tier follows the module.",
-   "roles": ["guru BK", "guru kelas", "wali kelas", "orang tua", "kepala sekolah"],
-   "sensitivity": "S", "priority": "Lanjutan",
-   "basis": ["struktur:dukungan_bertingkat", "PN-18"]},
-  {"id": "FS-08", "title": "Konferensi kasus", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "guru kelas",
+    "wali kelas",
+    "orang tua",
+    "kepala sekolah"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:dukungan_bertingkat",
+    "PN-18"
+   ]
+  },
+  {
+   "id": "FS-08",
+   "title": "Konferensi kasus",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Case conference record: participants (roles), data discussed, decision on tier and strategy, follow-up owners and dates, status of the case. Pupils' names do not appear in invitations or reminders.",
-   "roles": ["guru BK", "kepala sekolah", "wali kelas", "orang tua"],
-   "sensitivity": "S", "priority": "Lanjutan",
-   "basis": ["struktur:kegiatan_ekuivalensi", "struktur:dukungan_bertingkat"]},
-  {"id": "FS-09", "title": "Kunjungan rumah", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "kepala sekolah",
+    "wali kelas",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:kegiatan_ekuivalensi",
+    "struktur:dukungan_bertingkat"
+   ]
+  },
+  {
+   "id": "FS-09",
+   "title": "Kunjungan rumah",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Home visit with the head's assignment letter (surat tugas), purpose (klarifikasi, pengumpulan data, konsultasi, kolaborasi), report and next step. The letter and report are documents of the case, kept as specific personal data.",
-   "roles": ["guru BK", "wali kelas", "kepala sekolah"],
-   "sensitivity": "S", "priority": "Lanjutan",
-   "basis": ["struktur:kegiatan_ekuivalensi"]},
-  {"id": "FS-10", "title": "Konsultasi dan komunikasi dengan orang tua dan guru", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "wali kelas",
+    "kepala sekolah"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:kegiatan_ekuivalensi"
+   ]
+  },
+  {
+   "id": "FS-10",
+   "title": "Konsultasi dan komunikasi dengan orang tua dan guru",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Consultation and collaboration log per pupil or case: who, channel, date, agreed actions at home or in class, next check, overdue follow-ups. Parent invitations state facts and the next step in plain language; no case content goes over WhatsApp.",
-   "roles": ["guru BK", "guru kelas", "wali kelas", "orang tua"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["struktur:kegiatan_ekuivalensi", "PN-17"]},
-  {"id": "FS-11", "title": "Alih tangan kasus (rujukan keluar)", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "guru kelas",
+    "wali kelas",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "struktur:kegiatan_ekuivalensi",
+    "PN-17"
+   ]
+  },
+  {
+   "id": "FS-11",
+   "title": "Alih tangan kasus (rujukan keluar)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "External referral to psychologists, puskesmas, Puspaga, UPTD PPA or other services, with parental consent recorded, the service contacted, dates, the liaison teacher (default guru BK) and follow-up status. The school stores the fact and status of the referral, not the clinical content.",
-   "roles": ["guru BK", "kepala sekolah", "orang tua"],
-   "sensitivity": "S", "priority": "Lanjutan",
-   "basis": ["struktur:tanggung_jawab", "struktur:dukungan_bertingkat", "RE-BSAN-KM17-2026", "PN-08"]},
-  {"id": "FS-12", "title": "Penanganan pelanggaran kolaboratif dan rujukan ke Pokja", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "kepala sekolah",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:tanggung_jawab",
+    "struktur:dukungan_bertingkat",
+    "RE-BSAN-KM17-2026",
+    "PN-08",
+    "PR-himpsi-cari-psikolog",
+    "PB-07"
+   ]
+  },
+  {
+   "id": "FS-12",
+   "title": "Penanganan pelanggaran kolaboratif dan rujukan ke Pokja",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Case workflow of Permendikdasmen 6/2026 and Kepmendikdasmen 17/2026, replacing TPPK: report with first response within 24 hours (recommended), classification with the six key questions (any 'Ya' forces referral to the regional Pokja), the school track (separation if needed, first psychological support, separate interviews, case meeting, written agreement, monitoring, closure by the head), and the referral track (report to Pokja without pupils' names, contact log, liaison teacher, monthly coordination). Owner is the kepala sekolah; a case against the head bypasses the head. 'Tidak terbukti' triggers restoration tasks. TPPK-era cases stay readable.",
-   "roles": ["kepala sekolah", "wakasek kesiswaan", "guru BK", "guru kelas", "wali kelas", "guru wali"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["RE-BSAN-P6-2026", "RE-BSAN-KM17-2026", "RE-BSAN-SE3-2026", "PN-05", "PN-06", "PN-07"],
-   "notes": ["Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."]},
-  {"id": "FS-13", "title": "Kanal aduan dan 'aku ingin bicara'", "levels": ["SD", "MI", "SMP", "MTs"],
-   "summary": "A channel for pupils (and parents) to ask for help or report, optionally anonymous, accessible (disability), routed only to the head or the designated teacher (safety reports) or the guru BK (help requests), reporter identity hidden from everyone else. Shows office hours and, outside them, the official hotlines (SAPA 129, Healing119 / 119 ext 8, 112/110 for emergencies). In-app text replaces personal WhatsApp numbers.",
-   "roles": ["siswa", "orang tua", "guru BK", "kepala sekolah"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["RE-BSAN-P6-2026", "RE-BSAN-KM17-2026", "PN-09", "PN-10"]},
-  {"id": "FS-14", "title": "Protokol risiko tinggi", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "kepala sekolah",
+    "wakasek kesiswaan",
+    "guru BK",
+    "guru kelas",
+    "wali kelas",
+    "guru wali"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "RE-BSAN-P6-2026",
+    "RE-BSAN-KM17-2026",
+    "RE-BSAN-SE3-2026",
+    "PN-05",
+    "PN-06",
+    "PN-07",
+    "WB-01",
+    "WB-02",
+    "PR-ult-kemendikdasmen",
+    "PR-aman-kemenag"
+   ],
+   "notes": [
+    "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
+   ]
+  },
+  {
+   "id": "FS-13",
+   "title": "Kanal aduan dan 'aku ingin bicara'",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "summary": "A channel for pupils (and parents) to ask for help or report, optionally anonymous, accessible (disability), routed only to the head or the designated teacher (safety reports) or the guru BK (help requests), reporter identity hidden from everyone else. Shows office hours and, outside them, the official hotlines (SAPA 129, Healing119 / 119 ext 8, 112/110 for emergencies). In-app text replaces personal WhatsApp numbers. Commercial online counselling services set age limits (KALM 18+, Satu Persen 18+ or parental consent, Bicarakan under 17 with a guardian): none is designed for SD or early SMP children alone, so the module links only to free government services for pupils.",
+   "roles": [
+    "siswa",
+    "orang tua",
+    "guru BK",
+    "kepala sekolah"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "RE-BSAN-P6-2026",
+    "RE-BSAN-KM17-2026",
+    "PN-09",
+    "PN-10",
+    "PR-sapa129",
+    "PR-healing119",
+    "PR-kpai-pengaduan",
+    "PR-polri-110",
+    "PR-aduankonten-komdigi",
+    "PR-lapor-sp4n",
+    "PR-kalm",
+    "PR-bicarakan"
+   ]
+  },
+  {
+   "id": "FS-14",
+   "title": "Protokol risiko tinggi",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "A risk flag for disclosures of self-harm, suicide risk, abuse at home or sexual violence, with a same-day safety protocol: who is informed, parent contact unless that endangers the child, referral, and the Pokja route for violence. The flag is visible only to the guru BK, the head and referral staff; every view is logged.",
-   "roles": ["guru BK", "kepala sekolah"],
-   "sensitivity": "S", "priority": "Inti",
-   "basis": ["struktur:dukungan_bertingkat", "RE-BSAN-KM17-2026", "PN-08", "PN-09"]},
-  {"id": "FS-15", "title": "Pendampingan guru wali (SMP/MTs)", "levels": ["SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "kepala sekolah"
+   ],
+   "sensitivity": "S",
+   "priority": "Inti",
+   "basis": [
+    "struktur:dukungan_bertingkat",
+    "RE-BSAN-KM17-2026",
+    "PN-08",
+    "PN-09"
+   ]
+  },
+  {
+   "id": "FS-15",
+   "title": "Pendampingan guru wali (SMP/MTs)",
+   "levels": [
+    "SMP",
+    "MTs"
+   ],
    "summary": "Persistent assignment of each pupil to one guru wali from enrolment to completion (group size about pupils / (subject teachers + guru BK)), mentoring notes on academic progress, skills and character, the yearly rencana and laporan pendampingan, and referral to the guru BK. The guru wali cannot read counselling notes.",
-   "roles": ["guru wali", "guru BK", "wali kelas", "kepala sekolah"],
-   "sensitivity": "P", "priority": "Inti",
-   "basis": ["struktur:guru_wali", "RE-BEBANKERJA-KM221-2025", "PN-13"]},
-  {"id": "FS-16", "title": "Peminatan dan perencanaan karier", "levels": ["SMP", "MTs", "SD", "MI"],
-   "summary": "Career and further-school planning, mainly grade 9: interest profile (e.g. RIASEC scores with instrument and version), exploration notes, the chosen SMA/SMK/MA/MAK and follow-up after SPMB. SD/MI only career awareness topics (layanan peminatan 5-10% of time). The national talent identification of Permendikdasmen 25/2025 is the Ministry's instrument: the app stores its returned result and does not re-score it.",
-   "roles": ["guru BK", "siswa", "orang tua", "guru wali"],
-   "sensitivity": "P", "priority": "Lanjutan",
-   "basis": ["struktur:alokasi_waktu", "struktur:kompetensi_2025", "RE-MTM-P25-2025", "PN-12"]},
-  {"id": "FS-17", "title": "Cek emosi dan kesejahteraan kelas", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru wali",
+    "guru BK",
+    "wali kelas",
+    "kepala sekolah"
+   ],
+   "sensitivity": "P",
+   "priority": "Inti",
+   "basis": [
+    "struktur:guru_wali",
+    "RE-BEBANKERJA-KM221-2025",
+    "PN-13"
+   ]
+  },
+  {
+   "id": "FS-16",
+   "title": "Peminatan dan perencanaan karier",
+   "levels": [
+    "SMP",
+    "MTs",
+    "SD",
+    "MI"
+   ],
+   "summary": "Career and further-school planning, mainly grade 9: interest profile (e.g. RIASEC scores with instrument and version), exploration notes, the chosen SMA/SMK/MA/MAK and follow-up after SPMB. SD/MI only career awareness topics (layanan peminatan 5-10% of time). The national talent identification of Permendikdasmen 25/2025 is the Ministry's instrument: the app stores its returned result and does not re-score it. Avoid what some vendors do: NISN as login and password, and cohort reports to receiving schools for screening applicants.",
+   "roles": [
+    "guru BK",
+    "siswa",
+    "orang tua",
+    "guru wali"
+   ],
+   "sensitivity": "P",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:alokasi_waktu",
+    "struktur:kompetensi_2025",
+    "RE-MTM-P25-2025",
+    "PN-12",
+    "PR-simt-talenta",
+    "PR-akupintar",
+    "PR-guruinovatif-ela",
+    "PR-rencanamu",
+    "PR-potensiku",
+    "WB-07",
+    "PB-03"
+   ]
+  },
+  {
+   "id": "FS-17",
+   "title": "Cek emosi dan kesejahteraan kelas",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Tier 1 social-emotional activities from the official modules (peta emosi, jurnal emosi, roda pilihan, check-in/check-out) and optional anonymous class climate surveys (bullying, belonging), reported as class distributions only, never as labels on a child.",
-   "roles": ["guru kelas", "guru BK", "wali kelas", "siswa"],
-   "sensitivity": "P", "priority": "Tambahan",
-   "basis": ["struktur:kompetensi_2025", "struktur:dukungan_bertingkat", "PN-06", "PN-19"]},
-  {"id": "FS-18", "title": "Deteksi dini dari data sekolah", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru kelas",
+    "guru BK",
+    "wali kelas",
+    "siswa"
+   ],
+   "sensitivity": "P",
+   "priority": "Tambahan",
+   "basis": [
+    "struktur:kompetensi_2025",
+    "struktur:dukungan_bertingkat",
+    "PN-06",
+    "PN-19",
+    "PB-01"
+   ]
+  },
+  {
+   "id": "FS-18",
+   "title": "Deteksi dini dari data sekolah",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Suggestions, never labels, from data the school already has: attendance changes (ADM-15), a sharp drop in grades (ADM-11), repeated rule breaches (ADM-16). A suggestion becomes a prompt to the guru kelas, wali kelas or guru wali to observe and, if needed, refer (FS-06). It stores observed facts 'tanpa memberikan asumsi'.",
-   "roles": ["guru kelas", "wali kelas", "guru wali", "guru BK"],
-   "sensitivity": "S", "priority": "Lanjutan",
-   "basis": ["RE-BSAN-KM17-2026", "struktur:dukungan_bertingkat"]},
-  {"id": "FS-19", "title": "Tindak lanjut skrining kesehatan (CKG)", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru kelas",
+    "wali kelas",
+    "guru wali",
+    "guru BK"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "RE-BSAN-KM17-2026",
+    "struktur:dukungan_bertingkat"
+   ]
+  },
+  {
+   "id": "FS-19",
+   "title": "Tindak lanjut skrining kesehatan (CKG)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "When the puskesmas reports that a pupil screened positive in Cek Kesehatan Gratis, the school records only the fact of a follow-up need, the referral and its status, visible to the guru BK (or guru kelas in SD) and the head; screening answers stay with the health service. Expect about 1% of SD grade 4-6 and 7-11% of SMP pupils per grade.",
-   "roles": ["guru BK", "petugas UKS", "kepala sekolah", "orang tua"],
-   "sensitivity": "S", "priority": "Tambahan",
-   "basis": ["PN-08"]},
-  {"id": "FS-20", "title": "Laporan dan bukti kinerja BK", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "petugas UKS",
+    "kepala sekolah",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Tambahan",
+   "basis": [
+    "PN-08",
+    "PB-08",
+    "WB-15"
+   ]
+  },
+  {
+   "id": "FS-20",
+   "title": "Laporan dan bukti kinerja BK",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Reports for the head and the education office: activities by component and bidang, classical sessions per class, cases by status and tier (counts only), referrals, the guru BK's rombongan belajar served (at least 5 per year, unless the school has fewer than 5), evidence of activities, the yearly safety-culture M&E report to Pokja (aggregate, no names). Forms exist only when they feed a decision or a report the school already needs.",
-   "roles": ["guru BK", "kepala sekolah"],
-   "sensitivity": "P", "priority": "Lanjutan",
-   "basis": ["struktur:beban_kerja_2025", "struktur:kegiatan_ekuivalensi", "RE-BSAN-P6-2026", "RE-BSAN-KM17-2026", "PN-14"]},
-  {"id": "FS-21", "title": "Kesepakatan kelas dan tata tertib", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru BK",
+    "kepala sekolah"
+   ],
+   "sensitivity": "P",
+   "priority": "Lanjutan",
+   "basis": [
+    "struktur:beban_kerja_2025",
+    "struktur:kegiatan_ekuivalensi",
+    "RE-BSAN-P6-2026",
+    "RE-BSAN-KM17-2026",
+    "PN-14"
+   ]
+  },
+  {
+   "id": "FS-21",
+   "title": "Kesepakatan kelas dan tata tertib",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Class agreements drafted with pupils (virtues, respectful interaction, educative follow-up) with review dates, and the school rules, code of ethics and SOPs with decree date, version and a yearly review reminder; consequences worded as positive discipline and proportional. Device-rule breaches (SE 18/2026) are rule matters, not counselling cases.",
-   "roles": ["guru kelas", "wali kelas", "kepala sekolah", "siswa"],
-   "sensitivity": "R", "priority": "Lanjutan",
-   "basis": ["RE-BSAN-P6-2026", "RE-BSAN-KM17-2026", "RE-GAWAI-SE18-2026"]},
-  {"id": "FS-22", "title": "Transisi SD ke SMP", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru kelas",
+    "wali kelas",
+    "kepala sekolah",
+    "siswa"
+   ],
+   "sensitivity": "R",
+   "priority": "Lanjutan",
+   "basis": [
+    "RE-BSAN-P6-2026",
+    "RE-BSAN-KM17-2026",
+    "RE-GAWAI-SE18-2026"
+   ]
+  },
+  {
+   "id": "FS-22",
+   "title": "Transisi SD ke SMP",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Grade 6 transition activities and an optional handover note for the receiving school, shared only with parental consent and only the parts needed to support the pupil.",
-   "roles": ["guru kelas", "guru BK", "orang tua"],
-   "sensitivity": "S", "priority": "Tambahan",
-   "basis": ["PN-02"]},
-  {"id": "FS-23", "title": "Inklusi dan kebutuhan khusus", "levels": ["SD", "MI", "SMP", "MTs"],
+   "roles": [
+    "guru kelas",
+    "guru BK",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Tambahan",
+   "basis": [
+    "PN-02"
+   ]
+  },
+  {
+   "id": "FS-23",
+   "title": "Inklusi dan kebutuhan khusus",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
    "summary": "Link a pupil's special-needs profile from the inclusion team to BK planning as a need flag for those who need it; group sessions record adaptations; the GPK can be added as a collaborator; class-level acceptance activities are classical guidance.",
-   "roles": ["guru BK", "GPK", "guru kelas"],
-   "sensitivity": "S", "priority": "Tambahan",
-   "basis": ["PN-18", "PN-19"]},
-  {"id": "FS-24", "title": "Kolaborator terbatas dan konten madrasah", "levels": ["MI", "MTs"],
+   "roles": [
+    "guru BK",
+    "GPK",
+    "guru kelas"
+   ],
+   "sensitivity": "S",
+   "priority": "Tambahan",
+   "basis": [
+    "PN-18",
+    "PN-19",
+    "PB-05",
+    "WB-14"
+   ]
+  },
+  {
+   "id": "FS-24",
+   "title": "Kolaborator terbatas dan konten madrasah",
+   "levels": [
+    "MI",
+    "MTs"
+   ],
    "summary": "Collaborators with limited rights on a case (e.g. guru PAI in a madrasah) add supporting notes and see only notes the counsellor shares. Madrasah can enable optional Islamic guidance content packs; they are not defaults for other schools.",
-   "roles": ["guru BK", "guru PAI"],
-   "sensitivity": "S", "priority": "Tambahan",
-   "basis": ["PN-10", "PN-17"]},
-  {"id": "FS-25", "title": "AI hanya membantu guru BK", "levels": ["semua"],
+   "roles": [
+    "guru BK",
+    "guru PAI"
+   ],
+   "sensitivity": "S",
+   "priority": "Tambahan",
+   "basis": [
+    "PN-10",
+    "PN-17",
+    "PB-03",
+    "WB-07",
+    "PR-sikawan-mtsn1lumajang",
+    "PR-aman-kemenag"
+   ]
+  },
+  {
+   "id": "FS-25",
+   "title": "AI hanya membantu guru BK",
+   "levels": [
+    "semua"
+   ],
    "summary": "Any AI feature drafts, summarises or suggests topics for the guru BK; it never talks to pupils about personal problems, never receives identifiable counselling data (masking per ai-assistant.md), can be switched off by the school and leaves an audit trail when its output enters a record.",
-   "roles": ["guru BK"],
-   "sensitivity": "S", "priority": "Tambahan",
-   "basis": ["PN-11"]}
+   "roles": [
+    "guru BK"
+   ],
+   "sensitivity": "S",
+   "priority": "Tambahan",
+   "basis": [
+    "PN-11",
+    "PR-situntas-epoin"
+   ]
+  },
+  {
+   "id": "FS-26",
+   "title": "Poin pelanggaran dan layanan BK",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "summary": "Every school BK product read (9 of 9) is built around violation and achievement points with escalation steps (teguran, BK session, SP1-SP3, parent summons). In a Fondasi app the points stay a rules matter (ADM-16, school track of Permendikdasmen 6/2026): a threshold may suggest a BK conversation, but a BK session is never listed as a sanction, counselling notes never feed the point total, and consequences follow positive-discipline, proportional wording. Points are not shown for SD/MI by default.",
+   "roles": [
+    "wali kelas",
+    "wakasek kesiswaan",
+    "guru BK",
+    "orang tua"
+   ],
+   "sensitivity": "S",
+   "priority": "Lanjutan",
+   "basis": [
+    "PR-mysch-bkpoin",
+    "PR-appso-bk",
+    "PR-sipandai",
+    "PR-situntas-epoin",
+    "PR-sibk-mkreatif",
+    "RE-BSAN-KM17-2026",
+    "RE-BSAN-P6-2026"
+   ],
+   "notes": [
+    "Links to ADM-16 in docs/school-admin.md."
+   ]
+  },
+  {
+   "id": "FS-27",
+   "title": "Konselor sebaya dan Sahabat Hebat",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "summary": "Peer programmes: Sahabat Hebat and Forum Murid (Kepmendikdasmen 17/2026), agents of change chosen by peer nomination (Roots), peer counsellors (Pemantik Surabaya), students as psychological first aiders. The app keeps the roster, training sessions and attendance, and a 'refer to an adult' button; peers never see or write case records about classmates.",
+   "roles": [
+    "guru BK",
+    "guru wali",
+    "wali kelas",
+    "siswa"
+   ],
+   "sensitivity": "P",
+   "priority": "Tambahan",
+   "basis": [
+    "RE-BSAN-KM17-2026",
+    "PB-01",
+    "PB-02",
+    "PB-06"
+   ]
+  }
  ],
  "not_found": [],
- "notes": ["Ids from aplikasi.json, webinar.json, praktik-baik.json and instrumen.json are added to `basis` when those files are merged."]
+ "notes": [
+  "Ids from aplikasi.json, webinar.json, praktik-baik.json and instrumen.json are added to `basis` when those files are merged."
+ ]
 }

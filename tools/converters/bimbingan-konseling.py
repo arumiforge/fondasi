@@ -121,7 +121,11 @@ APP_CATEGORIES = {"aplikasi-bk-sekolah", "konseling-online", "kanal-aduan", "ase
 REQUIRED = ("id", "title", "levels", "sources", "summary", "system_implications", "confidence")
 REQUIRED_FS = ("id", "title", "levels", "summary", "basis", "sensitivity", "priority", "roles")
 # Official hotlines and service numbers may appear; any other phone-like number is refused as possible personal data.
-HOTLINES = {"129", "021129", "08111129129", "0811129129", "119", "1198", "110", "112", "08111129", "0811-1129-129"}
+HOTLINES = {
+    "08111129129",   # SAPA 129, KemenPPPA (WhatsApp)
+    "081110027727",  # KPAI pengaduan (WhatsApp, since 13 May 2024; kpai.go.id)
+    "081218040427",  # ULT Kemendikdasmen (WhatsApp; kemendikdasmen.go.id)
+}
 PHONE = re.compile(r"(?<![\d.])(?:\+62|62|0)8\d[\d \-]{6,12}\d(?![\d.])")
 NIK = re.compile(r"(?<!\d)\d{16}(?!\d)")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
@@ -217,7 +221,9 @@ def scan_personal(obj, where, errors):
     text = json.dumps(obj, ensure_ascii=False)
     for m in PHONE.finditer(text):
         digits = re.sub(r"\D", "", m.group(0))
-        if digits not in HOTLINES and digits.lstrip("62") not in HOTLINES:
+        if digits.startswith("62"):
+            digits = "0" + digits[2:]
+        if digits not in HOTLINES:
             errors.append(f"{where}: phone-like number {m.group(0)!r} (personal data?)")
     for m in NIK.finditer(text):
         errors.append(f"{where}: 16-digit number {m.group(0)!r} (NIK?)")
