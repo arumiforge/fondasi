@@ -127,7 +127,8 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
    `counselling.md` §7 is the Kemenag profile now. Host check 2026-11-30: reachable `kemenag.go.id`, `jdih.kemkes.go.id`,
    `ayosehat.kemkes.go.id`, `kemkes.go.id`, `pskp.kemendikdasmen.go.id`; unreachable `jdih.kemenag.go.id`,
    `pendis.kemenag.go.id`, `sehatnegeriku.kemkes.go.id`, `jdih.kemendikdasmen.go.id`, `peraturan.go.id`. Left: browser
-   brief R-23b (official KMA 736/943, KMA 83/2023, Satgas decree, official 111/2014, the MMYS letter), optional. When
+   brief R-23b (official KMA 736/943, KMA 83/2023, Satgas decree, Madrasah Ramah Anak guideline, SE Sekjen 19/2026,
+   official 111/2014, the MMYS letter; written out in full 2026-11-30, ready for Claude in Chrome), optional. When
    Permendikbud 111/2014 is replaced, rebuild `struktur-layanan.json` and review the rules. Rebuild the set: `python3
    -I tools/converters/bimbingan-konseling.py sources/bimbingan-konseling data CACHE_DIR` (≈ 76 MB of module PDFs into
    CACHE_DIR), then `tools/data-check --write`.
@@ -157,6 +158,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Brief R-23b written out in full for Claude in Chrome (four parts, exact titles, hosts, excluded copies, hashes to compare).
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — R-23 with three parallel sub-agents (one usage-limit stop, resumed): Kemenag (PMA 73/2022, KMA 736/943/2026, Matamuda, AMAN), Kemenkes (CKG Sekolah juknis 770/2025, MMYS V.1 as reference only), PSKP (PN-20 … PN-29); quotes and the KMA scans checked; interview → F-050 Kemenag profile in `counselling.md` §7, guru wali on in MTs; brief R-23b.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — Session ended at the user's request; R-23 handoff with a host check and a sub-agent split in Next steps 9.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-049: `angket-kebutuhan-bk` written by Arumi (interview: need statements on a 4-point scale, safety block separate and only in named mode, versions SD awal/SD atas/SMP); 76 items plus 9 safety items, converter checks writing rules and SKKPD names; status uji-coba.
@@ -166,4 +168,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-29 · session admin-data · `pw/dazzling-curie-jk6us8` — Five catalog data sets built by parallel sub-agents and checked here (rebuild byte-identical, checksums, no personal data): `skema-ptk` (89 fields on the Dapodik PTK form), `komponen-bosp` (Permendikdasmen 8/2026), `klasifikasi-arsip` (Permendagri 83/2022, KMA 44/2010), `kebiasaan-anak-hebat` (SEB 1/2025 + six guides), `asesmen-rapor` (Panduan 2025, SPP, SKL; partial); F-041…F-045; briefs R-19…R-22. User deferred tenancy, incident response, legal texts and CI maps.
 - 2026-11-28 · session admin-catalog · `pw/dazzling-curie-jk6us8` — F-040: `docs/school-admin.md`, a map of school administration needs from three sources (public pages of online services, field observation, official documents); 38 features with sensitivity, Fondasi rules and data, priority and basis; situntas.id read as the first service.
 - 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #39 merged (`referensi-dapodik` labels). Session ended at the user's request; Dapodik codes, PDDikti list and PASI U14/U16 rules deferred (Blockers).
-- 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #38 merged (`ekspor-dapodik`). `referensi-dapodik` 2026-10-13 from the user's read-only Dapodik tool: 11 option lists (labels only), GTK detail categories, web service fields (F-039); codes still to come.
