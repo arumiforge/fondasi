@@ -402,3 +402,31 @@ Decision:
    teachers who help the puskesmas use its forms and keep no copy; K-15a lists the follow-up schools do give
    (education packages, accompaniment after the puskesmas hands a case back). MMYS V.1 is recorded as IN-060 without
    items (official and openly published, but not openly licensed; F-048 point 4).
+
+## F-051 — Madrasah sexual-violence intake follows KMA 83/2023; the report form is the madrasah's own channel (R-23b, 2026-11-30)
+Status: accepted (user, 2026-11-30, interview after the R-23b intake: optional receiver, own form with AMAN as
+escalation, and all four additions)
+Context: R-23b brought the official JDIH Kemenag copies of KMA 736/2026, KMA 943/2026, KMA 83/2023 and SE Sekjen
+19/2026, the KemenPPPA Satuan Pendidikan Ramah Anak guideline (2021) and the official Berita Negara copy of
+Permendikbud 111/2014. KMA 736/943 match the scans F-050 relied on (BK workload, team table row j, guru wali row s
+unchanged), so M-01, M-02 and M-06 stand. KMA 83/2023, the handling guideline of PMA 73/2022, lets a madrasah appoint
+an officer or unit that receives and records reports and passes them to the kepala and wakil kepala madrasah, expects
+electronic reports through the madrasah's own official channel, ends clarification in a signed Berita Acara, and sends
+reports up to a ministry-level Satgas PPKS. No Satgas Anti Kekerasan decree, no Kemenag BK guideline and no KSKK
+Madrasah Ramah Anak juknis exist on JDIH Kemenag. The official 111/2014 differs from the SALINAN mirror only in
+wording details (Pasal 1 angka 5 without the LB schools; the Lampiran still names SDLB and SMPLB).
+Decision:
+1. **M-03**: the madrasah may designate a receiver (an officer or its KMA 736/943 team) as the KMA 83 *petugas atau
+   unit*; with none set, reports go straight to the kepala madrasah. The 1×24-hour clarification deadline of PMA 73
+   stays; the clarification ends in a *Berita Acara Klarifikasi* signed by the head, the reporter and the reported
+   person; outside partners (police, KPAI, LPSK, UPTD PPA) when the madrasah lacks the means; reports go up Kankemenag →
+   Kanwil → Ditjen Pendis, coordinated by the ministry's Satgas PPKS.
+2. **M-05**: the app's report form is the madrasah's *saluran pengaduan resmi* and always collects the report; AMAN and
+   SAPA 129 are external channels and the escalation route. The option to hand reports to AMAN instead is dropped.
+3. **M-02 and S-12**: madrasah phone rules cite SE Sekjen 19/2026, and the violence prevention team joins monitoring of
+   the phone policy (SE E.1.l).
+4. **SRA**: KemenPPPA's 2021 guideline is good practice only (tata tertib wording, complaint flow page for M-04 and
+   S-12); no SRA profile per school.
+5. Permendikbud 111/2014: quotes stay checked against the SALINAN mirror (the 43 MB official scan is not kept and its
+   host does not answer the cloud); the differences are recorded in the converter's `DOCS` and in `SOURCE.txt`, and
+   `struktur-layanan.json` is unchanged. K-15 and IN-060 are unchanged: the Kemenkes MMYS letter is on no `*.go.id` host.

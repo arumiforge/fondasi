@@ -43,10 +43,14 @@ Every research item has `sources` (with how far each was read), `summary`, `key_
 Madrasah (MI/MTs) are under Kemenag, which did **not** adopt Permendikdasmen 6/2026 (R-23, F-050). KMA 736/2026 and
 its amendment KMA 943/2026 (teacher workload) still credit a violence prevention and handling team in every madrasah,
 sized by pupil numbers, count guru BK work in rombel (at least 3 per year) and give guru wali to MTs/MA/MAK; PMA 73/2022
-sets the sexual-violence procedure (kepala madrasah, clarification within 1×24 hours, police report when confirmed);
-complaints escalate to Kemenag's Satgas Anti Kekerasan through AMAN; Matamuda replaced MATSAMA in 2026
-(`RE-KEMENAG-*`, `PG-KEMENAG-*`). The 2026 KMA texts come from secondary scans; no Kemenag BK guideline for 2024–2026
-was found. Rules: `counselling.md` §7.
+sets the sexual-violence procedure (kepala madrasah, clarification within 1×24 hours, police report when confirmed)
+and KMA 83/2023 its handling guideline (an optional receiving officer or unit, the madrasah's own complaint channel, a
+signed Berita Acara Klarifikasi, reports up to the ministry's Satgas PPKS); complaints escalate to Kemenag's Satgas
+Anti Kekerasan through AMAN; SE Sekjen 19/2026 limits phones in Kemenag schools; Matamuda replaced MATSAMA in 2026
+(`RE-KEMENAG-*`, `PG-KEMENAG-*`). Since R-23b all these are read from the official JDIH Kemenag copies (KMA 736/943
+match the scans read before); no Kemenag BK guideline for 2024–2026, no Satgas decree and no Madrasah Ramah Anak
+juknis exist on JDIH; the file found there is KemenPPPA's 2021 SRA guideline (`PG-KEMENPPPA-SRA-2021`, good practice).
+Rules: `counselling.md` §7 (F-050, F-051).
 
 | Health (Kemenkes) | What it settles for an app | Ids |
 | --- | --- | --- |
@@ -110,6 +114,8 @@ guru wali mentoring (SMP/MTs). The others are Lanjutan or Tambahan. All handle s
 2. ADM-21 split in three: ADM-21 Bimbingan konseling, ADM-40 Budaya sekolah aman, ADM-41 Pendampingan guru wali.
 3. Madrasah: Kemendikdasmen workflows as practice with a visible note; AMAN added; guru wali in MTs off by default.
    Revised by F-050 after R-23: a Kemenag profile (school team, PMA 73/2022 steps, AMAN), guru wali in MTs on by default.
+   Revised by F-051 after R-23b: KMA 83/2023 intake (optional receiver, Berita Acara Klarifikasi, outside partners),
+   the report form as the madrasah's own channel with AMAN as escalation, SE Sekjen 19/2026 for phone rules.
 4. Instruments: open government instruments only, plus Arumi's own need-assessment questionnaire (content set
    `angket-kebutuhan-bk`, planned); copyrighted instruments not built; no clinical screening.
 
@@ -121,9 +127,11 @@ Not reachable from the cloud on 2026-11-29/30: `peraturan.go.id` (resets), `pera
 `pusmendik.kemdikbud.go.id`, `healing119.id` (browser only), `bbgtkjabar.kemendikdasmen.go.id` (503 on the second
 day), InfoPublik (503). `kemenag.go.id`, `jdih.kemkes.go.id` and `pskp.kemendikdasmen.go.id` answer since 2026-11-30.
 Found by R-23: the PSKP report on 7 Jurus BK Hebat (PN-20), the CKG Sekolah juknis, the MMYS V.1 book, Kemenag's
-KMA 736/943 and PMA 73/2022. Still missing: official copies of KMA 736/943 and Permendikbud 111/2014 (a second copy
-on a school site is text-identical to the mirror, 45 of 45 pages), KMA 83/2023, a Madrasah Ramah Anak juknis, a
-Kemenag BK guideline, the decree on Kemenag's Satgas Anti Kekerasan, the Kemenkes letter of 10 July 2025 on the MMYS
-and the instrument's developer and licence; ABKIN position papers, SD career-awareness studies, evaluated
-anti-bullying programmes for SD, studies of referral to puskesmas (brief R-23b). Each file's `not_found` has the exact
+KMA 736/943 and PMA 73/2022. Found by R-23b (user's browser, 2026-11-30): official KMA 736/943 (same text as the
+scans), KMA 83/2023, SE Sekjen 19/2026, the SRA guideline and the official Berita Negara copy of Permendikbud 111/2014
+(the SALINAN mirror differs only in wording details, e.g. Pasal 1 angka 5 without the LB schools; listed in the
+converter's `DOCS`). Not on any `*.go.id` host: a Madrasah Ramah Anak juknis, a Kemenag BK guideline, the decree on
+Kemenag's Satgas Anti Kekerasan, the Kemenkes letter of 10 July 2025 on the MMYS (cited as KJ.02.02/B.III/1107/2025)
+and the instrument's developer and licence. Still open: ABKIN position papers, SD career-awareness studies, evaluated
+anti-bullying programmes for SD, studies of referral to puskesmas (no brief yet). Each file's `not_found` has the exact
 searches.

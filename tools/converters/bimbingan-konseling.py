@@ -43,10 +43,20 @@ DOCS = {
     "p111": {
         "title": "Peraturan Menteri Pendidikan dan Kebudayaan Nomor 111 Tahun 2014 tentang Bimbingan dan Konseling pada "
                  "Pendidikan Dasar dan Pendidikan Menengah",
-        "date": "2014-10-08", "promulgated": "2014-10-14", "status": "berlaku (being reconceptualised, 2026)",
+        "date": "2014-10-08", "promulgated": "2014-10-14",
+        "status": "berlaku (JDIH Kemendikdasmen and peraturan.go.id, 2026-11-30: no amendment or revocation recorded; "
+                  "being reconceptualised, 2026)",
         "file": "Permendikbud_111_2014_Bimbingan_dan_Konseling.pdf",
         "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf",
-        "official": "https://peraturan.go.id/files/bn1544-2014.pdf (BN 2014/1544; unreachable from the cloud on 2026-11-29)",
+        "official": "https://peraturan.go.id/files/bn1544-2014.pdf (BN 2014/1544, body and Lampiran in one scan, 53 pages, "
+                    "43505683 bytes, sha256 17eafa64f634e120583f332b5290273a3bde41b1da86c8d2645f3ceed7c3534c, found by the "
+                    "R-23b browser run on 2026-11-30; body pp. 1-8, Lampiran pp. 9-52, p. 53 blank)",
+        "differences_from_official": "Compared page by page on 2026-11-30 (R-23b): wording identical except Pasal 1 "
+                                     "angka 5 (the BN text names SD/MI, SMP/MTs, SMA/MA, SMK/MAK; this SALINAN adds "
+                                     "SDLB, SMPLB, SMALB, SMKLB), Pasal 13 ('pada jenjang pendidikan dasar dan "
+                                     "menengah' in the BN) and list markers of Pasal 2; the BN prints many words run "
+                                     "together that this SALINAN corrects. 23 of the 25 quotes from this document and "
+                                     "its Lampiran are verbatim in the BN text; the other two differ only by spacing.",
         "sha256": "5cea636ffc62f6787e8eed9235377e5894d71413fab49eaf9876f645fe21a5f4", "bytes": 64594, "pages": 7,
         "kept": True, "copy": "SALINAN (Biro Hukum dan Organisasi Kemendikbud), mirror",
     },
@@ -57,6 +67,10 @@ DOCS = {
         "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/lampiran-permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf",
         "sha256": "9bb055ac316a9d8097842e4568381dce29603bfbc4fbf94ce37bec136933dae9", "bytes": 467378, "pages": 38,
         "kept": True, "copy": "SALINAN, mirror",
+        "differences_from_official": "The BN copy (see p111 'official', pp. 9-52) has the same text except: the list of "
+                                     "functions in IV.B.1 starts at 'b.' (no 'a.'), item 1 of II Tujuan swaps its word "
+                                     "order, item 3 prints 'supersivi', and small punctuation; Table 1 (22 activities) "
+                                     "and the room drawings are identical (compared by eye, images only in the BN).",
     },
     "p11": {
         "title": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 11 Tahun 2025 tentang Pemenuhan Beban Kerja Guru",

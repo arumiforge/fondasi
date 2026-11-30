@@ -347,7 +347,9 @@
     "RE-KEMENAG-KMA736-2026",
     "PG-KEMENAG-AMAN-2026",
     "PN-22",
-    "PN-23"
+    "PN-23",
+    "RE-KEMENAG-KMA83-2023",
+    "PG-KEMENPPPA-SRA-2021"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -389,7 +391,9 @@
     "PG-KPAI-LAT-2025",
     "PG-GERNAS-RANA-2026",
     "RE-PPTUNAS-PP17-2025",
-    "PG-KEMENAG-AMAN-2026"
+    "PG-KEMENAG-AMAN-2026",
+    "RE-KEMENAG-KMA83-2023",
+    "PG-KEMENPPPA-SRA-2021"
    ]
   },
   {
@@ -623,7 +627,8 @@
     "IN-051",
     "RE-KEMENAG-SE-SEKJEN-19-2026",
     "PN-23",
-    "PN-26"
+    "PN-26",
+    "PG-KEMENPPPA-SRA-2021"
    ]
   },
   {
@@ -695,7 +700,8 @@
     "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
     "RE-KEMENAG-PMA73-2022",
     "PG-KEMENAG-MATAMUDA-2026",
-    "PG-KEMENAG-AMAN-2026"
+    "PG-KEMENAG-AMAN-2026",
+    "RE-KEMENAG-KMA83-2023"
    ]
   },
   {

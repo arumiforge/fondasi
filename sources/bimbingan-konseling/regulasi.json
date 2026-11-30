@@ -1054,15 +1054,15 @@
   },
   {
    "id": "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
-   "title": "Kemenag: perlindungan murid madrasah dari kekerasan — PMA 73/2022, KMA 83/2023, KMA 736/2026 jo. KMA 943/2026 (tim pencegahan dan penanganan kekerasan), AMAN, Matamuda 2026, Gernas RANA",
+   "title": "Kemenag: perlindungan murid madrasah dari kekerasan — PMA 73/2022, KMA 83/2023, KMA 736/2026 jo. KMA 943/2026 (tim pencegahan dan penanganan kekerasan), SE Sekjen 19/2026, AMAN, Matamuda 2026, Gernas RANA, Pedoman SRA",
    "year": 2026,
    "levels": [
     "MI",
     "MTs"
    ],
-   "doc_type": "PMA / KMA / juknis / layanan",
-   "number": "PMA 73 Tahun 2022; KMA 83 Tahun 2023; KMA 736 Tahun 2026 sebagaimana diubah KMA 943 Tahun 2026",
-   "issuer": "Menteri Agama; Direktur Jenderal Pendidikan Islam",
+   "doc_type": "PMA / KMA / SE / juknis / layanan",
+   "number": "PMA 73 Tahun 2022; KMA 83 Tahun 2023; KMA 736 Tahun 2026 sebagaimana diubah KMA 943 Tahun 2026; SE Sekjen 19 Tahun 2026",
+   "issuer": "Menteri Agama; Sekretaris Jenderal Kementerian Agama; Direktur Jenderal Pendidikan Islam",
    "date_signed": null,
    "date_promulgated": null,
    "status": "berlaku",
@@ -1076,6 +1076,14 @@
      "sha256": "3dd730f750e8042af9162f3887a722ed870c0a23948016d8984b1788444a8699",
      "pages_read": "1-11",
      "note": "PMA 73/2022 SALINAN; see RE-KEMENAG-PMA73-2022."
+    },
+    {
+     "url": "https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-83-tahun-2023-tentang-pedoman-penanganan-kekerasan-seksual-di-satuan-pendidikan-pada-kementerian-agama",
+     "kind": "official",
+     "read": "full",
+     "sha256": "fc36b525062d7b1bba4b73bbc4c8ce2c35f62b7ff5696ce5948afee991646202",
+     "pages_read": "1-9",
+     "note": "KMA 83/2023, official JDIH scan (page https://jdih.kemenag.go.id/regulation/keputusan-menteri-agama-nomor-83-tahun-2023-tentang-pedoman-penanganan-kekerasan-seksual-di-satuan-pendidikan-pada-kementerian-agama, Tanggal Penetapan 2023-01-25, Berlaku); see RE-KEMENAG-KMA83-2023. Replaces the earlier paralegal.id search snippet."
     },
     {
      "url": "https://drive.google.com/file/d/1tGy-wTAuij6DSs88-8YayYhTHjKvP3tU/view",
@@ -1094,6 +1102,14 @@
      "note": "KMA 943/2026; see RE-KEMENAG-KMA943-2026."
     },
     {
+     "url": "https://jdih.kemenag.go.id/regulation-download/surat-edaran-sekretaris-jenderal-kementerian-agama-nomor-19-tahun-2026-tentang-pembatasan-penggunaan-gawai-di-satuan-pendidikan-pada-kementerian-agama",
+     "kind": "official",
+     "read": "full",
+     "sha256": "4730eb62ab3b6174c98493389a3e660286818ea4fb9b6a8f13fe64da3e5263cf",
+     "pages_read": "1-5",
+     "note": "SE Sekjen 19/2026, official JDIH scan (page https://jdih.kemenag.go.id/regulation/surat-edaran-sekretaris-jenderal-kementerian-agama-nomor-19-tahun-2026-tentang-pembatasan-penggunaan-gawai-di-satuan-pendidikan-pada-kementerian-agama, Tanggal Penetapan 2026-08-31, Berlaku); see RE-KEMENAG-SE-SEKJEN-19-2026."
+    },
+    {
      "url": "https://aman.kemenag.go.id/",
      "kind": "official",
      "read": "partial",
@@ -1108,10 +1124,12 @@
      "note": "Juknis Matamuda 2026/2027; see PG-KEMENAG-MATAMUDA-2026."
     },
     {
-     "url": "https://paralegal.id/peraturan/keputusan-menteri-agama-nomor-83-tahun-2023",
-     "kind": "secondary",
-     "read": "search-snippet",
-     "note": "KMA 83/2023 title and 'Ditetapkan: 25 Januari 2023' only; text not found."
+     "url": "https://appmadrasah.kemenag.go.id/diversifikasi/dokumen/60_Pedoman_Satuan_Pendidikan_Ramah_Anak.pdf",
+     "kind": "official",
+     "read": "partial",
+     "sha256": "a71c2f6c13a9a3e700f71c2aa2f3e11651642d79d5c6b7c9d8a0bb8cfea156fb",
+     "pages_read": "see PG-KEMENPPPA-SRA-2021",
+     "note": "KemenPPPA Pedoman SRA 2021 hosted on a Kemenag server; voluntary standard, not a Kemenag juknis; see PG-KEMENPPPA-SRA-2021."
     },
     {
      "url": "https://jateng.antaranews.com/berita/570989/kemenag-terbitkan-regulasi-antikekerasan-bagi-anak-di-pontren",
@@ -1121,25 +1139,34 @@
      "note": "KMA 91/2025 (Peta Jalan Program Pengembangan Pesantren Ramah Anak), signed 30 January 2025; pesantren only, context."
     }
    ],
-   "summary": "Madrasah (MI/MTs) are under Kemenag; Permendikdasmen 6/2026 (BSAN, end of TPPK) does not bind them and no Kemenag act adopting it was found. The binding base for madrasah is: PMA 73/2022 on sexual violence (head of madrasah receives reports, clarifies within 1x24 hours, reports to police when confirmed, protects, arranges a Pendamping, suspends adults, leads recovery, reports yearly to Kankemenag/Kanwil) with its handling SOP in KMA 83/2023 (25 January 2023; text not found). For all forms of violence, KMA 736/2026 (19 May 2026) as amended by KMA 943/2026 (27 July 2026) recognises a school-level 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in every madrasah, sized by pupil count (MI 3-6, MTs 3-7 members) and credited in teacher workload; it also defines Guru Wali (MTs/MA/MAK, 2 jtm) and sets the BK workload at 3 rombel per year. Above the madrasah, AMAN (aman.kemenag.go.id, July 2026) routes complaints to the 'Satuan Tugas Anti Kekerasan' of the competent unit (Kankemenag, Kanwil, Directorate) and closes cases as litigasi or non-litigasi with a berita acara. Matamuda 2026 (juknis 29 June 2026) requires a parent complaint channel and anti-violence content in orientation; Gernas RANA (12 July 2026) is the national campaign. KMA 91/2025 and Kepdirjen Pesantren 13/2026 concern pesantren only. No 2024-2026 Kemenag guideline on BK services in madrasah, and no issued Madrasah Ramah Anak juknis, were found.",
+   "summary": "Madrasah (MI/MTs) are under Kemenag; Permendikdasmen 6/2026 (BSAN, end of TPPK) does not bind them and no Kemenag act adopting it was found. The binding base for madrasah is: PMA 73/2022 on sexual violence (head of madrasah receives reports, clarifies within 1x24 hours, reports to police when confirmed, protects, arranges a Pendamping, suspends adults, leads recovery, reports yearly to Kankemenag/Kanwil) with its handling SOP in KMA 83/2023 (25 January 2023; official JDIH copy read in full): handling = pelaporan, pelindungan, pendampingan, penindakan, pemulihan korban; the madrasah 'dapat' appoint an officer, use an existing unit or form a sexual-violence handling unit, which receives and records the report and passes it to the 'kepala dan wakil kepala madrasah'; the head clarifies (separately or together) and signs a Berita Acara Klarifikasi with the reporter and the reported person; protection explicitly covers a child perpetrator; reports climb Kankemenag, Kanwil, Ditjen Pendis, coordinated by a ministry-level 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual' formed by the Minister and coordinated by the Secretary General. KMA 83/2023 adds no deadline (the 1x24 hours stays from PMA 73/2022) and names no alternative receiver when the head is reported ('mutatis mutandis'). For all forms of violence, KMA 736/2026 (19 May 2026) as amended by KMA 943/2026 (27 July 2026) recognises a school-level 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in every madrasah, sized by pupil count (MI 3-6, MTs 3-7 members) and credited in teacher workload; it also defines Guru Wali (MTs/MA/MAK, 2 jtm) and sets the BK workload at 3 rombel per year. SE Sekjen 19/2026 (31 August 2026, official text read) on limiting gadgets in all Kemenag education units names the 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' as a participant in device-policy monitoring, without forming or defining it, and asks for 'sanksi edukatif dan proporsional' and rules 'tanpa unsur kekerasan'. Above the madrasah, AMAN (aman.kemenag.go.id, July 2026) routes complaints to the 'Satuan Tugas Anti Kekerasan' of the competent unit (Kankemenag, Kanwil, Directorate) and closes cases as litigasi or non-litigasi with a berita acara. Matamuda 2026 (juknis 29 June 2026) requires a parent complaint channel and anti-violence content in orientation; Gernas RANA (12 July 2026) is the national campaign. The KemenPPPA Pedoman Satuan Pendidikan Ramah Anak (2021; on a Kemenag server; voluntary, no decree) asks schools and madrasah for a written anti-violence policy, a complaint mechanism with process, handling team and network, and a Tim Pelaksana SRA with parents and pupils. KMA 91/2025 and Kepdirjen Pesantren 13/2026 concern pesantren only. Not found on JDIH Kemenag (R-23b browser run, 2026-11-30): any decree or circular forming the Kemenag Satgas Anti Kekerasan (or the KMA 83 Satgas PPKS) or a madrasah tim pencegahan dan penanganan kekerasan 2024-2026, any 2024-2026 Kemenag guideline on BK services in madrasah, and any issued Madrasah Ramah Anak juknis.",
    "key_points": [
-    "Sexual violence: PMA 73/2022 Pasal 9-14 workflow; deadline 1x24 hours for clarification (Pasal 10(1)).",
+    "Sexual violence: PMA 73/2022 Pasal 9-14 workflow; deadline 1x24 hours for clarification (Pasal 10(1)); KMA 83/2023 is the SOP (no deadline of its own).",
+    "KMA 83/2023 Diktum KEDUA: 'Satuan Pendidikan dapat menunjuk petugas, memfungsikan unit pada Satuan Pendidikan, atau membentuk unit penanganan kekerasan seksual pada Satuan Pendidikan' (p. 2); receiver records and forwards to 'kepala dan wakil kepala madrasah' (Lampiran p. 5); Berita Acara Klarifikasi signed by head, reporter and reported person (p. 6).",
+    "KMA 83/2023 Diktum KEENAM: reports are coordinated by the 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual yang dibentuk oleh Menteri Agama dan dikoordinasikan oleh Sekretaris Jenderal' (p. 2); flow chart: madrasah -> Kankemenag -> Kanwil -> Unit Eselon I -> 'SATGAS KEMENAG' (p. 9).",
     "All violence: madrasah team under KMA 736/2026 jo. 943/2026 Lampiran table row j; membership by pupil numbers; 2 jtm koordinator, 1 jtm anggota, 1 jtm satuan tugas perlindungan.",
+    "SE Sekjen 19/2026 E.1.l (p. 4): 'Komite Sekolah dan Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK) berpartisipasi dalam sosialisasi, implementasi, pemantauan dan evaluasi secara berkala kebijakan Penggunaan Gawai (HP) dan Internet'.",
     "External escalation: AMAN to the Satgas Anti Kekerasan at Kankemenag/Kanwil/Directorate; Matamuda complaints escalate to the Kankemenag.",
-    "BK: Guru BK/konselor min. 3 rombel per year (KMA 736/943); guru wali only MTs/MA/MAK; 'guru BRUS' named in the Matamuda panduan as a follow-up partner of the wali kelas.",
+    "BK: Guru BK/konselor min. 3 rombel per year (KMA 736/943); guru wali only MTs/MA/MAK; 'guru BRUS' named in the Matamuda panduan as a follow-up partner of the wali kelas; KMA 83/2023 names the 'guru bimbingan konseling' and 'guru pendidikan agama' as internal Pendamping (p. 7).",
+    "SRA (KemenPPPA 2021, voluntary): written ban on bullying, staff violence, corporal and degrading punishment; complaint mechanism with process, handling team and network; Tim Pelaksana SRA by SK of the head with parents and pupils.",
     "Gernas RANA, 12 July 2026; Deputy Minister (Aug 2026): CCTV in vulnerable spots, culture of reporting, socialise AMAN."
    ],
    "system_implications": [
-    "Make the regulatory profile selectable per school: Kemendikdasmen school (BSAN, no TPPK, Pokja) vs Kemenag madrasah (TPPK-type team per KMA 736/943, PMA 73/2022 sexual-violence workflow, AMAN escalation to Kankemenag Satgas).",
-    "For MI/MTs keep the TPPK role and team screens (koordinator, anggota, satuan tugas perlindungan; size hint by pupil count; SK kepala madrasah per school year).",
-    "Sexual-violence cases in madrasah: 1x24-hour clarification timer, police referral step, temporary suspension only for persons over 18, recovery plan, yearly report to Kankemenag.",
-    "Show AMAN (aman.kemenag.go.id) and SAPA 129 on madrasah help pages; allow exporting a case summary that matches AMAN's fields and closure types (litigasi / non-litigasi, berita acara).",
+    "Make the regulatory profile selectable per school: Kemendikdasmen school (BSAN, no TPPK, Pokja) vs Kemenag madrasah (TPPK-type team per KMA 736/943, PMA 73/2022 and KMA 83/2023 sexual-violence workflow, AMAN escalation to Kankemenag Satgas).",
+    "For MI/MTs keep the TPPK role and team screens (koordinator, anggota, satuan tugas perlindungan; size hint by pupil count; SK kepala madrasah per school year); allow designating the team (or a named officer) as the KMA 83 'petugas atau unit' that receives and records sexual-violence reports and forwards them to the head.",
+    "Sexual-violence cases in madrasah: receipt by officer/unit, forward to the head (and deputy), 1x24-hour clarification timer (PMA 73/2022), Berita Acara Klarifikasi with three signatures, police referral step, protection incl. a child perpetrator, temporary suspension only for persons over 18, recovery plan, report to Kankemenag (then Kanwil, Ditjen Pendis).",
+    "Keep a madrasah's own official complaint channel (KMA 83 indirect reporting 'melalui saluran pengaduan resmi pada Satuan Pendidikan') next to AMAN and SAPA 129; allow exporting a case summary that matches AMAN's fields and closure types (litigasi / non-litigasi, berita acara).",
+    "Device rules in madrasah cite SE Sekjen 19/2026: rule matters with educational, proportional sanctions; the TPPK joins monitoring.",
     "BK in madrasah: assign Guru BK by rombel (min. 3 per year); guru wali for MTs only (not MI)."
    ],
    "confidence": "medium",
-   "notes": "Revision of the earlier low-confidence item: status changed to 'berlaku' for the core instruments (PMA 73/2022; KMA 736/2026 as amended by KMA 943/2026). KMA 83/2023 text, any KMA forming the Kankemenag/Kanwil Satgas, and the Madrasah Ramah Anak juknis remain unread. The earlier '2,665 Madrasah Ramah Anak (Jan 2026)' figure was not re-checked.",
+   "notes": "Revision (R-23b, 2026-11-30): KMA 83/2023 and SE Sekjen 19/2026 now read from official JDIH Kemenag scans; the KemenPPPA SRA guideline added as context. Status 'berlaku' for the core instruments (PMA 73/2022; KMA 83/2023; KMA 736/2026 as amended by KMA 943/2026). Still not found on JDIH Kemenag: a decree or circular forming the Satgas Anti Kekerasan / Satgas PPKS (KMA 83/2023 Diktum KEENAM says the Minister forms one) or a madrasah tim pencegahan dan penanganan kekerasan (2024-2026); a 2024-2026 Kemenag BK guideline for madrasah (only a 2021 GTK Madrasah news item on finalising a 'Modul Bimbingan dan Konseling Madrasah', no file); a Madrasah Ramah Anak juknis. Not checked: kemenag.go.id news, madrasah.kemenag.go.id, kskk.kemenag.go.id, Kanwil sites. The KMA 736/943 texts are still secondary scans. The earlier '2,665 Madrasah Ramah Anak (Jan 2026)' figure was not re-checked.",
    "related": [
-    "PR-aman-kemenag"
+    "PR-aman-kemenag",
+    "RE-KEMENAG-PMA73-2022",
+    "RE-KEMENAG-KMA83-2023",
+    "RE-KEMENAG-SE-SEKJEN-19-2026",
+    "PG-KEMENPPPA-SRA-2021"
    ]
   },
   {
@@ -1506,11 +1533,11 @@
     "SMK"
    ],
    "doc_type": "Directorate letter (surat edaran/pemberitahuan direktur) with technical note",
-   "number": null,
+   "number": "KJ.02.02/B.III/1107/2025 (as cited by a journal and on Scribd copies; not seen on an official copy)",
    "issuer": "Direktorat Pelayanan Kesehatan Kelompok Rentan, Kementerian Kesehatan",
    "date_signed": "2025-07-10",
    "date_promulgated": null,
-   "status": "not obtained; existence supported by a journal reference and Scribd titles only",
+   "status": "not obtained; existence supported by a journal reference and Scribd titles only; not on any *.go.id host searched by the R-23b browser run (2026-11-30)",
    "revokes": [],
    "in_force_base": false,
    "operator": "Puskesmas / dinas kesehatan",
@@ -1542,7 +1569,8 @@
    ],
    "confidence": "low",
    "notes": [
-    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found."
+    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found.",
+    "R-23b browser run (2026-11-30): a web search limited to *.go.id for 'MMYS', 'Mini MindHEAR Youth Scale' and the letter number found only district news (Lumajang, Manggarai Barat, Jawa Timur) and a webinar page on lms.kemkes.go.id; the letter and its juknis are on no *.go.id host; copies exist only on Scribd and SlideShare (excluded). No *.go.id page names the developer or the licence of the MMYS; one non-government journal article cites a 'MindHEAR Institute' development report (not verified). keswa.kemkes.go.id, yankes.kemkes.go.id and Dinkes sites were not checked."
    ]
   },
   {
@@ -1712,9 +1740,18 @@
    "date_signed": "2026-05-19",
    "date_promulgated": null,
    "status": "diubah",
-   "revokes": "Keputusan Menteri Agama Nomor 890 Tahun 2019 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik (Diktum KEEMPAT)",
+   "revokes": "Keputusan Menteri Agama Nomor 890 Tahun 2019 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik (Diktum KEEMPAT; repeated in Lampiran BAB V)",
    "in_force_base": true,
    "sources": [
+    {
+     "url": "https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik",
+     "kind": "official",
+     "read": "full",
+     "date_published": null,
+     "sha256": "d2141694af363d723c38f7d152b278d702c23b2d4c6b363c0f8f0ee7d3f254d0",
+     "pages_read": "1-17 (17 pages)",
+     "note": "JDIH Kemenag record page: https://jdih.kemenag.go.id/regulation/keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik (status 'Berlaku', 'Dirubah oleh: KMA Nomor 943 Tahun 2026', related PMA 33/2024). Downloaded and read 2026-11-30. EPSON Scan PDF, 1540914 bytes, created 2026-07-02, modified 2026-08-18; no publication date printed. Typed copy: signature blocks read 'ttd' with the typed name, no seal and no 'salinan sesuai dengan aslinya' block. No text layer except OCR on pp. 3 and 17; read from page images. PDF page = printed page number. No cover letter. Text identical to the Drive scan."
+    },
     {
      "url": "https://drive.google.com/file/d/1tGy-wTAuij6DSs88-8YayYhTHjKvP3tU/view (linked from https://www.komunitasbelajar.id/2026/07/kma-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah.html)",
      "kind": "secondary",
@@ -1722,34 +1759,86 @@
      "date_published": "2026-07-10",
      "sha256": "3ef05989795442e9c523326bc93c18fd327efa650149734509013e5488165ba9",
      "pages_read": "1-18",
-     "note": "Scan (no text layer) with a komunitasbelajar.id footer banner on every page. PDF p. 1 is the Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 of 9 Juli 2026 (signed electronically a.n. Direktur Jenderal by the Direktur Guru dan Tenaga Kependidikan Madrasah) sending the KMA to all Kanwil; PDF pp. 2-18 are the signed KMA and its Lampiran. Quotes transcribed by reading the page images."
+     "note": "Scan (iLovePDF, A4, no text layer apart from a komunitasbelajar.id URL watermark) with a komunitasbelajar.id footer banner on every page. PDF p. 1 is the Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 of 9 Juli 2026 (signed electronically a.n. Direktur Jenderal by the Direktur Guru dan Tenaga Kependidikan Madrasah) sending the KMA to all Kanwil; PDF pp. 2-18 are the KMA with the Minister's wet signature (official p. N = scan PDF p. N+1). Re-downloaded 2026-11-30, sha256 unchanged; compared page by page with the JDIH copy: same text."
     }
    ],
-   "summary": "Workload rules for certified madrasah teachers (RA to MAK), replacing KMA 890/2019 and based on Permendikdasmen 11/2025. Relevant to BK and safety: (1) a Guru BK/konselor meets the workload by serving at least 3 rombel per year; with other additional duties, the BK teacher must still serve at least 2 rombel per semester; (2) the Lampiran recognises, as an additional duty, a 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in each madrasah, with membership sized by pupil numbers (3 to 9 members) and credited 2 jtm for the coordinator and 1 jtm per member; (3) 'Guru Wali' is defined (a subject teacher who accompanies pupils' academic, character and potential development from entry to graduation) and credited 2 jtm, limited to MTs/MA/MAK. Signed 19 May 2026, four months after Permendikdasmen 6/2026 abolished TPPK in Kemendikdasmen schools, so Kemenag still expects a TPPK-type team in every madrasah. The Lampiran was replaced by KMA 943/2026 (27 July 2026) with the same BK, team and guru wali provisions.",
+   "summary": "Workload rules for certified madrasah teachers (RA to MAK), replacing KMA 890/2019 and based on Permendikdasmen 11/2025. Relevant to BK and safety: (1) a Guru BK/konselor meets the workload by serving at least 3 rombel per year (Lampiran BAB II angka 9); the cumulative credit for other additional duties is guidance of 1 rombel per semester (angka 17) and a BK teacher with other additional duties must still serve at least 2 rombel per semester (angka 20); (2) the Lampiran recognises, as an additional duty (angka 16 huruf j), a 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in each madrasah, with membership sized by pupil numbers (3 to 9 members) and credited 2 jtm for the coordinator, 1 jtm per member and 1 jtm for the 'satuan tugas perlindungan'; (3) 'Guru Wali' is defined (a subject teacher who accompanies pupils' academic, character and potential development from entry to graduation) and credited 2 jtm, limited to MTs/MA/MAK; the wali kelas is credited 6 jtm. Workload is set each semester in an SKMT by the kepala madrasah and an SKBK by the Kankemenag. In force on signing, 19 May 2026, four months after Permendikdasmen 6/2026 abolished TPPK in Kemendikdasmen schools, so Kemenag still expects a TPPK-type team in every madrasah. The whole Lampiran was replaced by KMA 943/2026 (27 July 2026), which keeps the BK, team, wali kelas and guru wali provisions word for word.",
    "key_points": [
-    "Definitions (Lampiran I.D, p. 5): Guru Bimbingan dan Konseling = educator with at least S1 in BK; Konselor = S1 BK plus PPG BK; Guru Wali = 'Guru mata pelajaran yang ditugaskan secara khusus untuk mendampingi perkembangan akademik, karakter, dan potensi peserta didik secara intensif dan berkelanjutan dari awal masuk hingga lulus' (transcribed, PDF p. 6).",
+    {
+     "quote": "Guru Bimbingan dan Konseling adalah pendidik yang berkualifikasi akademik minimal sarjana Pendidikan (S1) dalam bidang bimbingan dan konseling dan memiliki kompetensi di bidang bimbingan dan konseling.",
+     "ref": "Lampiran BAB I huruf D angka 5, p. 5 (official JDIH copy; Drive scan PDF p. 6)"
+    },
+    {
+     "quote": "Konselor adalah pendidik profesional yang berkualifikasi akademik minimal sarjana pendidikan (S1) dalam bidang bimbingan dan konseling dan telah lulus pendidikan profesi guru bimbingan dan konseling.",
+     "ref": "Lampiran BAB I huruf D angka 8, p. 5"
+    },
+    {
+     "quote": "Guru Wali adalah Guru mata pelajaran yang ditugaskan secara khusus untuk mendampingi perkembangan akademik, karakter, dan potensi peserta didik secara intensif dan berkelanjutan dari awal masuk hingga lulus.",
+     "ref": "Lampiran BAB I huruf D angka 10, p. 5"
+    },
     {
      "quote": "Beban kerja Guru Bimbingan dan Konseling/konselor mengampu bimbingan dan konseling paling sedikit 3 (tiga) rombongan belajar (rombel) per tahun pada 1 (satu) atau lebih satuan pendidikan;",
-     "ref": "Lampiran BAB II angka 9, p. 7 (PDF p. 8), transcribed from image"
+     "ref": "Lampiran BAB II angka 9, p. 7 (Drive scan PDF p. 8)"
     },
-    "Additional duty 16.j: 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' (p. 7, PDF p. 8).",
-    "Table row j (pp. 10-12, PDF pp. 11-13): a teacher assigned to the team for one madrasah for at least one school year; membership 'mempertimbangkan jumlah murid': RA and MI 0-200 pupils 3, 200-500 4, 500-1000 5, RA >1000 5, MI >1000 6; MTs 0-50 3, 50-200 4, 200-500 5, 500-1000 6, >1000 7; MA/MAK 0-200 4, 200-500 5, 500-1000 7, >1000 9 members.",
-    "Credit for row j: 2 jtm 'sebagai koordinator tim pencegahan dan penanganan kekerasan'; 1 jtm 'sebagai anggota tim pencegahan dan penanganan kekerasan'; 1 jtm 'sebagai satuan tugas perlindungan tim pencegahan dan penanganan kekerasan' (p. 10, PDF p. 11).",
-    "Table row s (p. 14, PDF p. 15): Guru Wali 'melaksanakan pendampingan akademik, pengembangan kompetensi, keterampilan, dan karakter murid dampingannya pada jenjang MTs/MA/MAK' - 2 jtm.",
-    "Wali kelas: 1 teacher per class for at least one school year, 6 jtm (row a, p. 8).",
-    "Cumulative cap for other additional duties: 6 jtm for subject teachers, or guidance of 1 rombel per semester for BK teachers (angka 17); BK teachers with other additional duties must still guide at least 2 rombel per semester (angka 20) (p. 15, PDF p. 16).",
-    "Workload is set by the kepala madrasah in an SKMT each semester, acknowledged by the pengawas; SKBK issued by the Kankemenag (BAB IV, p. 17, PDF p. 18)."
+    {
+     "quote": "tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan;",
+     "ref": "Lampiran BAB II angka 16 huruf j (list of 'tugas tambahan lain'), p. 7"
+    },
+    {
+     "quote": "Guru yang ditugaskan sebagai tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan untuk 1 (satu) satuan pendidikan paling singkat 1 (satu) tahun ajaran.",
+     "ref": "Lampiran BAB II angka 16, table row j, column 'Volume dan Bukti Dukung' huruf a, p. 10"
+    },
+    {
+     "quote": "Keanggotaan tim pencegahan dan penanganan kekerasan mempertimbangkan jumlah murid dengan rasio sebagai berikut:",
+     "ref": "Table row j huruf b, pp. 10-12"
+    },
+    "Membership by pupils ('jumlah murid'), as printed in items 1)-14): RA and MI 0-200: 3; RA and MI 200-500: 4; RA and MI 500-1000: 5; RA >1000: 5; MI >1000: 6; MTs 0-50: 3; MTs 50-200: 4; MTs 200-500: 5; MTs 500-1000: 6; MTs >1000: 7; MA/MAK 0-200: 4; MA/MAK 200-500: 5; MA/MAK 500-1000: 7; MA/MAK >1000: 9 (the bands overlap at their end points as printed, e.g. '0-200' and '200-500'). (table row j, pp. 10-12)",
+    {
+     "quote": "a. 2 (dua) jtm sebagai koordinator tim pencegahan dan penanganan kekerasan. b. 1 (satu) jtm sebagai anggota tim pencegahan dan penanganan kekerasan. c. 1 (satu) jtm sebagai satuan tugas perlindungan tim pencegahan dan penanganan kekerasan.",
+     "ref": "Table row j, column 'Ekuivalensi Maksimal Beban Kerja Per Minggu', p. 10"
+    },
+    {
+     "quote": "1 (satu) Guru mengampu 1 (satu) kelas paling singkat 1 (satu) tahun ajaran",
+     "ref": "Table row a 'wali kelas', p. 8; credit '6 (enam) jtm'"
+    },
+    {
+     "quote": "Guru Wali melaksanakan pendampingan akademik, pengembangan kompetensi, keterampilan, dan karakter murid dampingannya pada jenjang MTs/MA/MAK",
+     "ref": "Table row s 'Guru Wali', p. 14; credit '2 (dua) jtm'"
+    },
+    {
+     "quote": "Guru dengan tugas tambahan lain sebagaimana dimaksud pada angka 16 dapat diekuivalensikan secara kumulatif dengan paling banyak 6 (enam) jtm per minggu bagi Guru mata pelajaran, atau pembimbingan terhadap 1 (satu) rombel per semester bagi Guru Bimbingan dan Konseling;",
+     "ref": "Lampiran BAB II angka 17, p. 15"
+    },
+    {
+     "quote": "Guru yang telah mendapatkan tugas tambahan sebagaimana pada angka 13, tidak berhak mendapatkan tugas tambahan lain sebagaimana dimaksud pada angka 16;",
+     "ref": "Lampiran BAB II angka 19, p. 15 (a wakil kepala, coordinator, head of library/lab etc. cannot also be credited for the violence team or as guru wali)"
+    },
+    {
+     "quote": "Guru Bimbingan dan Konseling dengan tugas tambahan lain sebagaimana dimaksud pada angka 16 wajib memenuhi pelaksanaan pembimbingan terhadap minimal 2 (dua) rombel per semester;",
+     "ref": "Lampiran BAB II angka 20, p. 15"
+    },
+    "Workload is set per teacher in an SKMT issued by the Kepala Madrasah and acknowledged by the Pengawas Sekolah pada Madrasah; the minimum total/cumulative workload is set in an SKBK issued by the kepala Kantor Kementerian Agama kabupaten/kota (BAB IV angka 1-7, p. 17).",
+    {
+     "quote": "SKMT dan SKBK wajib dibuat tiap semester atau 2 (dua) kali dalam 1 (satu) tahun pelajaran.",
+     "ref": "Lampiran BAB IV angka 8, p. 17"
+    },
+    {
+     "quote": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+     "ref": "Diktum KELIMA, p. 3 ('Ditetapkan di Jakarta pada tanggal 19 Mei 2026')"
+    }
    ],
    "system_implications": [
     "For MI/MTs tenants keep a school-level violence prevention and handling team (TPPK-type) with roles koordinator, anggota and 'satuan tugas perlindungan', sized by pupil count per the table; do not switch madrasah to the Kemendikdasmen BSAN 'no team' model.",
-    "Record team membership per school year with the head's SK so it can support the teacher's SKMT (1-2 jtm credit).",
-    "Guru BK caseload in madrasah is expressed in rombel (min. 3 rombel per year; 2 rombel per semester when the BK teacher has extra duties), not per 150 pupils; assign BK teachers to rombel, possibly across several madrasah.",
-    "Guru wali role: offer for MTs (and MA/MAK), not MI; record which pupils each guru wali accompanies 'dari awal masuk hingga lulus'.",
+    "Record team membership per school year with the head's assignment so it can support the teacher's SKMT (1-2 jtm credit); flag a member who also holds a tugas tambahan under angka 13 (e.g. wakil kepala), since such a teacher cannot be credited for tugas tambahan lain.",
+    "Guru BK caseload in madrasah is expressed in rombel (min. 3 rombel per year; 2 rombel per semester when the BK teacher has other additional duties), not per 150 pupils; assign BK teachers to rombel, possibly across several madrasah.",
+    "Guru wali role: offer for MTs (and MA/MAK), not MI; record which pupils each guru wali accompanies 'dari awal masuk hingga lulus'. Wali kelas: one teacher per class for at least one school year.",
+    "Workload documents follow the semester: SKMT and SKBK twice per school year.",
     "Use the term 'murid' in madrasah UI copy, matching current Kemenag documents."
    ],
    "confidence": "high",
    "notes": [
-    "Read from a blog-hosted Drive scan with an added footer; the scan shows the Minister's signature and the Ditjen Pendis cover letter. The text of row j is the same in KMA 943/2026.",
+    "R-23b (2026-11-30): official JDIH Kemenag copy obtained and compared page by page with the Drive scan: same wording, numbers, dates and printed page numbers on all 17 pages. Differences are only presentational: the JDIH copy is a typed 'ttd' copy (no wet signature, no seal), the Drive scan adds the Ditjen Pendis cover letter as PDF p. 1 and a komunitasbelajar.id footer.",
+    "Lampiran BAB II angka 12 of this KMA (fasilitator kokurikuler, max. 6 jtm) was dropped by KMA 943/2026, which shifts the later points up by one; cite the current text by KMA 943 numbering (BK angka 9, team angka 15 huruf j, caps angka 16-19).",
     "Also covers: RA, MAK (not levels of this set)."
    ]
   },
@@ -1768,34 +1857,255 @@
    "date_signed": "2026-07-27",
    "date_promulgated": null,
    "status": "berlaku",
-   "revokes": "Replaces the whole Lampiran of KMA 736/2026 (Diktum KESATU).",
+   "revokes": "Replaces the whole Lampiran of KMA 736/2026 (Diktum KESATU); the new Lampiran BAB V again declares KMA 890/2019 revoked.",
    "in_force_base": true,
    "sources": [
     {
+     "url": "https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-943-tahun-2026-tentang-perubahan-atas-keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik",
+     "kind": "official",
+     "read": "full",
+     "date_published": null,
+     "sha256": "afd4074e0421620547e51f061c1abdb24aa6e1e9de2cd1ff876645fda9da6062",
+     "pages_read": "1-18 (18 pages)",
+     "note": "JDIH Kemenag record page: https://jdih.kemenag.go.id/regulation/keputusan-menteri-agama-nomor-943-tahun-2026-tentang-perubahan-atas-keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik (status 'Berlaku', related Permendikdasmen 11/2025). Downloaded and read 2026-11-30. EPSON Scan PDF, 1135511 bytes, created 2026-08-26, modified 2026-09-02; no publication date printed. Typed copy: signature blocks read 'ttd' with the typed name, no seal. No text layer except OCR on pp. 3 and 18; read from page images. PDF page = printed page number. Text identical to the Drive scan."
+    },
+    {
      "url": "https://drive.google.com/file/d/1XHgHI1TDKdjaOM1Ao7DVYtLcxDmp4UmX/view (linked from https://www.guruberkarya.com/kma-nomor-943-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik/)",
      "kind": "secondary",
-     "read": "partial",
+     "read": "full",
      "date_published": "2026-09-27",
      "sha256": "4550ca5e95a2c95bf4affefe64a2f9ec75044f2a5a61769686532e8c5eb372d0",
-     "pages_read": "1, 3, 5-7, 10-11, 14-15",
-     "note": "Stamped scan (HP Scan) with an invisible forumguru.id URL watermark as its only text layer; read from page images."
+     "pages_read": "1-18",
+     "note": "Scan of the signed and sealed original (Creator HP Scan, Producer PlotSoft PDFill 10.0) with an invisible forumguru.id URL watermark as its only text layer; read from page images. Re-downloaded 2026-11-30, sha256 unchanged; all 18 pages compared with the JDIH copy (same page numbering): same text."
     }
    ],
-   "summary": "Amends KMA 736/2026 by replacing its Lampiran. In the pages read, the definitions of Guru BK, Konselor and Guru Wali, the BK workload (min. 3 rombel per year), the additional duty 15.j 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' with the same pupil-based membership table and 2/1/1 jtm credits, and the Guru Wali row (2 jtm, MTs/MA/MAK) are unchanged; numbering shifts by one (additional duties now angka 15, caps angka 16-19). New: the 2-rombel-per-semester floor with extra duties now covers 'Guru Bimbingan dan Konseling serta Guru Teknologi Informasi dan Komunikasi' (angka 19), and an exception for teachers at new state madrasah (rintisan Madrasah Negeri) was added to the 24-jtm rule.",
+   "summary": "Amends KMA 736/2026 by replacing its whole Lampiran; in force on signing, 27 July 2026. Unchanged word for word: the definitions of Guru BK, Konselor and Guru Wali; the BK workload of at least 3 rombel per year (angka 9); the additional duty 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' with the same pupil-based membership (3-9) and 2/1/1 jtm credits; wali kelas (6 jtm) and Guru Wali (2 jtm, MTs/MA/MAK). Changes: (1) 736 angka 12 (fasilitator kokurikuler without kokurikuler time, max. 6 jtm) is dropped, so later points move up by one (tugas tambahan angka 12, tugas tambahan lain angka 15, caps angka 16-19); the internal cross-references in angka 15-19 were not renumbered and still cite 'angka 13' and 'angka 16'; (2) the 2-rombel-per-semester floor for BK teachers with other additional duties now also covers 'Guru Teknologi Informasi dan Komunikasi' (angka 19); (3) new exception from the 24-jtm minimum for teachers at a 'rintisan Madrasah Negeri' (angka 5 huruf d); (4) SKBK issuance split: Kankemenag for ASN teachers at RA and MI, ASN teachers at community madrasah and non-ASN teachers; the Kepala Madrasah for ASN teachers at state MTs, MA and MAK (BAB IV angka 6-8); (5) minor wording and capitalisation; BAB V retitled 'PENUTUP'.",
    "key_points": [
-    "Signed 27 Juli 2026, in force on signing (Diktum KEDUA, p. 3).",
-    "Lampiran angka 9 (p. 7): BK workload at least 3 rombel per year, unchanged.",
-    "Lampiran angka 15.j and table row j (pp. 7, 10-11): TPPK-type team kept with the same sizes and credits.",
-    "Table row s (p. 14): Guru Wali for MTs/MA/MAK, 2 jtm.",
-    "Angka 19 (p. 15): 'Guru Bimbingan dan Konseling serta Guru Teknologi Informasi dan Komunikasi dengan tugas tambahan lain ... wajib memenuhi pelaksanaan pembimbingan terhadap minimal 2 (dua) rombel per semester' (transcribed)."
+    {
+     "quote": "Lampiran Keputusan Menteri Agama Nomor 736 Tahun 2026 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik diubah sehingga berbunyi sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Keputusan ini.",
+     "ref": "Diktum KESATU, p. 3"
+    },
+    {
+     "quote": "Keputusan ini mulai berlaku pada tanggal ditetapkan.",
+     "ref": "Diktum KEDUA, p. 3 ('Ditetapkan di Jakarta pada tanggal 27 Juli 2026')"
+    },
+    {
+     "quote": "Guru Wali adalah Guru mata pelajaran yang ditugaskan secara khusus untuk mendampingi perkembangan akademik, karakter, dan potensi peserta didik secara intensif dan berkelanjutan dari awal masuk hingga lulus.",
+     "ref": "Lampiran BAB I huruf D angka 10, p. 5 (definitions of Guru BK angka 5 and Konselor angka 8 on the same page, unchanged)"
+    },
+    {
+     "quote": "d. Guru pada rintisan Madrasah Negeri dan belum dapat memenuhi beban kerja paling sedikit 24 (dua puluh empat) jtm per minggu karena keterbatasan jumlah rombongan belajar dan/atau peserta didik.",
+     "ref": "Lampiran BAB II angka 5 huruf d (new), pp. 6-7"
+    },
+    {
+     "quote": "Beban kerja Guru Bimbingan dan Konseling/konselor mengampu bimbingan dan konseling paling sedikit 3 (tiga) rombongan belajar (rombel) per tahun pada 1 (satu) atau lebih satuan pendidikan;",
+     "ref": "Lampiran BAB II angka 9, p. 7 (unchanged)"
+    },
+    "736 angka 12 ('Fasilitator kokurikuler yang tidak memiliki alokasi waktu kokurikuler dalam struktur kurikulum, diperhitungkan sebagai tugas utama mengajar dengan ekuivalen maksimal 6 (enam) jtm per minggu;') is not in the new Lampiran; tugas tambahan is now angka 12 and tugas tambahan lain angka 15 (p. 7).",
+    {
+     "quote": "tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan;",
+     "ref": "Lampiran BAB II angka 15 huruf j, p. 7"
+    },
+    {
+     "quote": "1 (satu) Guru mengampu 1 (satu) kelas paling singkat 1 (satu) tahun ajaran",
+     "ref": "Table row a 'wali kelas', p. 8; credit '6 (enam) jtm' (unchanged)"
+    },
+    {
+     "quote": "Guru yang ditugaskan sebagai tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan untuk 1 (satu) satuan pendidikan paling singkat 1 (satu) tahun ajaran.",
+     "ref": "Table row j huruf a, p. 10 (unchanged)"
+    },
+    "Membership by pupils ('jumlah murid'), as printed in items 1)-14): RA and MI 0-200: 3; RA and MI 200-500: 4; RA and MI 500-1000: 5; RA >1000: 5; MI >1000: 6; MTs 0-50: 3; MTs 50-200: 4; MTs 200-500: 5; MTs 500-1000: 6; MTs >1000: 7; MA/MAK 0-200: 4; MA/MAK 200-500: 5; MA/MAK 500-1000: 7; MA/MAK >1000: 9 (the bands overlap at their end points as printed, e.g. '0-200' and '200-500'). Unchanged from KMA 736 (table row j, pp. 10-12).",
+    {
+     "quote": "a. 2 (dua) jtm sebagai koordinator tim pencegahan dan penanganan kekerasan. b. 1 (satu) jtm sebagai anggota tim pencegahan dan penanganan kekerasan. c. 1 (satu) jtm sebagai satuan tugas perlindungan tim pencegahan dan penanganan kekerasan.",
+     "ref": "Table row j, p. 10 (unchanged)"
+    },
+    {
+     "quote": "Guru Wali melaksanakan pendampingan akademik, pengembangan kompetensi, keterampilan, dan karakter murid dampingannya pada jenjang MTs/MA/MAK",
+     "ref": "Table row s 'Guru Wali', p. 14; credit '2 (dua) jtm' (unchanged)"
+    },
+    {
+     "quote": "Guru dengan tugas tambahan lain sebagaimana dimaksud pada angka 16 dapat diekuivalensikan secara kumulatif dengan paling banyak 6 (enam) jtm per minggu bagi Guru Mata Pelajaran, atau pembimbingan terhadap 1 (satu) rombel per semester bagi Guru Bimbingan dan Konseling;",
+     "ref": "Lampiran BAB II angka 16, p. 15 (cross-reference 'angka 16' kept from KMA 736; the list is now angka 15)"
+    },
+    {
+     "quote": "Guru yang telah mendapatkan tugas tambahan sebagaimana pada angka 13, tidak berhak mendapatkan tugas tambahan lain sebagaimana dimaksud pada angka 16;",
+     "ref": "Lampiran BAB II angka 18, p. 15 (cross-references not renumbered)"
+    },
+    {
+     "quote": "Guru Bimbingan dan Konseling serta Guru Teknologi Informasi dan Komunikasi dengan tugas tambahan lain sebagaimana dimaksud pada angka 16 wajib memenuhi pelaksanaan pembimbingan terhadap minimal 2 (dua) rombel per semester;",
+     "ref": "Lampiran BAB II angka 19, p. 15 (KMA 736 angka 20 named only Guru BK)"
+    },
+    {
+     "quote": "SKBK diterbitkan oleh kepala Kantor Kementerian Agama kabupaten/kota bagi Guru ASN pada jenjang RA, Guru ASN pada MI, Guru ASN pada Madrasah yang diselenggarakan masyarakat, dan Guru Non ASN;",
+     "ref": "Lampiran BAB IV angka 6, p. 17"
+    },
+    {
+     "quote": "SKBK diterbitkan oleh Kepala Madrasah bagi Guru ASN pada jenjang MTs, MA, dan MAK yang diselenggarakan oleh pemerintah;",
+     "ref": "Lampiran BAB IV angka 7 (new), p. 17"
+    },
+    {
+     "quote": "SKMT dan SKBK wajib dibuat tiap semester atau 2 (dua) kali dalam 1 (satu) tahun pelajaran.",
+     "ref": "Lampiran BAB IV angka 9, p. 17"
+    }
    ],
    "system_implications": [
-    "Cite KMA 736/2026 as amended by KMA 943/2026 as the current madrasah workload base; implications as in RE-KEMENAG-KMA736-2026."
+    "Cite KMA 736/2026 as amended by KMA 943/2026 as the current madrasah workload base, with KMA 943 numbering (BK angka 9, team angka 15 huruf j, caps angka 16-19); implications as in RE-KEMENAG-KMA736-2026.",
+    "Where the app stores SKBK data, the issuer depends on the teacher: Kankemenag for RA, MI, community madrasah and non-ASN teachers; Kepala Madrasah for ASN teachers at state MTs/MA/MAK.",
+    "The 2-rombel-per-semester BK floor also applies to Guru TIK with other additional duties; do not model it as BK-only."
    ],
    "confidence": "high",
    "notes": [
-    "Pages not read (2, 4, 8-9, 12-13, 16-18) may contain other changes unrelated to BK and safety.",
+    "R-23b (2026-11-30): official JDIH Kemenag copy obtained; all 18 pages compared with the Drive scan (same page numbering): same text. The Drive scan shows the wet signature and the ministry seal; the JDIH copy is a typed 'ttd' copy. Pages 2, 4, 8-9, 12-13 and 16-18, not read before, hold no change touching BK, guru wali, wali kelas or the violence team; the changes found there are BAB IV angka 6-8 (SKBK issuer) and the BAB V title.",
+    "Drafting slip in the amended Lampiran: after angka 12 of KMA 736 was dropped, angka 15 still refers to 'angka 13' and angka 16-19 to 'angka 16'; only angka 13-14 were updated to 'angka 12'.",
     "Also covers: RA, MAK (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMENAG-KMA83-2023",
+   "title": "Keputusan Menteri Agama Republik Indonesia Nomor 83 Tahun 2023 tentang Pedoman Penanganan Kekerasan Seksual di Satuan Pendidikan pada Kementerian Agama",
+   "year": 2023,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "KMA",
+   "number": "83 Tahun 2023",
+   "issuer": "Menteri Agama",
+   "date_signed": "2023-01-25",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": null,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-83-tahun-2023-tentang-pedoman-penanganan-kekerasan-seksual-di-satuan-pendidikan-pada-kementerian-agama",
+     "kind": "official",
+     "read": "full",
+     "date_published": null,
+     "sha256": "fc36b525062d7b1bba4b73bbc4c8ce2c35f62b7ff5696ce5948afee991646202",
+     "pages_read": "1-9",
+     "note": "JDIH Kemenag page https://jdih.kemenag.go.id/regulation/keputusan-menteri-agama-nomor-83-tahun-2023-tentang-pedoman-penanganan-kekerasan-seksual-di-satuan-pendidikan-pada-kementerian-agama (Tanggal Penetapan 2023-01-25, status Berlaku). File 2023kmagama083.pdf, 3,265,619 bytes, downloaded 2026-11-30. Pure scan without text layer (Brother scanner, PDF created 2023-04-18); read as page images. Electronically signed (footer 'Dokumen ini telah ditanda tangani secara elektronik', tte.kemenag.go.id tokens); the number '83' is stamped by hand. 3 pages of diktum + 6 pages of Lampiran (BAB I-III with a flow chart on pp. 8-9)."
+    }
+   ],
+   "summary": "The SOP that PMA 73/2022 Pasal 15 delegates to a Keputusan Menteri: a short handling guideline (9 pages) for sexual violence in all Kemenag education units (madrasah, pesantren, satuan pendidikan keagamaan of all religions, PTK). It covers handling only, in five parts: pelaporan, pelindungan, pendampingan, penindakan, pemulihan korban (Diktum KESATU). A unit 'dapat' appoint an officer, use an existing unit or form a sexual-violence handling unit (Diktum KEDUA): a team is optional, not required. Direct reports go to that 'petugas atau unit', which records them and passes them to the 'pimpinan Satuan Pendidikan' (for madrasah: 'kepala dan wakil kepala madrasah'); the pimpinan clarifies with reporter, witnesses, victim, reported person or others, separately or together, records the result in a 'Berita Acara Klarifikasi' signed by the pimpinan, reporter and reported person, and when sexual violence occurred gives protection and pendampingan and reports to law enforcement. Indirect reports come electronically through the unit's official complaint channel and follow the same steps. Reports about the pimpinan follow the same flow 'mutatis mutandis' (no alternative receiver is named; PMA 73/2022 Pasal 9(2) names them). Protection covers victims, witnesses, reporters and 'anak berkonflik dengan hukum atau anak sebagai Pelaku' (confidentiality from receipt, information on rights and a risk-mitigation plan, coordination with agencies, no expulsion or loss of scholarship for pupils, no transfer or dismissal threat for staff, other protection incl. safe house); without resources the unit works with law enforcement, KPAI, LPSK or UPTD PPA. Pendampingan (counselling, health, legal aid, rehabilitation) by the pimpinan or trusted staff such as the guru bimbingan konseling or guru pendidikan agama, or by external Pendamping. Penindakan = temporary release from duty/position or from educational services of a reported teacher, staff member or pupil over 18, during the handling process, keeping teaching and learning running. Recovery (physical, mental, spiritual, social) by Pendamping. Reporting line: the unit reports to the Kankemenag, then Kanwil, then the Eselon I unit, which coordinates with the 'SATGAS KEMENAG'; Diktum KEENAM says these reports are coordinated by a 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual' formed by the Minister and coordinated by the Secretary General. The guideline sets no deadline (the 1x24-hour clarification limit is only in PMA 73/2022 Pasal 10(1)), no list of forms of sexual violence (Pasal 5(2) PMA 73/2022), no prevention steps beyond restating PMA 73/2022, and no sanctions on the unit.",
+   "key_points": [
+    {
+     "quote": "Pedoman Penanganan Kekerasan Seksual di Satuan Pendidikan pada Kementerian Agama meliputi: a. pelaporan; b. pelindungan; c. pendampingan; d. penindakan; dan e. pemulihan korban.",
+     "ref": "pp. 1-2, Diktum KESATU"
+    },
+    {
+     "quote": "Dalam melakukan penanganan sebagaimana dimaksud dalam Diktum KESATU, Satuan Pendidikan dapat menunjuk petugas, memfungsikan unit pada Satuan Pendidikan, atau membentuk unit penanganan kekerasan seksual pada Satuan Pendidikan.",
+     "ref": "p. 2, Diktum KEDUA"
+    },
+    {
+     "quote": "Pedoman sebagaimana dimaksud dalam Diktum KETIGA merupakan standar prosedur operasional di satuan pendidikan pada Kementerian Agama dalam melakukan upaya penanganan kekerasan seksual.",
+     "ref": "p. 2, Diktum KEEMPAT"
+    },
+    "Diktum KELIMA (p. 2): the penyelenggara, Kepala Kantor Kementerian Agama and Kepala Kantor Wilayah report 'secara berjenjang' on prevention and handling; for madrasah to the Direktur Jenderal Pendidikan Islam (huruf b).",
+    {
+     "quote": "Laporan sebagaimana dimaksud dalam Diktum KELIMA dikoordinasikan oleh Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual yang dibentuk oleh Menteri Agama dan dikoordinasikan oleh Sekretaris Jenderal.",
+     "ref": "p. 2, Diktum KEENAM"
+    },
+    "Diktum KETUJUH (p. 3): in force on the date set; set in Jakarta on 25 Januari 2023 by the Menteri Agama.",
+    "Purpose (Lampiran BAB I B, p. 4): an SOP for stakeholders. Targets (BAB I C, p. 4): madrasah; pesantren; satuan pendidikan keagamaan Islam, Kristen, Katolik, Hindu, Buddha, Khonghucu; Perguruan Tinggi Keagamaan.",
+    "Definitions (BAB I D, p. 5) copy PMA 73/2022: Satuan Pendidikan, Peserta Didik, Kekerasan Seksual, Korban, Penanganan, Pelindungan, Pemulihan, Pendamping, Pelapor, Pelaku.",
+    {
+     "quote": "Kekerasan Seksual adalah setiap perbuatan merendahkan, menghina, menyerang, dan/atau perbuatan lainnya terhadap tubuh, hasrat seksual seseorang, dan/atau fungsi reproduksi, secara paksa, atau bertentangan dengan kehendak seseorang yang menyebabkan seseorang itu tidak mampu memberikan persetujuan dalam keadaan bebas karena ketimpangan relasi kuasa dan/atau relasi gender, yang berakibat atau dapat berakibat penderitaan atau kesengsaraan secara fisik, psikis, seksual, kerugian secara ekonomi, sosial, budaya, dan/atau politik.",
+     "ref": "p. 5, Lampiran BAB I D angka 3"
+    },
+    {
+     "quote": "Pelapor adalah orang perseorangan atau kelompok orang yang menyampaikan pengaduan atau memberikan informasi mengenai terjadinya Kekerasan Seksual meliputi Korban, Pendamping, wali, atau pihak yang diberikan kuasa.",
+     "ref": "p. 5, Lampiran BAB I D angka 9"
+    },
+    {
+     "quote": "Petugas atau unit yang menangani Kekerasan Seksual pada Satuan Pendidikan menerima dan mencatat laporan;",
+     "ref": "p. 5, Lampiran BAB II A angka 1 huruf b (Pelaporan Secara Langsung)"
+    },
+    {
+     "quote": "Petugas atau unit yang menangani Kekerasan Seksual pada Satuan Pendidikan menyampaikan laporan kepada pimpinan Satuan Pendidikan yang terdiri atas: 1) kepala dan wakil kepala madrasah;",
+     "ref": "p. 5, Lampiran BAB II A angka 1 huruf c"
+    },
+    {
+     "quote": "Pimpinan Satuan Pendidikan melakukan klarifikasi terhadap pelapor, saksi, Korban, terlapor, atau pihak lain. Klarifikasi dilakukan untuk mengetahui ada atau tidak ada dugaan terjadinya peristiwa Kekerasan Seksual. Klarifikasi dapat dilakukan secara sendiri-sendiri atau bersama-sama.",
+     "ref": "p. 6, Lampiran BAB II A angka 1 huruf d"
+    },
+    {
+     "quote": "Proses dan hasil klarifikasi ada atau tidak adanya peristiwa Kekerasan Seksual dituangkan dalam Berita Acara Klarifikasi yang ditandatangani oleh pimpinan Satuan Pendidikan, Pelapor, dan Terlapor.",
+     "ref": "p. 6, Lampiran BAB II A angka 1 huruf e"
+    },
+    {
+     "quote": "Dalam hal diketahui adanya peristiwa Kekerasan Seksual, pimpinan Satuan Pendidikan: 1) memberikan Pelindungan dan Pendampingan kepada Korban sesuai dengan ketentuan peraturan perundang-undangan dan kewenangannya; dan 2) melaporkan kepada aparat penegak hukum.",
+     "ref": "p. 6, Lampiran BAB II A angka 1 huruf f"
+    },
+    {
+     "quote": "Pelapor menyampaikan pelaporan secara elektronik melalui saluran pengaduan resmi pada Satuan Pendidikan.",
+     "ref": "p. 6, Lampiran BAB II A angka 2 huruf a (Pelaporan Secara Tidak Langsung)"
+    },
+    {
+     "quote": "Alur pelaporan sebagaimana dimaksud pada huruf a dan huruf b berlaku mutatis mutandis bagi alur pelaporan peristiwa Kekerasan Seksual yang dilakukan oleh pimpinan Satuan Pendidikan.",
+     "ref": "p. 6, Lampiran BAB II A angka 3"
+    },
+    {
+     "quote": "Pimpinan Satuan Pendidikan memberikan Pelindungan terhadap Korban, saksi, Pelapor, dan anak berkonflik dengan hukum atau anak sebagai Pelaku sepanjang sumber daya tersedia pada Satuan Pendidikan yang bersangkutan, meliputi:",
+     "ref": "p. 6, Lampiran BAB II B angka 1"
+    },
+    {
+     "quote": "Pelindungan terhadap kerahasiaan identitas para pihak terhitung sejak menerima laporan;",
+     "ref": "p. 6, Lampiran BAB II B angka 1 huruf a"
+    },
+    {
+     "quote": "memastikan Peserta Didik sebagai Korban, saksi, pelapor, atau anak berkonflik dengan hukum atau anak sebagai Pelaku tidak dikeluarkan dari Satuan Pendidikan, pencabutan beasiswa, atau hal lain yang menghalangi keberlanjutan studinya.",
+     "ref": "p. 6, Lampiran BAB II B angka 1 huruf d"
+    },
+    "Protection also (pp. 6-7, BAB II B angka 1 huruf b, c, e, f): open information on rights and a risk-mitigation plan; help to coordinate with agencies; staff who are victim, witness or reporter not threatened with transfer, dismissal or reduced rights; other protection 'sepanjang sumber daya memadai' (from physical/non-physical threats by the perpetrator, repeated demeaning attitudes or stigma towards the victim, criminal or civil claims, safe house).",
+    {
+     "quote": "Dalam hal Satuan Pendidikan tidak memiliki sumber daya yang memadai dapat bekerja sama dengan Aparat Penegak Hukum, Komisi Perlindungan Anak Indonesia, Lembaga Perlindungan Saksi dan Korban, atau Unit Pelaksana Teknis Daerah Pelindungan Perempuan dan Anak.",
+     "ref": "p. 7, Lampiran BAB II B angka 2"
+    },
+    {
+     "quote": "Pendampingan dapat dilakukan oleh pimpinan Satuan Pendidikan atau pendidik dan tenaga kependidikan yang diberikan kepercayaan untuk melakukan pendampingan yang meliputi konseling, layanan kesehatan, bantuan hukum, dan layanan rehabilitasi.",
+     "ref": "p. 7, Lampiran BAB II C angka 1"
+    },
+    {
+     "quote": "Pendidik dan tenaga kependidikan berasal dari Satuan Pendidikan seperti, guru bimbingan konseling, guru pendidikan agama, dosen, dan tenaga kesehatan, atau profesi lain.",
+     "ref": "p. 7, Lampiran BAB II C angka 2"
+    },
+    "External Pendamping (p. 7, BAB II C angka 3): pemuka agama, pekerja sosial, penasihat hukum, or a Pendamping trained for sexual-violence handling.",
+    {
+     "quote": "Penindakan dilakukan dalam bentuk pembebasan sementara dari tugas dan/atau jabatannya atau pembebasan sementara dari layanan pendidikan terlapor terhadap terlapor Kekerasan Seksual yang dilakukan oleh Pendidik, Tenaga Kependidikan, dan Peserta Didik yang berusia lebih dari 18 (delapan belas) tahun, selama proses Penanganan Kekerasan Seksual.",
+     "ref": "p. 7, Lampiran BAB II D angka 2"
+    },
+    {
+     "quote": "Upaya penindakan oleh pimpinan Satuan Pendidikan tetap memperhatikan pelaksanaan proses belajar mengajar berjalan dengan baik.",
+     "ref": "p. 7, Lampiran BAB II D angka 3"
+    },
+    {
+     "quote": "Pemulihan dilakukan terhadap aspek fisik, mental, spiritual, dan sosial Korban.",
+     "ref": "p. 7, Lampiran BAB II E angka 3"
+    },
+    "Flow chart 'Alur Penanganan Kekerasan Seksual di Satuan Pendidikan Pada Kementerian Agama' (pp. 8-9): Korban/pendamping membuat laporan -> Petugas/unit menerima laporan -> mencatat dan melaporkan kepada Pimpinan -> klarifikasi -> Berita Acara Klarifikasi -> if sexual violence occurred, report to APH -> four parallel tracks (pelindungan, pendampingan, penindakan, pemulihan) -> 'Satuan Pendidikan melaporkan kepada Kantor Kementerian Agama Kab/Kota' -> Kanwil -> 'Unit Eselon I Pusat' -> 'Unit Eselon I Pusat berkoordinasi dengan SATGAS KEMENAG' -> 'Dokumentasi Laporan'.",
+    "Silent on: any time limit (no 1x24 hours), the 16 forms of sexual violence, prevention activities (only restated from PMA 73/2022 in BAB I A, p. 4), anonymous reports, parents' role, sanctions on the unit, other forms of violence (bullying, physical, psychological)."
+   ],
+   "system_implications": [
+    "Madrasah sexual-violence intake: a configurable receiver ('petugas' or 'unit penanganan kekerasan seksual', optional per KMA 83 Diktum KEDUA) records the report and forwards it to the kepala madrasah (and wakil kepala); the head (pimpinan) does the clarification. If no receiver is set, the report goes to the head directly (PMA 73/2022 Pasal 9(1)).",
+    "Two intake channels: direct (in person) and indirect (electronic, through the madrasah's official complaint channel); both follow the same steps.",
+    "Clarification step produces a 'Berita Acara Klarifikasi' (process and result: terjadi / tidak terjadi) with signatures of the head, reporter and reported person; keep the 1x24-hour timer from PMA 73/2022 Pasal 10(1), labelled as the PMA deadline.",
+    "When confirmed: required steps 'dilaporkan ke aparat penegak hukum' plus four parallel tracks pelindungan, pendampingan, penindakan (only adults over 18: teachers, staff, pupils), pemulihan korban (physical, mental, spiritual, social).",
+    "Protection checklist includes the child perpetrator ('anak berkonflik dengan hukum atau anak sebagai Pelaku'): confidentiality from receipt, no expulsion or loss of scholarship, continued schooling.",
+    "Pendamping picker: internal (guru BK, guru PAI, tenaga kesehatan, other trusted staff) or external (pemuka agama, pekerja sosial, penasihat hukum, trained Pendamping); external partners when resources lack: APH, KPAI, LPSK, UPTD PPA.",
+    "When the head is the reported person, KMA 83 only says 'mutatis mutandis'; take the alternative receivers from PMA 73/2022 Pasal 9(2) (penyelenggara, Kankemenag, Kanwil) and hide the case from the head.",
+    "Report export for the Kankemenag (then Kanwil, Eselon I, Satgas Kemenag), without personal data."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Official JDIH copy read in full from page images; quotes transcribed by eye from the scan (no OCR). The text was not found by the earlier search (paralegal.id snippet only).",
+    "The 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual' of Diktum KEENAM is a ministry-level body formed by the Minister; its forming decree was not found on JDIH (see not_found).",
+    "Also covers: RA (by 'setiap jenjang'), pesantren, satuan pendidikan keagamaan, PTK (not levels of this set)."
+   ],
+   "related": [
+    "RE-KEMENAG-PMA73-2022",
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
    ]
   },
   {
@@ -1949,6 +2259,15 @@
    "in_force_base": false,
    "sources": [
     {
+     "url": "https://jdih.kemenag.go.id/regulation-download/surat-edaran-sekretaris-jenderal-kementerian-agama-nomor-19-tahun-2026-tentang-pembatasan-penggunaan-gawai-di-satuan-pendidikan-pada-kementerian-agama",
+     "kind": "official",
+     "read": "full",
+     "date_published": null,
+     "sha256": "4730eb62ab3b6174c98493389a3e660286818ea4fb9b6a8f13fe64da3e5263cf",
+     "pages_read": "1-5",
+     "note": "JDIH Kemenag page https://jdih.kemenag.go.id/regulation/surat-edaran-sekretaris-jenderal-kementerian-agama-nomor-19-tahun-2026-tentang-pembatasan-penggunaan-gawai-di-satuan-pendidikan-pada-kementerian-agama (Tanggal Penetapan 2026-08-31, status Berlaku, related Perpres 87/2025). File surat-edaran-19-2026_260907.pdf, 344,482 bytes, downloaded 2026-11-30. Pure scan without text layer; read as page images. The copy carries 'ttd' instead of a signature or SALINAN stamp."
+    },
+    {
      "url": "https://nu.or.id/nasional/kemenag-terbitkan-aturan-penggunaan-gawai-bagi-guru-dan-siswa-mYfwf",
      "kind": "news",
      "read": "partial",
@@ -1958,24 +2277,171 @@
      "url": "https://www.rctiplus.com/news/detail/okezone/5476498/kemenag-terbitkan-se-larangan-penggunaan-gawai-di-sekolah--murid-dan-guru-dibatasi-main-hp",
      "kind": "news",
      "read": "partial",
-     "date_published": "2026-09-19"
+     "date_published": "2026-09-19",
+     "note": "Superseded by the official text; its 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' wording matches E.1.l of the SE."
     }
    ],
-   "summary": "Circular limiting phone/device use by pupils and teachers in all Kemenag education units (madrasah, pesantren, diniyah and other religions' schools), parallel to Kemendikdasmen SE 18/2026; parents are asked to cap home use at about two hours a day. News reports say implementation involves the school committee and the 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' together with religious leaders, youth organisations and RT/RW. The SE text itself was not found.",
+   "summary": "Circular from the Secretary General to the Directors General (Pendidikan Islam and the Bimas of the other religions), the Head of the Badan Moderasi Beragama dan Pengembangan SDM, the Head of Pusat Bimbingan dan Pendidikan Khonghucu, the Kanwil and Kankemenag heads and 'Kepala Satuan Pendidikan Keagamaan', limiting phone (gawai/HP) and internet use in all Kemenag education units. The text never uses the word 'madrasah'; it speaks of 'satuan pendidikan pada Kementerian Agama' and 'murid'. At school (E.1): pupils may not use phones except on a teacher's direct instruction for learning; use only before/after lessons or in emergencies with the teacher's or wali kelas's permission; teachers and staff may not use phones while teaching; bans on violent, pornographic, gambling, digital-bullying and hoax content, on taking or posting photos/videos that breach the privacy or dignity of pupils/teachers, and on online loans, online gambling or unrelated commerce; phone lockers per class or staff room; teachers or wali kelas may collect phones at the start of lessons and return them switched off or in flight mode; an official school hotline for urgent parent contact; admin tasks needing phones outside teaching hours; socialisation to parents; posters at the gate, wall magazine, canteen and classrooms; the policy goes into the school's tata tertib 'tanpa unsur kekerasan'; pupils and parents must obey the tata tertib; 'sanksi edukatif dan proporsional' for violators; the school committee and the 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' take part in socialisation, implementation and periodic monitoring and evaluation; periodic reports go to the regional government office for education. At home (E.2): parents supervise apps, games, social media and search history; at most 2 hours a day outside learning; use in open rooms, not bedrooms; no independent use without parental permission; parental control (<18 content, purchase limits, safe search, screen time); private social-media settings and strong passwords; periodic communicative checks; parents build digital literacy, talk about fraud, cyberbullying and negative content, act as role models, avoid phones as a 'pengganti pendampingan', offer non-device activities (sport, arts, reading, 'Sinau dan Ngaji bareng', remaja masjid, karang taruna); when a digital problem occurs, build a sense of safety so the child reports, document the chats/content, delete harmful apps or content, and report to the authorities ('pihak berwajib'); religious leaders, youth organisations, influencers, RT, RW, LPMK, cadres, 'Satgas' and the community take part. It names no specific sanction, no counselling or guru BK role, and does not define or form the TPPK.",
    "key_points": [
-    "Set 31 Agustus 2026 by the Sekretaris Jenderal.",
+    "Set in Jakarta on 31 Agustus 2026 by the Sekretaris Jenderal Kementerian Agama (p. 5).",
+    "Scope (C, p. 2): principles and implementation of the limits; roles of Kanwil, Kankemenag, units, teachers, staff, parents; guidance, monitoring, evaluation and reporting.",
+    "Legal basis (D, pp. 2-3) includes UU 23/2002 jo. UU 35/2014 (Perlindungan Anak), UU 20/2003, PP 55/2007, PP 17/2025 (Tata Kelola Penyelenggaraan Sistem Elektronik dalam Perlindungan Anak), Perpres 87/2025 (Peta Jalan Pelindungan Anak di Ranah Daring 2025-2029), Perpres 152/2024 jo. 18/2026 (Kementerian Agama), PMA 33/2024 jo. PMA 16/2026 (Ortaker). Not PMA 73/2022 or KMA 83/2023.",
     {
-     "quote": "Implementasinya akan melibatkan Komite Sekolah, Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)",
-     "ref": "Okezone via RCTI+, 19 Sep 2026 (news wording, not the SE text)"
-    }
+     "quote": "bahwa penggunaan gawai yang tidak tepat selama berada di satuan pendidikan berpotensi mengurangi konsentrasi belajar, menurunkan kualitas interaksi sosial antarmurid, meningkatkan risiko penyalahgunaan teknologi digital, berpotensi terjadinya perundungan siber, serta berdampak buruk terhadap kesehatan fisik dan/atau mental murid.",
+     "ref": "p. 1, A angka 2"
+    },
+    {
+     "quote": "Larangan murid menggunakan gawai (HP) di lingkungan Satuan Pendidikan kecuali atas instruksi langsung dari guru untuk kegiatan pembelajaran;",
+     "ref": "p. 3, E angka 1 huruf a"
+    },
+    {
+     "quote": "Penggunaan gawai (HP) hanya diperbolehkan sebelum/sesudah jam pelajaran atau dalam keadaan darurat, dengan izin guru atau wali kelas;",
+     "ref": "p. 3, E angka 1 huruf b"
+    },
+    {
+     "quote": "Larangan Guru/Tenaga Kependidikan menggunakan gawai (HP) selama kegiatan belajar/mengajar berlangsung;",
+     "ref": "p. 3, E angka 1 huruf c"
+    },
+    {
+     "quote": "guru atau wali kelas berhak mengumpulkan gawai (HP) pada awal pelajaran dan dikembalikan saat pulang dalam kondisi mati atau mode pesawat; dan",
+     "ref": "p. 3, E angka 1 huruf e angka 2)"
+    },
+    {
+     "quote": "Satuan Pendidikan menyediakan hotline resmi untuk kebutuhan komunikasi mendesak orang tua.",
+     "ref": "p. 3, E angka 1 huruf e angka 3)"
+    },
+    {
+     "quote": "Memasukan kebijakan ini ke dalam tata tertib Satuan Pendidikan tanpa unsur kekerasan;",
+     "ref": "p. 3, E angka 1 huruf i (as printed: 'Memasukan')"
+    },
+    {
+     "quote": "memberikan sanksi edukatif dan proporsional kepada pihak yang melanggar kebijakan;",
+     "ref": "p. 3, E angka 1 huruf k"
+    },
+    {
+     "quote": "Komite Sekolah dan Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK) berpartisipasi dalam sosialisasi, implementasi, pemantauan dan evaluasi secara berkala kebijakan Penggunaan Gawai (HP) dan Internet; dan",
+     "ref": "p. 4, E angka 1 huruf l"
+    },
+    {
+     "quote": "membuat laporan secara berkala terkait pelaksanaan kebijakan penggunaan Gawai (HP) dan Internet kepada perangkat daerah yang menyelenggarakan urusan pemerintahan bidang Pendidikan.",
+     "ref": "p. 4, E angka 1 huruf m"
+    },
+    {
+     "quote": "mengatur batasan jam pemakaian gawai (HP) di rumah paling lama 2 jam perhari di luar kebutuhan belajar;",
+     "ref": "p. 4, E angka 2 huruf a angka 2)"
+    },
+    {
+     "quote": "berdasarkan angka 2) dan 3), orang tua/wali/masyarakat melaporkan ke pihak berwajib.",
+     "ref": "p. 5, E angka 2 huruf d angka 4)"
+    },
+    "E.2.e (p. 5): 'Tokoh Agama, Organisasi Pemuda, Influencer, RT, RW, LPMK, Kader, Satgas dan Masyarakat' take part in socialisation, implementation, monitoring and evaluation.",
+    "Source oddities kept as printed: PP 55/2007 cited as 'Lembaran Negara Republik Indonesia Tahun 2017 Nomor 124' (p. 2); PMA 16/2026 cited with 'Berita Negara Republik Indonesia Tahun 2025 Nomor 555' (p. 3); the periodic report goes to the regional education office (E.1.m), not to the Kemenag line."
    ],
    "system_implications": [
-    "Supports keeping a TPPK role in madrasah tenants; a device-rules page for madrasah can cite SE Sekjen 19/2026 once its text is verified."
+    "Madrasah device rules can cite SE Sekjen 19/2026 next to Kemendikdasmen SE 18/2026: the same rule-matter handling as S-12 (tata tertib entry 'tanpa unsur kekerasan', educational and proportional sanctions, per-pupil exceptions; emergencies with the teacher's or wali kelas's permission).",
+    "Phone collection log (optional): collected at the start of lessons, returned at home time switched off or in flight mode; locker per class or staff room.",
+    "Show the madrasah's official hotline for urgent parent contact on parent pages.",
+    "The SE uses the term 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' for a school-level body that joins monitoring of the device policy: it confirms the TPPK name is still in Kemenag usage after January 2026, but it does not form, size or define the team (that remains KMA 736/2026 jo. 943/2026).",
+    "Parent tips page (madrasah): 2 hours a day outside learning, open rooms, parental control, documenting and reporting digital problems to the authorities; link aduankonten.id and SAPA 129 as already done for S-04.",
+    "No counselling duty is created: device breaches are rule matters, never listed as BK cases."
    ],
-   "confidence": "low",
+   "confidence": "high",
    "notes": [
-    "Evidence of the TPPK term in Kemenag usage after January 2026; verify against the SE when a copy is found.",
-    "Also covers: RA, pesantren, satuan pendidikan keagamaan (not levels of this set)."
+    "Revision: replaces the news-based item. The official text confirms the 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' wording reported by Okezone (E.1.l, p. 4) and the 2-hour home limit (E.2.a.2, p. 4).",
+    "Read from the JDIH scan as page images; quotes transcribed by eye.",
+    "Also covers: RA, pesantren, satuan pendidikan keagamaan of all religions (not levels of this set)."
+   ]
+  },
+  {
+   "id": "PG-KEMENPPPA-SRA-2021",
+   "title": "Pedoman Satuan Pendidikan Ramah Anak (SRA)",
+   "year": 2021,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "pedoman",
+   "number": null,
+   "issuer": "Asisten Deputi Pemenuhan Hak Anak atas Kesehatan dan Pendidikan, Deputi Bidang Pemenuhan Hak Anak, Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (cover logos: KemenPPPA, Kemendikbud, Kemenag)",
+   "date_signed": "2021-08-24",
+   "date_promulgated": null,
+   "status": "current guidance (KemenPPPA pedoman, 2021 edition; not set by a ministerial regulation or decree; no later edition found)",
+   "revokes": null,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://appmadrasah.kemenag.go.id/diversifikasi/dokumen/60_Pedoman_Satuan_Pendidikan_Ramah_Anak.pdf",
+     "kind": "official",
+     "read": "partial",
+     "date_published": "2023-05-30",
+     "sha256": "a71c2f6c13a9a3e700f71c2aa2f3e11651642d79d5c6b7c9d8a0bb8cfea156fb",
+     "pages_read": "printed pp. 3-6 (foreword, contents) and PDF p. 1 cover; printed pp. 7-20 (background, existing programmes, legal basis); 21-22 (child rights); 26-40 (BAB III concept, stages, Tim Pelaksana SRA, six components; BAB IV Sekber SRA); 41-43 (BAB V standardisation, Tim SRA); 48-53 (Lampiran 1 checklist); 57-60, 65-67, 79 (Lampiran 2 rows on violence, complaints, gadgets, counselling room); 91-92, 98 (Lampiran 3 pandemic matrix); 100, 104 (Lampiran 4 sample rules); 111-117 (Lampiran 5 sample SK Tim, Lampiran 6 sample SK SRA, Lampiran 7 complaint chart read as image)",
+     "note": "Government host (Kemenag madrasah application server, folder 'diversifikasi/dokumen'), not the issuer's own site; no linking page found; server Last-Modified 2023-05-30 (used as date_published). 136 PDF pages, 16,949,387 bytes, downloaded 2026-11-30; text layer read with pdftotext, cover and Lampiran 7 read as images; the rest of the scored instrument (Lampiran 2) and sample rules (Lampiran 4) skimmed by keyword only. PDF metadata: created 2020-11-30, modified 2021-09-17. Refs give printed page numbers (PDF page = printed + 1 to 9)."
+    }
+   ],
+   "summary": "The national, multi-ministry Satuan Pendidikan Ramah Anak guideline written by KemenPPPA (Deputi Bidang Pemenuhan Hak Anak, Asisten Deputi Pemenuhan Hak Anak atas Kesehatan dan Pendidikan) for the Kabupaten/Kota Layak Anak indicator 'Satuan Pendidikan Ramah Anak'; drafted 2019-2020, twice tested in schools, foreword dated 24 August 2021, cover year 2021; the cover carries the KemenPPPA, Kemendikbud and Kemenag logos. It is not a Kemenag (Direktorat KSKK Madrasah) Madrasah Ramah Anak juknis, and it is not set by any regulation or decree: there is no penetapan page, and its legal basis lists UU, PP, Perpres 25/2021 (KLA) and sectoral ministerial rules but no act establishing the guideline; only the designation of schools as SRA is by SK (regional head, education office, Kanwil/Kankemenag or PPPA office). Madrasah: SRA covers SD/MI, SMP/MTs, SMA/MA/SMK and SLB; 'Madrasah Ramah Anak dari Kemenag' is listed as an existing programme; Kemenag is Wakil Ketua II of the Sekretariat Bersama SRA (Kanwil/Kankemenag at regional level) and the Direktorat KSKK Madrasah sits in the central technical team; sample SKs and name boards exist for MI and MTs. Content: 4 concepts, stages MAU-MAMPU-MAJU, 6 components (policy 25%; at least 2 staff trained in KHA/SRA 15%; child-friendly learning and discipline without violence 20%; safe facilities 10%; child participation 15%; parents, alumni, organisations and business 15%), a checklist and a scored standardisation instrument (0/1/3/5), a pandemic matrix, sample rules, sample SKs and a complaint mechanism. On violence it requires a written policy in the school rules banning bullying between pupils, violence and discrimination by staff, corporal punishment, other degrading punishment and degrading discipline, plus a complaint mechanism 'meliputi alur proses, tim yang menangani, dan jejaring'; the Lampiran 7 chart runs from a complaint by a victim or witness to a 'Tim Pengaduan' (receive, verify) and follow-up (analysis, action in the best interests of the child, informing the complainant, action, recovery and reintegration, monitoring, evaluation), with a network of parents, police, puskesmas, P2TP2A, Puspaga and a 'Pusat Layanan'. A Tim Pelaksana SRA is set by SK of the head of the school or madrasah and must include parents and pupils; it is a development team, not a case team. It sets no deadline, no sexual-violence procedure, no counselling rules beyond a confidential counselling room for secondary schools, and cites Permendikbud 82/2015 (since revoked) as reference.",
+   "key_points": [
+    {
+     "quote": "SRA adalah satuan pendidikan formal, non formal, dan informal yang mampu memberikan pemenuhan hak dan perlindungan khusus bagi anak termasuk mekanisme pengaduan untuk penanganan kasus di satuan pendidikan.",
+     "ref": "p. 3, Sambutan Deputi"
+    },
+    {
+     "quote": "Pedoman SRA telah disusun sejak tahun 2019 hingga 2020, penyusunan melibatkan dari Kementerian dan Lembaga lain yang merupakan jejaring SRA. Pedoman SRA juga telah melalui 2 kali tahap uji publik di satuan pendidikan.",
+     "ref": "p. 3, Sambutan Deputi (dated 'Jakarta, 24 Agustus 2021', Deputi Bidang Pemenuhan Hak Anak, KemenPPPA)"
+    },
+    "Cover (PDF p. 1, unnumbered): 'ASISTEN DEPUTI PEMENUHAN HAK ANAK ATAS KESEHATAN DAN PENDIDIKAN / DEPUTI BIDANG PEMENUHAN HAK ANAK / KEMEN PPPA RI / TAHUN 2021'.",
+    {
+     "quote": "Program MAN Insan Cendikia, Madrasah Unggulan, Madrasah Reguler, Madrasah Vokasi, TK/PAUD/RA, Madrasah Penyelenggara Inklusif, Madrasah Ramah Anak dari Kemenag.",
+     "ref": "p. 15, BAB I A, existing programmes, angka 4"
+    },
+    "Legal basis (pp. 18-20): international instruments; UU 24/2007, 35/2009, 11/2012 (SPPA), 18/2012, 23/2014, 8/2016; Perpres 87/2017, 25/2021 (KLA); PP 28/2004, 47/2008, 66/2010, 32/2013; Inpres 1/2017; Permendiknas 70/2009; Permen LH 5/2013; Permen LHK 53/2019; Permendikbud 23/2013 and 82/2015; Perka BNPB 4/2012; SKB 4 Menteri on pandemic learning. No PMA/KMA and no decree adopting the guideline.",
+    {
+     "quote": "Pemerintah daerah membuat SK yang ditetapkan oleh Kepala Daerah atau Kepala Perangkat Daerah terkait untuk semua satuan pendidikan yang “MAU” memulai proses SRA. SK dapat dibuat oleh Kepala Daerah /Dinas Pendidikan/ Kementerian Agama/ Dinas Pemberdayaan Perempuan dan Perlindungan Anak.",
+     "ref": "p. 28, BAB III B 1 c (Penetapan SK SRA)"
+    },
+    {
+     "quote": "Tim Pelaksana SRA dapat dibentuk baru atau dikembangkan dari tim yang telah ada seperti Tim Pelaksana UKS atau Adiwiyata. Tim Pelaksana SRA ditetapkan dengan SK Kepala Satuan Pendidikan dengan keanggotaannya melibatkan unsur orang tua dan peserta didik.",
+     "ref": "p. 30, BAB III B 2 b 1)"
+    },
+    "Tim Pelaksana SRA tasks (p. 30): identify potential, capacity, vulnerability and threats; coordinate; socialise; plan and carry out; monitor and evaluate. Sample SK (Lampiran 5, pp. 111-112) headed 'SURAT KEPUTUSAN SEKOLAH/MADRASAH': Pembina Kepala Dinas Pendidikan/Kantor Kementerian Agama, Penanggung Jawab Kepala Sekolah/Madrasah, Ketua pelaksana Wakil Kepala Sekolah/Madrasah, four fields (child-friendly learning, education and environment, coordination and socialisation, monitoring and evaluation); parents' and pupils' representatives required.",
+    "Six components (pp. 32-34): Kebijakan SRA (incl. mapping six groups of vulnerable children: divorced parents, not living with parents, living with one parent, both parents working away or full time, marginal groups, no birth certificate); at least 2 staff trained in KHA and SRA by the regional government; learning and discipline 'tanpa merendahkan martabat anak dan tanpa kekerasan'; safe facilities; child participation (e.g. 'Duta SRA'); participation of parents, alumni, organisations and business.",
+    "Sekber SRA (pp. 35-38): central at KemenPPPA, regional at the PPPA office; Wakil Ketua II = Kementerian Agama (regional: Kanwil/Kantor Kementerian Agama); central technical team includes the 'Direktorat Kurikulum, Sarana, Kelembagaan, dan Kesiswaan Madrasah, Kementerian Agama'.",
+    {
+     "quote": "Memiliki kebijakan penghapusan kekerasan terhadap peserta didik, yang tercantum dalam tata tertib satuan pendidikan, meliputi mekanisme pengaduan untuk penanganan kasus di satuan pendidikan dan adanya pelarangan: 1) terhadap tindak kekerasan dan diskriminasi antar peserta didik (perundungan);",
+     "ref": "p. 48, Lampiran 1 Tabel 1 no. 1 C (further bans: violence and discrimination by staff, corporal punishment, other degrading punishment, degrading discipline)"
+    },
+    {
+     "quote": "Satuan pendidikan memiliki mekanisme pengaduan, meliputi alur proses, tim yang menangani, dan jejaring.",
+     "ref": "p. 49, Lampiran 1 Tabel 1 no. 1 V; scored in Tabel 3 row v (pp. 66-67: top score 'Ada mekanisme pengaduan yang lengkap dan efektif (tuntas/tidak berulang)'; example network PUSPAGA, P2TP2A)"
+    },
+    {
+     "quote": "Peserta didik berani dan bisa melakukan pengaduan tanpa ada intimidasi dari pihak manapun antara lain melalui kelompok PIK-R atau Forum Anak atau mekanisme pengaduan yang ada di satuan pendidikan",
+     "ref": "p. 53, Lampiran 1 Tabel 1 no. 5 H"
+    },
+    {
+     "quote": "Satuan pendidikan tingkat menengah memiliki ruang konseling yang nyaman dan memperhatikan kerahasiaan",
+     "ref": "p. 52, Lampiran 1 Tabel 1 no. 4 G (Tabel 3 row g, p. 79: separate room, layout, ventilation and light, 'desain ruangan BK ranah tidak terkesan menyeramkan', enough space)"
+    },
+    "Tabel 3 row d (pp. 59-60): prevention example 'Kampanye/Komitmen Bersama Anti Bullying'; handling example: a complaint mechanism known to the whole school; reference 'butir-butir yang relevan dalam Permendikbud 82 tahun 2015'. Row e (p. 60): a follow-up mechanism for staff who commit violence. Row t (p. 66): limits on gadget and internet use, citing 'Surat Edaran Menteri No.27 tahun 2019'.",
+    "Lampiran 7 'Mekanisme Pengaduan SRA' (p. 117, chart read as image): 1 Penyampaian Pengaduan (Korban; Saksi; 'Saksi yang melihat kondisi yang menjurus kepada pelanggaran hak anak') -> 2 Tim Pengaduan ('Menerima Pengaduan'; 'Verifikasi Masalah') -> 3 Tindaklanjut Pengaduan ('Analisa Masalah'; 'Menetapkan Tindakan (Menerapkan Prinsip Kepentingan Terbaik bagi Anak)'; informing the complainant; 'Melakukan tindakan'; 'Pemulihan Reintegrasi'; 'Monitoring Pengaduan'; 'Evaluasi Pengaduan'). 'Jejaring SRA': Orang Tua, Polisi, Puskesmas, P2TP2A, Puspaga, Pusat Layanan.",
+    "Silent on: deadlines, a sexual-violence procedure, anonymous reports, a hotline number, guru BK duties, case records."
+   ],
+   "system_implications": [
+    "Treat SRA as a voluntary standard (regional SK, KLA indicator), not a binding rule for madrasah; use it as good practice for M-04 and for S-11/S-12 (prevention records, rules).",
+    "Optional SRA profile per school: SK SRA (issuer, date, stage MAU/MAMPU/MAJU), SK Tim Pelaksana SRA with parent and pupil members, trained staff count (at least 2), and the six-component self-assessment as an internal checklist, not a published score.",
+    "Rules module: mark a tata tertib as covering SRA when it states the five bans (perundungan, staff violence, corporal punishment, degrading punishment, degrading discipline) and the complaint mechanism, in positive wording, drafted with pupils and parents.",
+    "Complaint module: a page per school showing 'alur proses, tim yang menangani, dan jejaring'; steps receive, verify, analyse, decide in the child's best interest, inform the reporter, act, recovery and reintegration, monitor, evaluate; partner directory incl. Puskesmas, P2TP2A/UPTD PPA, Puspaga, police.",
+    "The six vulnerable-group flags are sensitive personal data: if kept, restrict them to the guru BK and wali kelas and never show them in general pupil lists."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "Issuer and year from the cover and foreword; edition = 2021 (no edition number printed). No decree sets the guideline; regional SK SRA designate schools, not the guideline.",
+    "Not the Kemenag Madrasah Ramah Anak juknis; that juknis was not found (see not_found).",
+    "Permendikbud 82/2015 cited in the instrument was later revoked (Permendikbudristek 46/2023, itself replaced by Permendikdasmen 6/2026); SE Menteri PPPA 27/2019 on gadgets is cited but not read.",
+    "Officials' names in the foreword are not recorded; the sample rules (Lampiran 4) contain a placeholder school phone number, not recorded."
+   ],
+   "related": [
+    "PG-GERNAS-RANA-2026",
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
    ]
   }
  ],
@@ -2237,6 +2703,42 @@
    "where": "web search",
    "date": "2026-11-30",
    "result": "No relevant Kanwil or Kankemenag page found."
+  },
+  {
+   "query_or_url": "Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 (9 Juli 2026)",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "Not part of the JDIH Kemenag file for KMA 736/2026; seen only as p.1 of the Drive scan. Not searched elsewhere."
+  },
+  {
+   "query_or_url": "Publication date of the JDIH copies",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "Not printed in either PDF; file names end in 260819 and 260903 and PDF ModDates are 2026-08-18 and 2026-09-02, so date_published is left null."
+  },
+  {
+   "query_or_url": "https://appmadrasah.kemenag.go.id/diversifikasi/dokumen/60_Pedoman_Satuan_Pendidikan_Ramah_Anak.pdf (B5): linking page, decree or edition note",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "No linking page found by the browser run. The document itself names no decree setting it and no edition number; foreword dated 24 August 2021, cover 'TAHUN 2021'. It is the KemenPPPA SRA guideline, not a Kemenag Madrasah Ramah Anak juknis."
+  },
+  {
+   "query_or_url": "jdih.kemenag.go.id searches 'satuan tugas', 'anti kekerasan', 'pencegahan dan penanganan kekerasan', 'satgas', 'perundungan', 'bullying', 'perlindungan anak', 'ramah anak', 'madrasah ramah anak' (B4: decree or circular forming the Kemenag Satuan Tugas Anti Kekerasan or a madrasah tim pencegahan dan penanganan kekerasan, 2024-2026)",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "Not found (browser run). Only related, out-of-scope: KMA 91/2025 (Peta Jalan Pesantren Ramah Anak). The decree forming the 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual' referred to in KMA 83/2023 Diktum KEENAM was not found either. Not checked: kemenag.go.id news, madrasah.kemenag.go.id, kskk.kemenag.go.id, Kanwil sites."
+  },
+  {
+   "query_or_url": "jdih.kemenag.go.id (B7: Kemenag guideline on bimbingan dan konseling in madrasah, 2024-2026)",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "Not found; JDIH hits were only study-programme permits for BK/BKI. Only a 2021 GTK Madrasah news item 'Kemenag Finalisasi dan Uji Publik Modul Bimbingan dan Konseling Madrasah' (https://gtkmadrasah.kemenag.go.id/kemenag-finalisasi-dan-uji-publik-modul-bimbingan-dan-konseling-madrasah/), no file. Not checked: kemenag.go.id news, madrasah.kemenag.go.id, kskk.kemenag.go.id, Kanwil sites."
+  },
+  {
+   "query_or_url": "Madrasah Ramah Anak juknis (Kemenag, Direktorat KSKK Madrasah)",
+   "where": "R-23b browser run (jdih.kemenag.go.id and others) and the delivered files",
+   "date": "2026-11-30",
+   "result": "Not found on JDIH ('ramah anak', 'madrasah ramah anak'). The document found on appmadrasah.kemenag.go.id is the KemenPPPA Pedoman SRA 2021 (PG-KEMENPPPA-SRA-2021), which mentions 'Madrasah Ramah Anak dari Kemenag' only as an existing programme."
   }
  ],
  "notes": [
@@ -2256,6 +2758,9 @@
   "R-23 (2026-11-30): Kemenag documents of 2026 use 'murid' (not 'peserta didik' or 'siswa') in Matamuda and KMA 736/943.",
   "R-23 (2026-11-30): All 2026 Kemenag texts read come from blog-linked Google Drive copies with blog watermarks or footers (komunitasbelajar.id, forumguru.id); none is hosted on kemenag.go.id. The KMA scans show the Minister's signature (KMA 943 also the ministry seal); KMA 736 is accompanied by the Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 (9 Juli 2026).",
   "R-23 (2026-11-30): No downloaded document or page contained text that tried to instruct the agent.",
-  "R-23 (2026-11-30): Personal names in the documents (ministers, officials, panduan authors) were left out per the data rules."
+  "R-23 (2026-11-30): Personal names in the documents (ministers, officials, panduan authors) were left out per the data rules.",
+  "R-23b (2026-11-30): the official JDIH Kemenag copies of KMA 736/2026, KMA 943/2026, KMA 83/2023 and SE Sekjen 19/2026 were fetched by the user's browser and read here (hashes in each item); this supersedes the R-23 note that no 2026 Kemenag text was hosted on kemenag.go.id. KMA 736/943: text identical to the blog-linked scans (typed 'ttd' copies, no seal; the cover letter B-99 is not part of the JDIH file).",
+  "R-23b (2026-11-30): KMA 943/2026 drops KMA 736 angka 12 (fasilitator kokurikuler), so later points move up by one (736 angka 16/17/20 = 943 angka 15/16/19) but its cross-references still cite 'angka 13' and 'angka 16' (drafting slip, quoted as printed); it adds the rintisan Madrasah Negeri exception (angka 5 huruf d), Guru TIK to the 2-rombel floor (angka 19), table row w (tim inti Kurikulum Berbasis Cinta) and the SKBK issued by the Kepala Madrasah for ASN teachers of state MTs/MA/MAK (BAB IV angka 7). BK workload, the violence team table (row j) and guru wali (row s) are unchanged.",
+  "R-23b (2026-11-30): KMA 83/2023 Diktum KEENAM names a ministry-level 'Satuan Tugas Pencegahan dan Penanganan Kekerasan Seksual' formed by the Minister and coordinated by the Sekjen; the decree forming it, a Satgas Anti Kekerasan decree, a Kemenag BK guideline for madrasah and a KSKK Madrasah Ramah Anak juknis were not found on JDIH Kemenag. The file on appmadrasah.kemenag.go.id is KemenPPPA's 2021 SRA guideline (PG-KEMENPPPA-SRA-2021)."
  ]
 }

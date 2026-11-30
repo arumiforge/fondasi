@@ -277,8 +277,11 @@ which keeps a school team.
   [IN-031, PN-07, PB-01, WB-04]
 - **S-12** Rules: tata tertib, kode etik and SOPs with decree date, version and a yearly review reminder, written as
   positive discipline with proportional consequences; class agreements (kesepakatan kelas) drafted with pupils with a
-  review date. Device-rule breaches (SE 18/2026) are rule matters, with per-pupil exceptions (disability, medical,
-  transport) of restricted visibility. [RE-BSAN-KM17-2026, RE-BSAN-P6-2026, RE-GAWAI-SE18-2026]
+  review date. Device-rule breaches (SE 18/2026; in madrasah SE Sekjen Kemenag 19/2026) are rule matters, with
+  per-pupil exceptions (disability, medical, transport) of restricted visibility. The Satuan Pendidikan Ramah Anak
+  guideline (KemenPPPA 2021) is good practice for tata tertib wording and the complaint flow, not a binding rule; no
+  SRA profile per school (F-051). [RE-BSAN-KM17-2026, RE-BSAN-P6-2026, RE-GAWAI-SE18-2026,
+  RE-KEMENAG-SE-SEKJEN-19-2026, PG-KEMENPPPA-SRA-2021]
 - **S-13** Points (ADM-16) stay a rules matter: a configurable catalogue per school, an append-only ledger (entries
   reversed with reason and author, never deleted), thresholds that **propose** an action (teguran, pembinaan BK, SP,
   panggilan orang tua) for a person to decide, letters as drafts for review; pupils see their own points and the
@@ -323,13 +326,13 @@ which keeps a school team.
 - **I-04** External tests and apps (MI-Web, Karir Inklusi, AkuPintar, MBTI-style quizzes) receive no pupil data from the
   app; the guru BK may record a result summary the parent agrees to share. [IN-029, PR-akupintar, PR-potensiku]
 
-## 7. Madrasah (MI/MTs) (F-048, F-050)
+## 7. Madrasah (MI/MTs) (F-048, F-050, F-051)
 
 Madrasah use the **Kemenag profile** (R-03): Kemenag did not adopt Permendikdasmen 6/2026; after it took effect,
-KMA 736/2026 and KMA 943/2026 still credit a violence prevention and handling team in every madrasah, PMA 73/2022 sets
-the sexual-violence procedure, and complaints escalate to Kemenag's own Satgas Anti Kekerasan through AMAN. The KMA
-texts were read from secondary scans (signed, with the Ditjen Pendis cover letter); the rules hold until an official
-copy says otherwise (brief R-23).
+KMA 736/2026 and KMA 943/2026 still credit a violence prevention and handling team in every madrasah, PMA 73/2022 and
+its handling guideline KMA 83/2023 set the sexual-violence procedure, and complaints escalate to Kemenag's own Satgas
+Anti Kekerasan through AMAN. Since R-23b (2026-11-30) every Kemenag text here is read from the official JDIH Kemenag
+copy; the official KMA 736/943 match the scans used before.
 
 - **M-01** ADM-21 in MI/MTs follows the same rules as good practice: Permendikbud 111/2014 covers MI and MTs. The guru
   BK workload is counted in rombel, not pupils: at least 3 rombel per year in one or more madrasah, and at least 2
@@ -341,24 +344,37 @@ copy says otherwise (brief R-23).
   5 (200–500), 6 (500–1000), 7 (over 1000). The app warns when the team is smaller than the table and shows the jtm
   credit (koordinator 2, anggota 1, satgas perlindungan 1) for the teacher's SKMT. The kepala madrasah stays the owner;
   the team takes the place of the designated teachers and the wakasek coordinator of S-01. The TPPK closing rule of
-  section 4 does not apply to madrasah. [RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026]
-- **M-03** Sexual violence in a madrasah follows PMA 73/2022: the report goes to the kepala madrasah (orally or in
-  writing, directly or not) with at least reporter, victim, reported person, form (the 16 forms of Pasal 5(2) as a pick
-  list), time and place, identities confidential by default; clarification within 1×24 hours of receipt is a legal
-  deadline, not a recommendation; when confirmed, a report to the police is a required step. When the head is the
-  reported person, the report goes to the penyelenggara (yayasan), the Kankemenag or the Kanwil instead. Case steps:
-  protection (confidentiality, continued schooling or work, also for a child perpetrator), *pendampingan* (counselling
-  by the guru BK or an external Pendamping, health, legal aid, rehabilitation), temporary suspension only for persons
-  over 18, and recovery. A yearly prevention-and-handling report goes up the Kemenag line without personal data.
-  [RE-KEMENAG-PMA73-2022, RE-KEMENAG-PERLINDUNGAN-MADRASAH]
+  section 4 does not apply to madrasah. The team also joins monitoring of the madrasah's device policy (SE Sekjen
+  19/2026 E.1.l names it "Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)"). [RE-KEMENAG-KMA736-2026,
+  RE-KEMENAG-KMA943-2026, RE-KEMENAG-SE-SEKJEN-19-2026]
+- **M-03** Sexual violence in a madrasah follows PMA 73/2022 and its handling guideline KMA 83/2023 (pelaporan,
+  pelindungan, pendampingan, penindakan, pemulihan). The madrasah may designate a receiver, an officer or its
+  violence prevention team (M-02) as the KMA 83 *petugas atau unit*, which receives and records the report and passes
+  it to the kepala and wakil kepala madrasah; with no receiver set, the report goes straight to the kepala madrasah.
+  Reports come in person or electronically through the madrasah's official channel (M-05), orally or in writing,
+  directly or not, with at least reporter, victim, reported person, form (the 16 forms of PMA 73 Pasal 5(2) as a pick
+  list), time and place, identities confidential by default. The head clarifies (separately or jointly) within 1×24
+  hours of receipt, a legal deadline of PMA 73, not a recommendation; the clarification ends in a *Berita Acara
+  Klarifikasi* (happened or not) signed by the head, the reporter and the reported person. When confirmed, a report to
+  the police is a required step. When the head is the reported person, the report goes to the penyelenggara (yayasan),
+  the Kankemenag or the Kanwil instead. Case steps: protection (confidentiality, continued schooling or work, also for a
+  child perpetrator), *pendampingan* (counselling by the guru BK, the guru pendidikan agama or an external Pendamping,
+  health, legal aid, rehabilitation), temporary suspension only for persons over 18, and recovery (physical, mental,
+  spiritual, social); when the madrasah lacks the means it works with the police, KPAI, LPSK or UPTD PPA. The
+  prevention-and-handling report goes up Kankemenag → Kanwil → Ditjen Pendis without personal data, coordinated by the
+  ministry's Satgas Pencegahan dan Penanganan Kekerasan Seksual. [RE-KEMENAG-PMA73-2022, RE-KEMENAG-KMA83-2023,
+  RE-KEMENAG-PERLINDUNGAN-MADRASAH]
 - **M-04** Other violence in a madrasah (bullying, physical, psychological, online): no Kemenag regulation was found, so
   the team uses the ADM-40 school track (S-04, S-05, S-07 to S-09) as good practice, with the same 24-hour first
   response. Where Kemendikdasmen schools refer to the regional Pokja (S-06, S-10, S-15), madrasah escalate to the
   Satgas Anti Kekerasan of the Kankemenag or Kanwil through AMAN; breaches of law still go to the police or UPTD PPA.
-  Madrasah screens keep a visible note that these steps are practice adopted from a Kemendikdasmen regulation.
-  [RE-KEMENAG-PERLINDUNGAN-MADRASAH, PG-KEMENAG-AMAN-2026, RE-BSAN-KM17-2026]
-- **M-05** Madrasah help pages add Kemenag's complaint channel AMAN (aman.kemenag.go.id) next to SAPA 129; the report
-  form may hand over to AMAN instead of collecting the report itself. [PR-aman-kemenag, PG-KEMENAG-AMAN-2026]
+  Madrasah screens keep a visible note that these steps are practice adopted from a Kemendikdasmen regulation; the
+  complaint flow page shows the process, the team and its network, as the SRA guideline recommends (S-12).
+  [RE-KEMENAG-PERLINDUNGAN-MADRASAH, PG-KEMENAG-AMAN-2026, RE-BSAN-KM17-2026, PG-KEMENPPPA-SRA-2021]
+- **M-05** The app's report form is the madrasah's official complaint channel (*saluran pengaduan resmi*, KMA 83/2023)
+  and always collects the report itself. Help pages add Kemenag's complaint channel AMAN (aman.kemenag.go.id) next to
+  SAPA 129 as external channels and as the escalation route; there is no option to hand reports to AMAN instead (F-051).
+  [PR-aman-kemenag, PG-KEMENAG-AMAN-2026, RE-KEMENAG-KMA83-2023]
 - **M-06** Guru wali (ADM-41) is on by default in MTs, as in SMP (KMA 736/2026: guru wali for MTs/MA/MAK, 2 jtm); MI
   has none. [RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026]
 - **M-07** Madrasah may enable optional Islamic guidance content and add the guru PAI as a case collaborator; religious
@@ -366,12 +382,13 @@ copy says otherwise (brief R-23).
   [PN-10, PN-17, PR-sikawan-mtsn1lumajang]
 - **M-08** Madrasah screens use Kemenag's words: *murid*, *kepala madrasah*, *Matamuda* (the orientation week, replacing
   MATSAMA) instead of MPLS. [PG-KEMENAG-MATAMUDA-2026, RE-KEMENAG-KMA736-2026]
-- **M-09** This section is revised when an official copy of KMA 736/943 or KMA 83/2023 (sexual-violence handling
-  guideline), a Madrasah Ramah Anak juknis, a Kemenag BK guideline or a decree on the Satgas Anti Kekerasan is found.
+- **M-09** The official KMA 736/943 and KMA 83/2023 were read in R-23b (F-051). This section is revised again when a
+  Madrasah Ramah Anak juknis, a Kemenag BK guideline or a decree on the Satgas Anti Kekerasan is found (none on JDIH
+  Kemenag on 2026-11-30).
 
 ## 8. Not rules
 
 The research notes stay evidence: prevalence figures, prices, vendor features and every low-confidence item
 (`confidence: low` in the data) are background only. Rules here change when: Permendikbud 111/2014 is replaced (rebuild
-`struktur-layanan.json`), Kemenag publishes a BK or safety rule or an official copy of KMA 736/943 (section 7), the Ministry publishes its talent
+`struktur-layanan.json`), Kemenag publishes a BK or safety rule, a Madrasah Ramah Anak juknis or a Satgas decree (section 7), the Ministry publishes its talent
 instrument (K-17), or a Pokja practice shows a rule does not work.
