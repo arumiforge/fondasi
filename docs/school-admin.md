@@ -87,7 +87,9 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-18 | Piket guru | Duty roster, duty log: late students, permits to leave, incidents | guru piket, wakasek | P | — | Lanjutan | Pr P-01 |
 | ADM-19 | Ekstrakurikuler dan OSIS | Groups, members, schedules, attendance, grades for the report, certificates with QR | pembina, siswa | P | `web-baseline.md` §11 (QR) | Lanjutan | Pr P-01 |
 | ADM-20 | Pemilihan OSIS | Candidates and voting for the student council, one vote per student, results after closing | siswa, pembina OSIS | P | `web-baseline.md` (permissions, audit log) | Tambahan | Pr P-01 |
-| ADM-21 | Bimbingan konseling | BK programme from a need assessment, session records, counselling notes, internal referral, tiered support, home visits, case conferences, external referral, guru wali mentoring (SMP/MTs), safety cases under Permendikdasmen 6/2026; SD/MI run by the guru kelas. Candidate features and their basis: `bimbingan-konseling.md` (F-047, under review) | guru BK, guru kelas, guru wali, wali kelas, kepala sekolah, orang tua | **S** | `school-data.md` in full; see "Counselling records"; `bimbingan-konseling` (draft) | Tambahan | Re Permendikbud 111/2014, Permendikdasmen 11/2025 and 6/2026; Pr P-03 |
+| ADM-21 | Bimbingan konseling | BK programme from a need assessment, session plans and records, counselling cases with confidentiality levels, internal referral, tiered support (MTSS), case conferences, home visits, external referral, help requests and a high-risk protocol, career planning; SD/MI run by the guru kelas (SD mode). Rules: `counselling.md` §3 (F-048) | guru BK, guru kelas, wali kelas, kepala sekolah, siswa, orang tua | **S** | `counselling.md`, `bimbingan-konseling` (`struktur-layanan`, SKKPD), `school-data.md` in full | Lanjutan | Re Permendikbud 111/2014, Kepdirjen GTKPG 17/2025; Pr P-03 |
+| ADM-40 | Budaya sekolah aman | Replaces TPPK: report channels (anonymous or confidential), first response within 24 hours, classification with the six key questions, the school track with recovery, referral to the regional Pokja without pupils' names, rules and class agreements, risk register, annual M&E report. Rules: `counselling.md` §4 (F-048) | kepala sekolah, wakasek kesiswaan, guru BK, guru kelas, wali kelas, siswa, orang tua | **S** | `counselling.md`, `bimbingan-konseling` (`regulasi`), `school-data.md` in full | Inti | Re Permendikdasmen 6/2026, Kepmendikdasmen 17/2026 |
+| ADM-41 | Pendampingan guru wali | SMP/MTs and up: one guru wali per pupil from enrolment to completion, mentoring and coaching notes, yearly plan and report as workload evidence, early-warning view, referral to the guru BK. Rules: `counselling.md` §5 (F-048) | guru wali, guru BK, wali kelas, kepala sekolah | P | `counselling.md`, `bimbingan-konseling` (`struktur-layanan`) | Lanjutan | Re Permendikdasmen 11/2025, Kepmendikdasmen 221/P/2025 |
 | ADM-22 | Kesehatan siswa (UKS) | Health screening, visits to the health room, allergies and emergency contacts | petugas UKS, wali kelas | **S** | `skema-siswa` (health group), `school-data.md` | Tambahan | usulan |
 | ADM-23 | Prestasi dan lomba | Competitions entered, results, certificates, school achievements page | pembina, wakasek kesiswaan | P | `atletik-nomor`, `atletik-kelompok-umur`, `atletik-hasil`, `atletik-rekor` | Tambahan | usulan |
 
@@ -134,7 +136,9 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
   marked as manual.
 - Photos taken at the scan are not kept after the match, unless the agreement says otherwise and for how long.
 
-### Counselling records (ADM-21) and points (ADM-16)
+### Counselling records (ADM-21, ADM-40, ADM-41) and points (ADM-16)
+
+The full rules are in `counselling.md` (F-048); the two below are the minimum every app keeps.
 
 - Counselling notes are visible to the counsellor who wrote them and to whom the agreement names. Homeroom teachers
   see that a case exists, not the notes. Every view is in the audit log.

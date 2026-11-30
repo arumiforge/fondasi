@@ -1,7 +1,7 @@
 {
  "read_on": "2026-11-30",
  "agent": "lead (synthesis)",
- "about": "Candidate features of a counselling module (ADM-21) for SD/MI and SMP/MTs apps, derived from the other files of this set. Each feature lists the ids that support it in `basis` (`struktur:<key>` points into struktur-layanan.json). This is material for the review the user asked for (F-047), not a decision: nothing here binds an app until it is accepted into docs/school-admin.md.",
+ "about": "Candidate features of a counselling module (ADM-21) for SD/MI and SMP/MTs apps, derived from the other files of this set, each with the ids that support it in `basis` (`struktur:<key>` points into struktur-layanan.json). Reviewed in F-048: the accepted rules are written in docs/counselling.md (ADM-21, ADM-40, ADM-41); this file keeps the candidate list as the bridge between the evidence and those rules.",
  "items": [
   {
    "id": "FS-01",

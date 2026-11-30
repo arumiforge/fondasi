@@ -5,6 +5,13 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `docs/counselling.md` (F-048): review of the BK research map. Rules for ADM-21 Bimbingan konseling, ADM-40 Budaya
+  sekolah aman (replacing TPPK under Permendikdasmen 6/2026 and Kepmendikdasmen 17/2026) and ADM-41 Pendampingan guru
+  wali: shared data, consent and messaging rules, roles and access per level (SD mode run by the guru kelas),
+  programme, cases, tiered support, referral, help and high-risk protocol, career, the school and referral tracks,
+  Pokja directory, points as rules, guru wali assignment and reports, instruments (open government ones plus a planned
+  Arumi questionnaire `angket-kebutuhan-bk`), madrasah; each rule cites the high- or medium-confidence evidence ids.
+  ADM-21 split into ADM-21, ADM-40, ADM-41 in `docs/school-admin.md`; `bimbingan-konseling` manifest status reviewed.
 - `bimbingan-konseling` 2026-11-29 (F-047, **draft**; ADM-21): research map of guidance and counselling (BK) for SD/MI
   and SMP/MTs, 2024–2026, for review before any part becomes a rule. `struktur-layanan.json` transcribes the official
   structure of BK services from Permendikbud 111/2014 and its Lampiran, Permendikdasmen 11/2025 (guru BK workload,
