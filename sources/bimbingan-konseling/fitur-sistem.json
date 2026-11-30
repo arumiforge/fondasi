@@ -30,7 +30,8 @@
     "RE-BEBANKERJA-KM221-2025",
     "PN-01",
     "PN-02",
-    "PN-13"
+    "PN-13",
+    "PG-GURU-BK-JUMLAH-2025"
    ],
    "notes": [
     "Guru wali is hidden for SD/MI (KM 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar').",
@@ -64,7 +65,8 @@
     "IN-003",
     "IN-040",
     "IN-041",
-    "IN-042"
+    "IN-042",
+    "PG-MPLS-DETEKSIDINI-2026"
    ]
   },
   {
@@ -331,7 +333,9 @@
     "WB-02",
     "PR-ult-kemendikdasmen",
     "PR-aman-kemenag",
-    "IN-051"
+    "IN-051",
+    "PG-BSAN-SOSIALISASI-2026",
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -346,7 +350,7 @@
     "SMP",
     "MTs"
    ],
-   "summary": "A channel for pupils (and parents) to ask for help or report, optionally anonymous, accessible (disability), routed only to the head or the designated teacher (safety reports) or the guru BK (help requests), reporter identity hidden from everyone else. Shows office hours and, outside them, the official hotlines (SAPA 129, Healing119 / 119 ext 8, 112/110 for emergencies). In-app text replaces personal WhatsApp numbers. Commercial online counselling services set age limits (KALM 18+, Satu Persen 18+ or parental consent, Bicarakan under 17 with a guardian): none is designed for SD or early SMP children alone, so the module links only to free government services for pupils.",
+   "summary": "A channel for pupils (and parents) to ask for help or report, optionally anonymous, accessible (disability), routed only to the head or the designated teacher (safety reports) or the guru BK (help requests), reporter identity hidden from everyone else. Shows office hours and, outside them, the official hotlines (SAPA 129, Healing119 / 119 ext 8, 112/110 for emergencies). In-app text replaces personal WhatsApp numbers. Commercial online counselling services set age limits (KALM 18+, Satu Persen 18+ or parental consent, Bicarakan under 17 with a guardian): none is designed for SD or early SMP children alone, so the module links only to free government services for pupils. Under PP 17/2025 (PP Tunas) pupil-to-pupil messaging raises a service's risk level: the channel connects a pupil to staff only.",
    "roles": [
     "siswa",
     "orang tua",
@@ -367,7 +371,12 @@
     "PR-aduankonten-komdigi",
     "PR-lapor-sp4n",
     "PR-kalm",
-    "PR-bicarakan"
+    "PR-bicarakan",
+    "PG-SAPA129",
+    "PG-HEALING119",
+    "PG-KPAI-LAT-2025",
+    "PG-GERNAS-RANA-2026",
+    "RE-PPTUNAS-PP17-2025"
    ]
   },
   {
@@ -480,7 +489,8 @@
     "IN-024",
     "IN-025",
     "IN-043",
-    "IN-050"
+    "IN-050",
+    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN"
    ]
   },
   {
@@ -503,7 +513,8 @@
    "priority": "Lanjutan",
    "basis": [
     "RE-BSAN-KM17-2026",
-    "struktur:dukungan_bertingkat"
+    "struktur:dukungan_bertingkat",
+    "PG-MPLS-DETEKSIDINI-2026"
    ]
   },
   {
@@ -529,7 +540,8 @@
     "PB-08",
     "WB-15",
     "IN-044",
-    "IN-045"
+    "IN-045",
+    "PG-CKG-SEKOLAH-2025-2026"
    ]
   },
   {
@@ -555,7 +567,9 @@
     "RE-BSAN-KM17-2026",
     "PN-14",
     "IN-009",
-    "IN-013"
+    "IN-013",
+    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
+    "PG-GURU-BK-JUMLAH-2025"
    ]
   },
   {
@@ -649,7 +663,8 @@
     "PB-03",
     "WB-07",
     "PR-sikawan-mtsn1lumajang",
-    "PR-aman-kemenag"
+    "PR-aman-kemenag",
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
    ]
   },
   {
@@ -666,7 +681,8 @@
    "priority": "Tambahan",
    "basis": [
     "PN-11",
-    "PR-situntas-epoin"
+    "PR-situntas-epoin",
+    "RE-PPTUNAS-PP17-2025"
    ]
   },
   {

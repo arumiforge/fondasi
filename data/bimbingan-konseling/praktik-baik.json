@@ -1,0 +1,471 @@
+{
+ "read_on": "2026-11-29",
+ "agent": "praktik-baik",
+ "items": [
+  {
+   "id": "PB-01",
+   "title": "Roots Indonesia: program pencegahan perundungan berbasis Agen Perubahan (agents of change)",
+   "year": 2024,
+   "in_force_base": true,
+   "levels": [
+    "SMP"
+   ],
+   "where": "Pilot in 12 junior high schools: South Sulawesi (2 Makassar, 2 Gowa) and Central Java (4 Klaten, 4 Semarang), Oct 2016–May 2018; later scaled nationally with the education ministry (secondary sources: >1,800 SMP/SMA/SMK; Roots Day 2024 report: 33,777 satuan pendidikan in 509 kabupaten/kota)",
+   "practice": "About 40 students per school, chosen by peer nomination using social-network theory (students with the most influence, at least two per class), meet in 12 after-school sessions led by young facilitators from local children's forums. They map bullying in their school, design solutions, practise positive bystander behaviour, co-write an anti-bullying agreement with staff input, and run a public 'Roots Day'. A nominated teacher supports the facilitators; the principal is engaged from recruitment to the end.",
+   "evidence": "UNICEF evaluation brief with data from more than 7,500 students: in South Sulawesi mean bullying perpetration fell 29% and mean victimisation fell 20%; in Central Java both rose slightly from baseline, which the evaluators attribute to better awareness and more reporting. Every intervention school co-developed an anti-bullying agreement. The brief itself notes the study was underpowered to detect significant quantitative effects (small number of schools).",
+   "summary": "Roots is the student-led anti-bullying model developed with UNICEF and the women's empowerment and child protection ministry and later adopted by the education ministry. Influential students, selected by peers rather than teachers, become agents of change and work through a fixed 12-meeting curriculum toward a school-wide agreement and a Roots Day. The pilot showed lower bullying in South Sulawesi and higher reported bullying in Central Java, explained as better recognition and reporting. Lessons: engage the principal early, train staff on peer nomination, build agents' communication skills, and adapt meeting times. The model is directly relevant to SMP and MTs.",
+   "key_points": [
+    {
+     "fact": "12 meetings, from 'Program Introduction' to 'Roots Program evaluation and Action Planning'; meeting 11 is Roots Day"
+    },
+    {
+     "fact": "~40 agents of change per school; minimum 2 per class; selected by peer nomination"
+    },
+    {
+     "fact": "South Sulawesi: perpetration -29%, victimisation -20%"
+    },
+    {
+     "fact": "Central Java: slight increase attributed to increased reporting"
+    },
+    {
+     "fact": "Every school co-developed a student-written anti-bullying agreement"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.unicef.org/indonesia/media/7021/file/Roots%20Indonesia%20Programme%20Evaluation.pdf",
+     "kind": "official",
+     "read": "full",
+     "sha256": "9efe5b0e4054224db2a37649640b2c7010fde187336c8d58202f695bf9a22d6e",
+     "pages_read": "1-4",
+     "date_published": "2019-04-02 (PDF creation date)"
+    },
+    {
+     "url": "https://www.unicef.org/indonesia/reports/evaluation-roots-indonesia",
+     "kind": "official",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.medcom.id/pendidikan/news-pendidikan/eN4m7j1b-roots-day-nasional-2024-langkah-nyata-cegah-perundungan-di-sekolah",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2024"
+    }
+   ],
+   "confidence": "high",
+   "system_implications": [
+    "Peer-nomination survey (each student names peers they listen to) with automatic ranking to propose agents of change; results visible only to the BK/Roots teacher.",
+    "Roster of agents of change per class with session attendance for the 12 meetings.",
+    "Anonymous bullying climate survey at baseline and end of year, reported per school, so that a rise can be read as more reporting, not failure.",
+    "Store the school's anti-bullying agreement as a versioned document linked to the BSAN policy area."
+   ]
+  },
+  {
+   "id": "PB-02",
+   "title": "Program Pemantik (Pembimbing Teman Terbaik): konselor sebaya SMP Kota Surabaya",
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "MTs"
+   ],
+   "where": "SMP negeri and swasta, Kota Surabaya, Jawa Timur; studied at SMPN 47 Surabaya (published by a state university journal)",
+   "practice": "Peer-support BK service developed by MGBK Kota Surabaya with the city education office: trained student cadres (Pemantik) support classmates, using modules such as 'Traffic Light dalam Etika dan Moral'. The education office formed Pemantik communities in state and private SMP as part of child-friendly schools; a 2018 office article called it the fifth year of the programme.",
+   "evidence": "Jurnal BK UNESA Vol. 15 No. 3 (2025, published 23 Jan 2026): one-group pretest–posttest with grade VII classes VII-A, VII-B, VII-F at SMPN 47 Surabaya; peer-interaction ethics improved in all three classes (fewer students in the low category), Wilcoxon p = 0.000. No control group; sample size not shown on the abstract page. A separate study at SMPN 32 Surabaya found members not fully active as peer counsellors (search snippet).",
+   "summary": "Surabaya runs a long-standing peer-counsellor programme in junior high schools, organised by the city's guidance teachers' forum with education office support. Student cadres are trained to act as the 'best friend guide' for peers and to bring issues to the guru BK. A 2026 journal study found improved peer-interaction ethics after the programme, but its design is weak (no control group). Another study notes that cadres are not always active, which points to the need for supervision and regular duties.",
+   "key_points": [
+    {
+     "fact": "Authors: Denisa Aurora; Titin Indah Pratiwi (Universitas Negeri Surabaya)"
+    },
+    {
+     "fact": "Design: pre-experimental one-group pretest-posttest; Wilcoxon Signed Rank, sig. 0.000"
+    },
+    {
+     "fact": "Name",
+     "quote": "Pemantik (Pembimbing Teman Terbaik)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://ejournal.unesa.ac.id/index.php/jurnal-bk-unesa/article/view/75305",
+     "kind": "journal",
+     "read": "partial",
+     "date_published": "2026-01-23"
+    },
+    {
+     "url": "https://dispendik.surabaya.go.id/?p=12364",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "confidence": "medium",
+   "system_implications": [
+    "Peer-counsellor role for students with very limited rights: log a 'needs attention' note to the guru BK, never read other students' records.",
+    "Cadre roster, training modules completed, and supervision meetings with the guru BK.",
+    "Simple pre/post climate or ethics survey per class to show change over a semester."
+   ]
+  },
+  {
+   "id": "PB-03",
+   "title": "Pemetaan talenta dan pendampingan BK di MTs Negeri 3 Bogor",
+   "year": 2026,
+   "levels": [
+    "MTs"
+   ],
+   "where": "MTs Negeri 3 Bogor, Jawa Barat (named in a national news report of an official visit by the Director-General of Islamic Education, 29 July 2026)",
+   "practice": "The BK room is repositioned from a place of judgement to a place to listen, map talents and guide students. Students' potential is mapped early using interests, ability tendencies, character and aspirations, not only report grades, and the map is used for continuing mentoring and for choosing the next school (MAN, SMA, SMK, pesantren or others).",
+   "evidence": "Praised by the Director-General of Islamic Education during the visit as a clear and distinctive innovation and a possible reference for other madrasahs. No outcome data reported.",
+   "summary": "A madrasah practice of talent-based student mapping run by guru BK, highlighted by the head of Kemenag's Islamic education directorate. The mapping combines several sources about each student and feeds continuing mentoring, especially during transition to upper secondary school. The official stressed that mapping must not force choices and that success is not measured by entries into favourite schools but by support for struggling and stressed students. He also noted the heavy caseload of guru BK.",
+   "key_points": [
+    {
+     "fact": "Visit date: Wednesday 29 July 2026"
+    },
+    {
+     "fact": "Quote",
+     "quote": "Guru BK harus menjadi tempat anak-anak menumpahkan cerita."
+    },
+    {
+     "fact": "Mapping inputs: minat, kecenderungan kemampuan, karakter, cita-cita (not only rapor)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.detik.com/jabar/berita/d-8596110/ketika-ruang-bk-sekolah-tak-lagi-angker",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-07-29"
+    }
+   ],
+   "confidence": "medium",
+   "system_implications": [
+    "Student talent profile combining interests, abilities, character notes and stated aspirations, each with source and date.",
+    "Transition plan for grade 9 (MTs/SMP) with options and readiness notes, owned by the guru BK and shared with parents.",
+    "Do not compute a single 'recommended school'; show the profile and let the student and family decide."
+   ]
+  },
+  {
+   "id": "PB-04",
+   "title": "Pengimbasan 7 Jurus BK Hebat: Kenali Potensi sejak kelas awal (SMA Negeri 7 Bogor) dan Kelola Emosi lewat bimbingan klasikal",
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "where": "SMA Negeri 7 Bogor, Jawa Barat (BK coordinator who is a national facilitator, per ministry-sourced news, 18 Nov 2025); a school of a guru BK trained through BBGTK Jawa Timur (teacher's story, 27 Apr 2026)",
+   "practice": "A national facilitator cascades the 7 Jurus to colleagues and integrates Jurus 1 (Kenali Potensi) from the first year: psychological tests for interests, talents and learning styles, followed through to the choice of study programme. Another guru BK teaches Jurus 2 (Kelola Emosi) in classical guidance with the Peta Emosi and the wheel of choice, then asks students to reflect, and shares the practice with the principal and subject teachers for feedback.",
+   "evidence": "Ministry-sourced report of the cascade model (1,200 national and 18,000 regional facilitators; 18,166 of 71,756 guru BK trained by Oct 2025). The classroom story reports high student enthusiasm only; no measured outcome.",
+   "summary": "Two documented school-level uses of the 7 Jurus BK Hebat modules. The SMA example shows the potential/interest assessment used as a three-year thread toward study choices, which transfers to SMP/MTs for the grade 9 transition. The Kelola Emosi example shows a single classical guidance session using the module's emotion map and wheel of choice, then dissemination to other teachers. Both match the programme's design that facilitators must practise two jurus and spread them in their schools.",
+   "key_points": [
+    {
+     "fact": "Fasda requirement",
+     "quote": "mereka harus mempraktikkan dua dari tujuh jurus sebelum diakui sebagai fasda"
+    },
+    {
+     "fact": "Each jurus module is studied one week in the LMS"
+    },
+    {
+     "fact": "Tools in the Kelola Emosi lesson: Peta Emosi, roda pilihan"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.gebrak.id/?p=8024",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-11-20"
+    },
+    {
+     "url": "https://guruinovatif.id/artikel/menumbuhkan-rasa-aman-dan-nyaman-murid-melalui-implementasi-7-jurus-bk-hebat-kelola-emosi",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2026-04-27"
+    }
+   ],
+   "confidence": "medium",
+   "system_implications": [
+    "Classical guidance session log: class, date, jurus/topic, tools used, student reflections (aggregate), follow-up students.",
+    "Multi-year assessment history per student so grade 7 results are visible in grade 9 guidance.",
+    "'Share practice' record for the school (topic, audience, feedback) to support facilitator recognition."
+   ]
+  },
+  {
+   "id": "PB-05",
+   "title": "Layanan BK dan ruang terapi lima zona untuk murid ADHD di SD Muhammadiyah Manyar",
+   "year": 2025,
+   "levels": [
+    "SD"
+   ],
+   "where": "SD Muhammadiyah Manyar, Kabupaten Gresik, Jawa Timur (named by Universitas Negeri Surabaya)",
+   "practice": "The SD has a person in charge of BK services and a therapy room with five functional zones (visual schedule, play therapy, bibliotherapy, rest area, independent study) using TEACCH. With UNESA's BK programme it trained all grade 1–6 class teachers on ADHD, behaviour modification, counselling role plays and a guidance board game covering self-concept, social skills, reflection and career orientation.",
+   "evidence": "University report of the May 2025 training; no measured outcomes.",
+   "summary": "An SD-level example where BK is organised inside the school through a named BK person and a structured therapy room, supported by a university partnership. Class teachers, who carry most guidance in SD, were trained in practical behaviour strategies. The practice fits Indonesian SD reality, where few schools have a guru BK and class teachers do the work.",
+   "key_points": [
+    {
+     "fact": "5 zones: jadwal visual, terapi bermain, biblioterapi, area istirahat, belajar mandiri"
+    },
+    {
+     "fact": "Game: 'Ular Tangga PaDeDi'"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://s3bk.fip.unesa.ac.id/post/kolaborasi-inklusif-unesa-dan-sd-muhammadiyah-manyar-latih-guru-tangguh-hadapi-tantangan-adhd",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-07-23"
+    }
+   ],
+   "confidence": "medium",
+   "system_implications": [
+    "Behaviour support plan per student (target behaviour, strategy, visual schedule, review date) visible to the class teacher and BK person only.",
+    "Room/zone use log for SD support rooms (time, zone, reason) without free-text diagnoses.",
+    "Allow the SD 'BK person in charge' role to be a class teacher with extra rights, not only a certified guru BK."
+   ]
+  },
+  {
+   "id": "PB-06",
+   "title": "Pelajar sebagai first aider kesehatan jiwa: bedah buku Pertolongan Pertama pada Luka Psikologis (P3LP) untuk SMP/SMA",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "where": "Kementerian Kesehatan, Jakarta, with SMP and SMA from across Jakarta (OSIS and UKS representatives, teachers, principals); sessions on 23 April 2026 and 23 July 2026",
+   "practice": "Kemenkes trains students, with their teachers and principals, as first aiders for psychological wounds using a pocket guide based on three principles: Look, Listen, Link (observe, listen, connect to professional help). A P3LP poster competition for SMP and SMA students ran 5–16 July 2026.",
+   "evidence": "Official Kemenkes report: 150 participants on 23 July 2026; 129 poster entries (67 SMP, 62 SMA). No outcome evaluation published.",
+   "summary": "A health-ministry practice that links school health (UKS) and student organisations to mental-health first aid. Students learn to notice distress, listen, and link peers to help rather than counsel them. It fits the BK peer-support model and the March 2026 joint decree on child mental health in education. The article does not mention guru BK, which is a gap a school system can close by routing 'link' actions to BK.",
+   "key_points": [
+    {
+     "fact": "Principles",
+     "quote": "Look, Listen, dan Link"
+    },
+    {
+     "fact": "150 participants; 129 posters (67 SMP, 62 SMA)"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.badankebijakan.kemkes.go.id/kemenkes-bekali-pelajar-jadi-first-aider-kesehatan-jiwa-lewat-bedah-buku-p3lp/",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-07-24"
+    }
+   ],
+   "confidence": "high",
+   "system_implications": [
+    "A 'link' action for trained student first aiders and UKS staff that notifies the guru BK (who, when, general concern), with no free-text detail visible to other students.",
+    "Training register for student first aiders (P3LP) and UKS cadres alongside peer counsellors.",
+    "Referral directory of puskesmas and psychological services per school for the 'Link' step."
+   ]
+  },
+  {
+   "id": "PB-07",
+   "title": "Kolaborasi lintas sektor kesehatan mental pelajar Kota Bandung (Dispendik, Dinkes, DP3A, Dinsos, Himpsi)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "SMP"
+   ],
+   "where": "Kota Bandung, Jawa Barat",
+   "practice": "After a city health-office survey of students from SD to SMA, the education office works with the health, women's empowerment and child protection, and social offices; partners with the Indonesian Psychological Association (Himpsi) to train guru BK and map their competencies; and plans to gather all guru BK in the city for capacity building.",
+   "evidence": "The mayor reported about 10,000 students with mental health problems in 2025 from the health office survey; the findings are used to plan guru BK training. No outcome data yet.",
+   "summary": "A city-level practice that uses health-office screening data to plan BK capacity, rather than leaving each school alone. It pairs guru BK with professional psychologists for training and builds cross-agency links that support referral. It mirrors the national joint decree and the BSAN Pokja structure.",
+   "key_points": [
+    {
+     "fact": "~10,000 students with mental health problems in 2025 (city survey, SD–SMA)"
+    },
+    {
+     "fact": "Himpsi trains guru BK and maps their competencies"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.jawapos.com/berita-daerah/2602080115/atasi-masalah-kesehatan-mental-pelajar-dispendik-kota-bandung-perkuat-kolaborasi-penanganan-lintas-sektor",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-02-08"
+    }
+   ],
+   "confidence": "low",
+   "system_implications": [
+    "District dashboard of aggregated, anonymised screening and BK caseload figures per school to plan training.",
+    "Guru BK competency map (training completed, areas) at district level, outside student data."
+   ]
+  },
+  {
+   "id": "PB-08",
+   "title": "Skrining kesehatan jiwa dalam Cek Kesehatan Gratis (CKG) Sekolah dengan tindak lanjut puskesmas dan guru BK",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "where": "National (Kemenkes with schools and local puskesmas); kick-off at an SD in Depok, Jawa Barat, 4 Aug 2025",
+   "practice": "Annual school health check at the start of the school year, carried out at school by puskesmas and district health staff, includes a mental-health questionnaire: parents fill it for SD pupils (sent a few days before), SMP/SMA students fill it themselves. Puskesmas follow up cases that need medical care; guru BK and homeroom teachers are asked to support students with symptoms; crisis support via Healing119.id.",
+   "evidence": "Kemenkes, 9 March 2026: about 7 million children screened in 2025–2026; nearly 10% with indications of mental-health problems; 4.4% (~338,000) anxiety symptoms, 4.8% (~363,000) depression symptoms. About 203 clinical psychologists work in puskesmas. The joint decree of 5 March 2026 guarantees confidentiality of children's personal data. Officials stress results are symptoms, not diagnoses.",
+   "summary": "The free school health check turned mental-health screening into a routine, school-based step that links UKS, puskesmas and BK. The design differs by level: proxy reporting by parents in SD and self-report from SMP. Results go to health services, while schools are asked to accompany students with symptoms. This is the clearest national example of UKS and BK collaboration, though the referral back to the school is not described publicly.",
+   "key_points": [
+    {
+     "fact": "Launch 4 Aug 2025; target 53.8 million students (search snippet, Kemenkes/Setneg)"
+    },
+    {
+     "fact": "SD: questionnaire by parents; SMP/SMA: self-report"
+    },
+    {
+     "fact": "~7 million screened; ~10% indications; 4.4% anxiety, 4.8% depression (Kemenkes 9 Mar 2026)"
+    },
+    {
+     "fact": "Minister",
+     "quote": "Yang perlu diperbaiki bukan hanya anaknya, tetapi juga pola asuh keluarga serta lingkungan belajar."
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.kemkes.go.id/id/alarm-kesehatan-mental-anak-ckg-temukan-ratusan-ribu-anak-bergejala-cemas-dan-depresi",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-09"
+    },
+    {
+     "url": "https://health.detik.com/berita-detikhealth/d-8043858/skrining-kesehatan-jiwa-ckg-anak-sekolah-pakai-kuisioner-diisi-di-rumah",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-08-04"
+    },
+    {
+     "url": "https://www.kemkes.go.id/id/program-cek-kesehatan-gratis-sekolah-dimulai-sasar-53-juta-pelajar-di-indonesia",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "confidence": "high",
+   "system_implications": [
+    "Do not import screening scores or item answers into the school system; store at most a 'follow-up requested by puskesmas' flag with date, visible to guru BK only.",
+    "Referral log between BK and puskesmas: date sent, reason category, contact unit, feedback received, next review.",
+    "For SD, parent-facing consent and information about the questionnaire; for SMP, explain to students who sees results.",
+    "Show Healing119.id and 119 ext 8 as crisis contacts in student and parent views."
+   ]
+  },
+  {
+   "id": "PB-09",
+   "title": "Pendampingan 342 guru SD Kota Padang untuk pencegahan perundungan, kekerasan, dan intoleransi (BSAN)",
+   "year": 2026,
+   "levels": [
+    "SD"
+   ],
+   "where": "Kota Padang, Sumatera Barat (Dinas Pendidikan dan Kebudayaan)",
+   "practice": "The city education office trained 342 SD teachers to recognise forms of bullying and know the handling steps, based on Permendikdasmen 6/2026 on safe and comfortable school culture, and asked them to apply it consistently in their schools.",
+   "evidence": "Activity report only (number trained); no outcome data. Source page could not be opened (HTTP 503); content from search-engine summary.",
+   "summary": "A district response to the BSAN regulation that targets SD class teachers, who carry guidance work where no guru BK exists. It shows how BSAN is turning into teacher training at district level. Details of the training content and dates were not available.",
+   "key_points": [
+    {
+     "fact": "342 guru SD trained; based on Permendikdasmen 6/2026"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://infopublik.id/kategori/nusantara/993994/cegah-perundungan-di-sekolah-342-guru-sd-di-padang-ikuti-pendampingan",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "confidence": "low",
+   "system_implications": [
+    "SD incident form simple enough for class teachers: type of bullying/violence, place, people involved (internal IDs), immediate action, referral to principal/Pokja.",
+    "Record which teachers completed BSAN training to show coverage per school."
+   ]
+  },
+  {
+   "id": "PB-10",
+   "title": "Menumbuhkan Budaya Pendampingan dengan 7 Jurus BK Hebat dan Guru Wali di Sekolah (SMA Negeri 1 Bojongsoang)",
+   "year": 2026,
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "where": "SMA Negeri 1 Bojongsoang, Kabupaten Bandung, Jawa Barat (featured by Kemendikdasmen's official YouTube channel; SMA, transferable to SMP/MTs)",
+   "practice": "The school combines the guru wali policy (each teacher mentors a group of students) with 7 Jurus BK Hebat so that mentoring becomes a school culture rather than a BK-only task; the ministry presents it as a 'big change' in the school's BK services.",
+   "evidence": "Official ministry video episode (18 min, ~2,800 views); only the listing and description snippet were read; no outcome data.",
+   "summary": "An official showcase of a school that reorganised BK around guru wali mentoring plus the 7 Jurus. It is the closest documented example of the national model announced at the 2026 ABKIN convention, where guru wali can use 2 teaching hours for in-depth mentoring and refer students to guru BK. Details were not read because the video page could not be opened.",
+   "key_points": [
+    {
+     "fact": "Kemendikdasmen YouTube, listed '11 bln lalu' on 2026-11-29 (about Jan 2026); 18.38"
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.youtube.com/watch?v=d9m51dTyuwY",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "confidence": "low",
+   "system_implications": [
+    "Guru wali groups (teacher to students) with mentoring session logs and a 'refer to guru BK' action.",
+    "Keep counselling notes private to guru BK while guru wali see only mentoring notes and referral status."
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "query_or_url": "https://bbgtkjabar.kemendikdasmen.go.id/ and /?s=7+jurus (HTTP 503 via curl and WebFetch); Pojok Belajar 7 Jurus BK Hebat Cimahi not read",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: bbgtkjabar Pojok Belajar 7 Jurus BK Hebat Cimahi (no result)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: peraturan wali kota bupati layanan BK sekolah dasar (no perwali/perbup found; only Permendikbud 111/2014 and the 2016 Panduan Operasional BK SD allow guru BK per gugus set by the district office)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "https://peraturan.bpk.go.id/Download/415797/Perbup%20154%20Tahun%202025.pdf (HTTP 403 with curl; content unknown)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "https://tegal.kemenag.go.id/?p=18659 and ?p=19756 (MTsN 4 Tegal home visit / weekly BK; site under maintenance)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: program home visit guru dinas pendidikan 2025 praktik baik (only journals)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: Kemenag MTsN konselor sebaya madrasah 2025 (no official page)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "https://infopublik.id/ (Padang: 342 guru SD pendampingan anti-perundungan, item 993994; unreachable, HTTP 503)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: SD papan emosi / check-in perasaan murid praktik baik 2025 2026 (only small community-service journals and foreign guides; no official SD practice)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: Guru Sahabat Keluarga programme (not searched in depth; no result surfaced in related searches)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "https://rri.co.id/padang/regional/2601881/kemenag-solok-dorong-pencegahan-perundungan-di-madrasah (HTTP 403)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "https://beritajatim.com/?p=1471423 (Surabaya programme in 1,213 SD and SMP with a university; HTTP 403)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "WebSearch: Cek Kesehatan Gratis skrining SDQ guru BK rujukan (instrument name not published in news; check Kemenkes technical guide)",
+   "date": "2026-11-29"
+  },
+  {
+   "query_or_url": "Digital BK logbook, check-in/check-out, sekolah ramah anak SD with BK: not reached in this session",
+   "date": "2026-11-29"
+  }
+ ],
+ "notes": [
+  "Schools are named only where an official body or a national news report of an official visit names them.",
+  "Most practices report activity, not outcomes; only Roots has a structured evaluation and only the Pemantik study has pre/post data."
+ ]
+}

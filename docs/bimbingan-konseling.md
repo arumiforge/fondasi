@@ -13,7 +13,7 @@ sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30.
 | File | Content | Items |
 | --- | --- | --- |
 | `struktur-layanan.json` | The official structure of BK services, transcribed and checked against the documents: definitions, aim, 10 functions, 11 asas, 11 principles, 4 components, 4 fields, strategies, management and problem-solving steps, programme systematics, time split per level, 22 activities with their evidence and hour equivalents, who delivers BK per level, rooms, the 2025 workload and guru wali rules, the 7 Jurus BK Hebat competences, the tiered support model (MTSS) with referral flow and a 6-step collaboration procedure | — |
-| `regulasi.json` | Regulations, official guidelines, programmes and services (`RE-`, `PG-`) | see manifest |
+| `regulasi.json` | Regulations, official guidelines, programmes and services (`RE-`, `PG-`) | 17 |
 | `penelitian.json` | Studies and reports 2024–2026 (`PN-`), most read in full | 19 |
 | `praktik-baik.json` | Documented good practices (`PB-`) | 10 |
 | `aplikasi.json` | School BK apps, online counselling, official complaint channels, interest and career tests (`PR-`); public pages only | 35 |
@@ -35,9 +35,13 @@ Every research item has `sources` (with how far each was read), `summary`, `key_
 | Permendikdasmen 6/2026 Budaya Sekolah Aman dan Nyaman, Kepmendikdasmen 17/2026, SE Sesjen 3/2026 | **TPPK and Satgas ended on 9 January 2026.** The kepala sekolah owns safety; roles differ by level (SD: guru kelas; SMP: wakasek kesiswaan coordinates, guru BK is *koordinator layanan psikososial*); two tracks: *Penanganan Pelanggaran Kolaboratif* in the school, referral to the regional Pokja for breaches of law (six key questions, report without pupils' names); first response within 24 hours recommended | `RE-BSAN-*`, `PG-BSAN-SOSIALISASI-2026` |
 | Permendikdasmen 25/2025 Manajemen Talenta Murid | Talent and interest identification uses the Ministry's own instrument and system (SIMT); school career tests stay counselling tools | `RE-MTM-P25-2025`, `PR-simt-talenta` |
 | SE Mendikdasmen 18/2026 | Limiting personal devices: a rules matter, with per-pupil exceptions | `RE-GAWAI-SE18-2026` |
+| PP 17/2025 (PP Tunas) | Child protection in electronic systems: age bands, parental consent; pupil-to-pupil messaging raises a service's risk; providers comply by 27 March 2027 | `RE-PPTUNAS-PP17-2025` |
+| Deteksi Dini MPLS Ramah 2026 | Official start-of-year pupil data and character surveys (parents fill SD, pupils fill SMP); access limited to wali kelas, guru BK, wakasek kesiswaan | `PG-MPLS-DETEKSIDINI-2026` |
 
-Madrasah (MI/MTs) are under Kemenag. No Kemenag BK guideline for 2024–2026 was found from the cloud; Kemenag's
-complaint channel AMAN (July 2026) is in `aplikasi.json`. Whether Kemenag adopts the Permendikdasmen 6/2026 workflow
+Madrasah (MI/MTs) are under Kemenag. No Kemenag BK guideline for 2024–2026 was found from the cloud (Kemenag hosts do
+not connect); news gives PMA 73/2022 on sexual violence as the base and 2,665 Madrasah Ramah Anak
+(`RE-KEMENAG-PERLINDUNGAN-MADRASAH`, low confidence), and Kemenag's complaint channel AMAN (July 2026) is in
+`aplikasi.json`. Whether Kemenag adopts the Permendikdasmen 6/2026 workflow
 must be checked before an app applies it to madrasah.
 
 ## Main findings
@@ -46,7 +50,8 @@ must be checked before an app applies it to madrasah.
   time and training are the first barriers (`PN-01`, `PN-02`). Apps need a light SD mode run by the guru kelas,
   with a way to ask for help, not a copy of the SMP module.
 - **National scale.** 71,756 guru BK; 18,166 trained in the 2025 programme by October 2025; target 270,000 teachers
-  (guru BK and others). The training was often treated as box-ticking, and heavy platforms on weak networks were a
+  (guru BK and others). ABKIN puts the need at 157,802 for SMP, SMA and SMK alone and the gap at about 90,700, with SD
+  and madrasah not counted (`PG-GURU-BK-JUMLAH-2025`). The training was often treated as box-ticking, and heavy platforms on weak networks were a
   barrier (`PN-14`): tools must be light.
 - **Mental health rises sharply in SMP.** The free school health check (CKG) found anxiety/depression symptoms in
   about 1% of SD grades 4–6 and 7–11% per SMP grade (`PN-08`, `PB-08`); 20.3% of Jakarta secondary students reported
