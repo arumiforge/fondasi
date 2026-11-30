@@ -1,5 +1,5 @@
 {
- "version": "2026-11-29",
+ "version": "2026-11-30",
  "description": "Research map of guidance and counselling (bimbingan dan konseling, BK) for SD/MI and SMP/MTs, 2024-2026 (F-047, reviewed in F-048; docs/bimbingan-konseling.md, rules in docs/counselling.md). struktur-layanan.json: the official structure of BK services (definitions, aim, functions, asas, principles, components, fields, strategies, management and problem-solving steps, programme systematics, time split per level, 22 activities with evidence and hour equivalents, who delivers BK per level, rooms, the 2025 workload and guru wali rules, the 7 Jurus BK Hebat competences, tiered support (MTSS) with referral flow), every quote checked against the pinned documents. Research notes: regulasi.json (RE regulations and official guidelines, PG programmes and services), penelitian.json (PN), praktik-baik.json (PB), aplikasi.json (PR, public pages only), webinar.json (WB), instrumen.json (IN; items only when the owner publishes them openly), fitur-sistem.json (FS candidate features with their basis). dokumen.json: the pinned documents.",
  "status": "reviewed (F-048): struktur-layanan.json and the SKKPD lists (instrumen.json IN-001, IN-002) are reference data apps follow; the research notes are the evidence behind the rules in docs/counselling.md, not rules themselves",
  "source": "Permendikbud 111/2014 and Lampiran, Permendikdasmen 11/2025, Kepdirjen GTKPG 17/B/HK.03.01/2025 and the 7 Jurus BK Hebat materials (pinned in dokumen.json; small ones kept in sources/bimbingan-konseling/); the sources listed in every item (official documents, journals, reports, news, public pages of online services), read 2026-11-29/30.",
@@ -7,12 +7,12 @@
  "procedure": "python3 -I tools/converters/bimbingan-konseling.py sources/bimbingan-konseling data CACHE_DIR (downloads the module PDFs into CACHE_DIR, refuses a changed SHA-256, checks every quote of struktur-layanan.json against the text layer and records its PDF page, enforces the schema of the research notes, unique ids, existing basis/related ids and the absence of personal data), then tools/data-check --write.",
  "counts": {
   "FS": 27,
-  "IN": 36,
+  "IN": 37,
   "PB": 10,
-  "PG": 9,
-  "PN": 19,
+  "PG": 13,
+  "PN": 29,
   "PR": 35,
-  "RE": 8,
+  "RE": 15,
   "WB": 16,
   "documents": 14,
   "quotes_checked": 51

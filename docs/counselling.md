@@ -1,4 +1,4 @@
-# Guidance, counselling and safe-school modules (F-048)
+# Guidance, counselling and safe-school modules (F-048, F-050)
 
 Rules for three catalog features of every Arumi Studios school app (`school-admin.md`):
 
@@ -6,7 +6,7 @@ Rules for three catalog features of every Arumi Studios school app (`school-admi
 | --- | --- | --- | --- |
 | ADM-21 | Bimbingan konseling | guru BK; in SD/MI the guru kelas | SD/MI, SMP/MTs (SMA/SMK later) |
 | ADM-40 | Budaya sekolah aman | kepala sekolah | all |
-| ADM-41 | Pendampingan guru wali | guru wali | SMP/MTs and up (MTs: off by default) |
+| ADM-41 | Pendampingan guru wali | guru wali | SMP/MTs and up |
 
 This page is binding for apps that build these features (F-048). It is distilled from the research map in
 `bimbingan-konseling.md` and `data/bimbingan-konseling` (F-047): the reference data `struktur-layanan.json` and the
@@ -169,11 +169,25 @@ and `bahasa-indonesia-plain` for every word pupils and parents read.
   recorded; the flag is seen by the guru BK, the head and referral staff, every view logged. Staff pages link Into The
   Light's guide; texts about self-harm follow safe-messaging rules (no method details, always a help number).
   [PN-09, PG-HEALING119, PR-kalm, PR-intothelight, PR-polri-110]
-- **K-15** The school never administers or scores clinical screening (CKG questionnaire, SDQ, CDI, SCARED): that is the
-  health system. The school handles logistics (class lists, parent notice, schedule, registration yes/no) and, when the
-  puskesmas reports a follow-up need or a parent shares one with consent, records only the date, "perlu tindak lanjut
-  kesehatan jiwa", referral status and the school's support. Expect about 1 % of SD grades 4–6 and 7–11 % per SMP grade
-  to need follow-up. [IN-044, IN-045, PG-CKG-SEKOLAH-2025-2026, PB-08, PN-08]
+- **K-15** The school never administers or scores clinical screening (CKG questionnaire with the MMYS V.1, SDQ, CDI,
+  SCARED): that is the health system, and the app never hosts a copy of a screening questionnaire or a scorer. CKG
+  Sekolah (Kepmenkes 770/2025) is run by the puskesmas; the school handles logistics: class lists by level and sex,
+  the parent notice with the official SATUSEHAT Mobile or WhatsApp link, the schedule, and the registration and
+  questionnaire-completion status the puskesmas reports at H-2 (yes/no per pupil). Results go from the puskesmas to the
+  pupil or parent; the app never requests or imports them. A teacher who helps on the day (the juknis allows help for
+  SD pupils, and the Kemenkes book lets trained teachers score paper forms) works on the puskesmas' device or forms and
+  hands every paper form to the puskesmas; nothing of it is stored in the app. When the puskesmas reports a follow-up
+  need or a parent shares one with consent, the app records only the date, "perlu tindak lanjut kesehatan jiwa", the
+  referral status and the school's support; never the answers, score or category. Expect about 1 % of SD grades 4–6
+  and 7–11 % per SMP grade to need follow-up. [IN-060, IN-044, IN-045, PG-CKG-SEKOLAH-JUKNIS-2025,
+  PG-CKG-SEKOLAH-2025-2026, RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, PB-08, PN-08]
+- **K-15a** CKG follow-up the school does give: mental-health education for every class (*Edukasi Kesehatan Jiwa
+  Paket 1*, a classical-guidance topic, never linked to any pupil's result), package 2 sessions for referred pupils
+  when the puskesmas asks, and guru BK accompaniment of a referred pupil only after the puskesmas has assessed the
+  pupil and handed the case back (date, puskesmas, agreed school support, route back to the puskesmas). Group
+  follow-up from the puskesmas' per-school analysis is stored as agreed topics, never as counts small enough to
+  identify pupils. Parent information and permission for CKG is recorded per pupil (date, channel).
+  [PG-CKG-SEKOLAH-JUKNIS-2025, RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, IN-060]
 
 ### Development and career
 
@@ -213,9 +227,10 @@ and `bahasa-indonesia-plain` for every word pupils and parents read.
 
 ## 4. ADM-40 Budaya sekolah aman
 
-Replaces every TPPK feature: TPPK and Satgas ended on 9 January 2026 (Permendikdasmen 6/2026); TPPK-era cases stay
-readable and closable, and no TPPK role or assignment is created for new school years. [RE-BSAN-P6-2026,
-RE-BSAN-SE3-2026, RE-BEBANKERJA-KM221-2025]
+Replaces every TPPK feature in Kemendikdasmen schools: TPPK and Satgas ended on 9 January 2026 (Permendikdasmen
+6/2026); TPPK-era cases stay readable and closable, and no TPPK role or assignment is created for new school years.
+[RE-BSAN-P6-2026, RE-BSAN-SE3-2026, RE-BEBANKERJA-KM221-2025] Madrasah follow the Kemenag profile in section 7,
+which keeps a school team.
 
 - **S-01** Owner: the kepala sekolah, who designates the report receivers (*guru yang ditunjuk*) and, in SMP/MTs, the
   wakasek kesiswaan coordinator. In SD/MI the guru kelas is the main responder for their class; in SMP/MTs the guru BK
@@ -279,7 +294,8 @@ RE-BSAN-SE3-2026, RE-BEBANKERJA-KM221-2025]
 
 ## 5. ADM-41 Pendampingan guru wali
 
-- **W-01** Only for SMP/MTs and up; hidden in SD/MI. MTs: off by default (section 7). [RE-BEBANKERJA-KM221-2025]
+- **W-01** Only for SMP/MTs and up; hidden in SD/MI. MTs: on by default, as in SMP (M-06). [RE-BEBANKERJA-KM221-2025,
+  RE-KEMENAG-KMA736-2026]
 - **W-02** Each pupil has one guru wali from enrolment to completion (the assignment outlives classes and school years);
   suggested group size = pupils / (subject teachers + guru BK), excluding the head; the head appoints by decree.
   [struktur:guru_wali, RE-BEBANKERJA-KM221-2025]
@@ -307,22 +323,55 @@ RE-BSAN-SE3-2026, RE-BEBANKERJA-KM221-2025]
 - **I-04** External tests and apps (MI-Web, Karir Inklusi, AkuPintar, MBTI-style quizzes) receive no pupil data from the
   app; the guru BK may record a result summary the parent agrees to share. [IN-029, PR-akupintar, PR-potensiku]
 
-## 7. Madrasah (MI/MTs) (F-048)
+## 7. Madrasah (MI/MTs) (F-048, F-050)
 
-- **M-01** MI/MTs use the same ADM-21 and ADM-40 workflows as good practice. Permendikbud 111/2014 covers MI and MTs; the
-  workflows of Permendikdasmen 6/2026 and 11/2025 bind schools under Kemendikdasmen, so madrasah screens show a visible
-  note that their legal basis is a Kemendikdasmen regulation adopted as practice.
-- **M-02** Madrasah help pages add Kemenag's complaint channel AMAN (aman.kemenag.go.id) next to SAPA 129.
-  [PR-aman-kemenag]
-- **M-03** Guru wali (ADM-41) is available for MTs but off by default.
-- **M-04** Madrasah may enable optional Islamic guidance content and add the guru PAI as a case collaborator; religious
+Madrasah use the **Kemenag profile** (R-03): Kemenag did not adopt Permendikdasmen 6/2026; after it took effect,
+KMA 736/2026 and KMA 943/2026 still credit a violence prevention and handling team in every madrasah, PMA 73/2022 sets
+the sexual-violence procedure, and complaints escalate to Kemenag's own Satgas Anti Kekerasan through AMAN. The KMA
+texts were read from secondary scans (signed, with the Ditjen Pendis cover letter); the rules hold until an official
+copy says otherwise (brief R-23).
+
+- **M-01** ADM-21 in MI/MTs follows the same rules as good practice: Permendikbud 111/2014 covers MI and MTs. The guru
+  BK workload is counted in rombel, not pupils: at least 3 rombel per year in one or more madrasah, and at least 2
+  rombel per semester when the guru BK holds other additional duties. Assignments may span several madrasah.
+  [RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026]
+- **M-02** ADM-40 in MI/MTs keeps a school team, *tim pencegahan dan penanganan kekerasan*, with the roles koordinator,
+  anggota and *satuan tugas perlindungan*, appointed by the kepala madrasah's SK per school year (at least one school
+  year) and sized by pupil numbers: MI 3 (0–200), 4 (200–500), 5 (500–1000), 6 (over 1000); MTs 3 (0–50), 4 (50–200),
+  5 (200–500), 6 (500–1000), 7 (over 1000). The app warns when the team is smaller than the table and shows the jtm
+  credit (koordinator 2, anggota 1, satgas perlindungan 1) for the teacher's SKMT. The kepala madrasah stays the owner;
+  the team takes the place of the designated teachers and the wakasek coordinator of S-01. The TPPK closing rule of
+  section 4 does not apply to madrasah. [RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026]
+- **M-03** Sexual violence in a madrasah follows PMA 73/2022: the report goes to the kepala madrasah (orally or in
+  writing, directly or not) with at least reporter, victim, reported person, form (the 16 forms of Pasal 5(2) as a pick
+  list), time and place, identities confidential by default; clarification within 1×24 hours of receipt is a legal
+  deadline, not a recommendation; when confirmed, a report to the police is a required step. When the head is the
+  reported person, the report goes to the penyelenggara (yayasan), the Kankemenag or the Kanwil instead. Case steps:
+  protection (confidentiality, continued schooling or work, also for a child perpetrator), *pendampingan* (counselling
+  by the guru BK or an external Pendamping, health, legal aid, rehabilitation), temporary suspension only for persons
+  over 18, and recovery. A yearly prevention-and-handling report goes up the Kemenag line without personal data.
+  [RE-KEMENAG-PMA73-2022, RE-KEMENAG-PERLINDUNGAN-MADRASAH]
+- **M-04** Other violence in a madrasah (bullying, physical, psychological, online): no Kemenag regulation was found, so
+  the team uses the ADM-40 school track (S-04, S-05, S-07 to S-09) as good practice, with the same 24-hour first
+  response. Where Kemendikdasmen schools refer to the regional Pokja (S-06, S-10, S-15), madrasah escalate to the
+  Satgas Anti Kekerasan of the Kankemenag or Kanwil through AMAN; breaches of law still go to the police or UPTD PPA.
+  Madrasah screens keep a visible note that these steps are practice adopted from a Kemendikdasmen regulation.
+  [RE-KEMENAG-PERLINDUNGAN-MADRASAH, PG-KEMENAG-AMAN-2026, RE-BSAN-KM17-2026]
+- **M-05** Madrasah help pages add Kemenag's complaint channel AMAN (aman.kemenag.go.id) next to SAPA 129; the report
+  form may hand over to AMAN instead of collecting the report itself. [PR-aman-kemenag, PG-KEMENAG-AMAN-2026]
+- **M-06** Guru wali (ADM-41) is on by default in MTs, as in SMP (KMA 736/2026: guru wali for MTs/MA/MAK, 2 jtm); MI
+  has none. [RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026]
+- **M-07** Madrasah may enable optional Islamic guidance content and add the guru PAI as a case collaborator; religious
   practice records (hafalan, ibadah) are a separate module from points, never scored as discipline.
   [PN-10, PN-17, PR-sikawan-mtsn1lumajang]
-- **M-05** When brief R-23 finds a Kemenag rule for BK or for violence in madrasah, this section is revised.
+- **M-08** Madrasah screens use Kemenag's words: *murid*, *kepala madrasah*, *Matamuda* (the orientation week, replacing
+  MATSAMA) instead of MPLS. [PG-KEMENAG-MATAMUDA-2026, RE-KEMENAG-KMA736-2026]
+- **M-09** This section is revised when an official copy of KMA 736/943 or KMA 83/2023 (sexual-violence handling
+  guideline), a Madrasah Ramah Anak juknis, a Kemenag BK guideline or a decree on the Satgas Anti Kekerasan is found.
 
 ## 8. Not rules
 
 The research notes stay evidence: prevalence figures, prices, vendor features and every low-confidence item
 (`confidence: low` in the data) are background only. Rules here change when: Permendikbud 111/2014 is replaced (rebuild
-`struktur-layanan.json`), Kemenag publishes a BK or safety rule (section 7), the Ministry publishes its talent
+`struktur-layanan.json`), Kemenag publishes a BK or safety rule or an official copy of KMA 736/943 (section 7), the Ministry publishes its talent
 instrument (K-17), or a Pokja practice shows a rule does not work.

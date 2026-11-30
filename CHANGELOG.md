@@ -5,6 +5,17 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `bimbingan-konseling` 2026-11-30 (R-23, F-050): Kemenag rules for madrasah (PMA 73/2022; KMA 736/2026 and its
+  amendment KMA 943/2026 with the violence prevention and handling team per madrasah, guru BK workload in rombel and
+  guru wali for MTs; Matamuda 2026; AMAN; Gernas RANA for madrasah; SE Sekjen 19/2026); Kemenkes CKG Sekolah juknis
+  (Kepmenkes HK.01.07/MENKES/770/2025), SE 731/2025 and the pocket book on child and adolescent mental-health
+  screening (October 2026), with the MMYS V.1 recorded as IN-060 without items (reproduction forbidden); ten PSKP
+  reports and briefs (PN-20 … PN-29), among them the evaluation of the on-the-job phase of 7 Jurus BK Hebat; new ids
+  linked into `fitur-sistem.json`; a second copy of Permendikbud 111/2014, text-identical to the mirror. The converter
+  allows the Kemenkes CKG WhatsApp chatbot number as an official line.
+- `docs/counselling.md` §7 rewritten as the Kemenag profile (F-050): school team per KMA 736/943, PMA 73/2022 steps
+  with the 1×24-hour deadline, escalation to Kemenag's Satgas through AMAN, guru wali on by default in MTs, Kemenag
+  terms; K-15 sharpened and K-15a added for CKG follow-up. Brief R-23 closed; R-23b for what stays blocked.
 - `angket-kebutuhan-bk` 2026-11-30 (F-049; `docs/counselling.md` I-02): need-assessment questionnaire for BK written
   by Arumi Studios. 76 need statements ("Aku ingin …") on a 4-point scale (3-point with pictures for SD/MI kelas 1–3)
   by bidang and SKKPD aspect: SD awal 12, SD atas 24, SMP/MTs 40; a safety block for named mode only (SD atas 4, SMP 5

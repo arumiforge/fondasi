@@ -375,3 +375,30 @@ high-risk protocol or ADM-40, never a class statistic. No safety block for kelas
 lines (SAPA 129, Healing119 for SMP, 112). Status `uji-coba` until the calibration steps in the set are done
 (read-through with pupils, pilot of at least 150 pupils per version, item-total r ≥ 0.30, alpha ≥ 0.70 per bidang);
 until then it plans classical and group guidance only.
+
+## F-050 — Madrasah follow a Kemenag profile; CKG Sekolah stays with the puskesmas (R-23, 2026-11-30)
+Status: accepted (user, 2026-11-30, interview after brief R-23: "Profil Kemenag", guru wali in MTs on by default,
+KMA 736/943 used now with a note on the source)
+Context: F-048 let MI/MTs use the Kemendikdasmen workflows as practice until brief R-23 found Kemenag rules. R-23
+(three research sub-agents) found that Kemenag did not adopt Permendikdasmen 6/2026: KMA 736/2026 (19 May 2026,
+teacher workload) and KMA 943/2026 (27 July 2026, its amendment) still credit a *tim pencegahan dan penanganan
+kekerasan* in every madrasah, sized by pupil numbers; PMA 73/2022 sets the sexual-violence procedure (report to the
+kepala madrasah, clarification within 1×24 hours, police report when confirmed, another route when the head is
+reported); complaints escalate to Kemenag's Satgas Anti Kekerasan through AMAN; KMA 736 also gives guru wali to
+MTs/MA/MAK and counts guru BK work in rombel (at least 3 per year). The KMA texts were read from signed scans on Google
+Drive linked from teacher blogs, not from kemenag.go.id. R-23 also found the CKG Sekolah juknis (Kepmenkes
+HK.01.07/MENKES/770/2025) and the Kemenkes pocket book of October 2026 that prints the MMYS V.1 screening items under a
+reproduction ban, and the PSKP report on the on-the-job phase of 7 Jurus BK Hebat (PN-20).
+Decision:
+1. `counselling.md` §7 is rewritten as the **Kemenag profile** (M-01 … M-09): guru BK workload in rombel; ADM-40 in
+   madrasah keeps the school team with the KMA 736 size table and jtm credit; PMA 73/2022 steps for sexual violence
+   with the 1×24-hour legal deadline and the route when the head is reported; for other violence the ADM-40 school
+   track as practice, escalation to the Kemenag Satgas through AMAN instead of the Pokja; AMAN next to SAPA 129;
+   Kemenag's words (murid, kepala madrasah, Matamuda). The TPPK closing rule applies only to Kemendikdasmen schools.
+2. Guru wali (ADM-41) is **on by default in MTs**, as in SMP; MI has none (M-06, W-01).
+3. The KMA 736/943 scans are used as the basis now, recorded as secondary sources; the narrowed brief R-23b looks for
+   the official copies, KMA 83/2023 and a Satgas decree, and §7 is revised when they differ (M-09).
+4. CKG: K-15 is kept and sharpened: the app never hosts a screening questionnaire or scorer, never imports results;
+   teachers who help the puskesmas use its forms and keep no copy; K-15a lists the follow-up schools do give
+   (education packages, accompaniment after the puskesmas hands a case back). MMYS V.1 is recorded as IN-060 without
+   items (official and openly published, but not openly licensed; F-048 point 4).

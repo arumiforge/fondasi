@@ -31,7 +31,9 @@
     "PN-01",
     "PN-02",
     "PN-13",
-    "PG-GURU-BK-JUMLAH-2025"
+    "PG-GURU-BK-JUMLAH-2025",
+    "RE-KEMENAG-KMA736-2026",
+    "RE-KEMENAG-KMA943-2026"
    ],
    "notes": [
     "Guru wali is hidden for SD/MI (KM 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar').",
@@ -92,7 +94,9 @@
     "struktur:komponen_layanan",
     "struktur:bidang_layanan",
     "PN-02",
-    "IN-012"
+    "IN-012",
+    "PN-20",
+    "PN-21"
    ]
   },
   {
@@ -124,7 +128,8 @@
     "PB-04",
     "IN-006",
     "IN-007",
-    "IN-008"
+    "IN-008",
+    "PN-20"
    ]
   },
   {
@@ -202,7 +207,9 @@
    "basis": [
     "struktur:dukungan_bertingkat",
     "PN-18",
-    "IN-030"
+    "IN-030",
+    "PN-21",
+    "PN-24"
    ]
   },
   {
@@ -335,7 +342,12 @@
     "PR-aman-kemenag",
     "IN-051",
     "PG-BSAN-SOSIALISASI-2026",
-    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
+    "RE-KEMENAG-PMA73-2022",
+    "RE-KEMENAG-KMA736-2026",
+    "PG-KEMENAG-AMAN-2026",
+    "PN-22",
+    "PN-23"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -376,7 +388,8 @@
     "PG-HEALING119",
     "PG-KPAI-LAT-2025",
     "PG-GERNAS-RANA-2026",
-    "RE-PPTUNAS-PP17-2025"
+    "RE-PPTUNAS-PP17-2025",
+    "PG-KEMENAG-AMAN-2026"
    ]
   },
   {
@@ -421,7 +434,10 @@
    "basis": [
     "struktur:guru_wali",
     "RE-BEBANKERJA-KM221-2025",
-    "PN-13"
+    "PN-13",
+    "RE-KEMENAG-KMA736-2026",
+    "RE-KEMENAG-KMA943-2026",
+    "PN-20"
    ]
   },
   {
@@ -490,7 +506,9 @@
     "IN-025",
     "IN-043",
     "IN-050",
-    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN"
+    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
+    "PN-20",
+    "PN-25"
    ]
   },
   {
@@ -514,7 +532,8 @@
    "basis": [
     "RE-BSAN-KM17-2026",
     "struktur:dukungan_bertingkat",
-    "PG-MPLS-DETEKSIDINI-2026"
+    "PG-MPLS-DETEKSIDINI-2026",
+    "PN-28"
    ]
   },
   {
@@ -526,7 +545,7 @@
     "SMP",
     "MTs"
    ],
-   "summary": "When the puskesmas reports that a pupil screened positive in Cek Kesehatan Gratis, the school records only the fact of a follow-up need, the referral and its status, visible to the guru BK (or guru kelas in SD) and the head; screening answers stay with the health service. Expect about 1% of SD grade 4-6 and 7-11% of SMP pupils per grade.",
+   "summary": "CKG Sekolah (Kepmenkes 770/2025) is run by the puskesmas; the school does logistics only: class lists by level and sex, a parent notice with the official SATUSEHAT Mobile or WhatsApp link (never a school copy of the questionnaire), the completion status the puskesmas reports at H-2, the date and the puskesmas contact. Results go from the puskesmas to the pupil or parent, not to the school. When the puskesmas or a parent shares that a pupil needs mental-health follow-up, the school records only that fact, the referral and its status, visible to the guru BK (or guru kelas in SD) and the head; never the answers, score or category. The book of October 2026 gives teachers mental-health education package 1 for all classes and package 2 for referred pupils, and guru BK accompaniment only after the puskesmas hands the case back. Expect about 1% of SD grade 4-6 and 7-11% of SMP pupils per grade.",
    "roles": [
     "guru BK",
     "petugas UKS",
@@ -541,7 +560,10 @@
     "WB-15",
     "IN-044",
     "IN-045",
-    "PG-CKG-SEKOLAH-2025-2026"
+    "PG-CKG-SEKOLAH-2025-2026",
+    "PG-CKG-SEKOLAH-JUKNIS-2025",
+    "RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026",
+    "IN-060"
    ]
   },
   {
@@ -569,7 +591,10 @@
     "IN-009",
     "IN-013",
     "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
-    "PG-GURU-BK-JUMLAH-2025"
+    "PG-GURU-BK-JUMLAH-2025",
+    "RE-KEMENAG-PMA73-2022",
+    "PN-20",
+    "PN-21"
    ]
   },
   {
@@ -595,7 +620,10 @@
     "RE-BSAN-KM17-2026",
     "RE-GAWAI-SE18-2026",
     "IN-031",
-    "IN-051"
+    "IN-051",
+    "RE-KEMENAG-SE-SEKJEN-19-2026",
+    "PN-23",
+    "PN-26"
    ]
   },
   {
@@ -664,7 +692,10 @@
     "WB-07",
     "PR-sikawan-mtsn1lumajang",
     "PR-aman-kemenag",
-    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
+    "RE-KEMENAG-PMA73-2022",
+    "PG-KEMENAG-MATAMUDA-2026",
+    "PG-KEMENAG-AMAN-2026"
    ]
   },
   {

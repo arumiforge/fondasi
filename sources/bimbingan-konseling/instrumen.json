@@ -3257,6 +3257,127 @@
    "notes": [
     "items null: instrument not located; follow-up needed (see not_found)."
    ]
+  },
+  {
+   "id": "IN-060",
+   "title": "Mini MINDHEAR Youth Scale Version 1 (MMYS V.1) — instrumen skrining kesehatan jiwa anak dan remaja 7–18 tahun (Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja, Kemenkes 2026)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB"
+   ],
+   "owner": "Published and prescribed by Kementerian Kesehatan RI (Direktorat Pelayanan Kesehatan Kelompok Rentan, Ditjen Kesehatan Primer dan Komunitas) in its 2026 pocket book. The name 'MINDHEAR' points to a developer outside the ministry (earlier secondary sources: 'MindHEAR Institute / Research Group'); the pocket book names no developer, no development or validation study, and no licence. Ownership of the instrument itself is therefore not established.",
+   "licence_or_copyright": "The pocket book carries the standard notice 'Hak Cipta Dilindungi oleh Undang-Undang' and forbids copying 'sebagian atau seluruhnya ... tanpa seijin tertulis dari penerbit' (PDF p. 3). No open licence. The library record page footer reads '© Copyright 2022. All Rights Reserved by Kemenkes'.",
+   "public": true,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://repository.kemkes.go.id/book/1545",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026",
+     "note": "Kemenkes library catalogue record: 'Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja', Jakarta, Kementerian Kesehatan RI, 2026, 32 pp., call number 618.9289 Ind B; links the PDF on Google Drive (file id 10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL)."
+    },
+    {
+     "url": "https://drive.usercontent.google.com/download?id=10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL&export=download&confirm=t",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10",
+     "sha256": "48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf",
+     "pages_read": "1-32 (32 pages; PDF page = printed page + 4)",
+     "note": "Foreword signed 'Jakarta, Oktober 2026' by the Direktur Pelayanan Kesehatan Kelompok Rentan; PDF modified 2026-10-21."
+    },
+    {
+     "url": "https://ejournal.uika-bogor.ac.id/index.php/Hearty/article/download/23530/8829",
+     "kind": "journal",
+     "read": "partial",
+     "date_published": "2026",
+     "sha256": "bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e",
+     "pages_read": "abstract, introduction, results (validity/reliability), references (21 pages)",
+     "note": "Hartawan, Aryani, Rahmawati, Haryanto (Poltekkes Tasikmalaya), HEARTY 14(4) 2026, doi:10.32832/hearty.v14i4.23530: web prototype at one SMA in Kabupaten Cirebon; describes MMYS V.1 as six yes/no questions, three on depression and three on anxiety; item-total validity on 81 respondents (all r > 0.216) and Cronbach's alpha 0.683. Cites the Kemenkes directorate letter of 2025 as its source for the instrument (ref. [22]); names no developer. Not a development or norming study."
+    },
+    {
+     "url": "https://infomabar.manggaraibaratkab.go.id/uptd-puskesmas-labuan-bajo-skrining-kesehatan-jiwa-siswa-sdi-wae-mata/",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-04-15",
+     "note": "District government news: a puskesmas screened SD pupils with 'MMYS (Mini Mind Years Scale)' [sic], self-filled, ages 10-18, recorded in Satu Sehat and SIMKESWA; shows field use at school by puskesmas staff."
+    }
+   ],
+   "purpose": "Early detection of possible anxiety and depression symptoms in children and adolescents aged 7–18, integrated into Cek Kesehatan Gratis (CKG) at school once a year, and usable at puskesmas (FKTP) and in LPKA; minimum once a year, more often when a change in the child calls for it.",
+   "form": "6 yes/no items (YA / TIDAK) about the last 2 weeks (14 days), in two domains of three items: 'Skala A' items 1–3 (anxiety: worry/tension and restlessness; overthinking without self-control; trouble sleeping and concentrating when thinking of negative things) and 'Skala B' items 4–6 (depression: sadness without clear cause; loss of interest; tiredness, poor sleep and poor focus). Ages 7–9: filled in by a parent/guardian/caregiver for the child; ages 10–18: self-report. All items must be answered. Digital form via a link/QR code (results recorded automatically) or a printed form when there is no internet (scores entered manually into ASIK).",
+   "scoring": "Per domain (3 items), as printed (PDF p. 16, printed p. 12): no 'Ya', or 'Ya' on item 2 only -> 'Tidak menunjukkan kemungkinan gejala' (labelled 'Skor 0-1'); one 'Ya' on item 1 or 3 (patterns Tidak-tidak-ya, Ya-tidak-tidak, Tidak-ya-ya, Ya-ya-tidak) -> 'kemungkinan gejala ... ringan' (labelled 'Skor 1-2'); 'Ya' on both items 1 and 3 (Ya-tidak-ya, Ya-ya-ya) -> 'kemungkinan gejala ... berat' (labelled 'Skor 2-3'). Same rule for anxiety (items 1–3) and depression (items 4–6, counted as their 1st/2nd/3rd item). Item 2 of each domain changes the result only together with item 1 or 3. Result categories: no possible symptoms / possible mild symptoms / possible severe symptoms. The printed score bands overlap (0-1, 1-2, 2-3) and no numeric weighting is given; the pattern lists decide.",
+   "summary": "Kemenkes' 2026 pocket book for health workers and teachers (wali kelas, guru BK, guru UKS) is the first official, openly downloadable source found for the MMYS V.1. It prints the full 6-item yes/no questionnaire, the scoring patterns and the follow-up paths. Screening happens at school during CKG (or at the puskesmas/LPKA), after education about the screening and confidentiality; health workers or trained teachers score manual forms; results are documented in ASIK. A negative result leads to mental-health education package 1 (by guru BK, other teachers or health workers); a mild or severe result leads to education package 2 plus referral to the puskesmas for initial counselling, a mental-health examination and diagnosis, with referral to a hospital (FKTL) for complicated or emergency cases. Guru BK may accompany a pupil at school only after puskesmas coaching and assessment, with coordination and a route back to the puskesmas. Additional screening: ASSIST (substance use, interview by a health worker) and the printed SDQ for other emotional/behavioural problems.",
+   "key_points": [
+    {
+     "quote": "Buku saku ini disusun sebagai panduan bagi tenaga kesehatan dan pendidik, khususnya guru Bimbingan dan Konseling (BK), dalam melaksanakan skrining kesehatan jiwa anak dan remaja usia 7–18 tahun menggunakan Mini MindHear Youth Scale versi 1 (MMYS V1).",
+     "ref": "Kata Pengantar, PDF p. 5 (printed p. 1)"
+    },
+    {
+     "quote": "pelaksanaan skrining kesehatan jiwa ini diintegrasikan dengan Cek Kesehatan Gratis (CKG) di sekolah yang dilakukan 1x setahun",
+     "ref": "Kata Pengantar, PDF p. 5"
+    },
+    {
+     "quote": "Usia 7 - 9 tahun dilakukan oleh orang tua/wali/pengasuh",
+     "ref": "Alur di sekolah, PDF p. 11 (printed p. 7)"
+    },
+    {
+     "quote": "Usia 10 - 18 tahun diisi secara mandiri",
+     "ref": "Alur di sekolah, PDF p. 11"
+    },
+    {
+     "quote": "Menanyakan keluhan yang dirasakan dalam 14 hari terakhir",
+     "ref": "PDF p. 11"
+    },
+    {
+     "quote": "Pertanyaan harus dijawab semua dan tidak boleh dikosongkan.",
+     "ref": "PDF p. 15 (printed p. 11)"
+    },
+    {
+     "quote": "Petugas kesehatan atau guru yang sudah terlatih melakukan skoring dan interpretasi hasil skrining",
+     "ref": "PDF p. 18 (printed p. 14)"
+    },
+    {
+     "quote": "Jika menggunakan formulir manual, skor hasil skrining dapat diinput secara manual ke dalam aplikasi ASIK",
+     "ref": "PDF p. 18"
+    },
+    {
+     "quote": "Kuesioner ini hanya untuk mengetahui kondisi kesehatan jiwa anak dan remaja, BUKAN untuk mendiagnosis. Jawaban yang diberikan bersifat rahasia dan hanya digunakan untuk keperluan pelayanan kesehatan.",
+     "ref": "Script for staff, PDF p. 17 (printed p. 13)"
+    },
+    "Who screens (PDF p. 17): 'Petugas Kesehatan' (perawat, psikolog klinis, dokter) and 'Guru Pendidik' (wali kelas, guru BK, guru UKS).",
+    "Guru BK accompaniment and counselling at school only if: the school/guru BK has been coached by the puskesmas; the puskesmas judges the case can be followed up at school; the school/guru BK is judged able within its authority; and there is coordination, monitoring and a referral route back to the puskesmas (PDF p. 11).",
+    "Follow-up 'Tidak menunjukkan kemungkinan gejala' -> Edukasi Kesehatan Jiwa Paket 1 (general mental health, protective factors, stress management/coping), by guru BK, guru UKS, guru kelas or health workers (PDF pp. 22-24).",
+    "Follow-up 'gejala ringan atau berat' -> Edukasi Paket 2 (Paket 1 + self-help, relaxation, grounding, P3LP, support system, referral education) + konseling awal by perawat/psikolog klinis/dokter + pemeriksaan, diagnosis and tata laksana at FKTP; FKTL for complications/emergencies; re-screen after one month if needed (PDF pp. 25-29).",
+    "Direct referral considerations: 'Nilai MMYS V.1 dengan kemungkinan berat', severe depression, suicidality, self harm, symptoms not improving > 1 month after counselling (PDF p. 30). Emergencies (suicidality with plan/intent, intent to hurt others, psychosis, refusing food/drink) -> hospital emergency department (IGD).",
+    "Additional screening: ASSIST (8 questions, interview by a health worker) when substance use is suspected; printed SDQ when other behavioural/emotional problems are suspected (PDF p. 18).",
+    "Scripts for a pupil who refuses referral or does not want parents told: observe and monitor; look for another trusted adult at home or nearby; the teacher may accompany the pupil to the puskesmas (PDF p. 20).",
+    "Validation evidence found: only a small item-total/alpha check (n = 81, alpha 0.683) in a 2026 prototype paper; no development, norming or diagnostic-accuracy study for MMYS V.1 was found, and no publication by a 'MindHEAR' group."
+   ],
+   "items": null,
+   "system_implications": [
+    "The official instrument is now public, but it carries a reproduction prohibition and no named owner or licence: do not ship MMYS items or a scorer in school apps (F-048 point 4; K-15). Link to the Kemenkes channel (QR/link from the puskesmas) instead.",
+    "The pocket book names guru BK, wali kelas and guru UKS as possible screening and education actors (trained teachers may score paper forms). This is narrower than it looks: scores go into Kemenkes' ASIK, not a school system. Keep K-15: the school app records logistics and follow-up status only; a school that scores paper forms on the puskesmas' behalf hands them to the puskesmas and keeps no copy in the app.",
+    "Result categories that may reach the school are three: no possible symptoms / possible mild / possible severe. If the puskesmas shares one, store only 'perlu tindak lanjut kesehatan jiwa' (yes/no), never the category, answers or scores.",
+    "Support the follow-up the book gives schools: Edukasi Kesehatan Jiwa Paket 1 for all classes (a BK classical-guidance topic), Paket 2 sessions for referred pupils, and a guru BK accompaniment record that is enabled only when the puskesmas has handed the case back (fields: puskesmas assessment date, agreed support, next review, referral-back route).",
+    "Referral log entries: pupil referred to puskesmas (date, accompanied by whom, parent informed or other trusted adult), outcome received yes/no, re-screen date if the puskesmas sets one (book: after one month if needed).",
+    "Emergency path in the BK module: suicidality, self-harm, intent to harm others or psychosis -> immediate hospital IGD/119, not the routine referral queue."
+   ],
+   "confidence": "high",
+   "notes": [
+    "items null: the instrument is printed in full in an openly downloadable Kemenkes book, but the book forbids reproduction without written permission and does not name the instrument's owner or licence; F-048 point 4 also keeps clinical screening out of school apps. The lead may ask Kemenkes (Dit. Yankesren) for written permission if transcription is ever needed.",
+    "Item topics in 'form' are English paraphrases, not translations.",
+    "Source error flagged, not corrected: score labels 'Skor 0-1', 'Skor 1-2', 'Skor 2-3' overlap; the item patterns are unambiguous. Pattern 'Tidak-ya-ya' (items 2 and 3) is classed as mild although the heading says 'salah satu Jawaban Ya pada pertanyaan 1 atau 3'.",
+    "Slip in source: Paket 2 box says 'untuk edukasi kesehatan jiwa paket 1' (PDF p. 25) — copy-paste from the Paket 1 page.",
+    "The book contains an AI-use statement (cover and illustrations only). No text in the document tried to instruct the reader agent.",
+    "Age range here is 7–18 (CKG Sekolah target is 7–17).",
+    "Non-official pages expand the acronym differently ('Mini Mind Years Scale' on a district news page; a 'Multidimensional Instrument for Depression, Anxiety, and Suicidal Ideation' expansion on a link-in-bio page skriningba2.taplink.id, seen only as a search snippet). The pocket book's own expansion is 'Mini MINDHEAR Youth Scale Version 1'. The pocket book has no suicidal-ideation item.",
+    "SDQ in CKG: the pocket book keeps the SDQ only as a printed additional screen by health workers for other behavioural/emotional problems; ASSIST (8 interview questions) for suspected substance use. No PSC or SRQ use for children in CKG Sekolah was found. IN-044 should say the SDQ is now secondary to MMYS V.1 for ages 7-18 in CKG."
+   ]
   }
  ],
  "not_found": [
@@ -3337,6 +3458,30 @@
    "where": "not searched for lack of time",
    "date": "2026-11-29",
    "result": "open"
+  },
+  {
+   "query_or_url": "MMYS V.1 developer, development/validation study, licence ('MindHEAR' institute/research group)",
+   "where": "WebSearch (5 queries: MindHEAR Institute, MindHEAR Universitas Indonesia, Mini MindHEAR Youth Scale validasi, MindHEAR + pocket-book authors), Kemenkes pocket book full text",
+   "date": "2026-11-30",
+   "result": "not found; only the 2026 HEARTY prototype paper and field reports; pocket book names no developer or licence"
+  },
+  {
+   "query_or_url": "https://www.slideshare.net/slideshow/7-juli-deteksi-dini-melalui-skrining-kesehatan-jiwa-bagi-anak-dan-remaja-pdf/281443890",
+   "where": "WebFetch and curl",
+   "date": "2026-11-30",
+   "result": "page did not load (script-only shell, 3 KB); deck by Dit. Pelayanan Kesehatan Kelompok Rentan for the 7 July 2025 PKG Sekolah orientation seen only as a search snippet (mentions a 7-9 version of MMYS)"
+  },
+  {
+   "query_or_url": "https://www.slideshare.net/slideshow/2-skrining-keswa-pada-pkg-anak-sekolah-pptx/283517457",
+   "where": "search result only",
+   "date": "2026-11-30",
+   "result": "not opened (same host blocks content)"
+  },
+  {
+   "query_or_url": "Separate parent-worded MMYS version for ages 7-9",
+   "where": "Kemenkes pocket book 2026; search snippets",
+   "date": "2026-11-30",
+   "result": "pocket book prints one item set ('Saya ...') for both age bands with the instruction that parents fill it for ages 7-9; a separate 7-9 wording appears only in snippets of the 2025 orientation deck and a non-official page"
   }
  ],
  "notes": [
@@ -3346,6 +3491,9 @@
   "Third-party images inside the BK Hebat modules (emotion wheel, wheel of choice) were not transcribed.",
   "Page refs: 2016 guides use printed page numbers (PDF page = printed + 9); BK Hebat refs are PDF page numbers.",
   "Scripts: /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/scripts-instrumen/; downloads in .../scratchpad/bk/dl-instrumen/.",
-  "IN-049 (Kessler K10) removed by the lead on 2026-11-30: adult instrument, out of scope, no source read."
+  "IN-049 (Kessler K10) removed by the lead on 2026-11-30: adult instrument, out of scope, no source read.",
+  "R-23 (2026-11-30): Decision applied: F-048 point 4 and the brief: items copied only if government-owned and openly published by the owner, or openly licensed. MMYS V.1 is openly published by Kemenkes but under a reproduction prohibition and with no named owner or licence, so items: null; item topics are paraphrased in English in 'form'.",
+  "R-23 (2026-11-30): Downloads (each in its own folder under scratchpad/agentB/dl/): bukusaku-keswa-anak/doc.pdf sha256 48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf; hearty-23530/doc.bin sha256 bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e.",
+  "R-23 (2026-11-30): No text in any downloaded document tried to instruct the reader agent."
  ]
 }

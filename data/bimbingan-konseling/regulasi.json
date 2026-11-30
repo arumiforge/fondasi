@@ -71,7 +71,7 @@
   },
   {
    "id": "PG-CKG-SEKOLAH-2025-2026",
-   "title": "Cek Kesehatan Gratis (CKG) Sekolah — Kepmenkes HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis Cek Kesehatan Gratis dan halaman CKG MPLS Ramah 2026",
+   "title": "Cek Kesehatan Gratis (CKG) Sekolah — Kepmenkes HK.01.07/MENKES/770/2025 tentang Petunjuk Teknis CKG Sekolah, Kepmenkes HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis CKG, dan Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja 2026 (revised)",
    "year": 2026,
    "levels": [
     "SD",
@@ -81,56 +81,211 @@
     "SDLB",
     "SMPLB"
    ],
-   "operator": "Kementerian Kesehatan with puskesmas; Kemendikdasmen for school coordination",
-   "launched": "CKG since 2025-02-10; CKG Sekolah 2025 school year; Kepmenkes 84/2026 signed 2026-02-09",
+   "doc_type": "programme summary (revision of the existing item)",
+   "number": "HK.01.07/MENKES/770/2025; HK.01.07/MENKES/84/2026",
+   "issuer": "Menteri Kesehatan; Direktorat Pelayanan Kesehatan Kelompok Rentan (pocket book)",
+   "date_signed": "2025-08-06",
+   "date_promulgated": "2025-08-06",
+   "status": "in force",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Puskesmas with schools; Kemendikdasmen/dinas pendidikan coordinate",
    "channels": [
-    "SATUSEHAT Mobile (SSM) app",
-    "WA Chatbot Kemenkes",
-    "puskesmas teams at school"
+    "SATUSEHAT Mobile",
+    "WhatsApp Chatbot Kemenkes (WhatsApp Layanan Kesehatan Primer)",
+    "SATUSEHAT IndonesiaKu / ASIK (puskesmas recording)",
+    "puskesmas team at school"
    ],
-   "target": "Children of school age and adolescents 7-17 years (CKG Sekolah).",
-   "scale": "CKG (all ages) by end 2025: 38 provinces, 514 districts, 10,229 (99%) puskesmas, about 70 million attendances (Kepmenkes 84/2026, Bab I).",
+   "target": "Pupils grades 1–12 (ages 7–17) at school; children 7–17 out of school at puskesmas.",
    "sources": [
     {
-     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/2026kepmenkes084.pdf",
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025kepmenkes770.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-08",
+     "sha256": "44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613",
+     "pages_read": "1-50 (50 pages)"
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes084.pdf",
      "kind": "official",
      "read": "partial",
+     "date_published": "2026-02-09",
      "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
-     "pages_read": "1-12, 30-31 (122 pages)"
+     "pages_read": "5, 9 (122 pages)"
+    },
+    {
+     "url": "https://drive.usercontent.google.com/download?id=10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL&export=download&confirm=t",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10",
+     "sha256": "48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf",
+     "pages_read": "1-32 (32 pages)"
     },
     {
      "url": "https://cerdasberkarakter.kemendikdasmen.go.id/cek-kesehatan-gratis/",
      "kind": "official",
-     "read": "full"
-    },
-    {
-     "url": "https://www.tempo.co/gaya-hidup/skrining-kesehatan-jiwa-anak-masuk-cek-kesehatan-gratis-kemenkes-2054068",
-     "kind": "news",
-     "read": "search-snippet"
-    },
-    {
-     "url": "https://id.scribd.com/document/890972642/Surat-Pemberitahuan-Penggunaan-Instrumen-Skrining-Keswa-AR-10-juli-2025",
-     "kind": "secondary",
-     "read": "search-snippet"
+     "read": "full",
+     "note": "read in the earlier pass (MPLS 2026 page); not re-read"
     }
    ],
-   "summary": "CKG is the government's yearly free health check. The 2026 juknis (Kepmenkes 84/2026) covers all life stages but states that CKG for ages 7-17 is done at school as 'CKG Sekolah' under a separate guideline. In the general juknis the mental-health component is a self-filled questionnaire in the SATUSEHAT Mobile app or WA chatbot, and separate mental-health screening outside CKG is no longer run. For MPLS 2026 the education ministry asks schools to coordinate a schedule with the puskesmas, tell families about the health questionnaire in SATUSEHAT Mobile, check who has registered, host the check, and report only the number registered; parents register TK/SD/SMP pupils, SMA/SMK pupils register themselves, and results do not have to be shown to the school. A 2025 Kemenkes letter (seen only as a search snippet) refers to the 'Mini MindHEAR Youth Scale V.1' for school-age mental-health screening; the separate CKG Sekolah juknis was not obtained.",
+   "summary": "CKG Sekolah is governed by its own juknis, Kepmenkes HK.01.07/MENKES/770/2025 (6 August 2025, in force), which the general CKG juknis (Kepmenkes 84/2026) refers to. Mental health is a self-filled questionnaire for SD/MI, SMP/MTs and SMA levels; for SD the parent or a teacher may help; the questionnaire link is filled from H-7 via SATUSEHAT Mobile or the WhatsApp chatbot after registration; puskesmas staff review answers on the day, record in SATUSEHAT IndonesiaKu and send results to pupils/parents via WhatsApp/SSM. Outcomes 'Normal' (teacher-led mental-health education) and 'Berisiko Masalah Kesehatan Jiwa' (referral to the puskesmas). The instrument, set by Kemenkes' 2026 pocket book, is the 6-item yes/no MMYS V.1 (IN-060): parents fill it for ages 7–9, pupils from 10; results: no / possible mild / possible severe anxiety or depression symptoms; mild or severe -> education package 2 and referral to FKTP. The school sees no individual results through official channels; it receives registration/completion counts at H-2 and joins the per-school aggregate analysis.",
    "key_points": [
-    "Kepmenkes 84/2026 replaces Kepmenkes HK.01.07/Menkes/33/2025 (PKG Hari Ulang Tahun); signed 9 Feb 2026.",
-    "'CKG pada usia sekolah dan remaja dilaksanakan di sekolah dan disebut CKG Sekolah' — follows a separate guideline.",
-    "Mental health in CKG: 'pengisian kuesioner mandiri pada aplikasi SSM atau WA Chatbot Kemenkes'.",
-    "'Skrining Keswa tidak lagi dilakukan secara terpisah' — any mental-health screening in the community becomes a full CKG.",
-    "Follow-up tables in the juknis (adult/adolescent groups): normal -> mental-health education incl. stress management; symptoms of depression and/or anxiety -> further examination; referral to FKRTL (hospital) when needed.",
-    "MPLS 2026 page: school reports only the count of pupils registered for CKG 2026 in the MPLS evaluation instrument; parents/pupils 'hanya perlu menunjukkan bukti pendaftaran' and need not share results."
+    "Juknis: Kepmenkes 770/2025 (PG-CKG-SEKOLAH-JUKNIS-2025); launch circular SE 731/2025 (RE-KEMKES-SE-731-2025); instrument guide: Buku Saku 2026 (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, IN-060).",
+    "Earlier key points on Kepmenkes 84/2026 and the MPLS 2026 page remain valid."
    ],
    "system_implications": [
-    "Do not import or store CKG mental-health results in the school system; at most record 'registered for CKG: yes/no' and the date of the school CKG session.",
-    "Provide a coordination record with the puskesmas (date, contact) and a reminder list of pupils not yet registered, without health details.",
-    "If a parent voluntarily shares a CKG follow-up recommendation, store it only in the restricted counselling/health note visible to guru BK (SMP) or the designated teacher (SD) and the head, with consent recorded.",
-    "Referral directory in the counselling module should list the local puskesmas (psychologist or trained staff) as the first health referral point."
+    "Unchanged from the earlier item and K-15; refined: the school records registration/questionnaire completion as reported by the puskesmas (H-2), parent information and permission, CKG date; never answers, categories or scores.",
+    "BK accompaniment after CKG only once the puskesmas hands the case back (pocket book conditions)."
    ],
-   "confidence": "medium",
-   "notes": "The separate 'Petunjuk Teknis CKG Sekolah' PDF was not found; instrument names for school age (e.g. Mini MindHEAR Youth Scale) not verified from a primary source."
+   "confidence": "high",
+   "notes": "Revision by R-23-B: the separate CKG Sekolah juknis and the instrument guide were found and read in full on official hosts; the earlier not_found entry is resolved."
+  },
+  {
+   "id": "PG-CKG-SEKOLAH-JUKNIS-2025",
+   "title": "Keputusan Menteri Kesehatan Republik Indonesia Nomor HK.01.07/MENKES/770/2025 tentang Petunjuk Teknis Cek Kesehatan Gratis Sekolah",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Keputusan Menteri Kesehatan (Kepmenkes) with Lampiran 'Petunjuk Teknis CKG Sekolah'",
+   "number": "HK.01.07/MENKES/770/2025",
+   "issuer": "Menteri Kesehatan Republik Indonesia (drafted under Ditjen Kesehatan Primer dan Komunitas)",
+   "date_signed": "2025-08-06",
+   "date_promulgated": "2025-08-06",
+   "status": "in force ('Berlaku' on JDIH Kemenkes, read 2026-11-30); in force from the date it was set (Diktum KESEMBILAN). Kepmenkes HK.01.07/MENKES/84/2026 (general CKG juknis) refers to it as the separate 'Petunjuk Teknis CKG Sekolah'. No later CKG Sekolah juknis found.",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Puskesmas (and Pustu/UPKDK by delegation) with schools, madrasah, pesantren and Sekolah Rakyat; dinas kesehatan, dinas pendidikan, Kemenag offices and dinas sosial coordinate.",
+   "channels": [
+    "SATUSEHAT Mobile (SSM): registration, 'profil tertaut' for parents, Tiket CKG, self-screening questionnaire, results",
+    "WhatsApp Chatbot / WhatsApp Layanan Kesehatan Primer Kemenkes RI (keyword 'kado'): registration, questionnaire link, results",
+    "Website SATUSEHAT IndonesiaKu (SSI, sehatindonesiaku.kemkes.go.id; also called ASIK): puskesmas recording in real time, dashboards",
+    "Puskesmas link/QR code for pupils without a phone",
+    "Puskesmas team at the school on the CKG day"
+   ],
+   "target": "Pupils in grades 1–12 or equivalent incl. pesantren (ages 7–17, and pupils under 7 or over 17 in those grades); children 7–17 out of school (at puskesmas/FKTP); teachers and education staff (birthday-check standard, at FKTP).",
+   "sources": [
+    {
+     "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes7702025",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-06",
+     "note": "JDIH record: Tgl. Penetapan 06 Aug 2025, Status Berlaku, subject 'PETUNJUK TEKNIS - CEK KESEHATAN GRATIS SEKOLAH', tema Kesehatan Primer dan Komunitas."
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025kepmenkes770.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-08",
+     "sha256": "44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613",
+     "pages_read": "1-50 (50 pages; figures on pp. 26 and 28 viewed as images)",
+     "note": "Signed copy ('ttd.'), JDIH watermark; PDF created 2025-08-08. Page refs below are PDF pages = printed page numbers."
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes084.pdf",
+     "kind": "official",
+     "read": "partial",
+     "date_published": "2026-02-09",
+     "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
+     "pages_read": "5, 9 (122 pages)",
+     "note": "Cross-reference: 'Pelaksanaan CKG pada usia sekolah dan remaja mengikuti Petunjuk Teknis CKG Sekolah' (p. 9)."
+    }
+   ],
+   "summary": "The official CKG Sekolah technical guide. CKG Sekolah runs every new school year from July, at the school by puskesmas staff together with teachers. Mental health ('Kesehatan Jiwa') is part of the package for SD/MI (all grades), SMP/MTs and SMA/SMK/MA, done by 'pengisian kuesioner mandiri' (self-filled questionnaire); for SD/MI pupils the questionnaire 'dapat dibantu oleh orang tua/wali atau guru'. The juknis names no instrument and no cut-off. Pupils (or parents through a linked profile) register in SATUSEHAT Mobile or the WhatsApp chatbot, get a CKG ticket and fill in the questionnaire from H-7; the school informs families, makes sure pupils are registered and have filled in the questionnaire, and coordinates schedule and rooms with the puskesmas. On the day, puskesmas staff review the self-screening answers, record results in real time in SATUSEHAT IndonesiaKu, give results and advice directly, and send the full results to the pupil/parent by WhatsApp and/or SSM. Mental-health follow-up: 'Normal' -> mental-health education by teachers (or health workers if teachers are not yet prepared); 'Berisiko Masalah Kesehatan Jiwa' -> referral to the puskesmas for further examination by health workers. Group follow-up is planned after an analysis of results per school by the puskesmas, dinas kesehatan and the school. CKG needs parents' knowledge and permission.",
+   "key_points": [
+    {
+     "quote": "Sasaran CKG Sekolah meliputi: a. peserta didik yang berada di satuan pendidikan dari kelas 1 hingga kelas 12 atau sederajat termasuk pesantren; b. anak usia 7-17 tahun yang berada di luar satuan pendidikan; dan c. tenaga pendidik dan tenaga kependidikan.",
+     "ref": "Diktum KETIGA, p. 3"
+    },
+    {
+     "quote": "dilaksanakan di satuan pendidikan termasuk pesantren oleh petugas Puskesmas bersama tenaga pendidik dan/atau tenaga kependidikan.",
+     "ref": "Diktum KEEMPAT, p. 4"
+    },
+    {
+     "quote": "CKG Sekolah dilaksanakan mulai tahun ajaran baru bulan Juli tahun berjalan.",
+     "ref": "Lampiran Bab II.B, p. 10"
+    },
+    "Kesehatan Jiwa is listed for SD/MI (item h, no grade limit; other items carry grade limits such as 'kelas 4, 5, dan 6'), SMP/MTs (item g) and SMA/SMK/MA (item g) (pp. 10-12).",
+    {
+     "quote": "Kesehatan jiwa: pengisian kuesioner mandiri.",
+     "ref": "Bab II.D Metode Pemeriksaan, p. 12"
+    },
+    {
+     "quote": "Pengisian kuesioner pada anak SD/MI/pesantren atau satuan pendidikan lain yang sederajat atau pada anak usia 7-12 tahun yang berada di luar satuan pendidikan dapat dibantu oleh orang tua/wali atau guru.",
+     "ref": "p. 13"
+    },
+    {
+     "quote": "Memastikan peserta didik atau orang tua/wali telah melakukan pendaftaran CKG Sekolah dan mengisi kuesioner skrining mandiri sebelum pelaksanaan CKG Sekolah.",
+     "ref": "Bab III.B.7 (school role) huruf c, p. 21"
+    },
+    "School role (Bab III.B.7, pp. 21-22): list pupils by level and sex for the puskesmas; inform pupils/parents about registration and the self-screening questionnaire (literacy hour, MPLS, parent and committee meetings, teacher-parent WhatsApp groups, notice board, school social media); make sure pupils registered and filled in the questionnaire; prepare rooms, equipment and teachers; coordinate readiness and schedule with the puskesmas.",
+    "Registration (pp. 22-23): SSM with full biodata incl. 'nomor induk kependudukan'; parents may add children through 'profil tertaut'; after registration a 'Tiket CKG'; questionnaire to be filled 'H-7' from the ticket page; or the WhatsApp chatbot (official number 0812-7887-8812, keyword 'kado'); puskesmas registers pupils without a phone in SSI and helps them with a link/QR code.",
+    {
+     "quote": "Setelah mendapatkan pelayanan CKG, peserta didik atau orang tua/wali dapat mengakses hasil pemeriksaan kesehatan melalui SATUSEHAT Mobile (SMM) dan whatsapp.",
+     "ref": "p. 23"
+    },
+    "Timeline (p. 24): H-7 puskesmas coordinates with the school and reminds about the self-screening questionnaire, school/teacher informs parents; H-2 puskesmas checks registrations and questionnaire completion and tells the school how many registered and who has not completed the questionnaire.",
+    {
+     "quote": "tenaga pendidik dan/atau tenaga kependidikan membantu memastikan peserta didik telah mengisi data diri dan kuesioner mandiri.",
+     "ref": "Hari pelaksanaan, p. 24"
+    },
+    {
+     "quote": "Petugas melakukan identifikasi dan mengkaji hasil skrining mandiri yang telah didapatkan.",
+     "ref": "p. 25"
+    },
+    {
+     "quote": "Keseluruhan hasil pemeriksaan CKG Sekolah akan dikirimkan melalui WA dan/atau dapat diakses pada akun SSM.",
+     "ref": "p. 25"
+    },
+    "Flow figures (Gambar 4 SD p. 26, Gambar 5 SMP p. 28, image text): step 1 'Tenaga kesehatan/guru melihat hasil isian kuesioner mandiri atau menanyakan' incl. 'Skrining Kesehatan Jiwa'; the H-7 box says the puskesmas sends the 'link kuesioner yang perlu diisi oleh orang tua / Siswa' and the school/teacher gives parents a letter with a 'link atau barcode yang berisi kuesioner skrining'.",
+    {
+     "quote": "Edukasi kesehatan jiwa oleh guru. Bila guru belum dibekali untuk memberi edukasi ini, dapat meminta bantuan tenaga kesehatan",
+     "ref": "Tabel 2 (SD), Jiwa, hasil 'Normal', p. 27; same in Tabel 3 (SMP) p. 30 and Tabel 4 (SMA) p. 34"
+    },
+    {
+     "quote": "Dirujuk ke Puskesmas dan Pemeriksaan kesehatan lanjutan oleh petugas kesehatan",
+     "ref": "Tabel 2 (SD), Jiwa, hasil 'Berisiko Masalah Kesehatan Jiwa', p. 27; same in Tabel 4 p. 34"
+    },
+    "Tabel 3 (SMP, p. 30) prints for 'Berisiko Masalah Kesehatan Jiwa' both the teacher-education sentence and 'Dirujuk ke Puskesmas dan Pemeriksaan kesehatan lanjutan oleh petugas kesehatan' (layout of the cell is ambiguous; referral applies as in SD and SMA).",
+    {
+     "quote": "Tindak lanjut secara kelompok dilakukan setelah analisis hasil CKG Sekolah di setiap satuan pendidikan. Analisis dilakukan oleh Puskesmas, Dinas Kesehatan, dan sekolah untuk melihat masalah kesehatan pada peserta didikdi wilayah kerjanya.",
+     "ref": "p. 37"
+    },
+    {
+     "quote": "Pelaksanaan CKG pada anak sekolah dilakukan atas sepengetahuan dan pemberian izin dari orang tua/wali",
+     "ref": "Bab VI, p. 42"
+    },
+    "Recording (Bab V, p. 40): puskesmas staff record and report through SATUSEHAT IndonesiaKu in real time; dashboards for puskesmas/dinkes/Kemenkes; any PSE processing CKG data must integrate with SATUSEHAT (UU 17/2023 Pasal 345 ayat 3).",
+    "Dinas pendidikan and dinas sosial: 'Melakukan tindak lanjut pelaksanaan CKG Sekolah baik edukasi, konseling dan rujukan ke Puskesmas'; Kemenag offices: 'Mendorong tindak lanjut' (pp. 20-21).",
+    "Key message example (Tabel 6, pp. 45-46): 'Kendalikan emosi berlebihan dengan konsul ke Guru BK/keluarga terdekat, kelola stres dan minum obat sesuai anjuran dokter.'",
+    "Funding (Bab IV, p. 39): APBN/APBD; puskesmas transport via BOK; follow-up treatment via JKN for active members, otherwise self-paid; parents asked to activate JKN (p. 23)."
+   ],
+   "system_implications": [
+    "School app role in CKG Sekolah is logistics only: per-class list by level and sex for the puskesmas, parent notice with the official SSM/WhatsApp link or QR (never a school-hosted copy of the questionnaire), registration and questionnaire-completion status as reported by the puskesmas at H-2 (yes/no per pupil), CKG date and puskesmas contact.",
+    "Results go from the puskesmas (SSI) to the pupil/parent (SSM, WhatsApp). The juknis gives the school no individual results channel; do not request or import CKG results. A follow-up flag enters the school app only when the puskesmas or a parent shares it (K-15).",
+    "SD/MI: the juknis lets a teacher help fill in the questionnaire and its flow figure lets 'tenaga kesehatan/guru' view the self-filled answers on the day. A school app must not reproduce this: answers stay in the Kemenkes channel; a teacher helping on the day uses the puskesmas device/link.",
+    "Mental-health follow-up for 'Normal' is education by teachers: provide a classical-guidance plan item 'Edukasi kesehatan jiwa (tindak lanjut CKG)' for all classes, without linking it to any pupil's result.",
+    "Group follow-up: the school takes part in the puskesmas' per-school analysis; store only aggregate topics agreed with the puskesmas (e.g. 'many pupils with stress complaints -> classroom session'), never counts small enough to identify pupils.",
+    "Parent consent: record per pupil that the parent was informed and did not object (or gave permission), with date and channel; the juknis calls information and permission 'mutlak diperlukan'.",
+    "Point parents to activate JKN before CKG (follow-up care is paid through JKN)."
+   ],
+   "confidence": "high",
+   "notes": [
+    "The juknis names no mental-health instrument, item count or cut-off; the instrument (MMYS V.1) comes from the Kemenkes pocket book (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, IN-060).",
+    "SD/MI lists Kesehatan Jiwa without a grade limit, but Kemenkes' 2026 CKG data report mental-health results from grade 4 upward (PN-08); the 2026 pocket book sets the instrument for ages 7–18 with parents filling it in for ages 7–9.",
+    "The text has a scattered 'KEMENTERIAN KESEHATAN' watermark; quotes were taken after removing those fragments; minor source typos kept ('peserta didikdi', 'SMM').",
+    "Personal phone numbers printed in other Kemenkes letters read for this brief were not recorded; only the official WhatsApp service number is noted.",
+    "Also covers: pesantren, Sekolah Rakyat (not levels of this set)."
+   ]
   },
   {
    "id": "PG-GERNAS-RANA-2026",
@@ -277,6 +432,215 @@
     "Crisis protocol in the counselling module: immediate safety, call 119 ext. 8 or the nearest puskesmas/hospital, inform the head teacher and parents per BSAN rules, record only actions taken."
    ],
    "confidence": "high"
+  },
+  {
+   "id": "PG-KEMENAG-AMAN-2026",
+   "title": "AMAN (Aplikasi Manajemen Aduan Anti Kekerasan) Kementerian Agama — alur penanganan laporan",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "layanan / aplikasi",
+   "number": null,
+   "issuer": "Kementerian Agama",
+   "date_signed": null,
+   "date_promulgated": "2026-07",
+   "status": "berlaku",
+   "revokes": null,
+   "in_force_base": false,
+   "sources": [
+    {
+     "url": "https://aman.kemenag.go.id/ (public JS bundle https://aman.kemenag.go.id/build/assets/main-C-CcQzX6.js and page chunks LandingPage-BbtPlsPB.js, GuestForm-zIB-n1sQ.js, TrackTicket-Dgv3RB22.js, TicketDetail-5SYn3zJt.js)",
+     "kind": "official",
+     "read": "partial",
+     "date_published": null,
+     "sha256": "852acdd499b426f320d6dd0ba65df50dc00f0c839496f7409fcd788d80264f93 (main.js); 140995ce5bc83529e495790a67e5d6f56b9a559f60341151f305e61f4f251d98 (LandingPage); d12a68849eba5c331a86055c2640fa493708933ca7562f9eb8b4a325179b8105 (GuestForm); 8c2bdf9bf3e3fa80b8eef72200a2f65079063de114aebde7473aeff53a6331cc (TicketDetail); 500ad320567e7477a3c953f1e39904d409ed7be4bd5a7b7323580abd1c64adc2 (TrackTicket)",
+     "pages_read": "UI strings of landing page, guest report form, tracking page, ticket detail (back office), privacy policy",
+     "note": "The site renders by script; text was read from the public JavaScript as data (not executed)."
+    },
+    {
+     "url": "https://aman.kemenag.go.id/api/ticket-types",
+     "kind": "official",
+     "read": "full",
+     "date_published": null,
+     "sha256": "871f976a8b0e12167c1768884d9357a217e94fa4671050754738effa7ab929b8",
+     "pages_read": "JSON, 6 types",
+     "note": "Public list of violence types used by the report form."
+    },
+    {
+     "url": "https://www.rctiplus.com/news/detail/inews/5447895/hadapi-predator-anak-di-madrasah--wamenag-serukan-para-siswa-berani-melapor",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-08",
+     "note": "Deputy Minister asks Kanwil and Kankemenag to socialise AMAN to all madrasah; CCTV at vulnerable spots."
+    }
+   ],
+   "summary": "Kemenag's national complaint system for violence in religious education units (launched with Gernas RANA, July 2026). Anyone can report without an account (reporter role 'Saya Sendiri' or 'Orang Lain', reporter details, incident data, violence type, description of at least 20 characters or a voice recording, evidence upload, captcha) and gets a tracking number. The landing page describes the workflow: reports are forwarded automatically to the 'Satuan Tugas Anti Kekerasan' of the competent work unit by location/institution (PTK, Kankemenag kabupaten/kota, Kanwil provinsi, up to the Directorate); the Satgas checks completeness, urgency and competence, may ask for more information, then reviews, accompanies, coordinates and follows up, including protection of victim, witness and reporter. Unit types in the tracker: Pusat, Direktorat, PTKIN, PTKIS, PTK, Pesantren, Madrasah, Lainnya. Back office: status Open / In Progress / On Hold / Resolved / Closed, priority, escalation, agent assignment, and closure with a resolution type 'Litigasi' or 'Non-Litigasi' plus an uploaded 'Berita Acara' PDF. Privacy policy: data of reporter, alleged perpetrator and victim are confidential, known only to the Satuan Tugas, competent law enforcers or by court order; cites UU ITE and UU 27/2022 PDP.",
+   "key_points": [
+    {
+     "quote": "Laporan diteruskan secara otomatis kepada Satuan Tugas Anti Kekerasan pada satuan kerja yang berwenang sesuai lokasi/institusi — mulai dari Perguruan Tinggi Keagamaan, Kantor Kemenag Kabupaten/Kota, Kanwil Kemenag Provinsi, hingga Direktorat terkait.",
+     "ref": "LandingPage chunk, step 'Penerusan Otomatis'"
+    },
+    {
+     "quote": "Satgas memeriksa kelengkapan informasi, tingkat urgensi kasus, dan kewenangan penanganan. Pelapor dapat diminta memberikan informasi tambahan bila diperlukan.",
+     "ref": "LandingPage chunk, step 'Verifikasi Awal'"
+    },
+    "Steps: Penyampaian Laporan; Penerusan Otomatis; Verifikasi Awal; Penelaahan dan Tindak Lanjut; Pemantauan Terintegrasi.",
+    "Violence types (API): Kekerasan Fisik; Kekerasan Seksual; Kekerasan Siber (Cyberbullying); Kekerasan Verbal/Psikologis; Perundungan (Bullying); Lainnya (reporter names it).",
+    "Form validation strings: 'Satgas tujuan wajib dipilih' (reporter picks the destination Satgas from a unit tree), 'Jenis kekerasan wajib diisi', 'Deskripsi minimal 20 karakter.'",
+    "Closure: 'Pilih jenis penyelesaian' with options Litigasi / Non-Litigasi and 'File Berita Acara (PDF)'.",
+    "Privacy: 'Data Pribadi Pelapor' is 'Rahasia', known only to the 'Satuan Tugas', competent law enforcement or by court order."
+   ],
+   "system_implications": [
+    "Madrasah help pages and the in-app violence report screen should link aman.kemenag.go.id as the official external channel, next to the madrasah's internal team and SAPA 129.",
+    "A madrasah case module can mirror AMAN's statuses (Open, In Progress, On Hold, Resolved, Closed), priority, escalation to Kankemenag/Kanwil, and closure as litigasi / non-litigasi with a berita acara file, so cases can be handed over or reconciled.",
+    "Use AMAN's six violence types as the default pick list for madrasah tenants (with PMA 73/2022's 16 forms as sub-types for sexual violence).",
+    "Allow 'reporter is the victim' vs 'reporter is a witness', voice-note descriptions, and a tracking code for anonymous-style follow-up; restrict reporter/victim/alleged-perpetrator identities to the handling team."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "No regulation creating the Kemenag 'Satuan Tugas Anti Kekerasan' at Kankemenag/Kanwil level was found; AMAN's own text is the evidence that such Satgas exist per work unit. The ticket-type API returns copy-paste descriptions for some types (siber, verbal) identical to the physical-violence description.",
+    "Also covers: RA, pesantren, PTKI (not levels of this set)."
+   ],
+   "related": [
+    "PR-aman-kemenag"
+   ]
+  },
+  {
+   "id": "PG-KEMENAG-GERNAS-RANA-2026",
+   "title": "Gerakan Nasional Ruang Aman Nyaman Anak (Gernas RANA) di pesantren dan madrasah",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "gerakan / program",
+   "number": null,
+   "issuer": "Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan; Kementerian Agama; Kementerian Pemberdayaan Perempuan dan Perlindungan Anak",
+   "date_signed": null,
+   "date_promulgated": "2026-07-12",
+   "status": "berlaku",
+   "revokes": null,
+   "in_force_base": false,
+   "sources": [
+    {
+     "url": "https://kemenkopmk.go.id/node/6332",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-07-12",
+     "note": "Read through WebFetch (summary of the page); no regulation, satgas or AMAN named on the page."
+    },
+    {
+     "url": "https://nu.or.id/nasional/gerakan-nasional-ruang-aman-nyaman-anak-untuk-pesantren-dan-madrasah-resmi-diluncurkan-tekan-kekerasan-VxX6b",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-07-12"
+    },
+    {
+     "url": "https://nu.or.id/nasional/kemenag-siapkan-5-mekanisme-pengawasan-lindungi-santri-dari-kekerasan-dihiz",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2026-11-07",
+     "note": "Reports Keputusan Direktur Jenderal Pesantren Nomor 13 Tahun 2026 (2 November 2026), juknis on safeguarding santri (SafeLapor, SafeMitra, SafeNorma, SafeKader, SafeIndeks); pesantren only."
+    }
+   ],
+   "summary": "A national movement launched on 12 July 2026 at a pesantren in Depok by the Coordinating Minister for Human Development and Culture, the Minister of Religious Affairs and the Minister for Women's Empowerment and Child Protection, to make pesantren and madrasah safe from physical, verbal, sexual and digital violence; to be extended to schools. Kemenag announced a 'Deklarasi Pesantren dan Madrasah Ramah Anak' and five pillars (first: regulation and governance), and AMAN as the reporting channel. The detailed follow-up instruments found are for pesantren (Keputusan Dirjen Pesantren 13/2026 on safeguarding: pesantren must form or activate a Satgas or Tim Perlindungan Anak, offer at least three internal channels incl. AMAN, refer externally to SAPA 129, accept anonymous reports and drop physical punishment). No madrasah-specific instrument under Gernas RANA was found.",
+   "key_points": [
+    "Launch 12 July 2026; forms of violence named: physical, verbal, sexual, digital.",
+    "Pesantren follow-up (news): Keputusan Direktur Jenderal Pesantren Nomor 13 Tahun 2026, 2 November 2026; Satgas/Tim Perlindungan Anak per pesantren; internal channels Telepontren, web, AMAN; external SAPA 129.",
+    "Madrasah: no Gernas RANA juknis found; the Deputy Minister (Aug 2026) asked madrasah for CCTV at vulnerable points, a culture of reporting, and Kanwil/Kankemenag to socialise AMAN."
+   ],
+   "system_implications": [
+    "Treat Gernas RANA as context: show AMAN and SAPA 129; for madrasah inside pesantren, allow the pesantren's Satgas/Tim Perlindungan Anak as an additional referral body."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "The pesantren directorate became a separate Ditjen Pesantren by late 2026 (per the November 2026 report); madrasah remain under Ditjen Pendidikan Islam.",
+    "Also covers: pesantren (not levels of this set)."
+   ],
+   "related": [
+    "PG-GERNAS-RANA-2026"
+   ]
+  },
+  {
+   "id": "PG-KEMENAG-MATAMUDA-2026",
+   "title": "Petunjuk Teknis Pelaksanaan Masa Taaruf Murid Madrasah (Matamuda) Tahun Pelajaran 2026/2027; Panduan Masa Taaruf Murid Madrasah (Matamuda) Tahun 2026",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "juknis / panduan",
+   "number": null,
+   "issuer": "Direktur Jenderal Pendidikan Islam (juknis); Direktorat Kurikulum, Sarana, Kelembagaan, dan Kesiswaan Madrasah (panduan)",
+   "date_signed": "2026-06-29",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": "Replaces the MATSAMA juknis of earlier years (renamed to Matamuda).",
+   "in_force_base": false,
+   "sources": [
+    {
+     "url": "https://drive.google.com/file/d/1s4kMGK2wBQNrmMafsDk9Q1Y2Rbc5Tivk/view (linked from https://www.komunitasbelajar.id/2026/07/panduan-dan-juknis-matamuda-tahun.html)",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2026-07-03",
+     "sha256": "5315d9a9fefe77e4acd4bbec2a7ede35df3abb3d3e390346dc1f056ce97d6d8e",
+     "pages_read": "1-15",
+     "note": "Juknis exported from Word ('Juknis Matamuda 2026 Final 2.docx', created 2026-07-02), carrying a komunitasbelajar.id URL watermark on every page, so not an unchanged SALINAN; signed 'TTD' by the Direktur Jenderal Pendidikan Islam, Jakarta 29 Juni 2026. No decree number printed."
+    },
+    {
+     "url": "https://drive.google.com/file/d/1NXD16sTav0SAEOTttaUlQp0tWS42Mahg/view (linked from the same komunitasbelajar.id page)",
+     "kind": "secondary",
+     "read": "partial",
+     "date_published": "2026-07-03",
+     "sha256": "02e5697762aceed433e9f2d40b883f0391944b1b898802cdc6c4933df238e10e",
+     "pages_read": "1-12, 19, 24-27, 33, 42, 46, 52, 58 (searched all 63 pages for BK/TPPK/pengaduan terms)",
+     "note": "Panduan by Direktorat KSKK Madrasah ('Buku Panduan Matamuda 2026 V.4.docx'), same blog watermark."
+    },
+    {
+     "url": "https://www.nu.or.id/nasional/kemenag-dorong-madrasah-inklusif-dan-bebas-dari-segala-bentuk-kekerasan-melalui-matamuda-2026-mUcqp",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-07-16"
+    }
+   ],
+   "summary": "Guidance for the first-week orientation of new pupils in RA, MI, MTs and MA (max. 5 days, in the madrasah, no fees). It follows Permendikdasmen 12/2026 (MPLS) adapted with Kemenag values (Kurikulum Berbasis Cinta, moderasi beragama). Safety content is explicit: no hazing, violence, bullying or discrimination; orientation teaches pupils to recognise physical, psychological, verbal and digital violence, neglect and social exclusion, sexual harassment, and to be 'pelopor dan pelapor' against them. Madrasah must brief parents beforehand, including the complaint mechanism, and the panduan requires a clear complaint channel for parents, escalated to the Kankemenag when needed. Reports go to Kankemenag within 30 working days. No TPPK, satgas or guru BK is mentioned; the only counselling-type role named is the 'guru Bimbingan Remaja Usia Sekolah (BRUS)' (reproductive-health and psychosocial mentoring), with whom the wali kelas coordinates on follow-up after the talent mapping. Violence during Matamuda is sanctioned 'mengacu pada peraturan yang berlaku'.",
+   "key_points": [
+    {
+     "quote": "Seluruh rangkaian kegiatan harus diselenggarakan tanpa perpeloncoan, kekerasan, perundungan, diskriminasi, maupun bentuk perlakuan yang merendahkan martabat murid",
+     "ref": "juknis PDF p. 5 (A. Pendahuluan)"
+    },
+    {
+     "quote": "Pengenalan berbagai bentuk perundungan dan kekerasan, baik fisik, psikis, verbal, maupun digital, termasuk penelantaran dan pengucilan sosial, serta langkah-langkah pencegahannya;",
+     "ref": "juknis PDF p. 7-8 (C.3.b)"
+    },
+    "Orientation material includes 'Pengenalan program Bimbingan Remaja Usia Sekolah (BRUS)' (juknis C.3.c, PDF p. 8) and a pupils' pledge against bullying, cyberbullying, sexual harassment, pornography, extremism, smoking and drugs.",
+    "Pupil helpers (OSIM/MPK) must have no history as perpetrators of violence or harassment (juknis H.9.b, PDF p. 12).",
+    "Parents must be briefed before Matamuda on 'mekanisme pelaporan atau pengaduan apabila terjadi pelanggaran' (juknis E.3, PDF p. 9).",
+    {
+     "quote": "Madrasah wajib menyediakan kanal pengaduan yang jelas dan mudah diakses oleh Orang Tua/ Wali Murid",
+     "ref": "panduan p. 33 (PDF p. 42), F.4"
+    },
+    "Report on Matamuda to the Kankemenag at the latest 30 working days after it ends (juknis J.2, PDF p. 13).",
+    "Sanctions ladder (juknis L, PDF p. 14): head may warn the committee; Kanwil/Kankemenag/yayasan may sanction the head (warning up to removal); Kanwil/Kankemenag may stop government aid; the Minister may recommend reviewing accreditation.",
+    "Panduan glossary: 'BRUS' = 'program pendampingan kesehatan reproduksi dan psikososial bagi murid usia sekolah'; 'RANAH' = 'Ruang Ramah Anak' (panduan p. 4, PDF p. 12).",
+    "Panduan: talent map ('Peta Talenta Murid Baru') goes to the wali kelas and is 'Bahan koordinasi wali kelas dengan guru Bimbingan Remaja Usia Sekolah (BRUS) untuk pendampingan lanjutan' (panduan p. 17, PDF p. 26)."
+   ],
+   "system_implications": [
+    "An orientation (Matamuda/MPLS) module for madrasah needs: committee SK, parent briefing record including the complaint channel, a complaint form open to parents during the week, a pupil-helper eligibility check (no record as perpetrator), and an end report to Kankemenag within 30 working days.",
+    "Expose a complaint channel to parents during Matamuda that can be escalated to Kankemenag; link AMAN as the national channel.",
+    "Allow a 'Peta Talenta' per class handed to the wali kelas; allow a 'guru BRUS' role as a collaborator next to guru BK for MI/MTs tenants.",
+    "Do not use 'TPPK' wording in Matamuda screens for madrasah; the documents do not name one."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "Copies are watermarked blog exports on Google Drive, not an official host; content matches news (signing date 29 June 2026, KSKK panduan). Personal names of the panduan's writers are omitted.",
+    "Also covers: RA (not levels of this set)."
+   ]
   },
   {
    "id": "PG-KPAI-LAT-2025",
@@ -943,60 +1307,531 @@
    "confidence": "high"
   },
   {
+   "id": "RE-KEMENAG-KMA736-2026",
+   "title": "Keputusan Menteri Agama Republik Indonesia Nomor 736 Tahun 2026 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "KMA",
+   "number": "736 Tahun 2026",
+   "issuer": "Menteri Agama",
+   "date_signed": "2026-05-19",
+   "date_promulgated": null,
+   "status": "diubah",
+   "revokes": "Keputusan Menteri Agama Nomor 890 Tahun 2019 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik (Diktum KEEMPAT)",
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://drive.google.com/file/d/1tGy-wTAuij6DSs88-8YayYhTHjKvP3tU/view (linked from https://www.komunitasbelajar.id/2026/07/kma-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah.html)",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2026-07-10",
+     "sha256": "3ef05989795442e9c523326bc93c18fd327efa650149734509013e5488165ba9",
+     "pages_read": "1-18",
+     "note": "Scan (no text layer) with a komunitasbelajar.id footer banner on every page. PDF p. 1 is the Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 of 9 Juli 2026 (signed electronically a.n. Direktur Jenderal by the Direktur Guru dan Tenaga Kependidikan Madrasah) sending the KMA to all Kanwil; PDF pp. 2-18 are the signed KMA and its Lampiran. Quotes transcribed by reading the page images."
+    }
+   ],
+   "summary": "Workload rules for certified madrasah teachers (RA to MAK), replacing KMA 890/2019 and based on Permendikdasmen 11/2025. Relevant to BK and safety: (1) a Guru BK/konselor meets the workload by serving at least 3 rombel per year; with other additional duties, the BK teacher must still serve at least 2 rombel per semester; (2) the Lampiran recognises, as an additional duty, a 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in each madrasah, with membership sized by pupil numbers (3 to 9 members) and credited 2 jtm for the coordinator and 1 jtm per member; (3) 'Guru Wali' is defined (a subject teacher who accompanies pupils' academic, character and potential development from entry to graduation) and credited 2 jtm, limited to MTs/MA/MAK. Signed 19 May 2026, four months after Permendikdasmen 6/2026 abolished TPPK in Kemendikdasmen schools, so Kemenag still expects a TPPK-type team in every madrasah. The Lampiran was replaced by KMA 943/2026 (27 July 2026) with the same BK, team and guru wali provisions.",
+   "key_points": [
+    "Definitions (Lampiran I.D, p. 5): Guru Bimbingan dan Konseling = educator with at least S1 in BK; Konselor = S1 BK plus PPG BK; Guru Wali = 'Guru mata pelajaran yang ditugaskan secara khusus untuk mendampingi perkembangan akademik, karakter, dan potensi peserta didik secara intensif dan berkelanjutan dari awal masuk hingga lulus' (transcribed, PDF p. 6).",
+    {
+     "quote": "Beban kerja Guru Bimbingan dan Konseling/konselor mengampu bimbingan dan konseling paling sedikit 3 (tiga) rombongan belajar (rombel) per tahun pada 1 (satu) atau lebih satuan pendidikan;",
+     "ref": "Lampiran BAB II angka 9, p. 7 (PDF p. 8), transcribed from image"
+    },
+    "Additional duty 16.j: 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' (p. 7, PDF p. 8).",
+    "Table row j (pp. 10-12, PDF pp. 11-13): a teacher assigned to the team for one madrasah for at least one school year; membership 'mempertimbangkan jumlah murid': RA and MI 0-200 pupils 3, 200-500 4, 500-1000 5, RA >1000 5, MI >1000 6; MTs 0-50 3, 50-200 4, 200-500 5, 500-1000 6, >1000 7; MA/MAK 0-200 4, 200-500 5, 500-1000 7, >1000 9 members.",
+    "Credit for row j: 2 jtm 'sebagai koordinator tim pencegahan dan penanganan kekerasan'; 1 jtm 'sebagai anggota tim pencegahan dan penanganan kekerasan'; 1 jtm 'sebagai satuan tugas perlindungan tim pencegahan dan penanganan kekerasan' (p. 10, PDF p. 11).",
+    "Table row s (p. 14, PDF p. 15): Guru Wali 'melaksanakan pendampingan akademik, pengembangan kompetensi, keterampilan, dan karakter murid dampingannya pada jenjang MTs/MA/MAK' - 2 jtm.",
+    "Wali kelas: 1 teacher per class for at least one school year, 6 jtm (row a, p. 8).",
+    "Cumulative cap for other additional duties: 6 jtm for subject teachers, or guidance of 1 rombel per semester for BK teachers (angka 17); BK teachers with other additional duties must still guide at least 2 rombel per semester (angka 20) (p. 15, PDF p. 16).",
+    "Workload is set by the kepala madrasah in an SKMT each semester, acknowledged by the pengawas; SKBK issued by the Kankemenag (BAB IV, p. 17, PDF p. 18)."
+   ],
+   "system_implications": [
+    "For MI/MTs tenants keep a school-level violence prevention and handling team (TPPK-type) with roles koordinator, anggota and 'satuan tugas perlindungan', sized by pupil count per the table; do not switch madrasah to the Kemendikdasmen BSAN 'no team' model.",
+    "Record team membership per school year with the head's SK so it can support the teacher's SKMT (1-2 jtm credit).",
+    "Guru BK caseload in madrasah is expressed in rombel (min. 3 rombel per year; 2 rombel per semester when the BK teacher has extra duties), not per 150 pupils; assign BK teachers to rombel, possibly across several madrasah.",
+    "Guru wali role: offer for MTs (and MA/MAK), not MI; record which pupils each guru wali accompanies 'dari awal masuk hingga lulus'.",
+    "Use the term 'murid' in madrasah UI copy, matching current Kemenag documents."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Read from a blog-hosted Drive scan with an added footer; the scan shows the Minister's signature and the Ditjen Pendis cover letter. The text of row j is the same in KMA 943/2026.",
+    "Also covers: RA, MAK (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMENAG-KMA943-2026",
+   "title": "Keputusan Menteri Agama Republik Indonesia Nomor 943 Tahun 2026 tentang Perubahan atas Keputusan Menteri Agama Nomor 736 Tahun 2026 tentang Pedoman Pemenuhan Beban Kerja Guru Madrasah yang Bersertifikat Pendidik",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "KMA",
+   "number": "943 Tahun 2026",
+   "issuer": "Menteri Agama",
+   "date_signed": "2026-07-27",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": "Replaces the whole Lampiran of KMA 736/2026 (Diktum KESATU).",
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://drive.google.com/file/d/1XHgHI1TDKdjaOM1Ao7DVYtLcxDmp4UmX/view (linked from https://www.guruberkarya.com/kma-nomor-943-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik/)",
+     "kind": "secondary",
+     "read": "partial",
+     "date_published": "2026-09-27",
+     "sha256": "4550ca5e95a2c95bf4affefe64a2f9ec75044f2a5a61769686532e8c5eb372d0",
+     "pages_read": "1, 3, 5-7, 10-11, 14-15",
+     "note": "Stamped scan (HP Scan) with an invisible forumguru.id URL watermark as its only text layer; read from page images."
+    }
+   ],
+   "summary": "Amends KMA 736/2026 by replacing its Lampiran. In the pages read, the definitions of Guru BK, Konselor and Guru Wali, the BK workload (min. 3 rombel per year), the additional duty 15.j 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' with the same pupil-based membership table and 2/1/1 jtm credits, and the Guru Wali row (2 jtm, MTs/MA/MAK) are unchanged; numbering shifts by one (additional duties now angka 15, caps angka 16-19). New: the 2-rombel-per-semester floor with extra duties now covers 'Guru Bimbingan dan Konseling serta Guru Teknologi Informasi dan Komunikasi' (angka 19), and an exception for teachers at new state madrasah (rintisan Madrasah Negeri) was added to the 24-jtm rule.",
+   "key_points": [
+    "Signed 27 Juli 2026, in force on signing (Diktum KEDUA, p. 3).",
+    "Lampiran angka 9 (p. 7): BK workload at least 3 rombel per year, unchanged.",
+    "Lampiran angka 15.j and table row j (pp. 7, 10-11): TPPK-type team kept with the same sizes and credits.",
+    "Table row s (p. 14): Guru Wali for MTs/MA/MAK, 2 jtm.",
+    "Angka 19 (p. 15): 'Guru Bimbingan dan Konseling serta Guru Teknologi Informasi dan Komunikasi dengan tugas tambahan lain ... wajib memenuhi pelaksanaan pembimbingan terhadap minimal 2 (dua) rombel per semester' (transcribed)."
+   ],
+   "system_implications": [
+    "Cite KMA 736/2026 as amended by KMA 943/2026 as the current madrasah workload base; implications as in RE-KEMENAG-KMA736-2026."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Pages not read (2, 4, 8-9, 12-13, 16-18) may contain other changes unrelated to BK and safety.",
+    "Also covers: RA, MAK (not levels of this set)."
+   ]
+  },
+  {
    "id": "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
-   "title": "Kemenag: PMA 73/2022 (kekerasan seksual di satuan pendidikan Kemenag), KMA 91/2025 (Peta Jalan Pesantren Ramah Anak), Madrasah Ramah Anak dan Matamuda 2026",
+   "title": "Kemenag: perlindungan murid madrasah dari kekerasan — PMA 73/2022, KMA 83/2023, KMA 736/2026 jo. KMA 943/2026 (tim pencegahan dan penanganan kekerasan), AMAN, Matamuda 2026, Gernas RANA",
    "year": 2026,
    "levels": [
     "MI",
     "MTs"
    ],
-   "doc_type": "PMA / KMA / juknis",
-   "number": "PMA 73 Tahun 2022; KMA 91 Tahun 2025",
+   "doc_type": "PMA / KMA / juknis / layanan",
+   "number": "PMA 73 Tahun 2022; KMA 83 Tahun 2023; KMA 736 Tahun 2026 sebagaimana diubah KMA 943 Tahun 2026",
    "issuer": "Menteri Agama; Direktur Jenderal Pendidikan Islam",
    "date_signed": null,
    "date_promulgated": null,
-   "status": "tidak jelas",
+   "status": "berlaku",
    "revokes": null,
    "in_force_base": true,
    "sources": [
     {
-     "url": "https://peraturan.go.id/files/bn1025-2022.pdf",
+     "url": "https://psga.uin-malang.ac.id/wp-content/uploads/2023/10/PMA-ttg-Kekerasan-Seksual-2022.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "3dd730f750e8042af9162f3887a722ed870c0a23948016d8984b1788444a8699",
+     "pages_read": "1-11",
+     "note": "PMA 73/2022 SALINAN; see RE-KEMENAG-PMA73-2022."
+    },
+    {
+     "url": "https://drive.google.com/file/d/1tGy-wTAuij6DSs88-8YayYhTHjKvP3tU/view",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "3ef05989795442e9c523326bc93c18fd327efa650149734509013e5488165ba9",
+     "pages_read": "1-18",
+     "note": "KMA 736/2026; see RE-KEMENAG-KMA736-2026."
+    },
+    {
+     "url": "https://drive.google.com/file/d/1XHgHI1TDKdjaOM1Ao7DVYtLcxDmp4UmX/view",
+     "kind": "secondary",
+     "read": "partial",
+     "sha256": "4550ca5e95a2c95bf4affefe64a2f9ec75044f2a5a61769686532e8c5eb372d0",
+     "pages_read": "1, 3, 5-7, 10-11, 14-15",
+     "note": "KMA 943/2026; see RE-KEMENAG-KMA943-2026."
+    },
+    {
+     "url": "https://aman.kemenag.go.id/",
      "kind": "official",
-     "read": "search-snippet"
+     "read": "partial",
+     "note": "Workflow read from the public JavaScript; see PG-KEMENAG-AMAN-2026."
+    },
+    {
+     "url": "https://drive.google.com/file/d/1s4kMGK2wBQNrmMafsDk9Q1Y2Rbc5Tivk/view",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "5315d9a9fefe77e4acd4bbec2a7ede35df3abb3d3e390346dc1f056ce97d6d8e",
+     "pages_read": "1-15",
+     "note": "Juknis Matamuda 2026/2027; see PG-KEMENAG-MATAMUDA-2026."
+    },
+    {
+     "url": "https://paralegal.id/peraturan/keputusan-menteri-agama-nomor-83-tahun-2023",
+     "kind": "secondary",
+     "read": "search-snippet",
+     "note": "KMA 83/2023 title and 'Ditetapkan: 25 Januari 2023' only; text not found."
     },
     {
      "url": "https://jateng.antaranews.com/berita/570989/kemenag-terbitkan-regulasi-antikekerasan-bagi-anak-di-pontren",
      "kind": "news",
-     "read": "search-snippet"
-    },
-    {
-     "url": "https://www.nu.or.id/nasional/kemenag-dorong-madrasah-inklusif-dan-bebas-dari-segala-bentuk-kekerasan-melalui-matamuda-2026-mUcqp",
-     "kind": "news",
-     "read": "full",
-     "date_published": "2026-07-16"
-    },
-    {
-     "url": "https://www.goodnewsfromindonesia.id/2026/07/04/kemenag-ubah-matsama-menjadi-matamuda-lebih-ramah-anak-bebas-kekerasan-dan-perpeloncoan",
-     "kind": "news",
-     "read": "search-snippet"
-    },
-    {
-     "url": "https://timesindonesia.co.id/indonesia-positif/571884/ribuan-prestasi-pelajar-madrasah-kemenag-pacu-madrasah-inklusif-dan-berorientasi-riset",
-     "kind": "news",
-     "read": "search-snippet"
+     "read": "partial",
+     "date_published": "2025-02-17",
+     "note": "KMA 91/2025 (Peta Jalan Program Pengembangan Pesantren Ramah Anak), signed 30 January 2025; pesantren only, context."
     }
    ],
-   "summary": "Madrasah (MI/MTs) fall under the Ministry of Religious Affairs, so Permendikdasmen 6/2026 does not bind them directly. The in-force base is PMA 73/2022 on preventing and handling sexual violence in Kemenag education units (with KMA 83/2023 handling guidelines, per news). In 2025 the Minister issued KMA 91/2025, a roadmap for child-friendly pesantren to 2029, and an anti-violence task force; Kemenag reported 2,665 Madrasah Ramah Anak nationally (Jan 2026). In July 2026 the orientation week was renamed MATSAMA -> MATAMUDA and framed as strengthening Madrasah Ramah Anak, and Kemenag launched a 'Gerakan Nasional Ruang Aman Nyaman Anak' for pesantren and madrasah with a violence reporting system run with police and LPSK. A juknis on Madrasah Ramah Anak was reported as being drafted by the Direktorat KSKK Madrasah; no issued number was found, and no 2024-2026 Kemenag document on BK in madrasah was found. Primary texts could not be opened (jdih.kemenag.go.id and pendis.kemenag.go.id unreachable).",
+   "summary": "Madrasah (MI/MTs) are under Kemenag; Permendikdasmen 6/2026 (BSAN, end of TPPK) does not bind them and no Kemenag act adopting it was found. The binding base for madrasah is: PMA 73/2022 on sexual violence (head of madrasah receives reports, clarifies within 1x24 hours, reports to police when confirmed, protects, arranges a Pendamping, suspends adults, leads recovery, reports yearly to Kankemenag/Kanwil) with its handling SOP in KMA 83/2023 (25 January 2023; text not found). For all forms of violence, KMA 736/2026 (19 May 2026) as amended by KMA 943/2026 (27 July 2026) recognises a school-level 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' in every madrasah, sized by pupil count (MI 3-6, MTs 3-7 members) and credited in teacher workload; it also defines Guru Wali (MTs/MA/MAK, 2 jtm) and sets the BK workload at 3 rombel per year. Above the madrasah, AMAN (aman.kemenag.go.id, July 2026) routes complaints to the 'Satuan Tugas Anti Kekerasan' of the competent unit (Kankemenag, Kanwil, Directorate) and closes cases as litigasi or non-litigasi with a berita acara. Matamuda 2026 (juknis 29 June 2026) requires a parent complaint channel and anti-violence content in orientation; Gernas RANA (12 July 2026) is the national campaign. KMA 91/2025 and Kepdirjen Pesantren 13/2026 concern pesantren only. No 2024-2026 Kemenag guideline on BK services in madrasah, and no issued Madrasah Ramah Anak juknis, were found.",
    "key_points": [
-    "2,665 Madrasah Ramah Anak (Jan 2026, Dirjen Pendis via news).",
-    "MATAMUDA 2026 juknis reportedly signed by the Dirjen Pendis on 29 June 2026 (komunitasbelajar.id, not verified).",
-    "Madrasah apps cannot assume Pokja BSAN jurisdiction; Kemenag reporting lines and PMA 73/2022 apply."
+    "Sexual violence: PMA 73/2022 Pasal 9-14 workflow; deadline 1x24 hours for clarification (Pasal 10(1)).",
+    "All violence: madrasah team under KMA 736/2026 jo. 943/2026 Lampiran table row j; membership by pupil numbers; 2 jtm koordinator, 1 jtm anggota, 1 jtm satuan tugas perlindungan.",
+    "External escalation: AMAN to the Satgas Anti Kekerasan at Kankemenag/Kanwil/Directorate; Matamuda complaints escalate to the Kankemenag.",
+    "BK: Guru BK/konselor min. 3 rombel per year (KMA 736/943); guru wali only MTs/MA/MAK; 'guru BRUS' named in the Matamuda panduan as a follow-up partner of the wali kelas.",
+    "Gernas RANA, 12 July 2026; Deputy Minister (Aug 2026): CCTV in vulnerable spots, culture of reporting, socialise AMAN."
    ],
    "system_implications": [
-    "Make the regulatory profile selectable per school: Kemendikdasmen school (BSAN, Pokja) vs Kemenag madrasah (PMA 73/2022 sexual-violence handling, Madrasah Ramah Anak, Kemenag reporting); do not hard-code Pokja as the only referral body.",
-    "For MI/MTs, label the BSAN workflow as 'good practice' unless the madrasah's own Kemenag rules say otherwise, and keep the referral directory (police, UPTD PPA, SAPA 129, LPSK) common to both."
+    "Make the regulatory profile selectable per school: Kemendikdasmen school (BSAN, no TPPK, Pokja) vs Kemenag madrasah (TPPK-type team per KMA 736/943, PMA 73/2022 sexual-violence workflow, AMAN escalation to Kankemenag Satgas).",
+    "For MI/MTs keep the TPPK role and team screens (koordinator, anggota, satuan tugas perlindungan; size hint by pupil count; SK kepala madrasah per school year).",
+    "Sexual-violence cases in madrasah: 1x24-hour clarification timer, police referral step, temporary suspension only for persons over 18, recovery plan, yearly report to Kankemenag.",
+    "Show AMAN (aman.kemenag.go.id) and SAPA 129 on madrasah help pages; allow exporting a case summary that matches AMAN's fields and closure types (litigasi / non-litigasi, berita acara).",
+    "BK in madrasah: assign Guru BK by rombel (min. 3 per year); guru wali for MTs only (not MI)."
    ],
-   "confidence": "low"
+   "confidence": "medium",
+   "notes": "Revision of the earlier low-confidence item: status changed to 'berlaku' for the core instruments (PMA 73/2022; KMA 736/2026 as amended by KMA 943/2026). KMA 83/2023 text, any KMA forming the Kankemenag/Kanwil Satgas, and the Madrasah Ramah Anak juknis remain unread. The earlier '2,665 Madrasah Ramah Anak (Jan 2026)' figure was not re-checked.",
+   "related": [
+    "PR-aman-kemenag"
+   ]
+  },
+  {
+   "id": "RE-KEMENAG-PMA73-2022",
+   "title": "Peraturan Menteri Agama Republik Indonesia Nomor 73 Tahun 2022 tentang Pencegahan dan Penanganan Kekerasan Seksual di Satuan Pendidikan pada Kementerian Agama",
+   "year": 2022,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "PMA",
+   "number": "73 Tahun 2022",
+   "issuer": "Menteri Agama",
+   "date_signed": "2022-10-05",
+   "date_promulgated": "2022-10-06",
+   "status": "berlaku",
+   "revokes": null,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://psga.uin-malang.ac.id/wp-content/uploads/2023/10/PMA-ttg-Kekerasan-Seksual-2022.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2023-10",
+     "sha256": "3dd730f750e8042af9162f3887a722ed870c0a23948016d8984b1788444a8699",
+     "pages_read": "1-11",
+     "note": "Scanned SALINAN (stamped 'Salinan sesuai dengan aslinya', Biro Hukum dan Kerja Sama Luar Negeri) hosted by PSGA UIN Maulana Malik Ibrahim Malang; text from the embedded OCR layer, which has OCR errors (e.g. 'Karban' for 'Korban'). Berita Negara 2022 Nomor 1025."
+    },
+    {
+     "url": "https://peraturan.go.id/files/bn1025-2022.pdf",
+     "kind": "official",
+     "read": "search-snippet",
+     "note": "Official Berita Negara copy; connection reset from this container on 2026-11-30."
+    }
+   ],
+   "summary": "The base Kemenag rule on sexual violence in all Kemenag education units (madrasah, pesantren, satuan pendidikan keagamaan; formal, nonformal, informal). 7 chapters, 20 articles. Covers only sexual violence (16 forms incl. verbal, non-physical, physical and via ICT), not bullying or other violence. Unlike Permendikbudristek 46/2023 it creates no school-level team: the 'pimpinan Satuan Pendidikan' (head of the madrasah) receives reports, clarifies within 1x24 hours, reports to police when violence is confirmed, protects victims/witnesses/reporters, arranges a 'Pendamping' (counselling, health, legal aid, rehabilitation), suspends adult alleged perpetrators, and leads recovery. If the head is the alleged perpetrator, reports go to the foundation (penyelenggara), Dewan Masyayikh, Kankemenag, Kanwil, Kepala Pusat or the Director General. Heads report prevention and handling at least yearly up the Kemenag line. Handling SOPs are delegated to a Keputusan Menteri (Pasal 15), issued as KMA 83/2023. No 2024-2026 amendment or revocation was found.",
+   "key_points": [
+    {
+     "quote": "Satuan Pendidikan wajib melakukan Pencegahan Kekerasan Seksual melalui:",
+     "ref": "p. 5, Pasal 6(1): sosialisasi, pembelajaran, penguatan tata kelola, penguatan budaya, kegiatan lainnya"
+    },
+    "Prevention through governance (Pasal 6(4)) includes writing an SOP for sexual-violence prevention, facilities, and cooperation with agencies.",
+    {
+     "quote": "Pelapor menyampaikan laporan terjadinya Kekerasan Seksual kepada pimpinan secara lisan atau tertulis, langsung atau tidak langsung.",
+     "ref": "p. 6, Pasal 9(1)"
+    },
+    "Minimum report content (Pasal 9(3)): identity of reporter, victim and alleged perpetrator, type of sexual violence, time and place. A reporter with a disability must be accompanied by a Pendamping (Pasal 9(4)).",
+    {
+     "quote": "jangka waktu 1 x 24 (satu kali dua puluh empat) jam terhitung sejak pelaporan diterima.",
+     "ref": "p. 6, Pasal 10(1): deadline for the head's clarification"
+    },
+    "If clarification shows sexual violence occurred, the head (or the higher party under Pasal 9(2)) reports to law enforcement (Pasal 10(3), p. 7).",
+    "Protection (Pasal 11): confidentiality of identity, information on rights, continued schooling for pupils, continued employment for staff; a child perpetrator also gets confidentiality, continued schooling and humane treatment.",
+    "Pendampingan (Pasal 12): konseling, layanan kesehatan, bantuan hukum, layanan rehabilitasi; if the school has no Pendamping it works with LPSK, UPTD/child-protection units, health and social services, professional organisations, religious organisations, etc.",
+    "Penindakan (Pasal 13): temporary release from duty/position, or temporary suspension from educational services, only for teachers, staff and pupils older than 18.",
+    "Recovery (Pasal 14) covers physical, mental, spiritual and social aspects.",
+    {
+     "quote": "paling sedikit dilakukan 1 ( satu) kali dalam 1 satu) tahun.",
+     "ref": "p. 9, Pasal 16(2): yearly report by the head, content = prevention activities and handling process"
+    },
+    "Administrative sanctions on a school that does not prevent/handle (Pasal 19): from oral warning to revoking its licence or registration."
+   ],
+   "system_implications": [
+    "For MI/MTs tenants the case workflow for sexual violence must route reports to the madrasah head (kepala madrasah), not to a TPPK; provide an alternative route when the head is the alleged perpetrator (penyelenggara/yayasan, Kankemenag, Kanwil).",
+    "Report form fields must at least capture reporter, victim, alleged perpetrator, type (the 16 forms of Pasal 5(2) as a pick list), time and place; mark identities confidential by default.",
+    "Track a 1x24-hour clarification deadline from receipt of the report, with a reminder to the head, and a step 'dilaporkan ke aparat penegak hukum' when confirmed.",
+    "Record protection measures, pendampingan (counselling by guru BK or external Pendamping), temporary suspension (only for persons over 18) and recovery as case steps.",
+    "Produce a yearly prevention-and-handling report for Kankemenag/Kanwil (counts and activities, without personal data).",
+    "Scope is sexual violence only; other violence (bullying, physical, psychological) in madrasah has no equivalent PMA found, so use the general workflow as good practice."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Read from a university-hosted scanned SALINAN; text agrees with news descriptions (16 forms, 1x24 hours). Quotes copied from the OCR layer.",
+    "Also covers: RA, pesantren, satuan pendidikan keagamaan, PTKI (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMENAG-SE-SEKJEN-19-2026",
+   "title": "Surat Edaran Sekretaris Jenderal Kementerian Agama Nomor 19 Tahun 2026 tentang Pembatasan Penggunaan Gawai di Satuan Pendidikan pada Kementerian Agama",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs",
+    "MA"
+   ],
+   "doc_type": "SE Sekjen",
+   "number": "19 Tahun 2026",
+   "issuer": "Sekretaris Jenderal Kementerian Agama",
+   "date_signed": "2026-08-31",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": null,
+   "in_force_base": false,
+   "sources": [
+    {
+     "url": "https://nu.or.id/nasional/kemenag-terbitkan-aturan-penggunaan-gawai-bagi-guru-dan-siswa-mYfwf",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2026-09-21"
+    },
+    {
+     "url": "https://www.rctiplus.com/news/detail/okezone/5476498/kemenag-terbitkan-se-larangan-penggunaan-gawai-di-sekolah--murid-dan-guru-dibatasi-main-hp",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2026-09-19"
+    }
+   ],
+   "summary": "Circular limiting phone/device use by pupils and teachers in all Kemenag education units (madrasah, pesantren, diniyah and other religions' schools), parallel to Kemendikdasmen SE 18/2026; parents are asked to cap home use at about two hours a day. News reports say implementation involves the school committee and the 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' together with religious leaders, youth organisations and RT/RW. The SE text itself was not found.",
+   "key_points": [
+    "Set 31 Agustus 2026 by the Sekretaris Jenderal.",
+    {
+     "quote": "Implementasinya akan melibatkan Komite Sekolah, Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)",
+     "ref": "Okezone via RCTI+, 19 Sep 2026 (news wording, not the SE text)"
+    }
+   ],
+   "system_implications": [
+    "Supports keeping a TPPK role in madrasah tenants; a device-rules page for madrasah can cite SE Sekjen 19/2026 once its text is verified."
+   ],
+   "confidence": "low",
+   "notes": [
+    "Evidence of the TPPK term in Kemenag usage after January 2026; verify against the SE when a copy is found.",
+    "Also covers: RA, pesantren, satuan pendidikan keagamaan (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026",
+   "title": "Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja (Kementerian Kesehatan Republik Indonesia, 2026)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Buku saku (official guidance book, not a regulation); one of four pocket books launched 11 October 2026",
+   "number": null,
+   "issuer": "Kementerian Kesehatan RI; 'Dikeluarkan oleh: Direktorat Pelayanan Kesehatan Kelompok Rentan' (Ditjen Kesehatan Primer dan Komunitas); foreword by the Direktur Pelayanan Kesehatan Kelompok Rentan",
+   "date_signed": "2026-10",
+   "date_promulgated": "2026-10-11",
+   "status": "current guidance (foreword 'Jakarta, Oktober 2026'; launched in the Kemenkes release of 11 October 2026)",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Health workers at FKTP/puskesmas (perawat, psikolog klinis, dokter) and educators (wali kelas, guru BK, guru UKS); LPKA staff with puskesmas",
+   "channels": [
+    "digital form via link/QR code (results recorded automatically)",
+    "printed form when there is no internet, scores entered into ASIK",
+    "rekam medis elektronik or manual notes"
+   ],
+   "target": "All children and adolescents aged 7–18; at school during CKG (once a year), at FKTP, and in LPKA.",
+   "sources": [
+    {
+     "url": "https://repository.kemkes.go.id/book/1545",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026",
+     "note": "Kemenkes library record with the Google Drive link to the PDF."
+    },
+    {
+     "url": "https://drive.usercontent.google.com/download?id=10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL&export=download&confirm=t",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10",
+     "sha256": "48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf",
+     "pages_read": "1-32 (32 pages; PDF page = printed page + 4)"
+    },
+    {
+     "url": "https://kemkes.go.id/id/tingkatkan-kualitas-sdm-kemenkes-tegaskan-kesehatan-jiwa-sangat-penting",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10-11",
+     "note": "Release: four pocket books (ibu hamil dan pascapersalinan, anak dan remaja, dewasa, lansia) 'Untuk mempercepat tindak lanjut hasil skrining di fasilitas pelayanan kesehatan primer'; screening reached more than 71.8 million people; 1.2% suspected depression, 0.9% anxiety (all ages)."
+    }
+   ],
+   "summary": "Kemenkes' pocket guide for health workers and teachers on mental-health screening of children and adolescents 7–18 with the Mini MINDHEAR Youth Scale Version 1 (MMYS V.1), integrated into CKG at school once a year. It sets three settings (school, FKTP, LPKA), who fills in the questionnaire (parent/guardian/caregiver for 7–9, self-report for 10–18, last 14 days), who screens (health workers; trained wali kelas, guru BK, guru UKS), the scoring and three result categories, documentation in ASIK, additional screening (ASSIST, printed SDQ), and follow-up: education package 1 for no symptoms; education package 2 plus referral to FKTP for initial counselling, examination and diagnosis for mild or severe results; FKTL for complications and IGD for emergencies. Guru BK may accompany pupils at school only under four puskesmas-led conditions. Instrument details: IN-060.",
+   "key_points": [
+    {
+     "quote": "Pendampingan dan konseling oleh Guru BK dilaksanakan jika:",
+     "ref": "Alur di sekolah, PDF p. 11 (printed p. 7); conditions: puskesmas coaching, puskesmas assessment that the case can be handled at school, school/guru BK judged able within its authority, coordination/monitoring/referral back to puskesmas"
+    },
+    {
+     "quote": "Usia 7 - 9 tahun dilakukan oleh orang tua/wali/pengasuh",
+     "ref": "PDF p. 11"
+    },
+    {
+     "quote": "Dapat dilakukan koordinasi untuk memastikan proses penyediaan baik oleh pihak sekolah maupun pihak puskesmas.",
+     "ref": "Langkah skrining (link/QR or printable form), PDF p. 17"
+    },
+    {
+     "quote": "Jika menggunakan formulir manual, skor hasil skrining dapat diinput secara manual ke dalam aplikasi ASIK",
+     "ref": "PDF p. 18"
+    },
+    "Who screens (PDF p. 17): health workers (perawat, psikolog klinis, dokter) and 'Guru Pendidik' (wali kelas, guru BK, guru UKS).",
+    "Follow-up actors: Edukasi Paket 1 and 2 by 'Guru BK dan atau guru lainnya, Petugas Kesehatan di FKTP ataupun di LPKA' with teacher-health worker coordination; konseling awal by perawat/psikolog klinis/dokter; diagnosis and treatment by psikolog klinis/dokter; pharmacological treatment by psychiatrists at FKTL (PDF pp. 22-28).",
+    {
+     "quote": "Segera rujuk ke IGD rumah sakit jika ditemukan kegawatdaruratan, penanganan lebih lanjut oleh psikiater",
+     "ref": "PDF p. 30 (printed p. 26)"
+    },
+    "Staff scripts tell the pupil results are confidential and recorded 'di dalam sistem'; when a pupil fears telling parents, the teacher looks for another trusted adult and may accompany the pupil (PDF pp. 17-20).",
+    "Hak cipta notice forbids reproduction without the publisher's written permission (PDF p. 3)."
+   ],
+   "system_implications": [
+    "This is the authoritative description of what the school's role in CKG mental-health screening is: logistics, education packages, and puskesmas-sanctioned accompaniment. School apps follow K-15 and build: CKG schedule/notice, education session plans (Paket 1 topics: tanda sehat jiwa, faktor protektif, manajemen stres; Paket 2 adds self-help, relaxation, grounding, P3LP, support system, referral education), a referral log, and a guru BK accompaniment record gated on a puskesmas hand-back.",
+    "Do not build MMYS screening or scoring in school apps, even though the book lets trained teachers score paper forms: results belong in ASIK, and the book carries a reproduction prohibition.",
+    "Referral-refusal and 'do not tell my parents' situations need a BK workflow step: record that the pupil declined, the agreed observation period, the trusted adult chosen (role only), and offer to accompany; never auto-notify parents from the app.",
+    "Crisis path (suicidality, self-harm, intent to harm others, psychosis): immediate escalation to IGD/119; show the official crisis lines in the BK module."
+   ],
+   "confidence": "high",
+   "notes": [
+    "The book is the first official Kemenkes publication found that names MMYS V.1 openly; earlier only a Scribd title of a 10 July 2025 directorate letter and a 7 July 2025 orientation deck on SlideShare pointed to it.",
+    "Sibling books: 'Buku Saku Skrining Kesehatan Jiwa pada Dewasa' (repository.kemkes.go.id/book/1544, 45 pp.) not downloaded (adult, out of scope)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-SE-731-2025",
+   "title": "Surat Edaran Menteri Kesehatan Nomor HK.02.01/MENKES/731/2025 tentang Peningkatan Pelaksanaan Cek Kesehatan Gratis Ulang Tahun dan Pelaksanaan Cek Kesehatan Gratis Sekolah",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK",
+    "SLB"
+   ],
+   "doc_type": "Surat Edaran Menteri Kesehatan",
+   "number": "HK.02.01/MENKES/731/2025",
+   "issuer": "Menteri Kesehatan Republik Indonesia",
+   "date_signed": "2025-07-14",
+   "date_promulgated": "2025-07-14",
+   "status": "issued; addressed to governors, regents/mayors, heads of provincial and district health offices and heads of puskesmas/FKTP; its CKG Sekolah part points to the juknis later set by Kepmenkes 770/2025. Not checked on JDIH (copy read from a provincial health office host).",
+   "revokes": [],
+   "in_force_base": false,
+   "operator": "Regional governments, dinas kesehatan, puskesmas with schools",
+   "channels": [
+    "Sistem Informasi Kesehatan integrated with the national health information system (SATUSEHAT)"
+   ],
+   "target": "Pupils grades 1–12 in public and private schools incl. pesantren; children 7–17 out of school; teachers and education staff.",
+   "sources": [
+    {
+     "url": "https://pdf2.sumselgo.id/ppiddinkes/unggah/2025/94194146-SE%20No.%20HK.02.01-MENKES-731-2025%20ttg%20Peningkatan%20Pelaksanaan%20Cek%20Kesehatan%20Gratis%20Ulang%20Tahun%20dan%20Pela.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-07-22",
+     "sha256": "7b026af3bfab4eb5f3ef5b93097e7759a89cae5f17e526496fefbf232658bd1a",
+     "pages_read": "1-6 (6 pages)",
+     "note": "Copy hosted by the PPID of Dinas Kesehatan Provinsi Sumatera Selatan; carries the jdih.kemkes.go.id watermark."
+    }
+   ],
+   "summary": "Ministerial circular that launched CKG Sekolah: regions must ensure it runs; dinas kesehatan coordinate with education, religious affairs and social offices and map schools and puskesmas links; puskesmas plan with each school; CKG Sekolah outside Sekolah Rakyat starts with the new school year and no later than 18 August 2025 for all SD/MI, SMP/MTs, SMA/MA/SMK, SLB and pesantren; puskesmas and schools deliver CKG 'termasuk memastikan tindak lanjut hasil pemeriksaan kesehatan'; puskesmas record through the integrated health information system. It does not mention mental health or instruments.",
+   "key_points": [
+    {
+     "quote": "CKG Sekolah di luar Sekolah Rakyat dilaksanakan mulai tahun ajaran baru selambat-lambatnya 18 Agustus 2025, untuk menjangkau seluruh SD/MI/sederajat, SMP/MTs/sederajat, SMA/MA/SMK/sederajat, termasuk Sekolah Luar Biasa (SLB), dan Pesantren",
+     "ref": "B.7.b, p. 4"
+    },
+    {
+     "quote": "Puskesmas bersama dengan satuan pendidikan milik Pemerintah maupun milik swasta termasuk pesantren memberikan pelayanan CKG Sekolah termasuk memastikan tindak lanjut hasil pemeriksaan kesehatan",
+     "ref": "B.7.c, pp. 4-5"
+    },
+    {
+     "quote": "Puskesmas melakukan pencatatan dan pelaporan CKG Sekolah melalui Sistem Informasi Kesehatan yang terintegrasi dengan Sistem Informasi Kesehatan Nasional",
+     "ref": "B.7.d, p. 5"
+    },
+    "CKG Sekolah may be run with professional organisations or hospitals under puskesmas and dinkes responsibility (B.10, p. 5).",
+    "Copies to the Coordinating Minister for Human Development, Home Affairs, Primary and Secondary Education, Religious Affairs, Social Affairs, KSP and BPJS Kesehatan (p. 6)."
+   ],
+   "system_implications": [
+    "SLB pupils are explicitly in scope: the school app's CKG logistics (lists, parent notice, schedule) must work for SDLB/SMPLB too, with accessible parent notices.",
+    "'Memastikan tindak lanjut' is a shared puskesmas-school duty: the BK/UKS module should track follow-up status the puskesmas shares (done / not yet), not health details."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Superseded in operational detail by Kepmenkes 770/2025 (PG-CKG-SEKOLAH-JUKNIS-2025), which the circular anticipates in B.11.",
+    "Also covers: pesantren, Sekolah Rakyat (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-SURAT-MMYS-2025",
+   "title": "Surat pemberitahuan (perubahan) penggunaan instrumen skrining kesehatan jiwa bagi anak dan remaja — Direktorat Pelayanan Kesehatan Kelompok Rentan, 10 Juli 2025 (with 'Juknis Skrining Kesehatan Jiwa Anak dan Remaja MMYS V.1')",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Directorate letter (surat edaran/pemberitahuan direktur) with technical note",
+   "number": null,
+   "issuer": "Direktorat Pelayanan Kesehatan Kelompok Rentan, Kementerian Kesehatan",
+   "date_signed": "2025-07-10",
+   "date_promulgated": null,
+   "status": "not obtained; existence supported by a journal reference and Scribd titles only",
+   "revokes": [],
+   "in_force_base": false,
+   "operator": "Puskesmas / dinas kesehatan",
+   "channels": [],
+   "target": "Children and adolescents in PKG/CKG Sekolah",
+   "sources": [
+    {
+     "url": "https://ejournal.uika-bogor.ac.id/index.php/Hearty/article/download/23530/8829",
+     "kind": "secondary",
+     "read": "partial",
+     "date_published": "2026",
+     "sha256": "bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e",
+     "pages_read": "reference list and method/results passages (21 pages)",
+     "note": "HEARTY 14(4) 2026, doi:10.32832/hearty.v14i4.23530, reference [22]: 'Kementerian Kesehatan Republik Indonesia. Surat pemberitahuan perubahan penggunaan instrumen skrining kesehatan jiwa bagi anak dan remaja. Direktorat Pelayanan Kesehatan Kelompok Rentan; 2025.'"
+    },
+    {
+     "url": "https://www.scribd.com/document/893935488/V0-Edaran-Direktur-Juknis-Skrining-Kesehatan-Jiwa-Anak-Dan-Remaja-MMYS-V1-10-Juli-25",
+     "kind": "secondary",
+     "read": "search-snippet",
+     "note": "Title only (Scribd not used as a source of content, per brief)."
+    }
+   ],
+   "summary": "A Kemenkes directorate letter of 10 July 2025 is cited as changing the instrument used for child and adolescent mental-health screening to the MMYS V.1 for PKG/CKG Sekolah. The letter itself was not found on any official host; its content is now covered by the October 2026 pocket book (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026).",
+   "key_points": [
+    "Title wording 'perubahan penggunaan instrumen' suggests a switch from an earlier instrument (SATUSEHAT Mobile used the SDQ for ages 10–17 from late 2024, IN-044); not confirmed from the letter."
+   ],
+   "system_implications": [
+    "None beyond IN-060; do not cite the letter's content until an official copy is read."
+   ],
+   "confidence": "low",
+   "notes": [
+    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found."
+   ]
   },
   {
    "id": "RE-MTM-P25-2025",
@@ -1204,6 +2039,204 @@
    "query_or_url": "Survei Lingkungan Belajar official technical guide (item wording, scale) 2025/2026",
    "date": "2026-11-29",
    "result": "Not found."
+  },
+  {
+   "query_or_url": "Petunjuk Teknis CKG Sekolah on kesprimkom.kemkes.go.id (Buku dan Pedoman, Kesehatan Jiwa, Keputusan Menteri, Keputusan Dirjen, Surat Edaran listings via the site's load_kategori_konten endpoint)",
+   "where": "kesprimkom.kemkes.go.id",
+   "date": "2026-11-30",
+   "result": "not listed there; Kepmenkes listing shows 84/2026 and 33/2025 but not 770/2025. Found instead on JDIH Kemenkes."
+  },
+  {
+   "query_or_url": "JDIH Kemenkes keyword search (documents?search=..., ?keyword=, ?q=)",
+   "where": "jdih.kemkes.go.id",
+   "date": "2026-11-30",
+   "result": "search is a Livewire form; URL parameters return the default list. Document page for 770/2025 reached through WebSearch."
+  },
+  {
+   "query_or_url": "https://ayosehat.kemkes.go.id/ckg",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "404"
+  },
+  {
+   "query_or_url": "https://keswa.kemkes.go.id/",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "proxy CONNECT 502 (host unreachable)"
+  },
+  {
+   "query_or_url": "https://internal-portal.kemdikbud.go.id/download/file/1467",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "proxy CONNECT 502"
+  },
+  {
+   "query_or_url": "Directorate letter of 10 July 2025 on MMYS V.1 (surat pemberitahuan penggunaan instrumen skrining kesehatan jiwa anak dan remaja) on an official host",
+   "where": "WebSearch (4 queries, Scribd excluded), kesprimkom listings",
+   "date": "2026-11-30",
+   "result": "not found; title cited in HEARTY 2026 ref. [22] and Scribd titles only"
+  },
+  {
+   "query_or_url": "Amendment or revocation of Kepmenkes HK.01.07/MENKES/770/2025; a 2026 CKG Sekolah juknis for school year 2026/2027",
+   "where": "WebSearch; JDIH record (no 'Peraturan Terkait')",
+   "date": "2026-11-30",
+   "result": "none found; JDIH shows 770/2025 'Berlaku'"
+  },
+  {
+   "query_or_url": "Text and number of the SKB on Kesehatan Jiwa Anak (nine ministries/agencies, 5 March 2026), incl. data confidentiality clauses",
+   "where": "WebSearch (1 query)",
+   "date": "2026-11-30",
+   "result": "only news reports of the signing; text not found (may belong to another R-23 agent)"
+  },
+  {
+   "query_or_url": "Kemenkes statement on what the school receives of individual CKG mental-health results",
+   "where": "Kepmenkes 770/2025 full text; pocket book 2026; kemkes.go.id releases 10 Feb 2026, 11 Oct 2026, 25 Oct 2024",
+   "date": "2026-11-30",
+   "result": "no provision gives schools individual results; only H-2 registration/completion feedback, teacher help on the day (SD), and per-school aggregate analysis"
+  },
+  {
+   "query_or_url": "https://www.kemkes.go.id/app_asset/file_content_download/17671714356954e56b739377.25784476.pdf",
+   "where": "curl (search hit for CKG juknis)",
+   "date": "2026-11-30",
+   "result": "unrelated: letter YP.01.04/B.V/2362/2025 of 31 Dec 2025 on SSI/ASIK downtime 1-6 Jan 2026 (confirms SSI = ASIK at sehatindonesiaku.kemkes.go.id); not used further"
+  },
+  {
+   "query_or_url": "https://pkmlubukbaja.batam.go.id/wp-content/uploads/sites/95/2026/07/PEDOMAN-TEKNIS-CKS-CUANKI_compressed.pdf",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "local puskesmas innovation note (Batam), not the national juknis; not used"
+  },
+  {
+   "query_or_url": "https://lumajangkab.go.id/berita-opd/detail/6365",
+   "where": "WebFetch",
+   "date": "2026-11-30",
+   "result": "403"
+  },
+  {
+   "query_or_url": "sehatnegeriku.kemkes.go.id, peraturan.go.id",
+   "where": "not retried (listed unreachable in the brief)",
+   "date": "2026-11-30",
+   "result": "skipped"
+  },
+  {
+   "query_or_url": "https://peraturan.go.id/files/bn1025-2022.pdf",
+   "where": "peraturan.go.id",
+   "date": "2026-11-30",
+   "result": "curl (35) connection reset by peer; used the UIN Malang mirror of the SALINAN."
+  },
+  {
+   "query_or_url": "WebSearch: PMA 73 Tahun 2022 ... perubahan 2025",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "No amendment or successor of PMA 73/2022 found."
+  },
+  {
+   "query_or_url": "https://appmadrasah.kemenag.go.id/diversifikasi/dokumen/60_Pedoman_Satuan_Pendidikan_Ramah_Anak.pdf",
+   "where": "appmadrasah.kemenag.go.id",
+   "date": "2026-11-30",
+   "result": "curl connection reset (proxy ws_closed_mid_exchange); WebFetch HTTP 503. Document seen only as a search result title."
+  },
+  {
+   "query_or_url": "https://kemenag.go.id/search?q=satgas",
+   "where": "kemenag.go.id",
+   "date": "2026-11-30",
+   "result": "HTTP 200 but results are rendered client-side (Next.js); no result links in the HTML."
+  },
+  {
+   "query_or_url": "https://madrasah.kemenag.go.id/ and https://kskk.kemenag.go.id/",
+   "where": "Kemenag subdomains",
+   "date": "2026-11-30",
+   "result": "Connection failed (000)."
+  },
+  {
+   "query_or_url": "Official decree number and official host copy of the Juknis Matamuda 2026/2027",
+   "where": "web search; komunitasbelajar.id",
+   "date": "2026-11-30",
+   "result": "No number printed in the juknis; only blog-hosted Drive copies found."
+  },
+  {
+   "query_or_url": "KMA 83 Tahun 2023 full text (paralegal.id/peraturan/keputusan-menteri-agama-nomor-83-tahun-2023; web search for PDF)",
+   "where": "paralegal.id; web search",
+   "date": "2026-11-30",
+   "result": "paralegal.id lists title and 'Ditetapkan: 25 Januari 2023' with a placeholder download link (#); no PDF found elsewhere."
+  },
+  {
+   "query_or_url": "WebSearch: TPPK madrasah Kemenag 2026; surat edaran Dirjen Pendis pencegahan kekerasan madrasah 2026",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "No Dirjen Pendis SE or KMA creating a madrasah TPPK or adopting the BSAN workflow found."
+  },
+  {
+   "query_or_url": "Official kemenag.go.id copy of KMA 736/2026 and KMA 943/2026",
+   "where": "web search; kemenag.go.id",
+   "date": "2026-11-30",
+   "result": "Only blog-linked Google Drive scans found (komunitasbelajar.id, guruberkarya.com)."
+  },
+  {
+   "query_or_url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-21-I-P3DI-November-2025-190.pdf",
+   "where": "berkas.dpr.go.id",
+   "date": "2026-11-30",
+   "result": "HTTP 403 (curl and WebFetch)."
+  },
+  {
+   "query_or_url": "https://rm.id/baca-berita/government-action/286784/kembangkan-pesantren-ramah-anak-menag-bentuk-satgas-pencegahan-kekerasan",
+   "where": "rm.id",
+   "date": "2026-11-30",
+   "result": "HTTP 403 via WebFetch; claim that a Satgas was formed 'by KMA 91/2025' seen only as a search snippet."
+  },
+  {
+   "query_or_url": "https://rri.co.id/iptek/2601412/begini-cara-lapor-perundungan-dan-kekerasan-lewat-aplikasi-aman",
+   "where": "rri.co.id",
+   "date": "2026-11-30",
+   "result": "HTTP 403 via WebFetch; AMAN workflow read from the site's own public JavaScript instead."
+  },
+  {
+   "query_or_url": "KMA 1503/2025 (perubahan KMA 450/2024) BK provisions; https://paralegal.id/peraturan/keputusan-menteri-agama-nomor-1503-tahun-2025/",
+   "where": "web search; paralegal.id",
+   "date": "2026-11-30",
+   "result": "paralegal.id has metadata only (ditetapkan 22 September 2025); no text with BK provisions found."
+  },
+  {
+   "query_or_url": "Regulation (KMA/SK) forming the Kemenag 'Satuan Tugas Anti Kekerasan' at Kankemenag/Kanwil level",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "Not found; news mentions a ministry-level Satgas (to be revised, Oct 2025) and a pesantren Satgas with an SK Dirjen Pendis (number not given)."
+  },
+  {
+   "query_or_url": "https://jdih.kemenag.go.id/ and https://pendis.kemenag.go.id/ (one retry)",
+   "where": "Kemenag subdomains",
+   "date": "2026-11-30",
+   "result": "Connection failed (000) again."
+  },
+  {
+   "query_or_url": "SE Sekjen Kemenag Nomor 19 Tahun 2026 (gawai) full text",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "Only news; no PDF found."
+  },
+  {
+   "query_or_url": "Juknis/pedoman Madrasah Ramah Anak (KSKK) 2024-2026 with decree number",
+   "where": "web search (incl. site:kemenag.go.id)",
+   "date": "2026-11-30",
+   "result": "Not found; only an older SE Dirjen Pendis 1098/2018 cited in a thesis (unverified) and pesantren instruments (Kepdirjen Pendis 4836/2022, 1262/2024, 1541/2025)."
+  },
+  {
+   "query_or_url": "Kemenag guideline on BK services in madrasah 2024-2026 (pedoman/juknis BK madrasah, panduan BK KBC)",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "Not found; BK appears only in KMA 736/2026 and KMA 943/2026 (workload) and KMA 103/2015-era rules."
+  },
+  {
+   "query_or_url": "Juklak BRUS (Kepdirjen 1012/2022, cited in a preprint) and any 2025-2026 BRUS juknis",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "Not found on an official host."
+  },
+  {
+   "query_or_url": "Kanwil/Kankemenag pages on TPPK in madrasah 2026",
+   "where": "web search",
+   "date": "2026-11-30",
+   "result": "No relevant Kanwil or Kankemenag page found."
   }
  ],
  "notes": [
@@ -1213,6 +2246,16 @@
   "A ministry English press release (No. 635, 26 Jul 2026) attributes under-16 device limits to Permen 6/2026; the regulation text has no such clause (they come from SE 18/2026 and PP 17/2025).",
   "sevima.com's summary of Kepmen 17/2026 mentions a restricted 'catatan kejadian' with fixed fields; not found in the 80-page text.",
   "Siaran Pers 979/2026 (guru BK at SNT 2 Banyumas) names an individual teacher; not used as an item (good-practice agent may cite it by school only).",
-  "Downloaded files are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-regulasi/ (one folder per document)."
+  "Downloaded files are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-regulasi/ (one folder per document).",
+  "R-23 (2026-11-30): Revised view of PG-CKG-SEKOLAH-2025-2026: the separate CKG Sekolah juknis is Kepmenkes HK.01.07/MENKES/770/2025 (found this pass on JDIH Kemenkes); the instrument is set out in the Kemenkes pocket book of October 2026 (instrumen-kemkes.json IN-060).",
+  "R-23 (2026-11-30): Tension to resolve in docs/counselling.md K-15: Kemenkes lets teachers (wali kelas, guru BK, guru UKS) help administer and, if trained, score the MMYS on paper, and the juknis flow lets 'tenaga kesehatan/guru' view self-filled answers on the day. K-15 remains right for school software: results live in ASIK/SATUSEHAT; the school app records only logistics, education sessions, referral status and puskesmas-sanctioned accompaniment.",
+  "R-23 (2026-11-30): Downloads (each in its own folder under scratchpad/agentB/dl/): kmk770-2025/doc.pdf sha256 44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613 (50 pp.); kmk084-2026/doc.pdf c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec (122 pp., same file as the earlier pass); se731-2025/doc.pdf 7b026af3bfab4eb5f3ef5b93097e7759a89cae5f17e526496fefbf232658bd1a (6 pp.); bukusaku-keswa-anak/doc.pdf 48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf (32 pp.); hearty-23530/doc.bin bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e (21 pp.); kemkes-appasset/doc.bin ab0cc0d2426713f59f4a85457b053e5f3ab4fd66705c0dbbc401ef3189cf8c49 (1 p., unrelated); batam-cks/doc.bin 4f8c7950a0a1b2aff6684bb7165639206a1f3816e532d2c9d8a8e5d64886d71a (4 pp., local).",
+  "R-23 (2026-11-30): Scripts: scratchpad/agentB/scripts/ (links.py, clean.py watermark remover, update_*.py).",
+  "R-23 (2026-11-30): No text in any downloaded document or page tried to instruct the reader agent. Personal names and phone numbers of officials in the documents were not recorded.",
+  "R-23 (2026-11-30): Question 3 (did Kemenag adopt a Permendikdasmen 6/2026-style workflow for madrasah?): NO. No Kemenag act (PMA, KMA, SE Menag/Sekjen/Dirjen) adopting Budaya Sekolah Aman dan Nyaman or abolishing school teams for madrasah was found. Kemenag KEPT a TPPK-type team: KMA 736/2026 (19 May 2026) and KMA 943/2026 (27 July 2026), both after Permendikdasmen 6/2026 took effect on 9 January 2026, list 'tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan' as a credited duty in every madrasah with membership by pupil count (RE-KEMENAG-KMA736-2026, RE-KEMENAG-KMA943-2026); news on SE Sekjen 19/2026 (31 Aug 2026) names a 'Satgas Tim Pencegahan dan Penanganan Kekerasan (TPPK)' (RE-KEMENAG-SE-SEKJEN-19-2026, low confidence). The Kemenag equivalent of the regional Pokja is the 'Satuan Tugas Anti Kekerasan' of each work unit (Kankemenag, Kanwil, Directorate, PTK) that receives AMAN complaints (PG-KEMENAG-AMAN-2026); the act forming these Satgas was not found. For sexual violence PMA 73/2022 still puts handling on the head of madrasah (RE-KEMENAG-PMA73-2022).",
+  "R-23 (2026-11-30): Kemenag documents of 2026 use 'murid' (not 'peserta didik' or 'siswa') in Matamuda and KMA 736/943.",
+  "R-23 (2026-11-30): All 2026 Kemenag texts read come from blog-linked Google Drive copies with blog watermarks or footers (komunitasbelajar.id, forumguru.id); none is hosted on kemenag.go.id. The KMA scans show the Minister's signature (KMA 943 also the ministry seal); KMA 736 is accompanied by the Ditjen Pendis cover letter B-99/Dt.I.II/KS/07/2026 (9 Juli 2026).",
+  "R-23 (2026-11-30): No downloaded document or page contained text that tried to instruct the agent.",
+  "R-23 (2026-11-30): Personal names in the documents (ministers, officials, panduan authors) were left out per the data rules."
  ]
 }
