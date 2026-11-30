@@ -5,6 +5,17 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `buku-teks` 2026-11-24 (F-048; ADM-27): every book listed on SIBI (buku.kemendikdasmen.go.id), crawled 2026-11-29/30
+  from the portal's public APIs: 1,668 books to read (K-13, Kurikulum Merdeka, nonteks; PDF links) and 9,445 assessed
+  books of Hasil Penilaian (841 BTU, 1,372 BTP, 7,232 BNT; SK number, HET per zone, page count). Printed and
+  normalised ISBN-13 with a check-digit flag (96 invalid, kept), shared ISBNs linked, level codes, reading levels,
+  `mapel` subject codes where exact, credits as printed (user's decision); `tools/converters/buku-teks.py`
+  (fetch/build; raw dump outside the repo).
+- `jenjang-buku` 2026-07-15 (F-049; ADM-27): official book reading levels from Kepmendikdasmen 225/2026 (A1–E: symbols
+  described in words with CMYK and placement, ages, characteristics, text-format limits, decodable-book rules,
+  library use), with the previous Perkabadan BSKAP 030/P/2022 scheme (A–E) kept for books printed with its symbols,
+  a 2022→2026 mapping and 12 differences; 12 errata kept as printed (F-031). Permendikbudristek 22/2022 is pinned by
+  SHA-256 and fetched by `tools/converters/jenjang-buku.py`.
 - `docs/school-library.md` (F-047; ADM-27): rules for the library feature of school apps, first for SD negeri where a
   teacher runs the library: cataloguing by ISBN scan, inventory and call numbers, reading levels, labels, loans with
   children's data kept short, stock-taking and weeding as proposals for the regional removal process, the BOSP

@@ -1,0 +1,2567 @@
+{
+ "name": "Pedoman Perjenjangan Buku",
+ "current": "Kepmendikdasmen 225/2026",
+ "levels_order": [
+  "A1",
+  "A2",
+  "B1",
+  "B2",
+  "B3",
+  "C",
+  "D",
+  "E"
+ ],
+ "regulation": {
+  "doc": "k225",
+  "issuer": "Menteri Pendidikan Dasar dan Menengah Republik Indonesia",
+  "kind": "Keputusan Menteri",
+  "number": "225 Tahun 2026",
+  "number_printed": "NOMOR 225 TAHUN 2026",
+  "title": "PEDOMAN PERJENJANGAN BUKU",
+  "signed": "2026-07-15",
+  "signed_printed": "Ditetapkan di Jakarta pada tanggal 15 Juli 2026",
+  "in_force": "Keputusan Menteri ini berlaku pada tanggal ditetapkan.",
+  "considering": [
+   "bahwa kelayakan penggunaan bahasa yang tepat dan komunikatif sesuai dengan tingkat penguasaan bahasa peserta didik disesuaikan dengan perjenjangan buku;",
+   "bahwa perjenjangan buku sebagaimana dimaksud dalam huruf a menjadi syarat pemenuhan ketaatasasan substantif dalam kaidah pengeditan buku;",
+   "bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk mendukung dan menciptakan lingkungan belajar yang efektif agar proses membaca menjadi efektif dan bermakna, perlu menetapkan Keputusan Menteri Pendidikan Dasar dan Menengah tentang Pedoman Perjenjangan Buku;"
+  ],
+  "basis": [
+   "Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 102, Tambahan Lembaran Negara Republik Indonesia Nomor 6053)",
+   "Peraturan Pemerintah Nomor 75 Tahun 2019 tentang Peraturan Pelaksanaan Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 193 Tambahan Lembaran Negara Republik Indonesia Nomor 6408)",
+   "Peraturan Presiden Nomor 188 Tahun 2024 tentang Kementerian Pendidikan Dasar dan Menengah (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 385) sebagaimana telah diubah dengan Peraturan Presiden Nomor 6 Tahun 2026 tentang Perubahan atas Peraturan Presiden Nomor 188 Tahun 2024 tentang Kementerian Pendidikan Dasar dan Menengah (Lembaran Negara Republik Indonesia Tahun 2026 Nomor 13)",
+   "Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 22 Tahun 2022 tentang Standar Mutu Buku, Standar Proses dan Kaidah Pemerolehan Naskah, serta Standar Proses dan Kaidah Penerbitan Buku (Berita Negara Republik Indonesia Tahun 2022 Nomor 527)",
+   "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 13 Tahun 2026 tentang Organisasi dan Tata Kerja Kementerian Pendidikan Dasar dan Menengah (Berita Negara Republik Indonesia Tahun 2026 Nomor 407)"
+  ],
+  "diktum": [
+   {
+    "diktum": "KESATU",
+    "text": "Menetapkan Pedoman Perjenjangan Buku yang terdiri atas:",
+    "items": [
+     "matriks perjenjangan buku sebagaimana tercantum dalam Lampiran I;",
+     "pedoman perjenjangan buku bagi pelaku perbukuan sebagaimana tercantum dalam Lampiran II; dan",
+     "pedoman perjenjangan buku bagi pengguna perbukuan sebagaimana tercantum dalam Lampiran III,"
+    ]
+   },
+   {
+    "diktum": "KEDUA",
+    "text": "Matriks Perjenjangan Buku sebagaimana dimaksud dalam Diktum KESATU huruf a terdiri atas:",
+    "items": [
+     "buku berjenjang; dan",
+     "buku dekode."
+    ]
+   },
+   {
+    "diktum": "KETIGA",
+    "text": "Keputusan Menteri ini berlaku pada tanggal ditetapkan."
+   }
+  ],
+  "revokes": null,
+  "revokes_note": "No diktum revokes or names Perkabadan BSKAP 030/P/2022 (three diktum only, read on the page image of PDF page 2); the Lampiran do not mention it either.",
+  "lampiran": [
+   {
+    "no": "I",
+    "title": "Matriks Perjenjangan Buku",
+    "pages": [
+     3,
+     43
+    ]
+   },
+   {
+    "no": "II",
+    "title": "Pedoman Perjenjangan Buku bagi Pelaku Perbukuan",
+    "pages": [
+     44,
+     66
+    ]
+   },
+   {
+    "no": "III",
+    "title": "Pedoman Perjenjangan Buku bagi Pengguna Perbukuan",
+    "pages": [
+     67,
+     84
+    ]
+   }
+  ],
+  "pages_note": "PDF pages of the scan (84). PDF pages 1-2 are the decision, 3-43 Lampiran I, 44-66 Lampiran II, 67-84 Lampiran III; the printed page numbers run on through the Lampiran (printed n = PDF n - 2)."
+ },
+ "buku_berjenjang": "Buku berjenjang (leveled book) merupakan buku yang disusun dan/atau diklasifikasikan berdasarkan tingkat kompleksitas teks dan kecocokannya dengan kemampuan membaca bagi pembaca sasaran.",
+ "levels": [
+  {
+   "code": "A1",
+   "class": "A",
+   "order": 1,
+   "pages": [
+    7,
+    8,
+    9
+   ],
+   "name": "Pembaca Dini",
+   "jenjang": "Pembaca Dini Jenjang A1",
+   "label": "Pembaca Dini A1",
+   "symbol": {
+    "printed": "Simbol Pembaca Dini yakni bentuk bintang berwarna merah dengan kode A1.",
+    "shape": "bintang",
+    "colour": "merah",
+    "text": "A1",
+    "cmyk": {
+     "c": 0,
+     "m": 100,
+     "y": 100,
+     "k": 0
+    },
+    "cmyk_printed": "C = 0 M = 100 Y = 100 K = 0",
+    "placement": "Simbol jenjang ini diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali oleh pemberi dukungan/perancah (scaffolder)."
+   },
+   "karakteristik": "Pembaca membangun fondasi bahasa yang mudah diterima (kemampuan bahasa reseptif).",
+   "age": {
+    "from": 0,
+    "to": 3,
+    "printed": "Peruntukan usia: 0–3 tahun (batita)."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "tanpa genre (belum ada penjenisan karya); dan"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kain, buku tegar/buku papan;",
+      "berdasarkan penyajian: buku interaktif, buku indra (buku stimulus peraba dan stimulus pendengaran);",
+      "berdasarkan konten: buku gambar bercerita nirkata atau teks sangat minim dan buku konsep konkret (sederhana);",
+      "buku khusus: buku kontras, satu objek atau gambar; dan",
+      "ukuran buku bervariasi disesuaikan dengan penggunaan untuk batita, termasuk ukuran manasuka dengan bentuk unik."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [
+      "proporsi gambar sangat dominan dibandingkan teks; dan"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 6 kata dalam satu kalimat;",
+      "menggunakan maksimal 3 kalimat dalam 1 halaman yang disusun sebagai baris, bukan paragraf;",
+      "menggunakan format ketebalan isi/materi maksimal 16 halaman; dan",
+      "menggunakan tipe fon tidak berkait (sanserif) berukuran minimal 24 pt dan spasi yang memadai untuk keterbacaan."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 6,
+    "sentences_per_page_max": 3,
+    "paragraphs": false,
+    "pages_min": null,
+    "pages_max": 16,
+    "font": "sanserif",
+    "font_size_min_pt": 24,
+    "illustration_share": "gambar sangat dominan"
+   },
+   "english_2022": "Emergent Reader"
+  },
+  {
+   "code": "A2",
+   "class": "A",
+   "order": 2,
+   "pages": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "name": "Pembaca Dini",
+   "jenjang": "Pembaca Dini Jenjang A2",
+   "label": "Pembaca Dini A2",
+   "symbol": {
+    "printed": "Simbol Pembaca Dini yakni bentuk bintang berwarna merah dengan kode A2.",
+    "shape": "bintang",
+    "colour": "merah",
+    "text": "A2",
+    "cmyk": {
+     "c": 0,
+     "m": 100,
+     "y": 100,
+     "k": 0
+    },
+    "cmyk_printed": "C = 0 M = 100 Y = 100 K = 0",
+    "placement": "Simbol jenjang ini diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali oleh pemberi dukungan/perancah dan pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mengembangkan kemampuan sosial dan kemampuan berpikir sederhana.",
+   "age": {
+    "from": 3,
+    "to": 7,
+    "printed": "Peruntukan usia: 3–7 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "bergenre fiksi sederhana (satu tokoh utama, plot tunggal, alur linier) dan nonfiksi (pengenalan konsep dasar);"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kain, buku tegar/buku papan, dan buku kertas (konvensional);",
+      "berdasarkan penyajian: buku interaktif, buku indra (buku stimulus peraba dan stimulus pendengaran);",
+      "berdasarkan konten: buku gambar bercerita nirkata atau teks sangat minim, buku konsep konkret (sederhana), dan buku aktivitas; dan",
+      "ukuran buku bervariasi disesuaikan dengan penggunaan untuk batita, termasuk ukuran manasuka dengan bentuk unik."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [
+      "proporsi gambar sangat dominan dibandingkan teks karena gambar berperan utama untuk membantu anak memahami alur, tokoh, latar, dan emosi cerita;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 6 kata dalam satu kalimat;",
+      "menggunakan maksimal 3 kalimat dalam 1 halaman yang disusun sebagai baris, bukan paragraf;",
+      "menggunakan tipe fon tidak berkait (sanserif) dengan bentuk yang jelas, berukuran minimal 24 pt, dengan jarak spasi yang memadai untuk keterbacaan;",
+      "menggunakan format ketebalan isi/materi maksimal 24 halaman; dan",
+      "sudah mengenalkan fitur teks dasar pada buku, seperti judul, nama penulis, nama ilustrator, dan nomor halaman."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 6,
+    "sentences_per_page_max": 3,
+    "paragraphs": false,
+    "pages_min": null,
+    "pages_max": 24,
+    "font": "sanserif",
+    "font_size_min_pt": 24,
+    "illustration_share": "gambar sangat dominan"
+   },
+   "english_2022": "Emergent Reader"
+  },
+  {
+   "code": "B1",
+   "class": "B",
+   "order": 3,
+   "pages": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "name": "Pembaca Awal",
+   "jenjang": "Pembaca Awal Jenjang B1",
+   "label": "Pembaca Awal B1",
+   "symbol": {
+    "printed": "Simbol Pembaca Awal B1 yakni bentuk lingkaran berwarna ungu dan kode B1.",
+    "shape": "lingkaran",
+    "colour": "ungu",
+    "text": "B1",
+    "cmyk": {
+     "c": 60,
+     "m": 100,
+     "y": 0,
+     "k": 0
+    },
+    "cmyk_printed": "C = 60, M = 100, Y = 0, K = 0",
+    "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali oleh pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mengembangkan kemampuan membaca permulaan (dekode, membaca lancar, memahami makna sederhana, mengaitkan dengan pengalaman sehari-hari).",
+   "age": {
+    "from": 6,
+    "to": 8,
+    "printed": "Peruntukan usia: 6–8 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "bergenre fiksi, puisi, dan nonfiksi"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku bergambar, buku bergambar munculan (pop-up book), buku bergambar buka-tutup;",
+      "berdasarkan konten: buku gambar bercerita, buku konsep konkret (sederhana), buku informasi, dan buku aktivitas; dan",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A5, A4, B5, atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang B1."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [
+      "proporsi gambar terhadap teks masih dominan, tetapi teks sudah berperan penting dalam menjelaskan cerita atau informasi;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 8 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "menggunakan maksimal 6 kalimat dalam 1 yang disusun sebagai baris, bukan paragraf, termasuk monolog/dialog;",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 18 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan;",
+      "menggunakan format ketebalan isi/materi 16–32 halaman; dan",
+      "sudah mengenalkan fitur teks dasar, seperti judul, nama penulis, nama ilustrator, dan nomor halaman"
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 8,
+    "sentences_per_page_max": 6,
+    "paragraphs": false,
+    "pages_min": 16,
+    "pages_max": 32,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 18,
+    "illustration_share": "gambar masih dominan"
+   },
+   "english_2022": "Early/Beginning Reader"
+  },
+  {
+   "code": "B2",
+   "class": "B",
+   "order": 4,
+   "pages": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "name": "Pembaca Awal",
+   "jenjang": "Pembaca Awal Jenjang B2",
+   "label": "Pembaca Awal B2",
+   "symbol": {
+    "printed": "Simbol Pembaca Awal B2 ditandai dengan bentuk lingkaran berwarna ungu dan kode B2.",
+    "shape": "lingkaran",
+    "colour": "ungu",
+    "text": "B2",
+    "cmyk": {
+     "c": 50,
+     "m": 70,
+     "y": 0,
+     "k": 0
+    },
+    "cmyk_printed": "C = 50, M = 70, Y = 0, K = 0",
+    "placement": "Simbol jenjang ini diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali oleh pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mulai mengembangkan kelancaran membaca yang lebih stabil, sudah mampu memahami paragraf pendek, mengenali gagasan utama dan pendukung, serta mulai mengenali unsur teks (judul, subjudul, keterangan gambar) untuk menarik simpulan sederhana dengan dukungan pendidik atau orang dewasa.",
+   "age": {
+    "from": 7,
+    "to": 9,
+    "printed": "Peruntukan usia: 7–9 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "bergenre fiksi, puisi, drama, dan nonfiksi"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku bergambar;",
+      "berdasarkan konten: buku gambar bercerita, buku konsep konkret (sederhana), buku informasi, dan buku aktivitas; dan",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A4, A5, B5, atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang B2."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [
+      "proporsi teks lebih dominan daripada gambar karena teks mulai menjadi sumber utama informasi, sedangkan gambar berfungsi sebagai penopang (petunjuk konteks, bukti visual);"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 8 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "sudah dapat menggunakan paragraf dengan maksimal 4 kalimat dalam 1 paragraf;",
+      "dapat menggunakan urutan poin-poin proses (pemerincian) untuk buku nonfiksi;",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 14 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan; dan",
+      "menggunakan format ketebalan isi/materi 24–48 halaman untuk dapat menampung alur/penjelasan yang lebih lengkap, tetapi tetap ringan bagi pembaca B2."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 8,
+    "sentences_per_paragraph_max": 4,
+    "paragraphs": true,
+    "pages_min": 24,
+    "pages_max": 48,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 14,
+    "illustration_share": "teks lebih dominan"
+   },
+   "english_2022": "Early/Beginning Reader"
+  },
+  {
+   "code": "B3",
+   "class": "B",
+   "order": 5,
+   "pages": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "name": "Pembaca Awal",
+   "jenjang": "Pembaca Awal Jenjang B3",
+   "label": "Pembaca Awal B3",
+   "symbol": {
+    "printed": "Simbol Pembaca Awal B3 ditandai dengan bentuk lingkaran berwarna ungu dan kode B3.",
+    "shape": "lingkaran",
+    "colour": "ungu",
+    "text": "B3",
+    "cmyk": {
+     "c": 50,
+     "m": 70,
+     "y": 0,
+     "k": 0
+    },
+    "cmyk_printed": "C = 50 M = 70 Y = 0 K = 0",
+    "placement": "Simbol jenjang ini diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali oleh pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mulai mampu membaca dengan lancar (lebih akurat dengan intonasi yang makin baik) pada teks yang lebih panjang.",
+   "age": {
+    "from": 8,
+    "to": 11,
+    "printed": "Peruntukan usia: 8–11 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "bergenre fiksi, puisi, drama, dan nonfiksi"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku bergambar, buku berbab), buku multiteks;",
+      "berdasarkan konten: antologi cerpen, antologi puisi, antologi drama, buku konsep abstrak, buku informasi, dan buku aktivitas;",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A4, A5, B5, atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang B3."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [
+      "menggunakan proporsi teks-gambar menuju teks lebih dominan daripada gambar;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 10 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "menggunakan maksimal 5 kalimat dalam 1 paragraf;",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 14 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan; dan",
+      "menggunakan format ketebalan isi/materi 32–64 halaman untuk dapat menampung alur/penjelasan yang lebih lengkap, tetapi tetap ringan bagi pembaca B3."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 10,
+    "sentences_per_paragraph_max": 5,
+    "paragraphs": true,
+    "pages_min": 32,
+    "pages_max": 64,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 14,
+    "illustration_share": "menuju teks lebih dominan"
+   },
+   "english_2022": "Early/Beginning Reader"
+  },
+  {
+   "code": "C",
+   "class": "C",
+   "order": 6,
+   "pages": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "name": "Pembaca Semenjana",
+   "jenjang": "Pembaca Semenjana Jenjang C",
+   "label": "Pembaca Semenjana C",
+   "symbol": {
+    "printed": "Simbol Pembaca Semenjana ditandai dengan lingkaran berwarna biru dan kode C.",
+    "shape": "lingkaran",
+    "colour": "biru",
+    "text": "C",
+    "cmyk": {
+     "c": 100,
+     "m": 70,
+     "y": 0,
+     "k": 0
+    },
+    "cmyk_printed": "C = 100 M = 70 Y = 0 K = 0",
+    "placement": "Simbol diletakkan di kover depan atau kover belakang dengan posisi yang disesuaikan agar mudah dikenali oleh pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mulai beralih fokus ke membaca berbagai bidang keilmuan untuk mengembangkan kemampuan berpikir logis, memperluas pengetahuan umum, dan menjadi pembelajar mandiri.",
+   "age": {
+    "from": 10,
+    "to": 13,
+    "printed": "Peruntukan usia: 10–13 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "multigenre sastra anak: fiksi (kumpulan cerpen, novela/novelet/novel); puisi dan drama anak; nonfiksi sejarah, nonfiksi informasi, nonfiksi pengembangan diri, dan sebagainya;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku bergambar, buku multiteks, komik",
+      "berdasarkan konten: antologi puisi, antologi drama, antologi cerpen, drama, novel awal, buku konsep abstrak, buku informasi, buku referensi (kamus, ensiklopedia, atlas, dan sebagainya), dan buku aktivitas; dan",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A5, A4, B5, atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang C."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 12 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "menggunakan maksimal 7 kalimat dalam 1 paragraf;",
+      "mengorganisasikan teks dibantu judul bab, subbab, dan sub-subbab;",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 12 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan; dan",
+      "menggunakan format ketebalan isi/materi ≥48 halaman untuk dapat menampung alur/penjelasan yang lebih lengkap, tetapi tetap ringan bagi pembaca C."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 12,
+    "sentences_per_paragraph_max": 7,
+    "paragraphs": true,
+    "pages_min": 48,
+    "pages_max": null,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 12,
+    "illustration_share": null
+   },
+   "english_2022": "Intermediate Reader"
+  },
+  {
+   "code": "D",
+   "class": "D",
+   "order": 7,
+   "pages": [
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "name": "Pembaca Madya",
+   "jenjang": "Pembaca Madya Jenjang D",
+   "label": "Pembaca Madya D",
+   "symbol": {
+    "printed": "Simbol pembaca madya D ditandai dengan segitiga berwarna hijau dan kode D.",
+    "shape": "segitiga",
+    "colour": "hijau",
+    "text": "D",
+    "cmyk": {
+     "c": 100,
+     "m": 0,
+     "y": 100,
+     "k": 0
+    },
+    "cmyk_printed": "C = 100 M = 0 Y = 100 K = 0",
+    "placement": "Simbol diletakkan di kover depan atau kover belakang dengan posisi yang disesuaikan agar mudah dikenali oleh pembaca sasaran."
+   },
+   "karakteristik": "Pembaca mulai menguasai konsep dasar pengetahuan, memperkuat minat dan bakat, serta mengembangkan pemahaman tentang hidup berorganisasi dan bermasyarakat. Mereka telah menggunakan teks pada jenjang kelas dengan tema dari berbagai disiplin ilmu untuk meningkatkan pemahaman.",
+   "age": {
+    "from": 12,
+    "to": 15,
+    "printed": "Peruntukan usia: 12–15 tahun."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "multigenre: fiksi, puisi, drama, dan nonfiksi;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku multiteks, novel grafis, dan komik;",
+      "berdasarkan konten: antologi puisi, antologi drama, antologi cerpen, drama, novel, buku informasi, buku referensi (kamus, ensiklopedia, atlas, dan sebagainya), dan buku aktivitas; dan",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A6 (saku), A5, A4, B5 atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang D."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 17 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "menggunakan jumlah kalimat yang memadai untuk 1 paragraf dengan hanya ada satu pokok pikiran;",
+      "mengorganisasikan teks dibantu judul bab, subbab, sub-subbab;",
+      "menjaga konsistensi grid dan hierarki tipografi (judul-subjudul-teks);",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 12 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan; dan",
+      "menggunakan format ketebalan isi/materi ≥48 halaman untuk dapat menampung alur/penjelasan yang lebih lengkap, tetapi tetap relevan bagi pembaca D."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 17,
+    "sentences_per_paragraph_max": null,
+    "paragraphs": true,
+    "pages_min": 48,
+    "pages_max": null,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 12,
+    "illustration_share": null
+   },
+   "english_2022": "Advanced Reader"
+  },
+  {
+   "code": "E",
+   "class": "E",
+   "order": 8,
+   "pages": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "name": "Pembaca Mahir",
+   "jenjang": "Pembaca Mahir Jenjang E",
+   "label": "Pembaca Mahir E",
+   "symbol": {
+    "printed": "Simbol pembaca mahir ditandai dengan segi empat berwarna kuning dan kode E.",
+    "shape": "segi empat",
+    "colour": "kuning",
+    "text": "E",
+    "cmyk": {
+     "c": 0,
+     "m": 5,
+     "y": 100,
+     "k": 0
+    },
+    "cmyk_printed": "C = 0 M = 5 Y = 100 K = 0",
+    "placement": "Simbol dapat diletakkan secara bebas di kover buku."
+   },
+   "karakteristik": "Pembaca mulai memperdalam ilmu pengetahuan, menguatkan minat dan bakat, meningkatkan kemampuan menganalisis, serta memperluas wawasan tentang kehidupan berorganisasi dan bermasyarakat. Pembaca dituntut membaca teks yang kompleks dari berbagai disiplin ilmu secara kritis dan analitis.",
+   "age": {
+    "from": 15,
+    "to": null,
+    "printed": "Peruntukan usia: 15 tahun ke atas."
+   },
+   "school_grades": null,
+   "components": [
+    {
+     "component": "Materi (Konten)",
+     "items": [
+      "multigenre: fiksi, puisi, drama, dan nonfiksi;"
+     ],
+     "partial": true
+    },
+    {
+     "component": "Bentuk, Jenis, dan Ukuran Buku",
+     "items": [
+      "berdasarkan bahan: buku kertas (konvensional);",
+      "berdasarkan penyajian: buku multiteks, novel grafis, panduan grafis, dan komik;",
+      "berdasarkan konten: antologi puisi, antologi drama, antologi cerpen, drama, novel, buku informasi, buku referensi (kamus, ensiklopedia, atlas, dan sebagainya), dan buku aktivitas; dan",
+      "ukuran buku bervariasi dengan menggunakan ukuran standar A6 (saku), A5, A4, B5 atau ukuran manasuka yang disesuaikan dengan penggunaan untuk pembaca jenjang E."
+     ]
+    },
+    {
+     "component": "Gambar/Ilustrasi",
+     "items": [],
+     "partial": true
+    },
+    {
+     "component": "Format Teks dan Desain Isi",
+     "items": [
+      "menggunakan maksimal 17 kata dalam 1 kalimat dengan tetap mempertimbangkan keterbacaan teks dan kemudahan untuk dipahami;",
+      "menggunakan jumlah kalimat yang memadai untuk 1 paragraf dengan hanya ada satu pokok pikiran;",
+      "mengorganisasikan teks dibantu judul bab, subbab, sub-subbab;",
+      "menjaga konsistensi grid dan hierarki tipografi (judul-subjudul-teks);",
+      "menggunakan tipe fon tidak berkait (sanserif) dan berkait (serif) dengan bentuk yang jelas, berukuran minimal 12 pt, dengan jarak spasi antarbaris yang memadai untuk keterbacaan, dan latar halaman teks (warna) yang tidak mengganggu keterbacaan; dan",
+      "menggunakan format ketebalan isi/materi ≥48 halaman untuk dapat menampung alur/penjelasan yang lebih lengkap, tetapi tetap ringan bagi pembaca E."
+     ]
+    }
+   ],
+   "limits": {
+    "words_per_sentence_max": 17,
+    "sentences_per_paragraph_max": null,
+    "paragraphs": true,
+    "pages_min": 48,
+    "pages_max": null,
+    "font": "sanserif, serif",
+    "font_size_min_pt": 12,
+    "illustration_share": null
+   },
+   "english_2022": "Skilled Reader"
+  }
+ ],
+ "limits_note": "Numbers parsed from the printed Format Teks items (the printed text is the source; null where none is printed). Ages are predictive: the guideline asks to choose by an initial reading assessment, not age (use).",
+ "not_transcribed": "Per level, Lampiran I also prints the literacy indicators (Indikator kesiapan/kemampuan literasi), the further items of Materi (Konten) and Gambar/Ilustrasi, Kosakata, Struktur Bahasa, Level Kognitif dalam Buku and Jenis Pemberian Dukungan (Scaffolding) yang Disarankan; Lampiran I.II the decodable-book matrix (phonics patterns per level); Lampiran II guidance for writers, illustrators, editors and publishers; Lampiran III guidance for parents, teachers, librarians, schools and communities. These are not transcribed (components marked partial); read them in the PDF pages given per level.",
+ "school_grades": null,
+ "dekode": {
+  "definition": "Buku dekode (decodable book) merupakan buku yang dirancang secara khusus untuk pembaca awal dengan menyesuaikan teks pada pola bunyi-huruf (fonem-grafem) yang telah dipelajari.",
+  "levels": [
+   "B1",
+   "B2",
+   "B3"
+  ],
+  "decodable_words_min_percent": {
+   "B1": 75,
+   "B2": 75,
+   "B3": 75
+  },
+  "decodable_words_printed": [
+   "Minimal 75% kata dapat didekode."
+  ],
+  "pages": {
+   "B1": {
+    "min": 8,
+    "max": 16,
+    "printed": "8–16 halaman"
+   },
+   "B2": {
+    "min": 12,
+    "max": 24,
+    "printed": "12–24 halaman"
+   },
+   "B3": {
+    "min": 16,
+    "max": 24,
+    "printed": "16–24 halaman"
+   }
+  },
+  "tata_letak": [
+   "Teks diletakkan di area yang bersih atau latar belakang yang kontras agar terbaca dengan jelas (teks diletakkan di halaman tersebut tanpa menimpa gambar).",
+   "Penempatan teks konsisten di setiap halaman untuk memandu arah baca."
+  ],
+  "subjenjang": "Penerbit dapat membuat subjenjang yang lebih terperinci pada tiap jenjang. Penanda atau logo subjenjang dicantumkan pada kover depan secara jelas dan konsisten, tanpa menghilangkan atau menggantikan simbol jenjang sebagaimana diatur dalam Matriks Buku Berjenjang.",
+  "note": "A book can be both leveled (symbol of its level) and decodable (B1-B3). The decodable matrix's phonics patterns are not transcribed."
+ },
+ "use": {
+  "doc": "k225",
+  "age_is_predictive": "Matriks Buku Berjenjang memberikan rentang usia sebagai acuan prediktif.",
+  "age_flexible": "Namun, rentang usia itu bersifat fleksibel dan tidak kaku sebab kecepatan perkembangan literasi setiap murid bersifat unik",
+  "choose_by_assessment": "Penentuan buku yang paling tepat harus tetap didasarkan pada hasil asesmen awal, bukan semata-mata usia kronologisnya.",
+  "assessment_from_grade_3": "Asesmen awal membaca dapat mulai dilakukan di kelas 3 SD menggunakan perangkat asesmen diagnostik literasi membaca.",
+  "five_finger": {
+   "name": "Teknik Lima Jari",
+   "how": "Murid dapat diminta mengangkat jarinya setiap kali menemukan kata yang sulit dilafalkan atau sulit dieja saat membaca. Apabila terdapat lebih dari lima kata yang tak dapat dibaca, buku tersebut terlalu sulit untuknya.",
+   "results": [
+    {
+     "fingers_min": 0,
+     "fingers_max": 1,
+     "result": "terlalu mudah",
+     "printed": "0–1 jari: Buku terlalu mudah. Murid mungkin sudah menguasai tingkat ini dan dapat mencari buku lain yang lebih menantang."
+    },
+    {
+     "fingers_min": 2,
+     "fingers_max": 4,
+     "result": "tepat",
+     "printed": "2–4 jari: Buku berada pada tingkat yang tepat. Murid tertantang untuk membaca dan memahami sebagian besar teksnya."
+    },
+    {
+     "fingers_min": 5,
+     "fingers_max": null,
+     "result": "terlalu sulit",
+     "printed": "≥5 jari: Buku terlalu sulit untuk dibaca sendiri saat ini. Sebaiknya, buku itu dibacakan bersama orang lain yang lebih mahir atau guru dapat menyarankan buku lain yang lebih sesuai."
+    }
+   ]
+  },
+  "library": {
+   "heading": "Pemanfaatan oleh Pustakawan/ Petugas Perpustakaan Sekolah",
+   "collaboration": [
+    "Pustakawan berkomunikasi dengan wali kelas untuk mendapatkan informasi tentang kemampuan membaca murid di tiap kelas.",
+    "Petugas perpustakaan dan wali kelas menjadwalkan waktu kunjung perpustakaan untuk setiap kelas."
+   ],
+   "management": [
+    "rutin melakukan pendataan atau inventarisasi koleksi buku di perpustakaan sekolah, sehingga koleksi buku dan bacaan yang ada di perpustakaan sekolah dapat digunakan secara optimal;",
+    "membuat katalog atau poster yang memuat informasi tentang buku-buku sesuai pedoman perjenjangan.",
+    "mengatur sirkulasi buku untuk menghindari kebosanan murid; dan",
+    "memiliki tempat penyimpanan buku yang memadai dan menarik minat pembaca; kover buku untuk pembaca dini, awal, dan semenjana dipajang menghadap ke depan; label jenjang dan buku disusun berdasarkan jenjang (jenjang rendah dipajang di bagian bawah rak buku)."
+   ]
+  },
+  "borrowing": "mengedukasi murid tentang cara memilih buku berjenjang dan memfasilitasi peminjaman buku berjenjang di perpustakaan dan pojok baca sekolah-kebijakan peminjaman buku oleh murid tentunya disertai ruang keleluasaan bagi murid untuk memilih buku sesuai minatnya pada jenjang di atas atau di bawah kemampuannya.",
+  "shelf_markers": "Rak buku dapat diberikan simbol atau penanda jenjang yang jelas untuk membantu pengunjung menemukan buku yang dibutuhkan.",
+  "app_notes": "For a school library app (ADM-27): record the level printed on the cover (A1…E, or the 2022 A…E); let the child or teacher filter by level; offer the five-finger check; never block a loan because the level is above or below the child's (the guideline asks for freedom to choose)."
+ },
+ "assessment": {
+  "doc": "k225",
+  "pemerintah_pusat": "Penilaian buku berjenjang dan buku dekode sebagai bagian dari peningkatan mutu buku pendidikan.",
+  "who_assigns_level": null,
+  "note": "Like 030/P/2022, the decision names no body that assigns a level to a given book: the publisher prints the symbol following the matrix (Lampiran II); Tabel 7 lists assessment of leveled and decodable books among the central government's roles."
+ },
+ "mapping_2022": [
+  {
+   "code_2022": "A",
+   "codes_2026": [
+    "A1",
+    "A2"
+   ],
+   "note": "A is split: A1 0–3 tahun, A2 3–7 tahun (2022: 0–7)"
+  },
+  {
+   "code_2022": "B1",
+   "codes_2026": [
+    "B1"
+   ]
+  },
+  {
+   "code_2022": "B2",
+   "codes_2026": [
+    "B2"
+   ]
+  },
+  {
+   "code_2022": "B3",
+   "codes_2026": [
+    "B3"
+   ]
+  },
+  {
+   "code_2022": "C",
+   "codes_2026": [
+    "C"
+   ]
+  },
+  {
+   "code_2022": "D",
+   "codes_2026": [
+    "D"
+   ]
+  },
+  {
+   "code_2022": "E",
+   "codes_2026": [
+    "E"
+   ]
+  }
+ ],
+ "differences_2022_2026": [
+  {
+   "topic": "levels",
+   "2022": "7: A, B1, B2, B3, C, D, E",
+   "2026": "8: A1, A2, B1, B2, B3, C, D, E"
+  },
+  {
+   "topic": "ages (tahun)",
+   "2022": "A 0–7, B1 6–8, B2 7–9, B3 8–10, C 10–13, D 13–15, E lebih dari 16",
+   "2026": "A1 0–3, A2 3–7, B1 6–8, B2 7–9, B3 8–11, C 10–13, D 12–15, E 15 tahun ke atas (no gap)"
+  },
+  {
+   "topic": "symbol colours (CMYK)",
+   "2022": "A 0/100/100/0, B 25/100/0/0, C 100/100/0/0, D 100/0/100/50, E 0/0/100/0",
+   "2026": "A1, A2 0/100/100/0, B1 60/100/0/0, B2 and B3 50/70/0/0, C 100/70/0/0, D 100/0/100/0, E 0/5/100/0"
+  },
+  {
+   "topic": "symbol shapes and colour names",
+   "2022": "star red, circle purple, circle blue, triangle green, square yellow",
+   "2026": "unchanged"
+  },
+  {
+   "topic": "symbol placement",
+   "2022": "front cover for every level (Lampiran G: flexible among title, picture and publisher logo, at least 1 cm)",
+   "2026": "front cover for A1-B3; front or back cover for C and D; anywhere on the cover for E; publishers may add sub-level marks without replacing the symbol"
+  },
+  {
+   "topic": "words per sentence (max)",
+   "2022": "A 5, B1 7, B2 9, B3 12, C 12, D and E none",
+   "2026": "A1 6, A2 6, B1 8, B2 8, B3 10, C 12, D 17, E 17"
+  },
+  {
+   "topic": "sentences",
+   "2022": "A 3 per page, B1 5 per page, B2 7 per page, B3 3 paragraphs of 3, C 4 paragraphs of 5",
+   "2026": "A1/A2 3 per page as lines, B1 6 as lines, B2 4 per paragraph, B3 5 per paragraph, C 7 per paragraph, D/E one idea per paragraph"
+  },
+  {
+   "topic": "font size (min pt)",
+   "2022": "A 24, B1 20, B2 18, B3 16 (sans serif), C-E free",
+   "2026": "A1/A2 24 (sans serif), B1 18, B2 14, B3 14, C/D/E 12 (sans serif or serif)"
+  },
+  {
+   "topic": "pages",
+   "2022": "A 8–24, B1 16–32, B2 24–48, B3 32–48, C-E 'disesuaikan dengan materi'",
+   "2026": "A1 max 16, A2 max 24, B1 16–32, B2 24–48, B3 32–64, C/D/E ≥48"
+  },
+  {
+   "topic": "illustration share",
+   "2022": "A, B1, B2 picture dominant; B3 balanced or smaller",
+   "2026": "A1/A2 very dominant; B1 still dominant; B2 text dominant; B3 towards text dominant"
+  },
+  {
+   "topic": "vocabulary counts",
+   "2022": "A 5–20 … E more than 900",
+   "2026": "none (qualitative only)"
+  },
+  {
+   "topic": "decodable books",
+   "2022": "defined (buku ramah cerna), no matrix",
+   "2026": "own matrix for B1-B3 (at least 75% decodable words, 8–16 / 12–24 / 16–24 pages)"
+  }
+ ],
+ "previous": {
+  "regulation": {
+   "doc": "perkabadan",
+   "issuer": "Kepala Badan Standar, Kurikulum, dan Asesmen Pendidikan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+   "number": "NOMOR 030/P/2022",
+   "title": "PEDOMAN PERJENJANGAN BUKU",
+   "signed": "2022-06-02",
+   "signed_printed": "Ditetapkan di Jakarta Pada tanggal 2 Juni 2022",
+   "in_force": "Peraturan Kepala Badan ini mulai berlaku pada tanggal ditetapkan.",
+   "considering": "bahwa dalam rangka melaksanakan Ketentuan Pasal 10 dan Pasal 62 Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 22 Tahun 2022 tentang Standar Mutu Buku, Standar Proses dan Kaidah Pemerolehan Naskah, serta Standar Proses dan Kaidah Penerbitan Buku, perlu menetapkan Peraturan Kepala Badan Standar, Kurikulum, dan Asesmen Pendidikan tentang Pedoman Perjenjangan Buku;",
+   "basis": [
+    "Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 102, Tambahan Lembaran Negara Republik Indonesia Nomor 6053)",
+    "Peraturan Pemerintah Nomor 75 Tahun 2019 tentang Peraturan Pelaksanaan Undang-Undang Nomor 3 Tahun 2017 tentang Sistem Perbukuan (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 193, Tambahan Lembaran Negara Republik Indonesia Nomor 6408)",
+    "Peraturan Presiden Nomor 62 Tahun 2021 tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 156)",
+    "Keputusan Presiden Republik Indonesia Nomor 116/TPA Tahun 2021 tentang Pemberhentian dan Pengangkatan Dari dan Dalam Jabatan Pimpinan Tinggi Madya di Lingkungan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+    "Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 28 Tahun 2021 tentang Organisasi dan Tata Kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Berita Negara Republik Indonesia Tahun 2021 Nomor 963)",
+    "Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 22 Tahun 2022 tentang Standar Mutu Buku, Standar Proses dan Kaidah Pemerolehan Naskah, serta Standar Proses dan Kaidah Penerbitan Buku"
+   ],
+   "articles": [
+    {
+     "pasal": 2,
+     "page": 3,
+     "text": "Pedoman Perjenjangan Buku ini disusun dengan tujuan sebagai acuan untuk:",
+     "items": [
+      "pemerolehan naskah dan penerbitan Buku bermutu sesuai dengan pembaca sasaran;",
+      "penilaian Buku Pendidikan atau penilaian Buku secara umum;",
+      "penyediaan Buku; dan",
+      "penggunaan Buku."
+     ]
+    },
+    {
+     "pasal": 3,
+     "page": 3,
+     "text": "Ruang lingkup Pedoman Perjenjangan Buku mencakup Buku Pendidikan dan Buku Umum."
+    },
+    {
+     "pasal": 4,
+     "page": 3,
+     "text": "Pedoman Perjenjangan Buku sebagaimana dimaksud dalam Pasal 3 meliputi:",
+     "items": [
+      "Jenjang A atau Jenjang Pembaca Dini;",
+      "Jenjang B atau Jenjang Pembaca Awal;",
+      "Jenjang C atau Jenjang Pembaca Semenjana;",
+      "Jenjang D atau Jenjang Pembaca Madya; dan",
+      "Jenjang E atau Jenjang Pembaca Mahir."
+     ]
+    },
+    {
+     "pasal": 5,
+     "page": 4,
+     "text": "Setiap jenjang perbukuan sebagaimana dimaksud dalam Pasal 4 digambarkan dengan simbol untuk ditampilkan pada kover setiap Buku yang diterbitkan."
+    },
+    {
+     "pasal": 6,
+     "page": 4,
+     "text": "Ketentuan lebih lanjut tentang Pedoman Perjenjangan Buku tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Kepala Badan ini."
+    },
+    {
+     "pasal": 7,
+     "page": 4,
+     "text": "Peraturan Kepala Badan ini mulai berlaku pada tanggal ditetapkan."
+    }
+   ],
+   "lampiran_sections": [
+    "A. Pendahuluan",
+    "B. Peristilahan dalam Perjenjangan Buku",
+    "C. Tujuan",
+    "D. Landasan Pemikiran",
+    "E. Matriks Perjenjangan Buku",
+    "F. Perihal Jenjang Kebahasaan",
+    "G. Penggunaan Label Perjenjangan",
+    "H. Penutup",
+    "DAFTAR PUSTAKA"
+   ],
+   "pages_note": "PDF pages 1-4 are the regulation (printed - 2 - to - 4 -), PDF pages 5-49 the Lampiran (printed - 1 - to - 45 -, so Lampiran page n = PDF page n + 4). Pages in this data are PDF pages."
+  },
+  "terms": [
+   {
+    "no": 1,
+    "term": "Perjenjangan Buku",
+    "pasal_1": "Perjenjangan Buku adalah pemadupadanan antara buku dan pembaca sasaran sesuai dengan tahap kemampuan membaca.",
+    "lampiran": "Perjenjangan Buku adalah pemadupadanan antara buku dan pembaca sasaran sesuai dengan tahap kemampuan membaca.",
+    "same": true
+   },
+   {
+    "no": 2,
+    "term": "Buku",
+    "pasal_1": "Buku adalah karya tulis dan/atau karya gambar yang diterbitkan berupa cetakan berjilid atau berupa publikasi elektronik yang diterbitkan secara tidak berkala.",
+    "lampiran": "Buku adalah karya tulis dan/atau karya gambar yang diterbitkan berupa cetakan berjilid atau berupa publikasi elektronik yang diterbitkan secara tidak berkala.",
+    "same": true
+   },
+   {
+    "no": 3,
+    "term": "Buku Pendidikan",
+    "pasal_1": "Buku Pendidikan adalah Buku yang digunakan dalam pendidikan umum, pendidikan kejuruan, pendidikan akademik, pendidikan profesi, pendidikan vokasi, pendidikan keagamaan, dan pendidikan khusus.",
+    "lampiran": "Buku Pendidikan adalah Buku yang digunakan dalam pendidikan umum, pendidikan kejuruan, pendidikan akademik, pendidikan profesi, pendidikan vokasi, pendidikan keagamaan, dan pendidikan khusus.",
+    "same": true
+   },
+   {
+    "no": 4,
+    "term": "Buku Umum",
+    "pasal_1": "Buku Umum adalah jenis Buku di luar Buku Pendidikan.",
+    "lampiran": "Buku Umum adalah jenis Buku di luar Buku Pendidikan.",
+    "same": true
+   },
+   {
+    "no": 5,
+    "term": "Buku Ramah Cerna",
+    "pasal_1": "Buku Ramah Cerna adalah karakteristik Buku berisikan materi teks/gambar yang mudah dicerna oleh Jenjang Pembaca Dini dan Jenjang Pembaca Awal.",
+    "lampiran": "Buku ramah cerna adalah Buku dengan karakteristik berisikan materi teks/gambar yang mudah dicerna oleh Jenjang Pembaca Dini dan Jenjang Pembaca Awal.",
+    "same": false
+   },
+   {
+    "no": 6,
+    "term": "Buku Berjenjang",
+    "pasal_1": "Buku Berjenjang adalah Buku yang berisikan materi teks/gambar dan bahasa yang meningkat secara bertahap dari yang sederhana hingga lebih rumit sebagai tantangan membaca.",
+    "lampiran": "Buku berjenjang adalah Buku yang berisikan materi teks/gambar dengan penggunaan bahasa yang meningkat secara bertahap dari sederhana hingga lebih rumit sebagai tantangan membaca.",
+    "same": false
+   },
+   {
+    "no": 7,
+    "term": "Jenjang A atau Jenjang Pembaca Dini",
+    "pasal_1": "Jenjang A atau Jenjang Pembaca Dini adalah jenjang pembaca yang baru kali pertama mengenal buku yang memerlukan Perancah (scaffolding) untuk mendampingi anak membaca.",
+    "lampiran": "Jenjang A atau Jenjang Pembaca Dini adalah jenjang pembaca yang baru kali pertama mengenal buku dan belum mampu membaca sehingga memerlukan perancah (scaffolding) untuk membaca.",
+    "same": false
+   },
+   {
+    "no": 8,
+    "term": "Jenjang B atau Jenjang Pembaca Awal",
+    "pasal_1": "Jenjang B atau Jenjang Pembaca Awal adalah jenjang pembaca yang memerlukan Perancah (scaffolding) dan mampu membaca teks berupa kata/frasa dengan kombinasi bunyi huruf, klausa, dan kalimat sederhana.",
+    "lampiran": "Jenjang B atau Jenjang Pembaca Awal adalah jenjang pembaca yang sudah mampu membaca teks berupa kata/frasa dengan kombinasi bunyi huruf, klausa, kalimat sederhana, dan paragraf sederhana, serta memerlukan perancah (scaffolding) untuk membaca.",
+    "same": false
+   },
+   {
+    "no": 9,
+    "term": "Jenjang C atau Jenjang Pembaca Semenjana",
+    "pasal_1": "Jenjang C atau Jenjang Pembaca Semenjana adalah jenjang pembaca yang mampu membaca teks secara lancar berbentuk paragraf dalam satu wacana.",
+    "lampiran": "Jenjang C atau Jenjang Pembaca Semenjana adalah jenjang pembaca yang mampu membaca teks secara lancar berbentuk paragraf-paragraf dalam satu wacana.",
+    "same": false
+   },
+   {
+    "no": 10,
+    "term": "Jenjang D atau Jenjang Pembaca Madya",
+    "pasal_1": "Jenjang D atau Jenjang Pembaca Madya adalah jenjang pembaca yang mampu memahami beragam teks dengan tingkat kesulitan menengah.",
+    "lampiran": "Jenjang D atau Jenjang Pembaca Madya adalah jenjang pembaca yang mampu memahami beragam teks dengan tingkat kesulitan menengah.",
+    "same": true
+   },
+   {
+    "no": 11,
+    "term": "Jenjang E atau Jenjang Pembaca Mahir",
+    "pasal_1": "Jenjang E atau Jenjang Pembaca Mahir adalah jenjang pembaca yang mampu membaca secara analitis dan kritis berbagai sumber bacaan untuk menyintesis pemikiran secara lebih baik.",
+    "lampiran": "Jenjang E atau Jenjang Pembaca Mahir adalah jenjang pembaca yang mampu membaca beragam teks secara analitis dan kritis serta mampu menyintesis berbagai pemikiran secara lebih baik.",
+    "same": false
+   },
+   {
+    "no": 12,
+    "term": "Perancah",
+    "pasal_1": "Perancah adalah strategi untuk mendampingi anak dalam melakukan sesuatu dengan bantuan hingga akhirnya menjadi mandiri.",
+    "lampiran": "Perancah (scaffolding) adalah strategi untuk mendampingi anak dalam membaca dengan bantuan hingga akhirnya anak menjadi mandiri.",
+    "same": false
+   },
+   {
+    "no": 13,
+    "term": "Pendamping perancah",
+    "lampiran": "Pendamping perancah adalah pembaca mahir yang mampu membantu anak atau peserta didik untuk membaca, memahami bacaan, dan menstimulus pengetahuan mereka melalui teks serta gambar.",
+    "same": false
+   }
+  ],
+  "reader_classes": [
+   {
+    "class": "A",
+    "label": "Pembaca Dini",
+    "levels": [
+     "A"
+    ],
+    "karakteristik": "Jenjang pembaca yang baru kali pertama mengenal buku yang memerlukan perancah (scaffolding) untuk mendampingi anak membaca."
+   },
+   {
+    "class": "B",
+    "label": "Pembaca Awal",
+    "levels": [
+     "B1",
+     "B2",
+     "B3"
+    ],
+    "karakteristik": "Jenjang pembaca yang memerlukan perancah (scaffolding) dan mampu membaca teks berupa kata/frasa dengan kombinasi bunyi huruf, klausa, kalimat sederhana, dan paragraf sederhana."
+   },
+   {
+    "class": "C",
+    "label": "Pembaca Semenjana",
+    "levels": [
+     "C"
+    ],
+    "karakteristik": "Jenjang pembaca yang mampu membaca teks secara lancar berbentuk paragraf dalam satu wacana."
+   },
+   {
+    "class": "D",
+    "label": "Pembaca Madya",
+    "levels": [
+     "D"
+    ],
+    "karakteristik": "Jenjang pembaca yang mampu memahami beragam teks dengan tingkat kesulitan menengah."
+   },
+   {
+    "class": "E",
+    "label": "Pembaca Mahir",
+    "levels": [
+     "E"
+    ],
+    "karakteristik": "Jenjang pembaca yang mampu membaca secara analitis dan kritis berbagai sumber bacaan untuk menyintesis pemikiran secara lebih baik."
+   }
+  ],
+  "levels_order": [
+   "A",
+   "B1",
+   "B2",
+   "B3",
+   "C",
+   "D",
+   "E"
+  ],
+  "levels": [
+   {
+    "code": "A",
+    "class": "A",
+    "order": 1,
+    "pages": [
+     17,
+     18,
+     19,
+     20
+    ],
+    "heading": "1. Pembaca Dini (Jenjang A)",
+    "name": "Pembaca Dini",
+    "jenjang": "Jenjang A",
+    "english": "Emergent Reader",
+    "symbol": {
+     "printed": "Simbol Pembaca Dini adalah bintang berwarna merah dengan huruf A.",
+     "shape": "bintang",
+     "colour": "merah",
+     "text": "A",
+     "cmyk": {
+      "c": 0,
+      "m": 100,
+      "y": 100,
+      "k": 0
+     },
+     "observed_fill": "#ff1616",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 0,
+     "to": 7,
+     "printed": "adalah untuk anak rentang usia 0–7 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini memerlukan perancah (scaffolding) yaitu keterlibatan aktif dan intensif pembaca mahir dalam aktivitas membaca.",
+     "Buku pada jenjang ini untuk menstimulus perkembangan fisiologis, psikologis, keterampilan bersosialisasi, dan kemampuan berpikir sederhana melalui bimbingan perancah.",
+     "Buku pada jenjang ini digunakan sebagai media pembelajaran membaca secara eksplisit dan sistematis.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk anak rentang usia 0–7 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Tanpa Genre",
+       "Materi buku untuk pembaca usia dini dapat mengangkat tema pengenalan diri sendiri, pengenalan lingkungan sekitar, cerita rakyat/folklor (dongeng) sederhana, dan cerita fantasi sederhana yang mengandung nilai-nilai, sikap, pengetahuan, dan keterampilan, serta konsep secara konkret sesuai dengan perkembangan dan minat anak usia dini (misalnya cerita jenaka, bunyi-bunyian, teks berima)."
+      ]
+     },
+     {
+      "component": "Bentuk, Jenis, dan Ukuran Buku",
+      "items": [
+       "Bentuk buku bervariasi, seperti buku tegar/papan (board book), buku kain (cloth book), dan buku kertas.",
+       "Jenis buku bervariasi, seperti buku bergambar nirkata (wordless picture book), buku bergambar (picture book), buku konsep sederhana, dan buku aktivitas.",
+       "Ukuran buku bervariasi disesuaikan dengan penggunaan untuk kanak-kanak, terutama bentuk bujur sangkar (square)."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat sederhana dan akrab (familiar) untuk pembaca jenjang A.",
+       "Diksi (pilihan kata) berupa kata umum terdiri atas kata dasar dan kata bentukan yang sering digunakan.",
+       "Terdapat 5–20 kosakata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan kombinasi fonem, suku kata, dan kata yang mudah dicerna/didekode oleh pembaca dini.",
+       "Menggunakan kata, frasa, klausa, atau kalimat tunggal."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Gambar dua dimensi (2D) atau tiga dimensi (3D).",
+       "Ilustrasi garis atau foto yang bercerita atau menggambarkan suatu tema/konsep yang sesuai.",
+       "Ilustrasi garis atau foto yang dapat memperkuat dan memperkaya teks.",
+       "Berwarna penuh (full color), kecuali untuk contrast book yang dapat menggunakan warna hitam putih.",
+       "Proporsi gambar lebih dominan dibandingkan teks.",
+       "Tidak menggunakan balon dialog/balon pikiran."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Maksimal 5 kata per kalimat.",
+       "Maksimal 3 kalimat per halaman.",
+       "Tebal antara 8–24 halaman.",
+       "Menggunakan fon tidak berkait (sanserif) berukuran minimal 24 pt dan spasi yang memadai.",
+       "Penempatan atau posisi teks konsisten pada setiap halaman."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": 5,
+     "sentences_per_page_max": 3,
+     "pages_min": 8,
+     "pages_max": 24,
+     "font": "sanserif",
+     "font_size_min_pt": 24,
+     "vocabulary_min": 5,
+     "vocabulary_max": 20,
+     "vocabulary_unit": "kosakata yang sering digunakan",
+     "illustration_share": "lebih dominan",
+     "dialogue_balloons": false
+    },
+    "label": "Pembaca Dini A",
+    "school_grades": null
+   },
+   {
+    "code": "B1",
+    "class": "B",
+    "order": 2,
+    "pages": [
+     21,
+     22,
+     23,
+     24
+    ],
+    "heading": "2. PEMBACA AWAL (JENJANG B)",
+    "subheading": "a. Pembaca Awal Jenjang B1",
+    "name": "Pembaca Awal",
+    "jenjang": "Jenjang B1",
+    "english": "Early/Beginning Reader",
+    "symbol": {
+     "printed": "Simbol Pembaca Awal B1 adalah lingkaran berwarna ungu dan kode B1.",
+     "shape": "lingkaran",
+     "colour": "ungu",
+     "text": "B1",
+     "cmyk": {
+      "c": 25,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "observed_fill": "#8c52ff",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 6,
+     "to": 8,
+     "printed": "adalah untuk usia 6–8 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini masih memerlukan perancah (scaffolding) yaitu keterlibatan aktif dan intensif pembaca mahir dalam aktivitas membaca.",
+     "Buku pada jenjang ini untuk mengembangkan kemampuan belajar membaca secara benar, memahami alur tulisan, dan mengenali lingkungan sekitar.",
+     "Buku pada jenjang ini digunakan sebagai media pembelajaran membaca secara eksplisit dan sistematis.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia 6–8 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Prosa/Fiksi, dan Nonfiksi.",
+       "Materi buku untuk jenjang B1 dapat mengangkat pengalaman keseharian, cerita rakyat/folklor (dongeng), cerita fantasi, dan konsep sederhana yang mengandung nilai-nilai, sikap, pengetahuan, dan keterampilan secara konkret sesuai dengan perkembangan dan minat anak (misalnya cerita jenaka, petualangan, puisi berima)."
+      ]
+     },
+     {
+      "component": "Bentuk, Jenis, dan Ukuran Buku",
+      "items": [
+       "Bentuk buku bervariasi, seperti buku kertas, buku munculan (pop-up book), dan buku buka-tutup (flap book).",
+       "Jenis buku bervariasi, seperti buku bergambar (picture book), buku konsep sederhana, dan buku aktivitas.",
+       "Ukuran buku bervariasi disesuaikan dengan penggunaan untuk anak."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat sederhana dan akrab (familiar) dengan pembaca jenjang B1.",
+       "Diksi (pilihan kata) berupa kata umum terdiri atas kata dasar dan kata bentukan yang sering digunakan.",
+       "Memuat 25–40 kosakata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan kombinasi fonem, suku kata, dan kata yang mudah dicerna/didekode oleh pembaca jenjang B1.",
+       "Menggunakan kata, frasa, klausa, kalimat tunggal, dan kalimat majemuk setara."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Gambar dua dimensi (2D) atau tiga dimensi (3D).",
+       "Ilustrasi garis atau foto yang bercerita atau secara kuat menggambarkan teks.",
+       "Berwarna penuh (full color).",
+       "Proporsi gambar lebih dominan dibandingkan teks.",
+       "Tidak menggunakan balon dialog/balon pikiran."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Maksimal 5 kalimat per halaman.",
+       "Maksimal 7 kata per kalimat.",
+       "Tebal 16–32 halaman.",
+       "Fon tidak berkait (sanserif) dengan ukuran minimal 20 pt dan spasi yang memadai.",
+       "Penempatan atau posisi teks konsisten pada setiap halaman."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": 7,
+     "sentences_per_page_max": 5,
+     "pages_min": 16,
+     "pages_max": 32,
+     "font": "sanserif",
+     "font_size_min_pt": 20,
+     "vocabulary_min": 25,
+     "vocabulary_max": 40,
+     "vocabulary_unit": "kosakata yang sering digunakan",
+     "illustration_share": "lebih dominan",
+     "dialogue_balloons": false
+    },
+    "label": "Pembaca Awal B1",
+    "school_grades": null
+   },
+   {
+    "code": "B2",
+    "class": "B",
+    "order": 3,
+    "pages": [
+     24,
+     25,
+     26,
+     27
+    ],
+    "subheading": "b. Pembaca Awal (Jenjang B2)",
+    "name": "Pembaca Awal",
+    "jenjang": "Jenjang B2",
+    "english": "Early/Beginning Reader",
+    "symbol": {
+     "printed": "Simbol Pembaca Awal B2 ditandai dengan lingkaran berwarna ungu dan kode B2.",
+     "shape": "lingkaran",
+     "colour": "ungu",
+     "text": "B2",
+     "cmyk": {
+      "c": 25,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "observed_fill": "#8c52ff",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 7,
+     "to": 9,
+     "printed": "adalah untuk usia 7–9 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini masih memerlukan perancah (scaffolding) yaitu keterlibatan aktif dan intensif pembaca mahir dalam membaca.",
+     "Buku pada jenjang ini untuk mengembangkan kemampuan belajar membaca secara benar, memahami alur tulisan, dan mengenali lingkungan sekitar.",
+     "Buku pada jenjang ini digunakan sebagai media pembelajaran membaca secara eksplisit dan sistematis.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia 7–9 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Prosa/Fiksi, dan Nonfiksi.",
+       "Materi buku untuk jenjang B2 dapat mengangkat tema pengalaman keseharian, cerita rakyat/folklor (dongeng), cerita sejarah, cerita fantasi, dan konsep lebih kompleks yang mengandung nilai-nilai, sikap, pengetahuan, dan keterampilan secara konkret sesuai dengan perkembangan dan minat anak (misalnya cerita jenaka, sastra anak, sejarah, cara kerja sesuatu)."
+      ]
+     },
+     {
+      "component": "Bentuk, Jenis, dan Ukuran Buku",
+      "items": [
+       "Bentuk buku bervariasi, seperti buku kertas, buku munculan (pop-up book), dan buku buka-tutup (flap book).",
+       "Jenis buku bervariasi, seperti buku bergambar (picture book), buku konsep sederhana, dan buku aktivitas.",
+       "Ukuran buku bervariasi disesuaikan dengan penggunaan untuk anak."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat sederhana dan akrab (familiar) dengan pembaca jenjang B2.",
+       "Diksi (pilihan kata) berupa kata umum dan kata khusus yang berhubungan dengan materi terdiri atas kata dasar dan kata bentukan.",
+       "Memuat 50–100 kata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan kombinasi fonem, suku kata, dan kata yang mudah dicerna/didekode oleh pembaca jenjang B2.",
+       "Menggunakan kata, frasa, klausa, kalimat tunggal, dan kalimat majemuk setara."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Gambar tiga dimensi (3D).",
+       "Ilustrasi garis atau foto yang bercerita atau secara kuat menggambarkan teks.",
+       "Berwarna penuh (full color).",
+       "Proporsi gambar lebih dominan dibandingkan teks.",
+       "Tidak menggunakan balon dialog/balon pikiran."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Maksimal 9 kata per kalimat.",
+       "Maksimal 7 kalimat per halaman.",
+       "Tebal 24–48 halaman.",
+       "Fon tidak berkait (sanserif) dengan ukuran minimal 18 pt dan spasi yang memadai.",
+       "Penempatan atau posisi teks di setiap halaman terstruktur dan mudah terbaca (keterbacaan tinggi)."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": 9,
+     "sentences_per_page_max": 7,
+     "pages_min": 24,
+     "pages_max": 48,
+     "font": "sanserif",
+     "font_size_min_pt": 18,
+     "vocabulary_min": 50,
+     "vocabulary_max": 100,
+     "vocabulary_unit": "kata yang sering digunakan",
+     "illustration_share": "lebih dominan",
+     "dialogue_balloons": false
+    },
+    "label": "Pembaca Awal B2",
+    "school_grades": null
+   },
+   {
+    "code": "B3",
+    "class": "B",
+    "order": 4,
+    "pages": [
+     27,
+     28,
+     29,
+     30,
+     31
+    ],
+    "subheading": "c. Pembaca Awal (Jenjang B3)",
+    "name": "Pembaca Awal",
+    "jenjang": "Jenjang B3",
+    "english": "Early/Beginning Reader",
+    "symbol": {
+     "printed": "Simbol Pembaca Awal B3 ditandai dengan lingkaran berwarna ungu dan kode B3.",
+     "shape": "lingkaran",
+     "colour": "ungu",
+     "text": "B3",
+     "cmyk": {
+      "c": 25,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "observed_fill": "#8c52ff",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 8,
+     "to": 10,
+     "printed": "adalah untuk usia 8–10 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini masih memerlukan perancah (scaffolding) yaitu keterlibatan aktif dan intensif pembaca mahir dalam membaca.",
+     "Buku pada jenjang ini untuk mengembangkan kemampuan belajar membaca secara benar, memahami alur tulisan, dan mengenali lingkungan sekitar.",
+     "Buku pada jenjang ini digunakan sebagai media pembelajaran membaca secara eksplisit dan sistematis.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia 8–10 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Drama, Prosa/Fiksi, dan Nonfiksi.",
+       "Materi buku untuk jenjang B3 dapat mengangkat tema pengalaman keseharian, cerita rakyat/folklor (dongeng), cerita sejarah, cerita fantasi, dan nonfiksi yang mengandung nilai-nilai, sikap, pengetahuan, serta keterampilan, baik secara konkret maupun abstrak sesuai dengan perkembangan dan minat anak (misalnya cerita jenaka, sejarah, cara kerja sesuatu, gejala alam)."
+      ]
+     },
+     {
+      "component": "Bentuk, Jenis, dan Ukuran Buku",
+      "items": [
+       "Bentuk buku bervariasi, seperti buku kertas, buku munculan (pop-up book), dan buku buka-tutup (flap book).",
+       "Jenis buku bervariasi, seperti buku berbab (chapter book), buku konsep yang lebih abstrak, dan buku aktivitas.",
+       "Ukuran buku bervariasi disesuaikan dengan penggunaan untuk pembaca jenjang B3."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat sederhana dan akrab (familiar) dengan pembaca jenjang B3.",
+       "Diksi (pilihan kata) berupa kata umum dan kata khusus yang berhubungan dengan materi terdiri atas kata dasar dan kata bentukan.",
+       "Memuat 100–200 kata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan kombinasi fonem, suku kata, dan kata yang mudah dicerna/didekode oleh pembaca jenjang B3.",
+       "Menggunakan kata, frasa, klausa, kalimat tunggal, kalimat majemuk, dan paragraf sederhana.",
+       "Dapat menggunakan dialog/percakapan."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Gambar tiga dimensi (3D).",
+       "Ilustrasi garis atau foto yang bercerita atau secara kuat menggambarkan teks.",
+       "Berwarna penuh (full color).",
+       "Proporsi gambar seimbang atau lebih kecil dibandingkan teks.",
+       "Ilustrasi menggambarkan tokoh (karakter) dan latar (tempat dan suasana).",
+       "Tidak menggunakan balon dialog/balon pikiran."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Maksimal 12 kata per kalimat.",
+       "Maksimal 3 paragraf per halaman (maksimal 3 kalimat per paragraf).",
+       "Tebal 32–48 halaman.",
+       "Fon tidak berkait (sanserif) dengan ukuran minimal 16 pt dan spasi yang memadai.",
+       "Penempatan kalimat dan paragraf di setiap halaman terstruktur dan mudah terbaca (keterbacaan tinggi)."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": 12,
+     "paragraphs_per_page_max": 3,
+     "sentences_per_paragraph_max": 3,
+     "pages_min": 32,
+     "pages_max": 48,
+     "font": "sanserif",
+     "font_size_min_pt": 16,
+     "vocabulary_min": 100,
+     "vocabulary_max": 200,
+     "vocabulary_unit": "kata yang sering digunakan",
+     "illustration_share": "seimbang atau lebih kecil",
+     "dialogue_balloons": false
+    },
+    "label": "Pembaca Awal B3",
+    "school_grades": null
+   },
+   {
+    "code": "C",
+    "class": "C",
+    "order": 5,
+    "pages": [
+     32,
+     33,
+     34,
+     35
+    ],
+    "heading": "3. Pembaca Semenjana (Jenjang C)",
+    "name": "Pembaca Semenjana",
+    "jenjang": "Jenjang C",
+    "english": "Intermediate Reader",
+    "symbol": {
+     "printed": "Simbol Pembaca Semenjana ditandai dengan lingkaran berwarna biru dan kode C.",
+     "shape": "lingkaran",
+     "colour": "biru",
+     "text": "C",
+     "cmyk": {
+      "c": 100,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "observed_fill": "#0621a0",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 10,
+     "to": 13,
+     "printed": "adalah untuk usia 10–13 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini untuk mengembangkan kemampuan berpikir logis, menguasai ilmu pengetahuan umum, dan belajar secara mandiri.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia 10–13 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk anak-anak dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Drama, Prosa/Fiksi, dan Nonfiksi.",
+       "Materi buku untuk jenjang C dapat mengangkat tema lebih kompleks berupa cerita keseharian, cerita rakyat/folklor, cerita sejarah, cerita fantasi, kisah hidup (autobiografi, biografi, memoar), serta karya nonfiksi yang mengandung nilai-nilai, sikap, pengetahuan, dan keterampilan, baik secara konkret maupun abstrak yang sesuai dengan perkembangan dan minat anak pembaca jenjang C."
+      ]
+     },
+     {
+      "component": "Jenis dan Ukuran Buku",
+      "items": [
+       "Jenis buku bervariasi, seperti buku berbab (chapter book), novel awal (first novel), buku sejarah (biografi, autobiografi), buku aktivitas, buku referensi (kamus, ensiklopedia), komik, dan buku konsep yang sesuai dengan tahap perkembangan pembaca jenjang C.",
+       "Ukuran buku standar (A3, A4, A5, B5) dan variasi ukuran lainnya yang disesuaikan dengan penggunaan untuk pembaca jenjang C."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat sederhana dan akrab (familiar) dengan pembaca jenjang C.",
+       "Diksi (pilihan kata) berupa kata umum dan kata khusus yang berhubungan dengan materi terdiri atas kata dasar dan kata bentukan.",
+       "Memuat lebih dari 300 kata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Maksimal 12 kata per kalimat.",
+       "Maksimal 4 paragraf per halaman (maksimal 5 kalimat per paragraf).",
+       "Menggunakan variasi kalimat tunggal dan kalimat majemuk.",
+       "Menggunakan variasi penyajian paragraf (narasi, deskripsi, eksposisi, argumentasi, dan persuasi) dan bentuk paragraf (deduktif dan induktif)."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Ilustrasi garis, fotografi, atau infografik yang mendukung teks.",
+       "Berwarna hitam putih, dua warna (duotone), atau berwarna penuh (fullcolor).",
+       "Dapat menggunakan balon dialog/balon pikiran."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Ketebalan disesuaikan dengan materi.",
+       "Fon tidak berkait (sanserif), berkait (serif), dan dekoratif dengan ukuran yang disesuaikan penggunaannya."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": 12,
+     "paragraphs_per_page_max": 4,
+     "sentences_per_paragraph_max": 5,
+     "pages_min": null,
+     "pages_max": null,
+     "pages_printed": "Ketebalan disesuaikan dengan materi.",
+     "font": "sanserif, serif, dekoratif",
+     "font_size_min_pt": null,
+     "vocabulary_min": 301,
+     "vocabulary_printed": "lebih dari 300",
+     "vocabulary_unit": "kata yang sering digunakan",
+     "illustration_share": null,
+     "dialogue_balloons": true
+    },
+    "label": "Pembaca Semenjana C",
+    "school_grades": null
+   },
+   {
+    "code": "D",
+    "class": "D",
+    "order": 6,
+    "pages": [
+     36,
+     37,
+     38
+    ],
+    "heading": "4. Pembaca Madya (Jenjang D)",
+    "name": "Pembaca Madya",
+    "jenjang": "Jenjang D",
+    "english": "Advanced Reader",
+    "symbol": {
+     "printed": "Simbol pembaca madya D ditandai dengan segitiga berwarna hijau dan kode D.",
+     "shape": "segitiga",
+     "colour": "hijau",
+     "text": "D",
+     "cmyk": {
+      "c": 100,
+      "m": 0,
+      "y": 100,
+      "k": 50
+     },
+     "observed_fill": "#008037",
+     "observed_letter": "#ffffff",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 13,
+     "to": 15,
+     "printed": "adalah untuk usia 13–15 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk remaja dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini untuk mengembangkan penguasaan konsep dasar keilmuan, menguatkan minat dan bakat, serta mengembangkan wawasan dan kesadaran tentang kehidupan berorganisasi dan bermasyarakat.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia 13–15 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk remaja dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Drama, Prosa/Fiksi, dan Nonfiksi.",
+       "Materi buku ini dapat mengangkat tema lebih kompleks berupa cerita realistis, cerita rakyat/folklor, cerita sejarah, cerita fantasi, sastra remaja, kisah hidup (autobiografi, biografi, memoar), dan karya nonfiksi yang mengandung nilai-nilai, sikap, pengetahuan, serta keterampilan khas untuk jenjang D, baik secara konkret maupun abstrak yang sesuai dengan perkembangan dan minat pembaca jenjang D."
+      ]
+     },
+     {
+      "component": "Jenis dan Ukuran Buku",
+      "items": [
+       "Jenis buku bervariasi, seperti antologi puisi, antologi drama, antologi cerpen, novel, komik, kamus, ensiklopedia, buku how to, dan buku lainnya yang sesuai dengan perkembangan psikologi pembaca jenjang D.",
+       "Ukuran buku standar (A4, A5, A6, B5) dan variasi ukuran lainnya yang disesuaikan dengan penggunaan untuk pembaca jenjang D."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat akrab (familiar) untuk pembaca jenjang D.",
+       "Diksi (pilihan kata) berupa kata umum dan kata khusus yang lebih kompleks, termasuk kata serapan dari bahasa asing dan bahasa daerah.",
+       "Memuat lebih dari 600 kata."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan variasi paragraf berdasarkan bentuk (deduktif, induktif, ineraktif, campuran, naratif) dan berdasarkan penyajian (narasi, deskripsi, eksposisi, argumentasi, dan persuasi).",
+       "Menggunakan variasi kalimat tunggal dan kalimat majemuk."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Ilustrasi garis, fotografi, diagram/grafik, atau infografik yang mendukung teks.",
+       "Berwarna hitam putih, dua warna (duotone), atau berwarna penuh (fullcolor)."
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Ketebalan disesuaikan dengan materi.",
+       "Fon tidak berkait (sanserif), berkait (serif), dan dekoratif dengan ukuran yang disesuaikan penggunaannya."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": null,
+     "pages_min": null,
+     "pages_max": null,
+     "pages_printed": "Ketebalan disesuaikan dengan materi.",
+     "font": "sanserif, serif, dekoratif",
+     "font_size_min_pt": null,
+     "vocabulary_min": 601,
+     "vocabulary_printed": "lebih dari 600",
+     "vocabulary_unit": "kata",
+     "illustration_share": null,
+     "dialogue_balloons": null
+    },
+    "label": "Pembaca Madya D",
+    "school_grades": null
+   },
+   {
+    "code": "E",
+    "class": "E",
+    "order": 7,
+    "pages": [
+     39,
+     40,
+     41,
+     42,
+     43
+    ],
+    "heading": "5. Pembaca Mahir (Jenjang E)",
+    "name": "Pembaca Mahir",
+    "jenjang": "Jenjang E",
+    "english": "Skilled Reader",
+    "symbol": {
+     "printed": "Simbol pembaca mahir ditandai dengan segi empat berwarna kuning dan kode E.",
+     "shape": "segi empat",
+     "colour": "kuning",
+     "text": "E",
+     "cmyk": {
+      "c": 0,
+      "m": 0,
+      "y": 100,
+      "k": 0
+     },
+     "observed_fill": "#ffde59",
+     "observed_letter": "#000000",
+     "placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran."
+    },
+    "age": {
+     "from": 16,
+     "from_exclusive": true,
+     "to": null,
+     "printed": "adalah untuk usia lebih dari 16 tahun"
+    },
+    "caveat": "meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk pembaca dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama.",
+    "karakteristik": [
+     "Buku pada jenjang ini untuk mengembangkan keilmuan lanjutan, menguatkan minat dan bakat, meningkatkan kemampuan menganalisis, serta mengembangkan wawasan dan kesadaran tentang kehidupan berorganisasi dan bermasyarakat.",
+     "Perkiraan kesetaraan (approximate grade) pada jenjang ini adalah untuk usia lebih dari 16 tahun meskipun pendekatan kesetaraan ini tidak selalu dapat digunakan, terutama untuk pembaca dengan kemampuan membaca lebih rendah atau lebih tinggi pada usia yang sama."
+    ],
+    "components": [
+     {
+      "component": "Materi (Konten)",
+      "items": [
+       "Genre: Puisi, Drama, Prosa/Fiksi, dan Nonfiksi",
+       "Materi buku untuk jenjang E dapat mengangkat tema lebih kompleks berupa cerita keseharian, cerita rakyat/folklor, cerita sejarah, cerita fantasi, sastra remaja, kisah hidup (autobiografi, biografi, memoar), dan karya nonfiksi yang mengandung nilai-nilai, sikap, pengetahuan, serta keterampilan khas untuk pembaca jenjang E, baik secara konkret maupun abstrak yang sesuai dengan perkembangan dan minat pembaca jenjang E."
+      ]
+     },
+     {
+      "component": "Jenis dan Ukuran Buku",
+      "items": [
+       "Jenis buku bervariasi, seperti antologi puisi, antologi drama, antologi cerpen, novel, komik, sastra kanon, kamus, ensiklopedia, buku how to, dan buku lainnya yang sesuai dengan perkembangan psikologi pembaca jenjang E.",
+       "Ukuran buku standar (A4, A5, A6, B5) dan variasi ukuran lainnya yang disesuaikan dengan penggunaan untuk pembaca jenjang E."
+      ]
+     },
+     {
+      "component": "Kosakata",
+      "items": [
+       "Bersifat akrab (familiar) untuk pembaca jenjang E.",
+       "Diksi (pilihan kata) berupa kata umum dan kata khusus bidang keilmuan, termasuk penggunaan kata serapan dan kata asing (bahasa daerah/bahasa asing).",
+       "Memuat lebih dari 900 kata yang sering digunakan."
+      ]
+     },
+     {
+      "component": "Struktur Bahasa",
+      "items": [
+       "Menggunakan variasi paragraf berdasarkan bentuk (deduktif, induktif, ineraktif, campuran, naratif) dan berdasarkan penyajian (narasi, deskripsi, eksposisi, argumentasi, dan persuasi).",
+       "Menggunakan variasi kalimat tunggal dan kalimat majemuk."
+      ]
+     },
+     {
+      "component": "Gambar",
+      "items": [
+       "Ilustrasi garis, fotografi, diagram/grafik, atau infografik yang mendukung teks.",
+       "Berwarna hitam putih, dua warna (duotone), dan berwarna penuh (fullcolor)"
+      ]
+     },
+     {
+      "component": "Panjang dan Format",
+      "items": [
+       "Ketebalan disesuaikan dengan materi.",
+       "Fon tidak berkait (sanserif), berkait (serif), dan dekoratif dengan ukuran yang disesuaikan penggunaannya."
+      ]
+     }
+    ],
+    "limits": {
+     "words_per_sentence_max": null,
+     "pages_min": null,
+     "pages_max": null,
+     "pages_printed": "Ketebalan disesuaikan dengan materi.",
+     "font": "sanserif, serif, dekoratif",
+     "font_size_min_pt": null,
+     "vocabulary_min": 901,
+     "vocabulary_printed": "lebih dari 900",
+     "vocabulary_unit": "kata yang sering digunakan",
+     "illustration_share": null,
+     "dialogue_balloons": null
+    },
+    "label": "Pembaca Mahir E",
+    "school_grades": null
+   }
+  ],
+  "limits_note": "Numbers parsed from the printed items of each level's components (the printed text is the source; where the matrix gives none, the field is null). 'lebih dari N' is stored as N + 1 with the printed words. The age of E 'lebih dari 16 tahun' is stored as from 16 (exclusive) with no upper bound. The level of a book is decided by holistic expert judgment (Lampiran D.2), not by these numbers alone.",
+  "school_grades": {
+   "printed": "Tingkatan kemampuan membaca tersebut dapat dihubungkan dengan jenjang pendidikan (program pendidikan, satuan pendidikan, dan pendidikan tinggi) sebagai penyetaraan.",
+   "table": null,
+   "note": "The regulation gives no school grade or school level per reading level, only the approximate ages (levels[].age) with the caveat that they do not always apply. Apps must not derive grades from it."
+  },
+  "language": {
+   "unsur_bahasa": "Unsur bahasa dibagi atas lima hal, yaitu diksi (pilihan kata), tata tulis/tata aksara (ejaan), tata bentuk, tata kalimat, dan tata paragraf.",
+   "diksi": "Pengenalan kosakata kepada anak, terutama pada jenjang pembaca dini, pembaca awal, dan pembaca madya harus memperhatikan pilihan kata yang akrab (familiar) atau sering digunakan oleh anak-anak.",
+   "ramah_cerna": "Di dalam buku ramah cerna, kata-kata tersebut dapat ditandai dengan adanya korespondensi (hubungan) antara kata dan huruf/bunyi secara teratur. Artinya, terdapat penggunaan kata yang mudah dilafalkan dan berulang. Selain itu, terdapat pula korespondensi antara teks yang disajikan dan gambar.",
+   "progression_intro": "Buku untuk pembaca secara berjenjang dapat mengenalkan tata tulis/tata aksara yang standar, yaitu",
+   "progression": [
+    "kata dasar → kata bentukan (berimbuhan);",
+    "kata → kelompok kata (frasa);",
+    "kata umum → kata khusus;",
+    "kata → klausa → kalimat; dan",
+    "kalimat tunggal → kalimat majemuk → kalimat majemuk bertingkat."
+   ],
+   "ejaan_baku": "Di dalam buku nonteks yang bukan merupakan buku teks untuk pembelajaran bahasa sudah dapat digunakan ejaan baku sesuai dengan tingkat perkembangan pembaca.",
+   "spelling_by_class": [
+    {
+     "class": "A",
+     "label": "Pembaca Dini (A)",
+     "jenis_kata": [
+      "Kata dasar dan kata bentukan",
+      "Kata umum",
+      "Tidak ada kata khusus"
+     ],
+     "tanda_baca": [
+      "Tanda titik",
+      "Tanda koma",
+      "Tanda tanya",
+      "Tanda seru"
+     ],
+     "huruf_kapital": [
+      "Awal kalimat",
+      "Nama diri"
+     ],
+     "kalimat": [
+      "Hanya klausa atau kalimat tunggal"
+     ],
+     "paragraf": [
+      "Belum ada paragraf"
+     ]
+    },
+    {
+     "class": "B",
+     "label": "Pembaca Awal (B)",
+     "jenis_kata": [
+      "Kata dasar dan kata bentukan",
+      "Kata umum dan kata khusus",
+      "Kelompok kata (frasa)"
+     ],
+     "tanda_baca": [
+      "Tanda titik",
+      "Tanda koma",
+      "Tanda tanya",
+      "Tanda seru",
+      "Tanda kutip"
+     ],
+     "huruf_kapital": [
+      "Awal kalimat",
+      "Nama diri"
+     ],
+     "kalimat": [
+      "Kalimat tunggal",
+      "Kalimat majemuk setara pada jenjang B2"
+     ],
+     "paragraf": [
+      "Belum ada paragraf pada jenjang B1 dan B2",
+      "Sudah menggunakan paragraf sederhana pada jenjang B3"
+     ]
+    },
+    {
+     "class": "C",
+     "label": "Pembaca Semenjana (C)",
+     "jenis_kata": [
+      "Kata dasar dan kata bentukan",
+      "Kata umum dan kata khusus",
+      "Kelompok kata (frasa)"
+     ],
+     "tanda_baca": [
+      "Semua tanda baca."
+     ],
+     "huruf_kapital": [
+      "Semua kata yang menggunakan huruf kapital"
+     ],
+     "kalimat": [
+      "Kalimat tunggal",
+      "Kalimat majemuk setara"
+     ],
+     "paragraf": [
+      "Sudah menggunakan berbagai variasi paragraf"
+     ]
+    },
+    {
+     "class": "D",
+     "label": "Pembaca Madya (D)",
+     "jenis_kata": [
+      "Kata dasar dan kata bentukan",
+      "Kata umum dan kata khusus"
+     ],
+     "tanda_baca": [
+      "Semua tanda baca."
+     ],
+     "huruf_kapital": [
+      "Semua kata yang menggunakan huruf kapital"
+     ],
+     "kalimat": [
+      "Kalimat tunggal",
+      "Kalimat majemuk setara",
+      "Kalimat majemuk bertingkat"
+     ],
+     "paragraf": [
+      "Sudah menggunakan berbagai variasi paragraf"
+     ]
+    },
+    {
+     "class": "E",
+     "label": "Pembaca Mahir €",
+     "label_meant": "Pembaca Mahir (E)",
+     "jenis_kata": [
+      "Kata dasar dan kata bentukan",
+      "Kata umum dan kata khusus bidang keilmuan",
+      "Kelompok kata (frasa)"
+     ],
+     "tanda_baca": [
+      "Semua tanda baca."
+     ],
+     "huruf_kapital": [
+      "Semua kata yang menggunakan huruf kapital"
+     ],
+     "kalimat": [
+      "Kalimat tunggal",
+      "Kalimat majemuk setara",
+      "Kalimat majemuk bertingkat"
+     ],
+     "paragraf": [
+      "Sudah menggunakan berbagai variasi paragraf"
+     ]
+    }
+   ]
+  },
+  "label": {
+   "pasal_5": "Setiap jenjang perbukuan sebagaimana dimaksud dalam Pasal 4 digambarkan dengan simbol untuk ditampilkan pada kover setiap Buku yang diterbitkan.",
+   "placement": "Label perjenjangan ditempatkan pada kover depan buku dengan posisi yang fleksibel di antara judul, gambar, dan logo penerbit.",
+   "size": "Ukuran label perjenjangan dapat disesuaikan dengan ukuran buku dengan dimensi minimal 1 cm.",
+   "size_min_cm": 1,
+   "matrix_placement": "Simbol diletakkan di kover depan dengan posisi yang disesuaikan agar mudah dikenali pembaca sasaran.",
+   "table": "Tabel 4 Penggunaan Label Perjenjangan",
+   "colour_standard": [
+    {
+     "label_shown": "A",
+     "classes": [
+      "A"
+     ],
+     "cmyk": {
+      "c": 0,
+      "m": 100,
+      "y": 100,
+      "k": 0
+     },
+     "printed": "C = 0 M = 100 Y = 100 K = 0",
+     "page": 45
+    },
+    {
+     "label_shown": "B1",
+     "classes": [
+      "B"
+     ],
+     "cmyk": {
+      "c": 25,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "printed": "C = 25 M = 100 Y = 0 K = 0",
+     "page": 46
+    },
+    {
+     "label_shown": "C",
+     "classes": [
+      "C"
+     ],
+     "cmyk": {
+      "c": 100,
+      "m": 100,
+      "y": 0,
+      "k": 0
+     },
+     "printed": "C = 100 M = 100 Y = 0 K = 0",
+     "page": 46
+    },
+    {
+     "label_shown": "D",
+     "classes": [
+      "D"
+     ],
+     "cmyk": {
+      "c": 100,
+      "m": 0,
+      "y": 100,
+      "k": 50
+     },
+     "printed": "C = 100 M = 0 Y = 100 K = 50",
+     "page": 46
+    },
+    {
+     "label_shown": "E",
+     "classes": [
+      "E"
+     ],
+     "cmyk": {
+      "c": 0,
+      "m": 0,
+      "y": 100,
+      "k": 0
+     },
+     "printed": "C = 0 M = 0 Y = 100 K = 0",
+     "page": 46
+    }
+   ],
+   "colour_standard_note": "Tabel 4 shows five labels (A, B1, C, D, E) as pictures with their 'Standar Warna'; the label shown in each row was read on the picture. B2 and B3 have no row: the matrix gives them the same purple circle as B1, so the B1 colour applies to them.",
+   "observed_in_pdf_images": {
+    "note": "Colours of the embedded symbol pictures (not printed as text, read from the pictures): fill and letter colour. For screens only; the printed CMYK is the standard.",
+    "levels": {
+     "A": {
+      "fill": "#ff1616",
+      "letter": "#ffffff"
+     },
+     "B": {
+      "fill": "#8c52ff",
+      "letter": "#ffffff"
+     },
+     "C": {
+      "fill": "#0621a0",
+      "letter": "#ffffff"
+     },
+     "D": {
+      "fill": "#008037",
+      "letter": "#ffffff"
+     },
+     "E": {
+      "fill": "#ffde59",
+      "letter": "#000000"
+     }
+    }
+   },
+   "draw_your_own": "Apps draw the symbol from this description (shape, colour, code); the official pictures are not copied into Fondasi."
+  },
+  "assessment": {
+   "who_assigns_level": null,
+   "note": "The regulation names no body that assigns or checks a book's level. Pasal 5 makes the symbol part of the cover of every published book; Pasal 2 makes the guideline the reference for writing and publishing, assessing (penilaian), providing and using books; the closing lets Pusat Perbukuan write technical guidelines. For the books the ministry approves, its decisions list the level per title (column 'JENJANG BUKU', e.g. Kepmendikdasmen 006/H/P/2025). For a library app: record the level printed on the cover; a book without a symbol has no official level.",
+   "tujuan": [
+    "pemerolehan naskah dan penerbitan buku bermutu sesuai dengan pembaca sasaran;",
+    "penilaian buku pendidikan atau penilaian buku secara umum;",
+    "penyediaan buku; dan",
+    "penggunaan buku."
+   ],
+   "method": "Buku bacaan berjenjang menggunakan prosedur penilaian ahli kualitatif dengan pedoman standar yang jelas.",
+   "ordinal": "Jenjang buku diidentifikasi dengan urutan numerik atau alfabet dari yang mudah ke yang lebih sulit, bukan dengan label jenjang kelas.",
+   "penutup": "Pedoman ini bersifat dinamis dan terbuka untuk penyempurnaan agar dapat disesuaikan dengan berbagai kebutuhan. Pusat Perbukuan dapat menyusun petunjuk teknis yang memerinci lebih lanjut mengenai indikator-indikator perjenjangan/peruntukan buku berdasarkan jenis buku dan/atau bidang keilmuan."
+  },
+  "parent_act": {
+   "doc": "p22",
+   "passages": [
+    {
+     "where": "Pasal 10 ayat (3)",
+     "page": 8,
+     "text": "Kelayakan penggunaan bahasa yang tepat dan komunikatif sesuai dengan tingkat penguasaan bahasa peserta didik sebagaimana dimaksud pada ayat (1) huruf b meliputi tingkat kesederhanaan atau tingkat kerumitan bahasa sesuai dengan kemampuan berbahasa peserta didik dan perjenjangan Buku."
+    },
+    {
+     "where": "Lampiran, Bagian Kover, kover depan",
+     "page": 71,
+     "text": "Kover depan sekurang-kurangnya memuat informasi nama penulis, judul buku (judul utama dan subjudul), dan logo perjenjangan buku (untuk buku pendidikan)."
+    },
+    {
+     "where": "Lampiran, Bagian Kover, kover belakang (g)",
+     "page": 72,
+     "text": "Kover belakang dapat memuat informasi berikut ini:",
+     "item": "perjenjangan buku; dan"
+    }
+   ]
+  }
+ },
+ "status": {
+  "checked": "2026-11-30",
+  "current": "k225",
+  "finding": "Kepmendikdasmen 225/2026 (2026-07-15) is the current guideline: a newer act of the Minister on the same subject, with new levels A1/A2, new ages, new symbol colours and new criteria. It does not revoke or name Perkabadan BSKAP 030/P/2022, and the ministry's SIBI portal still lists both as valid (isvalid 1). No other act on book levelling after 2026-07-15 was found. Not exhaustive: jdih.kemendikdasmen.go.id and peraturan.go.id do not answer from the build environment.",
+  "practice": "Books published under 030/P/2022 carry its symbols (A, B1-B3, C, D, E with the 2022 colours); books published after 2026-07-15 carry the 2026 symbols (A1, A2, B1-B3, C, D, E). A library holds both: `previous` keeps the 2022 scheme and `mapping` relates the two.",
+  "evidence": [
+   {
+    "title": "SIBI Kebijakan post 552 (225/2026) and post 405 (030/P/2022)",
+    "url": "https://api.buku.kemendikdasmen.go.id/api/post/552",
+    "seen": "2026-11-30",
+    "uses": "both listed, isvalid 1, linking the PDFs on static.sc.cloudapp.web.id"
+   },
+   {
+    "title": "Keputusan Menteri Pendidikan Dasar dan Menengah Nomor 006/H/P/2025 tentang Buku Nonteks pada Pendidikan Dasar yang Memenuhi Syarat Kelayakan untuk Digunakan sebagai Buku Pengayaan dalam Mendukung Proses Pembelajaran",
+    "date": "2025-06-25",
+    "url": "https://static.sc.cloudapp.web.id/content/undang-undang/SK_No_006_H_P_2025.pdf",
+    "sha256": "c348a95d0d142b6e4c0593b56fc2e59772959da5edbb3e669c58da6497cc7325",
+    "bytes": 1322079,
+    "uses": "lists approved books with a 'JENJANG BUKU' column such as 'Pembaca Awal (B2)' (the 2022 scheme in use before 225/2026)"
+   },
+   {
+    "title": "SIBI catalogue (buku.kemendikdasmen.go.id, bundle /static/js/main.981bafe7.js)",
+    "seen": "2026-11-30",
+    "uses": "filters level_A, level_B1 … level_E ('Pembaca Dini A' … 'Pembaca Mahir E', the 2022 scheme); no A1/A2 filter yet"
+   }
+  ],
+  "not_reachable": [
+   "jdih.kemendikdasmen.go.id",
+   "peraturan.go.id",
+   "static.buku.kemdikbud.go.id"
+  ]
+ },
+ "documents": {
+  "k225": {
+   "title": "Keputusan Menteri Pendidikan Dasar dan Menengah Republik Indonesia Nomor 225 Tahun 2026 tentang Pedoman Perjenjangan Buku",
+   "number": "225 Tahun 2026",
+   "date": "2026-07-15",
+   "date_printed": "Ditetapkan di Jakarta pada tanggal 15 Juli 2026",
+   "file": "Kepmendikdasmen_No_225_Tahun_2026.pdf",
+   "url": "https://static.sc.cloudapp.web.id/content/undang-undang/Kepmendikdasmen_No_225_Tahun_2026.pdf",
+   "url_published": "SIBI (buku.kemendikdasmen.go.id), Kebijakan: post 552 'Pedoman Perjenjangan Buku', sk_number 'Nomor 225 Tahun 2026', published 2026-07-23, isvalid 1 (https://api.buku.kemendikdasmen.go.id/api/post/552)",
+   "sha256": "62da01d40482177daa6959bb3c038ccdd3b04dfc3cb7d1f02cd73ac9786f10d0",
+   "bytes": 8131467,
+   "pages": 84,
+   "text": "scan (SALINAN, Biro Hukum) with an OCR layer; read on the page images",
+   "kept_in_sources": true
+  },
+  "perkabadan": {
+   "title": "Peraturan Kepala Badan Standar, Kurikulum, dan Asesmen Pendidikan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 030/P/2022 tentang Pedoman Perjenjangan Buku",
+   "number": "030/P/2022",
+   "date": "2022-06-02",
+   "date_printed": "Ditetapkan di Jakarta Pada tanggal 2 Juni 2022",
+   "file": "Perkabadan_BSKAP_No_030_P_2022_Pedoman_Perjenjangan_Buku.pdf",
+   "url": "https://static.sc.cloudapp.web.id/content/undang-undang/No_030_P_2022.pdf",
+   "mirrors": [
+    "https://static.sc.cloudapp.web.id/content/undang-undang/SK%20030_P_2022%20Salinan%20Peraturan%20Kabadan%20tentang%20Pedoman%20Perjenjangan%20Buku.pdf",
+    "https://static-sc.cloudapp.web.id/content/undang-undang/No_030_P_2022.pdf"
+   ],
+   "url_ministry": "https://static.buku.kemdikbud.go.id/content/undang-undang/No_030_P_2022.pdf (the Pusat Perbukuan host this CDN serves; not reachable from the build environment, 2026-11-30)",
+   "sha256": "d601fecdaae03d5a925abad6d0a3a449d551d61f27810b28486bc6b34f69c2d2",
+   "bytes": 659268,
+   "pages": 49,
+   "url_published": "SIBI (buku.kemendikdasmen.go.id), Kebijakan: post 405 'Pedoman Perjenjangan Buku', sk_number '030/P/2022', published 2024-08-13, isvalid 1 (https://api.buku.kemendikdasmen.go.id/api/post/405)",
+   "text": "text layer (Word 2019); PDF pages 4 and 49 are scans without text",
+   "kept_in_sources": true
+  },
+  "p22": {
+   "title": "Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 22 Tahun 2022 tentang Standar Mutu Buku, Standar Proses dan Kaidah Pemerolehan Naskah, serta Standar Proses dan Kaidah Penerbitan Buku (Berita Negara Republik Indonesia Tahun 2022 Nomor 527)",
+   "number": "22 Tahun 2022",
+   "date": "2022-05-10",
+   "date_printed": "Ditetapkan di Jakarta pada tanggal 10 Mei 2022; diundangkan 25 Mei 2022",
+   "file": "PERMENDIKBUDRISTEK NOMOR 22 TAHUN 2022.pdf",
+   "url": "https://static.sc.cloudapp.web.id/content/undang-undang/PERMENDIKBUDRISTEK%20NOMOR%2022%20TAHUN%202022.pdf",
+   "url_ministry": "https://static.buku.kemdikbud.go.id/content/undang-undang/PERMENDIKBUDRISTEK%20NOMOR%2022%20TAHUN%202022.pdf",
+   "sha256": "671e486fd3f645c3af16993285277a2d942d1520146800d54f51ec882146a64a",
+   "bytes": 25915418,
+   "pages": 87,
+   "text": "scan with OCR layer",
+   "kept_in_sources": false
+  }
+ },
+ "errata": [
+  {
+   "doc": "perkabadan",
+   "page": 45,
+   "printed": "Pembaca Mahir €",
+   "reason": "Tabel 3 row label prints the euro sign for '(E)' (an autocorrect of '(E)'); the other rows print '(A)' to '(D)'. Kept as printed in spelling_by_class[].label, meant value in label_meant.",
+   "status": "resolved: Pembaca Mahir (E)"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 38,
+   "printed": "ineraktif",
+   "reason": "Struktur Bahasa of D (and E, PDF page 41) lists paragraph forms 'deduktif, induktif, ineraktif, campuran, naratif'; 'ineraktif' is not a word. Probably 'ineratif' (main idea in the middle), possibly 'interaktif'.",
+   "status": "unresolved: kept as printed"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "printed": "Setiap jenjang perbukuan",
+   "reason": "Pasal 5 says 'jenjang perbukuan' for the levels of Pasal 4 (elsewhere 'jenjang pembaca' / 'perjenjangan buku'). The meaning is clear from the reference to Pasal 4. Read on the page image.",
+   "status": "resolved: the levels of Pasal 4"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 43,
+   "printed": "terutama pada jenjang pembaca dini, pembaca awal, dan pembaca madya",
+   "reason": "F.1 Diksi lists Dini, Awal and Madya and skips Semenjana, which lies between Awal and Madya.",
+   "status": "unresolved: kept as printed"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 39,
+   "printed": "adalah untuk usia lebih dari 16 tahun",
+   "reason": "Age gap in 2022: D is 13–15 tahun, E 'lebih dari 16 tahun', so age 16 falls in no level (closed in 2026: D 12–15, E 15 tahun ke atas). All ages are approximate.",
+   "status": "unresolved: kept as printed"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 19,
+   "printed": "Terdapat 5–20 kosakata yang sering digunakan.",
+   "reason": "Vocabulary ranges leave gaps between 2022 levels (A 5–20, B1 25–40, B2 50–100, B3 100–200, C more than 300, D more than 600, E more than 900) and change unit ('kosakata' for A and B1, 'kata' from B2).",
+   "status": "unresolved: kept as printed"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 45,
+   "printed": "a. Kata dasar dan kata bentukan b. Kata umum dan kata khusus",
+   "reason": "Tabel 3: Jenis Kata of Madya (D) has no 'c. Kelompok kata (frasa)', which C and E both have.",
+   "status": "unresolved: kept as printed"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 47,
+   "printed": "H. Penutup",
+   "reason": "Lampiran page 43 (PDF page 47) has no printed page number.",
+   "status": "resolved: cosmetic"
+  },
+  {
+   "doc": "k225",
+   "page": 15,
+   "printed": "menggunakan maksimal 6 kalimat dalam 1 yang disusun sebagai baris",
+   "reason": "B1 Format Teks b: the unit after 'dalam 1' is missing (A1 and A2 print 'dalam 1 halaman').",
+   "status": "unresolved: probably '1 halaman' (stored as sentences_per_page_max 6)"
+  },
+  {
+   "doc": "k225",
+   "page": 23,
+   "printed": "buku berbab), buku multiteks",
+   "reason": "B3 Bentuk b prints a closing parenthesis without an opening one (read on the page image).",
+   "status": "resolved: cosmetic"
+  },
+  {
+   "doc": "k225",
+   "page": 70,
+   "printed": "lebih dari lima kata",
+   "reason": "Teknik Lima Jari: the text says a book is too hard with 'lebih dari lima' unreadable words (6 or more), the interpretation list says '≥5 jari' (5 or more); with 2–4 'tepat', 5 fingers is 'terlalu sulit' only by the list.",
+   "status": "unresolved: the list (≥5) is stored as the rule"
+  },
+  {
+   "doc": "k225",
+   "page": 13,
+   "printed": "Peruntukan usia: 6–8 tahun.",
+   "reason": "Ages overlap at the borders in 2026 (A1 0–3 / A2 3–7, A2 3–7 / B1 6–8, B1 6–8 / B2 7–9, B2 7–9 / B3 8–11, B3 8–11 / C 10–13, C 10–13 / D 12–15, D 12–15 / E 15+): an age fits up to two levels.",
+   "status": "kept: ages are predictive only (use.age_is_predictive)"
+  }
+ ],
+ "conflicts": [
+  {
+   "topic": "two acts on the same subject",
+   "values": "Perkabadan BSKAP 030/P/2022 (A-E) and Kepmendikdasmen 225/2026 (A1-E): the newer act does not revoke the older; SIBI lists both as valid.",
+   "kept": "225/2026 as the current scheme (levels); 030/P/2022 under previous, for books printed with its symbols"
+  },
+  {
+   "topic": "B symbol colour",
+   "values": "2022: one colour for B (C25 M100 Y0 K0); 2026: B1 C60 M100 Y0 K0, B2 and B3 C50 M70 Y0 K0 (all 'ungu')",
+   "kept": "per level as printed"
+  },
+  {
+   "topic": "2022 definitions of the levels and terms",
+   "values": "Pasal 1 and Lampiran B word several terms differently (A: 'yang memerlukan Perancah ... untuk mendampingi anak membaca' / 'belum mampu membaca sehingga memerlukan perancah'; B: Lampiran B adds 'paragraf sederhana'; C: 'paragraf' / 'paragraf-paragraf'; E, Perancah, Buku Berjenjang).",
+   "kept": "both wordings (previous.terms[].pasal_1 and .lampiran)"
+  },
+  {
+   "topic": "2022 kalimat majemuk setara at B1",
+   "values": "Matrix B1: 'kalimat majemuk setara'; Tabel 3 (Pembaca Awal): 'Kalimat majemuk setara pada jenjang B2'.",
+   "kept": "both as printed"
+  },
+  {
+   "topic": "2022 label colours",
+   "values": "Tabel 4 prints CMYK 'Standar Warna'; the embedded pictures use other colours (B #8c52ff, E #ffde59).",
+   "kept": "the printed CMYK; picture colours under previous.label.observed_in_pdf_images"
+  },
+  {
+   "topic": "which books carry the symbol (2022)",
+   "values": "030/P/2022 Pasal 5: every published book; Permendikbudristek 22/2022: front cover 'logo perjenjangan buku (untuk buku pendidikan)'.",
+   "kept": "both; older, imported and many general books have no symbol"
+  }
+ ],
+ "read_from_images": [
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "text": "Ditetapkan di Jakarta Pada tanggal 2 Juni 2022"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "text": "Peraturan Kepala Badan ini mulai berlaku pada tanggal ditetapkan."
+  },
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "text": "Setiap jenjang perbukuan sebagaimana dimaksud dalam Pasal 4 digambarkan dengan simbol untuk ditampilkan pada kover setiap Buku yang diterbitkan."
+  },
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "text": "Ketentuan lebih lanjut tentang Pedoman Perjenjangan Buku tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Kepala Badan ini."
+  },
+  {
+   "doc": "perkabadan",
+   "page": 4,
+   "text": "Peraturan Kepala Badan ini mulai berlaku pada tanggal ditetapkan."
+  },
+  {
+   "doc": "perkabadan",
+   "page": 17,
+   "text": "symbol picture A: five-pointed star, white letter A"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 21,
+   "text": "symbol picture B1: circle, white B1"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 24,
+   "text": "symbol picture B2: circle, white B2"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 27,
+   "text": "symbol picture B3: circle, white B3"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 32,
+   "text": "symbol picture C: circle, white C"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 36,
+   "text": "symbol picture D: triangle (point up), white D"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 39,
+   "text": "symbol picture E: square, black E"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 45,
+   "text": "Tabel 4 row 1 picture: red star A"
+  },
+  {
+   "doc": "perkabadan",
+   "page": 46,
+   "text": "Tabel 4 rows 2-5 pictures: purple circle B1, blue circle C, green triangle D, yellow square E"
+  },
+  {
+   "doc": "k225",
+   "page": 2,
+   "text": "Ditetapkan di Jakarta pada tanggal 15 Juli 2026"
+  },
+  {
+   "doc": "k225",
+   "page": 43,
+   "text": "16–24 halaman"
+  },
+  {
+   "doc": "k225",
+   "page": 71,
+   "text": "≥5 jari: Buku terlalu sulit untuk dibaca sendiri saat ini. Sebaiknya, buku itu dibacakan bersama orang lain yang lebih mahir atau guru dapat menyarankan buku lain yang lebih sesuai."
+  },
+  {
+   "doc": "k225",
+   "page": 7,
+   "text": "A1: 6 kata; 3 kalimat; 1 halaman; 16 halaman; 24 pt; Peruntukan usia: 0–3 tahun (batita)."
+  },
+  {
+   "doc": "k225",
+   "page": 7,
+   "text": "C = 0 M = 100 Y = 100 K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 9,
+   "text": "A2: 6 kata; 3 kalimat; 1 halaman; 24 pt; 24 halaman; Peruntukan usia: 3–7 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 9,
+   "text": "C = 0 M = 100 Y = 100 K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 12,
+   "text": "B1: 8 kata; 1 kalimat; 6 kalimat; 18 pt; 16–32 halaman; Peruntukan usia: 6–8 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 12,
+   "text": "C = 60, M = 100, Y = 0, K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 16,
+   "text": "B2: 8 kata; 1 kalimat; 4 kalimat; 14 pt; 24–48 halaman; Peruntukan usia: 7–9 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 16,
+   "text": "C = 50, M = 70, Y = 0, K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 21,
+   "text": "B3: 10 kata; 1 kalimat; 5 kalimat; 14 pt; 32–64 halaman; Peruntukan usia: 8–11 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 21,
+   "text": "C = 50 M = 70 Y = 0 K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 26,
+   "text": "C: 12 kata; 1 kalimat; 7 kalimat; 12 pt; ≥48 halaman; Peruntukan usia: 10–13 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 26,
+   "text": "C = 100 M = 70 Y = 0 K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 31,
+   "text": "D: 17 kata; 1 kalimat; 12 pt; ≥48 halaman; Peruntukan usia: 12–15 tahun."
+  },
+  {
+   "doc": "k225",
+   "page": 31,
+   "text": "C = 100 M = 0 Y = 100 K = 0"
+  },
+  {
+   "doc": "k225",
+   "page": 35,
+   "text": "E: 17 kata; 1 kalimat; 12 pt; ≥48 halaman; Peruntukan usia: 15 tahun ke atas."
+  },
+  {
+   "doc": "k225",
+   "page": 35,
+   "text": "C = 0 M = 5 Y = 100 K = 0"
+  }
+ ]
+}

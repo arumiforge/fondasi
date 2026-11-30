@@ -1,0 +1,49 @@
+`jenjang-buku` (built into data/jenjang-buku by tools/converters/jenjang-buku.py) — official reading levels of books
+(perjenjangan buku), catalog feature ADM-27 (Perpustakaan). Retrieved 2026-11-29/30 from the file host that the
+ministry's SIBI portal (Pusat Perbukuan, https://buku.kemendikdasmen.go.id) links to. Public government documents.
+
+Kept here
+Kepmendikdasmen_No_225_Tahun_2026.pdf  84 pages, 8,131,467 bytes
+  SHA-256 62da01d40482177daa6959bb3c038ccdd3b04dfc3cb7d1f02cd73ac9786f10d0
+  Keputusan Menteri Pendidikan Dasar dan Menengah Republik Indonesia Nomor 225 Tahun 2026 tentang Pedoman
+  Perjenjangan Buku; ditetapkan di Jakarta, 15 Juli 2026; berlaku pada tanggal ditetapkan. SALINAN (Biro Hukum),
+  scan with an OCR layer. Current guideline. Does not revoke 030/P/2022.
+  https://static.sc.cloudapp.web.id/content/undang-undang/Kepmendikdasmen_No_225_Tahun_2026.pdf
+  Provenance: SIBI "Kebijakan" listing, post 552 "Pedoman Perjenjangan Buku", sk_number "Nomor 225 Tahun 2026",
+  published 2026-07-23, isvalid 1 (https://api.buku.kemendikdasmen.go.id/api/post/552, page
+  https://app.buku.kemendikdasmen.go.id/kebijakan), linking the URL above.
+
+Perkabadan_BSKAP_No_030_P_2022_Pedoman_Perjenjangan_Buku.pdf  49 pages, 659,268 bytes (saved as No_030_P_2022.pdf)
+  SHA-256 d601fecdaae03d5a925abad6d0a3a449d551d61f27810b28486bc6b34f69c2d2
+  Peraturan Kepala Badan Standar, Kurikulum, dan Asesmen Pendidikan Kementerian Pendidikan, Kebudayaan, Riset, dan
+  Teknologi Nomor 030/P/2022 tentang Pedoman Perjenjangan Buku; ditetapkan di Jakarta, 2 Juni 2022. SALINAN, Word-made
+  PDF with a text layer; PDF pages 4 (Pasal 5-7, signature) and 49 (end of bibliography) are scans. Previous guideline,
+  stored under `previous`.
+  https://static.sc.cloudapp.web.id/content/undang-undang/No_030_P_2022.pdf
+  Byte-identical at https://static-sc.cloudapp.web.id/content/undang-undang/No_030_P_2022.pdf and
+  https://static.sc.cloudapp.web.id/content/undang-undang/SK%20030_P_2022%20Salinan%20Peraturan%20Kabadan%20tentang%20Pedoman%20Perjenjangan%20Buku.pdf
+  Provenance: SIBI "Kebijakan" post 405, sk_number "030/P/2022", published 2024-08-13, isvalid 1
+  (https://api.buku.kemendikdasmen.go.id/api/post/405). The same paths on the ministry's own host
+  static.buku.kemdikbud.go.id (found by web search) did not answer from this environment (proxy 502), so the SHA-256
+  could not be compared on a kemendikdasmen/kemdikbud host.
+
+Not kept (25.9 MB; the converter downloads it into its cache folder and checks the SHA-256)
+PERMENDIKBUDRISTEK NOMOR 22 TAHUN 2022.pdf  87 pages, 25,915,418 bytes
+  SHA-256 671e486fd3f645c3af16993285277a2d942d1520146800d54f51ec882146a64a
+  Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi Nomor 22 Tahun 2022 tentang Standar Mutu Buku,
+  Standar Proses dan Kaidah Pemerolehan Naskah, serta Standar Proses dan Kaidah Penerbitan Buku (BN 2022/527;
+  ditetapkan 10 Mei 2022). Scan with OCR layer. Only the passages on perjenjangan and the cover label are used.
+  https://static.sc.cloudapp.web.id/content/undang-undang/PERMENDIKBUDRISTEK%20NOMOR%2022%20TAHUN%202022.pdf
+
+Cross-checks, not used for data
+  SK_No_006_H_P_2025.pdf (Kepmendikdasmen 006/H/P/2025, 2025-06-25, approved non-text books with a "JENJANG BUKU"
+  column), 1,322,079 bytes, SHA-256 c348a95d0d142b6e4c0593b56fc2e59772959da5edbb3e669c58da6497cc7325,
+  https://static.sc.cloudapp.web.id/content/undang-undang/SK_No_006_H_P_2025.pdf
+  SIBI front-end bundle /static/js/main.981bafe7.js (2026-11-30): catalogue filters level_A … level_E, modal
+  "Penjelasan Jenjang Buku" with the 030/P/2022 Pasal 1 definitions.
+
+Tried and not reached: jdih.kemendikdasmen.go.id, peraturan.go.id, kurikulum.kemendikdasmen.go.id,
+static.buku.kemdikbud.go.id. bkpdm.kemendikdasmen.go.id (the former BSKAP site) answers but its public information
+list has neither act.
+
+Licence: public government documents (Kemendikdasmen; BSKAP Kemendikbudristek).

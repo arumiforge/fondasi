@@ -321,7 +321,8 @@ and shipping even the summaries in a product needs a paid commercial licence. Li
 regional assets (Aset Tetap Lainnya — Bahan Perpustakaan); removal goes through the regional process. UU 27/2022
 makes children's data specific personal data.
 Decision: `docs/school-library.md` holds the rules. Apps store the class number the teacher types and never ship
-Dewey captions until the user decides on a licence. The official reading level (`jenjang-buku`) is a catalogue
+Dewey captions until the user decides on a licence (superseded by F-050: numbers and names under Arumi Studios'
+OCLC permission). The official reading level (`jenjang-buku`) is a catalogue
 field; apps draw their own symbols. Inventory numbers follow an editable pattern (running number / code / year)
 and are never reused. Call numbers follow the Perpusnas cataloguing guide. Loan details are kept only while a loan
 is open or a fine unpaid, then reduced to counts per title and class by the end of the school year; personal
@@ -331,3 +332,42 @@ and price) because regions differ; the asset code and capitalisation threshold a
 national tables are in Fondasi (R-23). The pemda application stays the official record. INLISLite interchange uses
 MARC and its Excel template. Book purchases with BOSP are checked against `buku-teks` (Permendikdasmen 8/2026
 requires assessed books listed on the ministry's portal).
+
+## F-048 — `buku-teks`: every SIBI entry, credits as printed, no third-party lookup yet (2026-11-30)
+Status: accepted (user, 2026-11-30: kept "semua kredit" — all credits printed in the books)
+Context: ADM-27 fills a catalogue record from a scanned ISBN, and the call number uses the author's name. SIBI's public
+APIs list 11,113 entries (reading catalogue and Hasil Penilaian). The portal's BTP tab also holds every BTU book.
+Perpusnas ISBN hosts answer 403 from the cloud; open sources barely cover Indonesian school books (Open Library 0 of
+45 sampled, no explicit licence; Wikidata 358 Indonesian ISBNs).
+Decision: `buku-teks` keeps every SIBI entry, one record per portal entry; entries sharing an ISBN are kept and
+linked, never merged. The credits printed in published books (authors, editors, illustrators, reviewers,
+translators, designers) are kept as printed: a second exception to the no-names rule after F-037, limited to public
+credits of published books, with no contact details, addresses or synopses. `jenis` follows a rule: BTU tab or a
+ministry publisher → teks_utama (PP 75/2019); another publisher with a Pusat Perbukuan SK → teks_pendamping;
+otherwise `teks`. HET prices are kept (BOSP check, KIB E unit prices). Apps look up `buku-teks` first, then let the
+teacher type the record and keep it locally; no third-party lookup is built until the user rules on Perpusnas's
+terms (R-25) or on Open Library. Refresh = a new crawl; version = the newest entry date; the raw dump stays outside
+the repository.
+
+## F-049 — `jenjang-buku`: two level schemes, symbols drawn by apps (2026-11-30)
+Status: accepted (user, 2026-11-29: "perpustakaan dulu"; details chosen conservatively by the session)
+Context: ADM-27 records each book's reading level from the symbol on its cover. Kepmendikdasmen 225/2026 (A1, A2,
+B1–B3, C, D, E; new ages and colours) does not revoke Perkabadan BSKAP 030/P/2022 (A, B1–B3, C, D, E), and books
+printed before July 2026 carry the 2022 symbols; SIBI marks both valid.
+Decision: The set's levels follow 225/2026; 030/P/2022 stays under `previous` with a mapping and the differences.
+Apps store the code as printed plus its scheme (2022 or 2026), show both labels, and never infer a school grade.
+Ages are guidance only; apps offer the Teknik Lima Jari check and never block a loan by level. Apps draw the
+symbols themselves from shape, colour name and printed CMYK; official pictures are not copied. A child's reading
+level is personal data (`docs/school-data.md`). The 2026 matrix is partly transcribed (literacy indicators,
+vocabulary, phonics patterns to follow when an app needs them).
+
+## F-050 — Dewey captions under Arumi Studios' OCLC permission (2026-11-30)
+Status: accepted (user, 2026-11-30: "izin resmi untuk layanan pendidikan, pengabdian masyarakat. lisensi secara
+offline di luar repo. gunakan nomor kelas dan nama kelas")
+Context: F-047 kept Dewey to numbers only, because DDC captions are © OCLC and need a licence. Arumi Studios holds an
+official permission for education and community service, kept offline.
+Decision: Apps use DDC class numbers and class names. The captions are the set `klasifikasi-ddc` (OCLC's DDC 23
+Summaries; Indonesian names only from an official Indonesian source, none invented). The licence document stays
+outside the repository; the set's manifest states the use and OCLC's notice, and every screen, label sheet and
+export that shows captions carries that notice. Captions are used only inside Arumi Studios apps for education and
+community service, never published as a list of their own. This replaces the numbers-only rule of F-047.

@@ -1,0 +1,53 @@
+buku-teks — books listed on SIBI, Sistem Informasi Perbukuan Indonesia (Pusat Perbukuan, Kemendikdasmen)
+Portal: https://buku.kemendikdasmen.go.id (robots.txt: "User-agent: * / Disallow:" — nothing disallowed)
+
+Crawled 2026-11-29 to 2026-11-30 with tools/converters/buku-teks.py fetch (3 workers, at least 1 s between the
+requests of each worker, F-029), no login, no captcha, no PDF downloaded. The raw answers (11,961 JSON files,
+59 MB) stay outside the repository; only their checksums are recorded here.
+
+Endpoints (public, unauthenticated; named in the portal's own bundle /static/js/main.981bafe7.js):
+  Reading catalogue (books to read on SIBI; host of the portal's API, not a go.id name):
+    https://api.buku.cloudapp.web.id/api/statistic/getSummary                      total_book 1668
+    https://api.buku.cloudapp.web.id/api/catalogue/getTextBooks?limit=5000          Buku Teks K-13            359 (totalSize 359)
+    https://api.buku.cloudapp.web.id/api/catalogue/getPenggerakTextBooks?limit=5000 Buku Teks Kurikulum Merdeka 695 (totalSize 695)
+    https://api.buku.cloudapp.web.id/api/catalogue/getNonTextBooks?limit=5000       Buku Nonteks              614 (totalSize 614)
+    https://api.buku.cloudapp.web.id/api/catalogue/getDetails?id=<id>               one per book (1,668)
+  Hasil Penilaian (assessed books with decree number and HET; page /hasil-penilaian):
+    https://api.buku.kemendikdasmen.go.id/btucatalogue/book?page=1&limit=20000      841 rows (pagination says 2213: wrong)
+    https://api.buku.kemendikdasmen.go.id/btpcatalogue/book?page=1&limit=20000      2,246 rows, 2,213 ids (includes all 841 BTU ids)
+    https://api.buku.kemendikdasmen.go.id/bntpcatalogue/book?page=1&limit=20000     7,232 rows (total_items 7232)
+    https://api.buku.kemendikdasmen.go.id/<catalogue>/detail/<id>                   one per id (10,286; 2 answer empty)
+  The site's own calls add "?code=GuruSejahtera2025" (a constant in the public bundle, not a credential); every
+  endpoint answers the same without it, so the crawl did not send it.
+
+SHA-256 of the raw list answers:
+  1f4e2a505b3fe0a42aed79630d83dd99133a7cc50c1f091ac82012962e2f2963  sibi/summary.json (re-read 2026-11-30)
+  99b5d76d363797c67dffbe07665856990ccd4e82b982c0a14fe129821918efea  sibi/list/getTextBooks.json
+  6da9abefa5363597e8ec4e22425a1d8cb07567dd5489f737734e55e6864b5c94  sibi/list/getPenggerakTextBooks.json
+  88fc874bfa59baee2aec34f331dd4d2bb768e9c2113ecf112dc818eede00a83c  sibi/list/getNonTextBooks.json
+  0888430ae4a48cab2985c6881742bacd1cce1328389782530839ccdf54f4efe2  het/btucatalogue/list.json
+  57ff584e829dd1582b6ba02a5d7751e39d6395ea8ea660f605fa4c483e1955d4  het/btpcatalogue/list.json
+  751d1ed812a9e72d86792c00433972e5e6fb74d346158fda3dda9b22681d5ca1  het/bntpcatalogue/list.json
+  ed5c3f501f0d56b9c5b8a48d58adbefa1b97ae9d29d6e07d4db7e4395b13f0c8  SHA256SUMS of the whole raw dump (11,961 files;
+                                                                    also in manifest.json raw_sha256sums_sha256)
+
+Version: 2026-11-24, the newest created_at/updated_at of any entry (the portal shows no catalogue date).
+Licence: public government catalogue data, no personal data beyond the published credits of books (authors,
+editors, illustrators, reviewers); publisher addresses and synopses are not kept. The portal shows no licence per
+book (the licence is printed inside each PDF), so the set carries none.
+
+Not kept: the "Sastra Masuk Kurikulum" list (/api/sastra/buku, a recommendation list of trade books without ISBN),
+the "Buku Rekomendasi" page (7 sample entries hard-coded in the bundle), HET zone definitions.
+
+Fallback lookups for books outside SIBI (checked 2026-11-30, not built):
+  isbn.perpusnas.go.id, opac.perpusnas.go.id, kin.perpusnas.go.id, data.perpusnas.go.id, www.perpusnas.go.id:
+    403 "Sorry, you have been blocked" (Cloudflare) from this cloud; terms could not be read. onesearch.id: no answer.
+  satudata.perpusnas.go.id and data.go.id: only yearly ISBN counts per province/regency, no title list.
+  Open Library: https://openlibrary.org/developers/licensing — "The Internet Archive does not assert any new
+    copyright or other proprietary rights over any of the material in the Open Library database. There may be
+    existing rights issues on some contributions and in some jurisdictions." API guidelines
+    (https://openlibrary.org/developers/api): not a bulk or high-traffic commercial backend; 1 request/s, 3/s with
+    a User-Agent naming the app and a contact; bulk via monthly dumps. Sample: 0 of 45 portal ISBNs found.
+  Wikidata: structured data CC0 (https://www.wikidata.org/wiki/Wikidata:Licensing); only 358 items carry an ISBN-13
+    starting 978-602, 978-623 or 978-979.
+  Crossref: sample ISBN not found. Google Books API: Google APIs Terms of Service, no open licence; 429 from here.

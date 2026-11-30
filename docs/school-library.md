@@ -35,9 +35,11 @@ the printed rule and its Lampiran reference, and the school's gap:
 
 ## Cataloguing in minutes
 
-1. **Scan the ISBN** with the phone camera or a USB scanner. If the ISBN is in `buku-teks`, title, authors,
-   publisher, year, level, grade and subject fill in; the teacher checks and saves. Otherwise the teacher types the
-   few required fields (title, author, publisher, year) and the app keeps the record for the next school.
+1. **Scan the ISBN** with the phone camera or a USB scanner. If the ISBN is in `buku-teks` (every book on the
+   ministry's SIBI portal: 11,113 entries, 7,685 ISBNs), title, credits, publisher, year, kind, level, grade,
+   reading level and subject fill in; the teacher checks and saves. One ISBN can match several entries: the app
+   shows them and the teacher picks. Otherwise the teacher types the few required fields (title, author,
+   publisher, year) and the app keeps the record locally. No third-party lookup is used until F-048 allows one.
 2. **Copies**: one catalogue record per title, one copy record per physical book. Each copy gets an inventory
    number (nomor induk) and a barcode.
 3. **Inventory number**: there is no national format. Default pattern, editable per school:
@@ -47,10 +49,17 @@ the printed rule and its Lampiran reference, and the school's gap:
    the class number, the first three letters of the main entry (author, or title when there is no author) in
    capitals, and the first letter of the title in lower case when the main entry is a person; volume number last.
    Example: `R / 920 / SOE / s`.
-5. **Class number**: until the user decides on licensing (F-047), the app stores the number the teacher types and
-   shows only the school's own short captions. It never ships Dewey captions (© OCLC).
-6. **Reading level**: the level printed on the cover (`jenjang-buku`: A, B1–B3, C, D, E) is a field of the
-   catalogue record; the app draws its own symbols in the level's shape and colour.
+5. **Class number**: the teacher picks the Dewey class from a list with numbers and names (`klasifikasi-ddc`: 10
+   classes, 100 divisions, 1,000 sections) or types a longer number. Arumi Studios uses the captions under a
+   permission from OCLC for education and community service, kept outside the repository (F-050); every screen,
+   label sheet and export that shows captions carries OCLC's notice from the set's manifest. Captions never leave
+   Arumi Studios apps as a list of their own.
+6. **Reading level**: the level printed on the cover is a field of the catalogue record, stored with its scheme:
+   `jenjang-buku` holds the current levels of Kepmendikdasmen 225/2026 (A1, A2, B1–B3, C, D, E) and the previous
+   ones of 030/P/2022 (A, B1–B3, C, D, E), because older books carry the 2022 symbols. The app draws its own
+   symbols from shape, colour and the printed CMYK, never infers a grade from a level and never blocks a loan by
+   level (children may borrow above or below it; it offers the Teknik Lima Jari check instead). A child's reading
+   level is personal data.
 7. **Labels**: print spine labels (call number) and barcode labels on A4 sticker sheets (`web-baseline.md` §11),
    plus due-date slips and book cards for schools that still use them.
 
@@ -100,7 +109,6 @@ sees loan histories and never guesses asset codes or prices.
 
 ## Open (user decisions and missing sources)
 
-- Classification licensing (F-047): store numbers only, or buy an OCLC licence to show class names.
 - National asset code tables (Permendagri 108/2016) and the KIB E form: not reachable from the cloud (R-23).
 - The staff standard (Permendiknas 25/2008) and the teaching-hours credit for a teacher who heads the library
   (Permendikdasmen 11/2025): not reachable from the cloud (R-24).
