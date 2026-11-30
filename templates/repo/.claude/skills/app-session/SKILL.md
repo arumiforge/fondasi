@@ -17,6 +17,9 @@ Follows Fondasi `docs/agent-workflow.md`; adapt the environment step to this rep
 
 ## During
 - Task list for multi-step work; decisions recorded as they happen; ask the user for choices that are theirs.
+- Fondasi is a reference, not binding (Fondasi F-052): before adopting anything from it, interview the user (what,
+  from which Fondasi page or set and version, what changes for this repository) and record a `D-…` decision. Check
+  Fondasi for newer data or rules only when the user asks; report, take nothing without the interview.
 - Commit small, push often, PRs never merged without the user; verify (tests, lint, build, screenshots) before claiming done.
 
 ## End

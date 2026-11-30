@@ -8,7 +8,8 @@ Rules for three catalog features of every Arumi Studios school app (`school-admi
 | ADM-40 | Budaya sekolah aman | kepala sekolah | all |
 | ADM-41 | Pendampingan guru wali | guru wali | SMP/MTs and up |
 
-This page is binding for apps that build these features (F-048). It is distilled from the research map in
+This page is the recommended reference for apps that build these features (F-048; a reference, not binding, F-052:
+each app adopts and adapts it after an interview with the user). It is distilled from the research map in
 `bimbingan-konseling.md` and `data/bimbingan-konseling` (F-047): the reference data `struktur-layanan.json` and the
 SKKPD lists (`instrumen.json` IN-001, IN-002), and the `system_implications` of the high- and medium-confidence items,
 merged and rewritten. Each rule cites its basis in brackets (`struktur:<key>` points into `struktur-layanan.json`).

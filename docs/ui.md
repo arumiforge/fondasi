@@ -1,6 +1,6 @@
 # UI and UX rules: specific, not generic (F-010)
 
-Every app must look designed for its users (Indonesian schools, parents, coaches, athletes), not like a default
+Every app should look designed for its users (Indonesian schools, parents, coaches, athletes), not like a default
 AI-generated template. These rules apply to every stack; apps add their own components and identity
 (SPMB: `spmb-ui`, D-070).
 

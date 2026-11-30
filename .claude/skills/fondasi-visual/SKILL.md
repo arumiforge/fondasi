@@ -5,6 +5,10 @@ description: Request visual assets (illustrations, paintings, patterns, dividers
 
 # Visual assets through Codex
 
+> In another repository this skill is a **reference, not binding** (Fondasi F-052): adapt it to that repository;
+> interview the user before turning anything from it into new content there and record a `D-…` decision; check
+> Fondasi for newer versions only when the user asks. Only the commit rule (no AI attribution) is fixed.
+
 Follow `docs/visual-assets.md` in Fondasi.
 
 - New repository: copy `templates/repo/AGENTS.md` and `templates/ai/` into the app; fill `<APP>`, the asset folders in

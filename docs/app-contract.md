@@ -1,6 +1,7 @@
 # App contract
 
-Every app on an Arumi Studios VPS follows these rules, whatever its stack (PHP, Node, Python, Go…).
+The recommended rules for every app on an Arumi Studios VPS, whatever its stack (PHP, Node, Python, Go…); a
+reference, not binding (F-052): each app adopts and adapts them after an interview with the user.
 With them, a new app never re-decides the server, and `check.sh` can watch every app the same way.
 
 ## Layout and ports

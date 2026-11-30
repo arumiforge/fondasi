@@ -15,6 +15,9 @@ args:
     required: false
 ---
 
+> Di repo lain, skill ini rujukan, bukan aturan yang mengikat (Fondasi F-052): sesuaikan dengan kondisi repo itu dan
+> tanyakan pengguna dulu sebelum menjadikannya aturan baru di sana.
+
 Pahami ringkasan/brief terlebih dahulu agar pembaca nantinya bisa memahaminya sejak pertama kali membaca, tanpa kehilangan makna, nuansa, atau ketelitian informasi. Tujuannya adalah membuka akses informasi, bukan menyederhanakan berlebihan.
 
 Skill ini berlaku untuk UI copy, microcopy, laporan, panduan, dokumentasi, ringkasan, dan teks apa pun yang akan dibaca orang (terutama dalam konteks layanan digital, aplikasi, dan produk publik Indonesia).

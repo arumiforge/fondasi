@@ -4,6 +4,14 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 
 ## [Unreleased]
 
+### Changed
+- F-052: everything in Fondasi is a reference, not binding, for other repositories; each repository adapts what fits
+  after an interview with the user every time something is taken, records it as its own `D-…` decision, and checks
+  Fondasi for updates only when the user asks. Only the commit rule (Arumi Studios identity, no AI attribution) stays
+  fixed everywhere. `CLAUDE.md`, `AGENTS.md`, `README.md`, `docs/app-pointer.md`, `docs/adopting.md`, `docs/data.md`,
+  `docs/README.md`, the repository templates, the `fondasi-*` and `bahasa-indonesia-plain` skills and pages that said
+  "binding" or "must follow" rewritten.
+
 ### Added
 - `bimbingan-konseling` 2026-11-30, R-23b intake (F-051): the official JDIH Kemenag copies of KMA 736/2026 and KMA
   943/2026 replace the blog scans as first sources (same text; 943's unread pages add the rintisan exception, Guru TIK

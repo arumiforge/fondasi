@@ -3,7 +3,7 @@
 A map of what governs, studies, sells and teaches guidance and counselling (*bimbingan dan konseling*, BK) in
 Indonesian primary and lower-secondary schools, 2024–2026, collected so that school apps can adapt it. The user reviewed it
 on 2026-11-30 (F-048): the structure of BK services, the safe-school workflow, the roles per level and the filtered
-implications of the high- and medium-confidence items became rules in **`counselling.md`**, which apps follow; ADM-21
+implications of the high- and medium-confidence items became rules in **`counselling.md`**, the reference apps adapt (F-052); ADM-21
 split into ADM-21, ADM-40 and ADM-41. This page and the data set remain the evidence behind those rules.
 
 Data: `data/bimbingan-konseling/` (rebuild: `python3 -I tools/converters/bimbingan-konseling.py

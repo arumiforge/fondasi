@@ -29,14 +29,18 @@ Never implement against an assumption that contradicts a recorded decision — a
 
 ## How app repositories use Fondasi
 
-Apps never import code from here at runtime. They follow its rules and copy what they need:
+**Everything here is a reference, not binding (F-052).** Each repository adapts what fits its own conditions and
+records the result as its own `D-…` decision; `F-…` decisions bind only work inside Fondasi. The one rule that stays
+mandatory in every repository is the commit rule below (Arumi Studios identity, no AI attribution). An agent in
+another repository opens an interview **every time** before it turns anything from Fondasi into new content there,
+and checks Fondasi for newer data or rules only when the user asks. Apps never import code from here at runtime:
 
 - **Rules**: each app's `CLAUDE.md` carries the pointer block from `docs/app-pointer.md`. A Claude
   session in that app attaches `arumiforge/fondasi` (`add_repo`) when it touches the server, storage,
-  settings, shared data or Indonesian copy, and follows the skills here.
+  settings, shared data or Indonesian copy, and uses the skills here as references.
 - **Data**: `tools/fondasi-sync` copies one data set at a pinned version into the app
   (`<app>/data/fondasi/<set>/` + `fondasi.lock`), verified by `SHA256SUMS`. Updating = a deliberate sync
-  and commit in the app (F-003).
+  and commit in the app (F-003), after the interview.
 - **Server**: the VPS has one checkout at `/opt/apps/_fondasi`; `setup.sh` and `check.sh` run from there.
 
 ## Language rules (strict)
