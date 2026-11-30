@@ -217,6 +217,14 @@ def check_quotes(node, texts, doc=None, path="", errors=None):
             check_quotes(v, texts, doc, f"{path}[{i}]", errors)
 
 
+def quotes_checked(node):
+    if isinstance(node, dict):
+        return sum(1 for k in node if k == "page" or k.endswith("_page")) + sum(quotes_checked(v) for v in node.values())
+    if isinstance(node, list):
+        return sum(quotes_checked(v) for v in node)
+    return 0
+
+
 def scan_personal(obj, where, errors):
     text = json.dumps(obj, ensure_ascii=False)
     for m in PHONE.finditer(text):
@@ -319,6 +327,46 @@ def main(src, out_dir, cache):
         with open(os.path.join(dest, name), "w", encoding="utf-8") as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
             f.write("\n")
+    by_kind = {}
+    for data in out.values():
+        for item in data.get("items", []) if isinstance(data, dict) else []:
+            k = item["id"].split("-")[0]
+            by_kind[k] = by_kind.get(k, 0) + 1
+    manifest = {
+        "version": VERSION,
+        "description": "Draft research map of guidance and counselling (bimbingan dan konseling, BK) for SD/MI and SMP/MTs, "
+                       "2024-2026, for review before any part becomes a Fondasi rule (F-047; docs/bimbingan-konseling.md). "
+                       "struktur-layanan.json: the official structure of BK services (definitions, aim, functions, asas, "
+                       "principles, components, fields, strategies, management and problem-solving steps, programme "
+                       "systematics, time split per level, 22 activities with evidence and hour equivalents, who delivers BK "
+                       "per level, rooms, the 2025 workload and guru wali rules, the 7 Jurus BK Hebat competences, tiered "
+                       "support (MTSS) with referral flow), every quote checked against the pinned documents. Research notes: "
+                       "regulasi.json (RE regulations and official guidelines, PG programmes and services), penelitian.json "
+                       "(PN), praktik-baik.json (PB), aplikasi.json (PR, public pages only), webinar.json (WB), instrumen.json "
+                       "(IN; items only when the owner publishes them openly), fitur-sistem.json (FS candidate features with "
+                       "their basis). dokumen.json: the pinned documents.",
+        "status": "draft (research notes, not rules; to be reviewed by the user, F-047)",
+        "source": "Permendikbud 111/2014 and Lampiran, Permendikdasmen 11/2025, Kepdirjen GTKPG 17/B/HK.03.01/2025 and the "
+                  "7 Jurus BK Hebat materials (pinned in dokumen.json; small ones kept in sources/bimbingan-konseling/); "
+                  "the sources listed in every item (official documents, journals, reports, news, public pages of online "
+                  "services), read 2026-11-29/30.",
+        "licence": "Public government documents for the transcribed structure and government instrument items; research "
+                   "notes summarise and cite third-party works (facts with references, short quotes); copyrighted "
+                   "instruments are referenced only (THIRD_PARTY_NOTICES.md)",
+        "procedure": "python3 -I tools/converters/bimbingan-konseling.py sources/bimbingan-konseling data CACHE_DIR "
+                     "(downloads the module PDFs into CACHE_DIR, refuses a changed SHA-256, checks every quote of "
+                     "struktur-layanan.json against the text layer and records its PDF page, enforces the schema of "
+                     "the research notes, unique ids, existing basis/related ids and the absence of personal data), "
+                     "then tools/data-check --write.",
+        "counts": dict(sorted(by_kind.items()), **{"documents": len(DOCS), "quotes_checked": quotes_checked(struktur)}),
+        "files": sorted(out),
+        "related": "ADM-21 (Bimbingan konseling) in docs/school-admin.md; ADM-15, ADM-16, ADM-11 for early detection; "
+                   "school-data.md (counselling records are specific personal data); kalender from tahun-ajaran; "
+                   "schools by NPSN from sekolah; Pokja contacts per regency from wilayah codes.",
+    }
+    with open(os.path.join(dest, "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, indent=1)
+        f.write("\n")
     for name, n in counts.items():
         print(f"{name}: {n} items")
     print(f"quotes checked in {len(texts.pages)} documents; wrote {dest}")

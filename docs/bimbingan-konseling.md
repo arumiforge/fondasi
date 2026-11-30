@@ -18,7 +18,7 @@ sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30.
 | `praktik-baik.json` | Documented good practices (`PB-`) | 10 |
 | `aplikasi.json` | School BK apps, online counselling, official complaint channels, interest and career tests (`PR-`); public pages only | 35 |
 | `webinar.json` | Webinars and training events with summaries (`WB-`) | 16 |
-| `instrumen.json` | Assessment instruments (`IN-`): items only when the owner publishes them openly (government modules); references only for copyrighted ones | see manifest |
+| `instrumen.json` | Assessment instruments (`IN-`): items only when the owner publishes them openly (government modules); references only for copyrighted ones | 36 |
 | `fitur-sistem.json` | Candidate features of a counselling module (`FS-`), each with the ids that support it | 27 |
 | `dokumen.json` | The pinned documents (title, date, URL, SHA-256) | — |
 

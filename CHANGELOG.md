@@ -5,6 +5,16 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `bimbingan-konseling` 2026-11-29 (F-047, **draft**; ADM-21): research map of guidance and counselling (BK) for SD/MI
+  and SMP/MTs, 2024–2026, for review before any part becomes a rule. `struktur-layanan.json` transcribes the official
+  structure of BK services from Permendikbud 111/2014 and its Lampiran, Permendikdasmen 11/2025 (guru BK workload,
+  guru wali from SMP up), Kepdirjen GTKPG 17/B/HK.03.01/2025 and the 7 Jurus BK Hebat modules (MTSS tiers, referral
+  flow, collaboration procedure), every quote checked against the pinned documents. Curated notes: regulations and
+  programmes (Permendikdasmen 6/2026 Budaya Sekolah Aman dan Nyaman ends TPPK; Kepmendikdasmen 17/2026; CKG
+  screening; SAPA 129, Healing119), 19 studies, 10 good practices, 35 apps and online services (public pages only),
+  16 webinars, 36 instruments (items only when published openly by a government body), 27 candidate features with
+  their basis. `docs/bimbingan-konseling.md` summarises the frame, findings, level differences and the questions for
+  the review; `tools/converters/bimbingan-konseling.py`; browser brief R-23 (Kemenag BK guideline, CKG juknis).
 - `docs/typing-practice.md` (F-046): typing practice module *Latihan mengetik* (catalog `ADM-39`, source `Pr P-02`
   typing.com public pages). Eight skill levels independent of class, presentation by age group (SD awal, SD atas,
   SMP), pass criteria per level and age group (starting values), placement test, shared measurement rules, server
