@@ -1,6 +1,6 @@
 `standar-perpustakaan` — official standards and rules for school libraries for ADM-27 (built into
-data/standar-perpustakaan by tools/converters/standar-perpustakaan.py). Downloaded 2026-11-29 by a cloud session; files
-unchanged. Public government documents. Personal names of signing officials appear in the PDFs; the data set does not
+data/standar-perpustakaan by tools/converters/standar-perpustakaan.py). Downloaded 2026-11-29 by a cloud session (Permendiknas
+25/2008: copy received from the user 2026-11-30); files unchanged. Public government documents. Personal names of signing officials appear in the PDFs; the data set does not
 copy them.
 
 Perpusnas_No_4_Tahun_2024_Standar_Nasional_Perpustakaan_Sekolah_Madrasah.pdf  53 pages, 814,432 bytes
@@ -50,6 +50,19 @@ PP_No_24_Tahun_2014_Penjelasan.pdf  16 pages, 164,232 bytes
   URL  https://jdih.kemenkeu.go.id/api/download/fullText/2014/24TAHUN2014PPPenjel.pdf
   peraturan.go.id (pp24-2014bt.pdf) did not answer from this cloud.
 
+Permendiknas_No_25_Tahun_2008_Standar_Tenaga_Perpustakaan_Sekolah_Madrasah.pdf  15 pages, 155,465 bytes
+  SHA-256 36cae48054cd1243a9eb75b4827de0c9ed17279903026100cc081fd2085fdf55
+  Peraturan Menteri Pendidikan Nasional Nomor 25 Tahun 2008 tentang Standar Tenaga Perpustakaan Sekolah/Madrasah;
+  set 2008-06-11, in force the same day (Pasal 3); schools had 5 years to apply it (Pasal 2). Basis: Pasal 35
+  ayat (2) PP 19/2005. No Berita Negara number printed. Body pp. 1–2, Lampiran pp. 3–15 (A. Kualifikasi, B.
+  Kompetensi: kepala pp. 4–10, tenaga pp. 10–15).
+  SALINAN "sesuai dengan aslinya" of Biro Hukum dan Organisasi, Departemen Pendidikan Nasional; born-digital
+  (Acrobat PDFMaker 6.0 for Word / Distiller 6.0, created 2008-08-20), text layer, no signature.
+  Copy received from the user 2026-11-30 (uploaded to the session; original file name
+  Permendiknas_No_25_Tahun_2008.pdf, renamed here; bytes unchanged). The user did not say where it was downloaded;
+  official hosts named in R-24 did not answer from the cloud. Status as of 2026-11-30: no revoking or amending
+  regulation found; in-force status not confirmed from an official status page (see staff_standard.status_note).
+
 Referenced, not kept (not used for data; for the proposed `perjenjangan-buku` set):
   Kepmendikdasmen_No_225_Tahun_2026.pdf  84 pages, 8,131,467 bytes, scanned SALINAN (Biro Hukum)
     SHA-256 62da01d40482177daa6959bb3c038ccdd3b04dfc3cb7d1f02cd73ac9786f10d0
@@ -65,6 +78,7 @@ Referenced, not kept (not used for data; for the proposed `perjenjangan-buku` se
 Tried and not reached: jdih.perpusnas.go.id, www.perpusnas.go.id, pusdiklat.perpusnas.go.id (403, Cloudflare);
 peraturan.bpk.go.id (403, also with a browser); peraturan.go.id (connection reset); jdih.kemdikbud.go.id,
 sma.kemdikbud.go.id (gone), sma/ditsma.kemendikdasmen.go.id, lmsspada.kemdikbud.go.id (no answer) — so Permendiknas
-25/2008 (Standar Tenaga Perpustakaan Sekolah/Madrasah) and Permendikdasmen 11/2025 (beban kerja guru) are pending.
+25/2008 (Standar Tenaga Perpustakaan Sekolah/Madrasah) waited for the user's copy (received 2026-11-30, above) and
+Permendikdasmen 11/2025 (beban kerja guru) is still pending.
 Blogs and aggregators (regulasip.id, sodiqi.com, ainamulyana, paralegal.id, pasal.id, deepublish, tentangguru) were
 used only to locate documents.

@@ -110,5 +110,6 @@ sees loan histories and never guesses asset codes or prices.
 ## Open (user decisions and missing sources)
 
 - National asset code tables (Permendagri 108/2016) and the KIB E form: not reachable from the cloud (R-23).
-- The staff standard (Permendiknas 25/2008) and the teaching-hours credit for a teacher who heads the library
-  (Permendikdasmen 11/2025): not reachable from the cloud (R-24).
+- The teaching-hours credit for a teacher who heads the library (Permendikdasmen 11/2025): not reachable from the
+  cloud (R-24). The staff standard Permendiknas 25/2008 is in `standar-perpustakaan` (a teacher may head the
+  library with D4/S1, a library certificate and 3 years of service; shown next to Perpusnas 4/2024's rule).

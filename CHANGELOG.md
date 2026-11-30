@@ -4,6 +4,13 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 
 ## [Unreleased]
 
+### Changed
+- `standar-perpustakaan` 2025-07-17 (F-046; R-24): adds the library staff standard Permendiknas 25/2008 (copy from
+  the user): Pasal 1–3 and the 5-year transition, qualifications by route (teacher D4/S1 + certificate + 3 years;
+  non-teaching staff D2 + 4 years; staff SMA + certificate), the competences of head and staff (6 dimensions, 38
+  competences, 145 sub-competences), its relation to Perpusnas 4/2024; 4 new facts (45), every fact names its source;
+  4 new errata (18). Version = date of the newest source (Kepka 157/2025). Permendikdasmen 11/2025 still pending.
+
 ### Added
 - `klasifikasi-ddc` 2024-08-01 (F-050; ADM-27): Dewey Decimal Classification captions from OCLC's DDC 23 Summaries:
   10 main classes, 100 divisions and 1,000 sections with number, level, parent, English caption as printed, status

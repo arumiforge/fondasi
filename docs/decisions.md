@@ -306,7 +306,13 @@ Decision: Apps check a library against the facts of its level and quote the prin
 reference. Loan period, loan limits, fines, opening hours above the minimum, weeding criteria and programmes are
 `school_decides` with editable defaults. A self-assessment uses the instrument part's options (the form that is
 filled in), shows the description part where they differ, and labels any total as an estimate, never as an
-accreditation result. Loan and visit logs are personal data about children; reports use counts. Version = the date
+accreditation result. Loan and visit logs are personal data about children; reports use counts.
+Update 2026-11-30: Permendiknas 25/2008 (copy from the user) is in the set as `staff_standard` with facts of source
+P25. It and Perpusnas 4/2024 come from different issuers and bases and neither cites the other; apps show both
+qualification rules side by side with their source and never judge a person qualified on one alone. Its in-force
+status is recorded as unconfirmed. The version is now the date of the newest source in the set (Kepka 157/2025,
+2025-07-17), replacing "the date Perpusnas 4/2024 was set". The teacher workload credit (Permendikdasmen 11/2025)
+still waits for R-24. Version = the date
 Perpusnas 4/2024 was set (2024-05-22). Sources: the e-signed original of Perpusnas 4/2024 as Dinas Kearsipan dan
 Perpustakaan Kabupaten Kendal publishes it; Kepka 157/2025 from the host of FPPTI Jawa Tengah (an association),
 accepted because the file carries the valid e-signature of the Kepala Perpusnas; a government copy is requested

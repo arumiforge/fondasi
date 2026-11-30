@@ -39,9 +39,19 @@
    "promulgated": "2014-04-14",
    "gazette": "LN 2014/76, TLN 5531",
    "copy": "full-text HTML and Penjelasan PDF of JDIH Kementerian Keuangan"
+  },
+  "P25": {
+   "title": "Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 25 Tahun 2008 tentang Standar Tenaga Perpustakaan Sekolah/Madrasah",
+   "kind": "regulation",
+   "set": "2008-06-11",
+   "in_force": "2008-06-11",
+   "pages": 15,
+   "basis": "Pasal 35 ayat (2) Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan (Menimbang)",
+   "copy": "SALINAN 'sesuai dengan aslinya' of Biro Hukum dan Organisasi, Departemen Pendidikan Nasional (born-digital, 2008); copy received from the user 2026-11-30",
+   "note": "No Berita Negara number is printed. Pasal 3: in force on the day it was set."
   }
  },
- "in_force_note": "As of 2026-11-29: P4 is the school library standard in force (no amendment or replacement found); K157 is the SD/MI accreditation instrument in force since 2026-01-02; UU 43/2007 and PP 24/2014 are in force. P4 Pasal 7: in force on promulgation (2024-06-04).",
+ "in_force_note": "As of 2026-11-30: P4 is the school library standard in force (no amendment or replacement found); K157 is the SD/MI accreditation instrument in force since 2026-01-02; UU 43/2007 and PP 24/2014 are in force. P4 Pasal 7: in force on promulgation (2024-06-04). P25 (library staff, 2008): no revoking regulation found, status not confirmed from an official status page (staff_standard.status_note).",
  "levels": [
   {
    "key": "sd_mi",
@@ -4544,6 +4554,7 @@
  "facts": [
   {
    "key": "koleksi_judul_min",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "judul",
    "note": "Minimum size of the whole collection (all kinds), in titles.",
@@ -4576,6 +4587,7 @@
   },
   {
    "key": "buku_teks_utama",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "eksemplar per mata pelajaran",
    "note": "Copies of each main textbook (buku teks utama) the library keeps; pupils' own copies are a separate rule (UU 43/2007 Pasal 23 ayat (2), BOSP book share in komponen-bosp).",
@@ -4608,6 +4620,7 @@
   },
   {
    "key": "buku_panduan_guru",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "eksemplar per mata pelajaran per guru",
    "levels": {
@@ -4641,6 +4654,7 @@
   },
   {
    "key": "pengayaan_fiksi_nonfiksi",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "persen judul buku pengayaan",
    "note": "Share of fiction and non-fiction among the enrichment books (buku pengayaan).",
@@ -4676,6 +4690,7 @@
   },
   {
    "key": "pengayaan_judul_per_rombel",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "judul buku pengayaan",
    "note": "Minimum enrichment titles by number of rombongan belajar. The tiers start at 1 (SD/MI) or 3 (SMP and up) and end at 24 (SD/MI, SMP/MTs) or 27 (SMA/SMK/MA/MAK); schools outside the printed range have no printed minimum. The SMA tier 19–27 is printed without 'paling sedikit'.",
@@ -4817,6 +4832,7 @@
   },
   {
    "key": "referensi_jenis_min",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "jenis",
    "levels": {
@@ -4848,6 +4864,7 @@
   },
   {
    "key": "referensi_wajib",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "jenis koleksi referensi",
    "levels": {
@@ -4896,6 +4913,7 @@
   },
   {
    "key": "terbitan_berkala_judul_min",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "judul",
    "levels": {
@@ -4927,6 +4945,7 @@
   },
   {
    "key": "alat_peraga_jenis_min",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "jenis",
    "levels": {
@@ -4958,6 +4977,7 @@
   },
   {
    "key": "kebijakan_pengembangan_koleksi_tinjau",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "tahun",
    "note": "The written collection development policy is reviewed at least every 4 years.",
@@ -4990,6 +5010,7 @@
   },
   {
    "key": "kebijakan_pengembangan_koleksi_isi",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "unsur",
    "levels": {
@@ -5042,6 +5063,7 @@
   },
   {
    "key": "pengadaan_cara",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "cara",
    "levels": {
@@ -5085,6 +5107,7 @@
   },
   {
    "key": "penambahan_koleksi_per_tahun",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "persen per tahun",
    "note": "Yearly growth by collection size in titles. A collection under 1.000 titles is below the minimum (koleksi_judul_min); no growth rate is printed for it.",
@@ -5204,6 +5227,7 @@
   },
   {
    "key": "standar_pengolahan",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "pedoman",
    "note": "Cataloguing follows Peraturan Pengatalogan Indonesia, classification follows the Dewey Decimal Classification, subjects follow a pedoman tajuk subjek.",
@@ -5254,6 +5278,7 @@
   },
   {
    "key": "kelengkapan_koleksi",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "kelengkapan",
    "levels": {
@@ -5303,6 +5328,7 @@
   },
   {
    "key": "cacah_ulang_penyiangan",
+   "source": "P4",
    "topic": "koleksi",
    "unit": "kali per tahun",
    "note": "Stock-taking (cacah ulang) and weeding at least once every 3 years.",
@@ -5338,6 +5364,7 @@
   },
   {
    "key": "luas_ruang",
+   "source": "P4",
    "topic": "sarana_prasarana",
    "unit": "ruang kelas",
    "levels": {
@@ -5369,6 +5396,7 @@
   },
   {
    "key": "area_ruang",
+   "source": "P4",
    "topic": "sarana_prasarana",
    "unit": "area",
    "levels": {
@@ -5418,6 +5446,7 @@
   },
   {
    "key": "jam_layanan_per_minggu",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "jam per minggu",
    "levels": {
@@ -5449,6 +5478,7 @@
   },
   {
    "key": "jenis_layanan_min",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "jenis pelayanan",
    "levels": {
@@ -5498,6 +5528,7 @@
   },
   {
    "key": "survei_pemustaka",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "survei",
    "levels": {
@@ -5538,6 +5569,7 @@
   },
   {
    "key": "laman_fitur_min",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "fitur",
    "levels": {
@@ -5590,6 +5622,7 @@
   },
   {
    "key": "laporan_kunjungan_peminjaman",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "laporan",
    "note": "The library reports visits (on site and online) and borrowed books; no frequency is printed here (the yearly report is 8.5).",
@@ -5631,6 +5664,7 @@
   },
   {
    "key": "promosi_per_tahun",
+   "source": "P4",
    "topic": "pelayanan",
    "unit": "kali per tahun",
    "levels": {
@@ -5662,6 +5696,7 @@
   },
   {
    "key": "tenaga_jumlah",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "orang",
    "note": "Staff count by rombongan belajar. SD/MI: at least 3 above 6 rombel; 6 or fewer may have 1 with library competence. SMP and up: at least 3 above 3 rombel; 3 rombel may have 1. Who the staff are (a teacher with an extra task, a librarian, a technician) is not set here; see pending (Permendiknas 25/2008).",
@@ -5703,9 +5738,10 @@
   },
   {
    "key": "kepala_perpustakaan_syarat_angkat",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "syarat",
-   "note": "A school MAY appoint a head of library when all three conditions hold.",
+   "note": "A school MAY appoint a head of library when all three conditions hold. Permendiknas 25/2008 prints the same three conditions (kepala_perpustakaan_syarat_angkat_p25).",
    "levels": {
     "sd_mi": {
      "ref": "Lampiran I 6.1 b",
@@ -5747,8 +5783,10 @@
   },
   {
    "key": "kualifikasi_kepala_perpustakaan",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "jenjang pendidikan",
+   "note": "P4's qualification. Permendiknas 25/2008 sets routes of its own (kepala_perpustakaan_jalur_pendidik, kepala_perpustakaan_jalur_tenaga_kependidikan); staff_standard.relation_to_p4 says how the two relate.",
    "levels": {
     "sd_mi": {
      "ref": "Lampiran I 6.2 a",
@@ -5784,8 +5822,10 @@
   },
   {
    "key": "kualifikasi_tenaga_perpustakaan",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "jenjang pendidikan",
+   "note": "P4's qualification. Permendiknas 25/2008 asks for SMA or equivalent with a certificate (kualifikasi_tenaga_perpustakaan_p25); staff_standard.relation_to_p4 says how the two relate.",
    "levels": {
     "sd_mi": {
      "ref": "Lampiran I 6.3 a",
@@ -5820,7 +5860,224 @@
    }
   },
   {
+   "key": "kepala_perpustakaan_jalur_pendidik",
+   "source": "P25",
+   "topic": "tenaga",
+   "unit": "syarat",
+   "note": "Permendiknas 25/2008: a teacher (jalur pendidik) may head the school library when all three conditions hold. The masa kerja is printed without saying where it was served (route 2 says 'di perpustakaan sekolah/madrasah'). The certificate must come from a body set by the government; the text names none. P4's own qualification: kualifikasi_kepala_perpustakaan.",
+   "levels": {
+    "sd_mi": {
+     "ref": "Lampiran A 1",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi serendah-rendahnya diploma empat (D4) atau sarjana (S1)",
+      "Memiliki sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah",
+      "Masa kerja minimal 3 (tiga) tahun"
+     ],
+     "all_of": true,
+     "min_qualification": [
+      "D4",
+      "S1"
+     ],
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+     "masa_kerja_min_years": 3
+    },
+    "smp_mts": {
+     "ref": "Lampiran A 1",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi serendah-rendahnya diploma empat (D4) atau sarjana (S1)",
+      "Memiliki sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah",
+      "Masa kerja minimal 3 (tiga) tahun"
+     ],
+     "all_of": true,
+     "min_qualification": [
+      "D4",
+      "S1"
+     ],
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+     "masa_kerja_min_years": 3
+    },
+    "sma_smk_ma_mak": {
+     "ref": "Lampiran A 1",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi serendah-rendahnya diploma empat (D4) atau sarjana (S1)",
+      "Memiliki sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah",
+      "Masa kerja minimal 3 (tiga) tahun"
+     ],
+     "all_of": true,
+     "min_qualification": [
+      "D4",
+      "S1"
+     ],
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+     "masa_kerja_min_years": 3
+    }
+   }
+  },
+  {
+   "key": "kepala_perpustakaan_jalur_tenaga_kependidikan",
+   "source": "P25",
+   "topic": "tenaga",
+   "unit": "syarat",
+   "note": "Permendiknas 25/2008: a non-teaching staff member (jalur tenaga kependidikan) may head the library when one of the two conditions holds. Route a is printed 'bagi pustakawan'.",
+   "levels": {
+    "sd_mi": {
+     "ref": "Lampiran A 2",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi diploma dua (D2) Ilmu Perpustakaan dan Informasi bagi pustakawan dengan masa kerja minimal 4 tahun",
+      "Berkualifikasi diploma dua (D2) non-Ilmu Perpustakaan dan Informasi dengan sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+      "masa kerja minimal 4 tahun di perpustakaan sekolah/madrasah"
+     ],
+     "one_of": [
+      {
+       "qualification": "D2 Ilmu Perpustakaan dan Informasi",
+       "masa_kerja_min_years": 4
+      },
+      {
+       "qualification": "D2 non-Ilmu Perpustakaan dan Informasi",
+       "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+       "masa_kerja_min_years": 4,
+       "masa_kerja_at": "perpustakaan sekolah/madrasah"
+      }
+     ]
+    },
+    "smp_mts": {
+     "ref": "Lampiran A 2",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi diploma dua (D2) Ilmu Perpustakaan dan Informasi bagi pustakawan dengan masa kerja minimal 4 tahun",
+      "Berkualifikasi diploma dua (D2) non-Ilmu Perpustakaan dan Informasi dengan sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+      "masa kerja minimal 4 tahun di perpustakaan sekolah/madrasah"
+     ],
+     "one_of": [
+      {
+       "qualification": "D2 Ilmu Perpustakaan dan Informasi",
+       "masa_kerja_min_years": 4
+      },
+      {
+       "qualification": "D2 non-Ilmu Perpustakaan dan Informasi",
+       "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+       "masa_kerja_min_years": 4,
+       "masa_kerja_at": "perpustakaan sekolah/madrasah"
+      }
+     ]
+    },
+    "sma_smk_ma_mak": {
+     "ref": "Lampiran A 2",
+     "page": 3,
+     "printed": [
+      "Berkualifikasi diploma dua (D2) Ilmu Perpustakaan dan Informasi bagi pustakawan dengan masa kerja minimal 4 tahun",
+      "Berkualifikasi diploma dua (D2) non-Ilmu Perpustakaan dan Informasi dengan sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+      "masa kerja minimal 4 tahun di perpustakaan sekolah/madrasah"
+     ],
+     "one_of": [
+      {
+       "qualification": "D2 Ilmu Perpustakaan dan Informasi",
+       "masa_kerja_min_years": 4
+      },
+      {
+       "qualification": "D2 non-Ilmu Perpustakaan dan Informasi",
+       "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+       "masa_kerja_min_years": 4,
+       "masa_kerja_at": "perpustakaan sekolah/madrasah"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "kualifikasi_tenaga_perpustakaan_p25",
+   "source": "P25",
+   "topic": "tenaga",
+   "unit": "orang; jenjang",
+   "note": "Permendiknas 25/2008: at least one library staff member with SMA or equivalent and a certificate. P4's own qualification (D3) and staff numbers: kualifikasi_tenaga_perpustakaan, tenaga_jumlah.",
+   "levels": {
+    "sd_mi": {
+     "ref": "Lampiran A 3",
+     "page": 3,
+     "printed": [
+      "sekurang-kurangnya satu tenaga perpustakaan sekolah/madrasah yang berkualifikasi SMA atau yang sederajat",
+      "bersertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah"
+     ],
+     "min": 1,
+     "min_qualification": "SMA atau yang sederajat",
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah"
+    },
+    "smp_mts": {
+     "ref": "Lampiran A 3",
+     "page": 3,
+     "printed": [
+      "sekurang-kurangnya satu tenaga perpustakaan sekolah/madrasah yang berkualifikasi SMA atau yang sederajat",
+      "bersertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah"
+     ],
+     "min": 1,
+     "min_qualification": "SMA atau yang sederajat",
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah"
+    },
+    "sma_smk_ma_mak": {
+     "ref": "Lampiran A 3",
+     "page": 3,
+     "printed": [
+      "sekurang-kurangnya satu tenaga perpustakaan sekolah/madrasah yang berkualifikasi SMA atau yang sederajat",
+      "bersertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah"
+     ],
+     "min": 1,
+     "min_qualification": "SMA atau yang sederajat",
+     "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah"
+    }
+   }
+  },
+  {
+   "key": "kepala_perpustakaan_syarat_angkat_p25",
+   "source": "P25",
+   "topic": "tenaga",
+   "unit": "syarat",
+   "note": "The same three conditions as P4 6.1 b (kepala_perpustakaan_syarat_angkat), printed in words.",
+   "levels": {
+    "sd_mi": {
+     "ref": "Lampiran A",
+     "page": 3,
+     "printed": [
+      "lebih dari satu orang",
+      "lebih dari enam rombongan belajar (rombel)",
+      "koleksi minimal 1000 (seribu) judul materi perpustakaan"
+     ],
+     "tenaga_more_than": 1,
+     "rombel_more_than": 6,
+     "koleksi_judul_min": 1000
+    },
+    "smp_mts": {
+     "ref": "Lampiran A",
+     "page": 3,
+     "printed": [
+      "lebih dari satu orang",
+      "lebih dari enam rombongan belajar (rombel)",
+      "koleksi minimal 1000 (seribu) judul materi perpustakaan"
+     ],
+     "tenaga_more_than": 1,
+     "rombel_more_than": 6,
+     "koleksi_judul_min": 1000
+    },
+    "sma_smk_ma_mak": {
+     "ref": "Lampiran A",
+     "page": 3,
+     "printed": [
+      "lebih dari satu orang",
+      "lebih dari enam rombongan belajar (rombel)",
+      "koleksi minimal 1000 (seribu) judul materi perpustakaan"
+     ],
+     "tenaga_more_than": 1,
+     "rombel_more_than": 6,
+     "koleksi_judul_min": 1000
+    }
+   }
+  },
+  {
    "key": "pkb_kepala_per_tahun",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "kali per tahun",
    "levels": {
@@ -5852,6 +6109,7 @@
   },
   {
    "key": "pkb_tenaga_per_tahun",
+   "source": "P4",
    "topic": "tenaga",
    "unit": "kali per tahun",
    "levels": {
@@ -5883,6 +6141,7 @@
   },
   {
    "key": "pendirian",
+   "source": "P4",
    "topic": "penyelenggaraan",
    "unit": "penetapan",
    "note": "The library is set up by a decision of at least the head of school (SK pendirian).",
@@ -5915,6 +6174,7 @@
   },
   {
    "key": "npp",
+   "source": "P4",
    "topic": "penyelenggaraan",
    "unit": "sertifikat",
    "note": "The library is registered with Perpustakaan Nasional: Nomor Pokok Perpustakaan (NPP) certificate.",
@@ -5947,6 +6207,7 @@
   },
   {
    "key": "kebijakan_wajib",
+   "source": "P4",
    "topic": "penyelenggaraan",
    "unit": "kebijakan",
    "levels": {
@@ -5990,6 +6251,7 @@
   },
   {
    "key": "anggaran_persen_min",
+   "source": "P4",
    "topic": "pengelolaan",
    "unit": "persen",
    "note": "At least 5% of the school's total budget excluding staff, maintenance and building upkeep. UU 43/2007 Pasal 23 ayat (6) and PP 24/2014 Pasal 83 huruf f word the base differently (law).",
@@ -6022,6 +6284,7 @@
   },
   {
    "key": "laporan_tahunan",
+   "source": "P4",
    "topic": "pengelolaan",
    "unit": "kali per tahun",
    "levels": {
@@ -6059,6 +6322,7 @@
   },
   {
    "key": "program_inovasi_min",
+   "source": "P4",
    "topic": "inovasi_kreativitas",
    "unit": "program",
    "levels": {
@@ -6090,6 +6354,7 @@
   },
   {
    "key": "keunikan_min",
+   "source": "P4",
    "topic": "inovasi_kreativitas",
    "unit": "keunikan",
    "levels": {
@@ -6121,6 +6386,7 @@
   },
   {
    "key": "prestasi_min",
+   "source": "P4",
    "topic": "inovasi_kreativitas",
    "unit": "kali dalam 3 tahun",
    "levels": {
@@ -6155,6 +6421,7 @@
   },
   {
    "key": "kegemaran_membaca_ukuran",
+   "source": "P4",
    "topic": "kegemaran_membaca",
    "unit": "ukuran",
    "note": "What the yearly reading-interest measurement counts at least; a loan and visit log gives all three.",
@@ -6205,6 +6472,7 @@
   },
   {
    "key": "kegemaran_membaca_kegiatan",
+   "source": "P4",
    "topic": "kegemaran_membaca",
    "unit": "kegiatan",
    "note": "Required visits to the library plus at least one other activity; the examples differ by level.",
@@ -6261,6 +6529,7 @@
   },
   {
    "key": "iplm_ukuran",
+   "source": "P4",
    "topic": "iplm",
    "unit": "ukuran",
    "note": "The four measures of the indeks pembangunan literasi masyarakat at school level; the first three are ratios an app can compute from members, collection, staff and loans per class.",
@@ -8787,10 +9056,1228 @@
    ]
   }
  ],
+ "staff_standard": {
+  "source": "P25",
+  "articles": [
+   {
+    "ref": "Pasal 1",
+    "page": 2,
+    "items": [
+     {
+      "no": "(1)",
+      "page": 2,
+      "text": "Standar tenaga perpustakaan sekolah/madrasah mencakup kepala perpustakaan sekolah/madrasah dan tenaga perpustakaan sekolah/madrasah."
+     },
+     {
+      "no": "(2)",
+      "page": 2,
+      "text": "Standar tenaga perpustakaan sekolah/madrasah sebagaimana dimaksud pada ayat (1) tercantum pada Lampiran Peraturan Menteri ini."
+     }
+    ]
+   },
+   {
+    "ref": "Pasal 2",
+    "page": 2,
+    "text": "Penyelenggara sekolah/madrasah wajib menerapkan standar tenaga perpustakaan sekolah/madrasah sebagaimana diatur dalam Peraturan Menteri ini, selambat-lambatnya 5 (lima) tahun setelah Peraturan Menteri ini ditetapkan."
+   },
+   {
+    "ref": "Pasal 3",
+    "page": 2,
+    "text": "Peraturan Menteri ini mulai berlaku pada tanggal ditetapkan."
+   }
+  ],
+  "transition": {
+   "ref": "Pasal 2",
+   "years_after_set": 5,
+   "until": "2013-06-11",
+   "note": "'selambat-lambatnya 5 (lima) tahun setelah Peraturan Menteri ini ditetapkan': 5 years after 2008-06-11 (date computed). The period is over."
+  },
+  "status_note": "The SALINAN carries no status. No regulation revoking or amending P25 was found in the sources available to this set; P4 (2024) does not mention it, and secondary search listings (not official) show it as 'berlaku' on the ministry's JDIH, which did not answer from the cloud. Its legal basis, PP 19/2005 on Standar Nasional Pendidikan, has since been replaced by later government regulations on the education standards; those were not read for this set, so whether their transitional rules keep P25 in force is not recorded here. Treat P25 as listed in force, unconfirmed. Pasal 2 gave schools 5 years from 2008-06-11 to apply it (until 2013-06-11).",
+  "lampiran": {
+   "heading": [
+    "LAMPIRAN PERATURAN MENTERI PENDIDIKAN NASIONAL",
+    "NOMOR 25 TAHUN 2008 TANGGAL 11 JUNI 2008",
+    "STANDAR TENAGA PERPUSTAKAAN SEKOLAH/MADRASAH"
+   ],
+   "kualifikasi": {
+    "ref": "A. KUALIFIKASI",
+    "page": 3,
+    "text": "Setiap sekolah/madrasah untuk semua jenis dan jenjang yang mempunyai jumlah tenaga perpustakaan sekolah/madrasah lebih dari satu orang, mempunyai lebih dari enam rombongan belajar (rombel), serta memiliki koleksi minimal 1000 (seribu) judul materi perpustakaan dapat mengangkat kepala perpustakaan sekolah/madrasah.",
+    "routes": [
+     {
+      "no": "1",
+      "key": "kepala_jalur_pendidik",
+      "title": "Kepala Perpustakaan Sekolah/Madrasah yang melalui Jalur Pendidik",
+      "page": 3,
+      "text": "Kepala perpustakaan sekolah/madrasah harus memenuhi syarat:",
+      "items": [
+       {
+        "no": "a",
+        "page": 3,
+        "text": "Berkualifikasi serendah-rendahnya diploma empat (D4) atau sarjana (S1);"
+       },
+       {
+        "no": "b",
+        "page": 3,
+        "text": "Memiliki sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah;"
+       },
+       {
+        "no": "c",
+        "page": 3,
+        "text": "Masa kerja minimal 3 (tiga) tahun."
+       }
+      ]
+     },
+     {
+      "no": "2",
+      "key": "kepala_jalur_tenaga_kependidikan",
+      "title": "Kepala Perpustakaan Sekolah/Madrasah yang melalui Jalur Tenaga Kependidikan",
+      "page": 3,
+      "text": "Kepala perpustakaan sekolah dan madrasah harus memenuhi salah satu syarat berikut:",
+      "items": [
+       {
+        "no": "a",
+        "page": 3,
+        "text": "Berkualifikasi diploma dua (D2) Ilmu Perpustakaan dan Informasi bagi pustakawan dengan masa kerja minimal 4 tahun; atau"
+       },
+       {
+        "no": "b",
+        "page": 3,
+        "text": "Berkualifikasi diploma dua (D2) non-Ilmu Perpustakaan dan Informasi dengan sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah dengan masa kerja minimal 4 tahun di perpustakaan sekolah/madrasah."
+       }
+      ]
+     },
+     {
+      "no": "3",
+      "key": "tenaga",
+      "title": "Tenaga Perpustakaan Sekolah/Madrasah",
+      "page": 3,
+      "text": "Setiap perpustakaan sekolah/madrasah memiliki sekurang-kurangnya satu tenaga perpustakaan sekolah/madrasah yang berkualifikasi SMA atau yang sederajat dan bersertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah."
+     }
+    ]
+   },
+   "kompetensi": {
+    "ref": "B. KOMPETENSI",
+    "page": 4,
+    "groups": [
+     {
+      "no": "1",
+      "key": "kepala",
+      "title": "Kepala Perpustakaan Sekolah/Madrasah",
+      "dimensions": [
+       {
+        "no": "1",
+        "key": "manajerial",
+        "label": "Kompetensi Manajerial",
+        "page": 4,
+        "competences": [
+         {
+          "no": "1.1",
+          "page": 4,
+          "text": "Memimpin tenaga perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "1.1.1",
+            "page": 4,
+            "text": "Mengarahkan tenaga perpustakaan untuk bekerja secara efektif dan efisien"
+           },
+           {
+            "no": "1.1.2",
+            "page": 4,
+            "text": "Menggerakkan tenaga perpustakaan untuk bekerja secara efektif dan efisien"
+           },
+           {
+            "no": "1.1.3",
+            "page": 4,
+            "text": "Membina tenaga perpustakaan untuk pengembangan pribadi dan karir"
+           },
+           {
+            "no": "1.1.4",
+            "page": 4,
+            "text": "Menjadi teladan dalam melaksanakan tugas"
+           }
+          ]
+         },
+         {
+          "no": "1.2",
+          "page": 4,
+          "text": "Merencanakan program perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "1.2.1",
+            "page": 4,
+            "text": "Merencanakan program pengembangan"
+           },
+           {
+            "no": "1.2.2",
+            "page": 4,
+            "text": "Merencanakan pengembangan sumber daya perpustakaan"
+           },
+           {
+            "no": "1.2.3",
+            "page": 4,
+            "text": "Merencanakan anggaran"
+           }
+          ]
+         },
+         {
+          "no": "1.3",
+          "page": 4,
+          "text": "Melaksanakan program perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "1.3.1",
+            "page": 4,
+            "text": "Melaksanakan program pengembangan"
+           },
+           {
+            "no": "1.3.2",
+            "page": 4,
+            "text": "Melaksanakan pengembangan sumber daya perpustakaan"
+           },
+           {
+            "no": "1.3.3",
+            "page": 4,
+            "text": "Memanfaatkan anggaran sesuai dengan program"
+           },
+           {
+            "no": "1.3.4",
+            "page": 4,
+            "text": "Mengupayakan bantuan finansial dari berbagai sumber"
+           }
+          ]
+         },
+         {
+          "no": "1.4",
+          "page": 5,
+          "text": "Memantau pelaksanaan program perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "1.4.1",
+            "page": 5,
+            "text": "Memantau pelaksanaan program pengembangan"
+           },
+           {
+            "no": "1.4.2",
+            "page": 5,
+            "text": "Memantau pengembangan sumberdaya perpustakaan"
+           },
+           {
+            "no": "1.4.3",
+            "page": 5,
+            "text": "Memantau penggunaan anggaran"
+           }
+          ]
+         },
+         {
+          "no": "1.5",
+          "page": 5,
+          "text": "Mengevaluasi program perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "1.5.1",
+            "page": 5,
+            "text": "Mengevaluasi program pengembangan"
+           },
+           {
+            "no": "1.5.2",
+            "page": 5,
+            "text": "Mengevaluasi pengembangan sumber daya perpustakaan"
+           },
+           {
+            "no": "1.5.3",
+            "page": 5,
+            "text": "Mengevaluasi pemanfaatan anggaran"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "2",
+        "key": "pengelolaan_informasi",
+        "label": "Kompetensi Pengelolaan Informasi",
+        "page": 5,
+        "competences": [
+         {
+          "no": "2.1",
+          "page": 5,
+          "text": "Mengembangkan koleksi perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "2.1.1",
+            "page": 5,
+            "text": "Memiliki pengetahuan mengenai penerbitan"
+           },
+           {
+            "no": "2.1.2",
+            "page": 5,
+            "text": "Memiliki pengetahuan tentang karya sastra Indonesia dan dunia"
+           },
+           {
+            "no": "2.1.3",
+            "page": 5,
+            "text": "Memiliki pengetahuan tentang sumber biografi tokoh nasional dan dunia"
+           },
+           {
+            "no": "2.1.4",
+            "page": 5,
+            "text": "Menggunakan berbagai alat bantu seleksi untuk pemilihan materi perpustakaan"
+           },
+           {
+            "no": "2.1.5",
+            "page": 5,
+            "text": "Mengkoordinasi pemilihan materi perpustakaan bekerja sama dengan tenaga pendidik bidang studi"
+           },
+           {
+            "no": "2.1.6",
+            "page": 5,
+            "text": "Membuat kriteria tentang buku hadiah dan lembaga donor"
+           },
+           {
+            "no": "2.1.7",
+            "page": 6,
+            "text": "Mengevaluasi dan menyeleksi sumber daya informasi"
+           },
+           {
+            "no": "2.1.8",
+            "page": 6,
+            "text": "Bekerja sama dengan pemangku kepentingan (stakeholders) dalam pengembangan koleksi"
+           },
+           {
+            "no": "2.1.9",
+            "page": 6,
+            "text": "Melakukan pemesanan, penerimaan, dan pencatatan"
+           },
+           {
+            "no": "2.1.10",
+            "page": 6,
+            "text": "Mendayagunakan teknologi tepat guna untuk keperluan perawatan bahan perpustakaan"
+           }
+          ]
+         },
+         {
+          "no": "2.2",
+          "page": 6,
+          "text": "Mengorganisasi informasi",
+          "sub_competences": [
+           {
+            "no": "2.2.1",
+            "page": 6,
+            "text": "Membuat deskripsi bibliografis (pengatalogan) sesuai dengan standar nasional"
+           },
+           {
+            "no": "2.2.2",
+            "page": 6,
+            "text": "Menentukan deskripsi subjek dan menggunakan Dewey Decimal Classification edisi ringkas"
+           },
+           {
+            "no": "2.2.3",
+            "page": 6,
+            "text": "Menggunakan daftar tajuk subjek dalam bahasa Indonesia"
+           },
+           {
+            "no": "2.2.4",
+            "page": 6,
+            "text": "Menjajarkan kartu katalog"
+           },
+           {
+            "no": "2.2.5",
+            "page": 6,
+            "text": "Memanfaatkan teknologi informasi dan komunikasi untuk pengorganisasian dan penelusuran informasi"
+           }
+          ]
+         },
+         {
+          "no": "2.3",
+          "page": 6,
+          "text": "Memberikan jasa dan sumber informasi",
+          "sub_competences": [
+           {
+            "no": "2.3.1",
+            "page": 6,
+            "text": "Merancang dan memberikan jasa informasi, termasuk referensi"
+           },
+           {
+            "no": "2.3.2",
+            "page": 7,
+            "text": "Menyelenggarakan jasa sirkulasi"
+           },
+           {
+            "no": "2.3.3",
+            "page": 7,
+            "text": "Memiliki pengetahuan mengenai sumber referensi"
+           },
+           {
+            "no": "2.3.4",
+            "page": 7,
+            "text": "Memberikan bimbingan penggunaan perpustakaan bagi komunitas sekolah/madrasah"
+           }
+          ]
+         },
+         {
+          "no": "2.4",
+          "page": 7,
+          "text": "Menerapkan teknologi informasi dan komunikasi",
+          "sub_competences": [
+           {
+            "no": "2.4.1",
+            "page": 7,
+            "text": "Memanfaatkan teknologi informasi dan komunikasi sesuai dengan kebutuhan"
+           },
+           {
+            "no": "2.4.2",
+            "page": 7,
+            "text": "Membimbing komunitas sekolah/madrasah dalam penggunaan teknologi informasi dan komunikasi"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "3",
+        "key": "kependidikan",
+        "label": "Kompetensi Kependidikan",
+        "page": 7,
+        "competences": [
+         {
+          "no": "3.1",
+          "page": 7,
+          "text": "Memiliki wawasan kependidikan",
+          "sub_competences": [
+           {
+            "no": "3.1.1",
+            "page": 7,
+            "text": "Memahami tujuan dan fungsi sekolah/madrasah dalam konteks pendidikan nasional"
+           },
+           {
+            "no": "3.1.2",
+            "page": 7,
+            "text": "Memahami kebijakan pengembangan kurikulum yang berlaku"
+           },
+           {
+            "no": "3.1.3",
+            "page": 7,
+            "text": "Memahami peran perpustakaan sebagai sumber belajar"
+           },
+           {
+            "no": "3.1.4",
+            "page": 7,
+            "text": "Memfasilitasi peserta didik untuk belajar mandiri"
+           }
+          ]
+         },
+         {
+          "no": "3.2",
+          "page": 7,
+          "text": "Mengembangkan keterampilan memanfaatkan informasi",
+          "sub_competences": [
+           {
+            "no": "3.2.1",
+            "page": 7,
+            "text": "Menganalisis kebutuhan informasi komunitas sekolah/madrasah"
+           },
+           {
+            "no": "3.2.2",
+            "page": 8,
+            "text": "Memanfaatkan teknologi informasi dan komunikasi untuk memfasilitasi proses pembelajaran"
+           },
+           {
+            "no": "3.2.3",
+            "page": 8,
+            "text": "Membantu komunitas sekolah/madrasah menggunakan sumber informasi secara efektif"
+           }
+          ]
+         },
+         {
+          "no": "3.3",
+          "page": 8,
+          "text": "Mempromosikan perpustakaan",
+          "sub_competences": [
+           {
+            "no": "3.3.1",
+            "page": 8,
+            "text": "Mengorganisasi promosi perpustakaan"
+           },
+           {
+            "no": "3.3.2",
+            "page": 8,
+            "text": "Menginformasikan kepada komunitas sekolah/ madrasah tentang materi perpustakaan yang baru"
+           },
+           {
+            "no": "3.3.3",
+            "page": 8,
+            "text": "Membimbing komunitas sekolah/madrasah untuk memanfaatkan koleksi perpustakaan"
+           }
+          ]
+         },
+         {
+          "no": "3.4",
+          "page": 8,
+          "text": "Memberikan bimbingan literasi informasi",
+          "sub_competences": [
+           {
+            "no": "3.4.1",
+            "page": 8,
+            "text": "Mengidentifikasi kemampuan dasar literasi informasi pengguna"
+           },
+           {
+            "no": "3.4.2",
+            "page": 8,
+            "text": "Menyusun panduan dan materi bimbingan literasi informasi sesuai dengan kebutuhan pengguna"
+           },
+           {
+            "no": "3.4.3",
+            "page": 8,
+            "text": "Membimbing pengguna mencapai literasi informasi"
+           },
+           {
+            "no": "3.4.4",
+            "page": 8,
+            "text": "Mengevaluasi pencapaian bimbingan literasi informasi"
+           },
+           {
+            "no": "3.4.5",
+            "page": 8,
+            "text": "Memotivasi dan mengembangkan minat baca komunitas sekolah/madrasah"
+           },
+           {
+            "no": "3.4.6",
+            "page": 9,
+            "text": "Menciptakan kiat pengembangan perpustakaan sekolah/madrasah"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "4",
+        "key": "kepribadian",
+        "label": "Kompetensi Kepribadian",
+        "page": 9,
+        "competences": [
+         {
+          "no": "4.1",
+          "page": 9,
+          "text": "Memiliki integritas yang tinggi",
+          "sub_competences": [
+           {
+            "no": "4.1.1",
+            "page": 9,
+            "text": "Disiplin, bersih, dan rapi"
+           },
+           {
+            "no": "4.1.2",
+            "page": 9,
+            "text": "Jujur dan adil"
+           },
+           {
+            "no": "4.1.3",
+            "page": 9,
+            "text": "Sopan, santun, sabar, dan ramah"
+           }
+          ]
+         },
+         {
+          "no": "4.2",
+          "page": 9,
+          "text": "Memiliki etos kerja yang tinggi",
+          "sub_competences": [
+           {
+            "no": "4.2.1",
+            "page": 9,
+            "text": "Mengikuti prosedur kerja"
+           },
+           {
+            "no": "4.2.2",
+            "page": 9,
+            "text": "Mengupayakan hasil kerja yang bermutu"
+           },
+           {
+            "no": "4.2.3",
+            "page": 9,
+            "text": "Bertindak secara tepat"
+           },
+           {
+            "no": "4.2.4",
+            "page": 9,
+            "text": "Fokus pada tugas yang diberikan"
+           },
+           {
+            "no": "4.2.5",
+            "page": 9,
+            "text": "Meningkatkan kinerja"
+           },
+           {
+            "no": "4.2.6",
+            "page": 9,
+            "text": "Melakukan evaluasi diri"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "5",
+        "key": "sosial",
+        "label": "Kompetensi Sosial",
+        "page": 9,
+        "competences": [
+         {
+          "no": "5.1",
+          "page": 9,
+          "text": "Membangun Hubungan sosial",
+          "sub_competences": [
+           {
+            "no": "5.1.1",
+            "page": 9,
+            "text": "Berinteraksi dengan komunitas sekolah/madrasah"
+           },
+           {
+            "no": "5.1.2",
+            "page": 9,
+            "text": "Bekerja sama dengan komunitas sekolah/madrasah"
+           }
+          ]
+         },
+         {
+          "no": "5.2",
+          "page": 9,
+          "text": "Membangun Komunikasi",
+          "sub_competences": [
+           {
+            "no": "5.2.1",
+            "page": 9,
+            "text": "Memberikan jasa untuk komunitas sekolah/madrasah"
+           },
+           {
+            "no": "5.2.2",
+            "page": 9,
+            "text": "Mengintensifkan komunikasi internal dan eksternal"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "6",
+        "key": "pengembangan_profesi",
+        "label": "Kompetensi Pengembangan Profesi",
+        "page": 9,
+        "competences": [
+         {
+          "no": "6.1",
+          "page": 9,
+          "text": "Mengembangkan ilmu",
+          "sub_competences": [
+           {
+            "no": "6.1.1",
+            "page": 9,
+            "text": "Membuat karya tulis, di bidang ilmu perpustakaan dan informasi"
+           },
+           {
+            "no": "6.1.2",
+            "page": 9,
+            "text": "Meresensi dan meresume buku"
+           },
+           {
+            "no": "6.1.3",
+            "page": 9,
+            "text": "Menyusun pedoman dan petunjuk teknis di bidang ilmu perpustakaan dan informasi"
+           },
+           {
+            "no": "6.1.4",
+            "page": 10,
+            "text": "Membuat indeks"
+           },
+           {
+            "no": "6.1.5",
+            "page": 10,
+            "text": "Membuat bibliografi"
+           },
+           {
+            "no": "6.1.6",
+            "page": 10,
+            "text": "Membuat abstrak"
+           }
+          ]
+         },
+         {
+          "no": "6.2",
+          "page": 10,
+          "text": "Menghayati etika profesi",
+          "sub_competences": [
+           {
+            "no": "6.2.1",
+            "page": 10,
+            "text": "Menerapkan kode etik profesi"
+           },
+           {
+            "no": "6.2.2",
+            "page": 10,
+            "text": "Menghormati hak atas kekayaan intelektual"
+           },
+           {
+            "no": "6.2.3",
+            "page": 10,
+            "text": "Menghormati privasi pengguna"
+           }
+          ]
+         },
+         {
+          "no": "6.3",
+          "page": 10,
+          "text": "Menunjukkan kebiasaan membaca",
+          "sub_competences": [
+           {
+            "no": "6.3.1",
+            "page": 10,
+            "text": "Menyediakan waktu untuk membaca setiap hari"
+           },
+           {
+            "no": "6.3.2",
+            "page": 10,
+            "text": "Gemar membaca"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "no": "2",
+      "key": "tenaga",
+      "title": "Tenaga Perpustakaan Sekolah/Madrasah",
+      "dimensions": [
+       {
+        "no": "1",
+        "key": "manajerial",
+        "label": "Kompetensi Manajerial",
+        "page": 10,
+        "competences": [
+         {
+          "no": "1.1",
+          "page": 10,
+          "text": "Melaksanakan kebijakan",
+          "sub_competences": [
+           {
+            "no": "1.1.1",
+            "page": 10,
+            "text": "Melaksanakan pengembangan perpustakaan"
+           },
+           {
+            "no": "1.1.2",
+            "page": 10,
+            "text": "Mengorganisasi sumber daya perpustakaan"
+           },
+           {
+            "no": "1.1.3",
+            "page": 10,
+            "text": "Melaksanakan fungsi, tugas, dan program perpustakaan"
+           },
+           {
+            "no": "1.1.4",
+            "page": 10,
+            "text": "Mengevaluasi program dan kinerja perpustakaan"
+           }
+          ]
+         },
+         {
+          "no": "1.2",
+          "page": 10,
+          "text": "Melakukan perawatan koleksi",
+          "sub_competences": [
+           {
+            "no": "1.2.1",
+            "page": 10,
+            "text": "Melakukan perawatan preventif"
+           },
+           {
+            "no": "1.2.2",
+            "page": 10,
+            "text": "Melakukan perawatan kuratif"
+           }
+          ]
+         },
+         {
+          "no": "1.3",
+          "page": 10,
+          "text": "Melakukan pengelolaan anggaran dan keuangan",
+          "sub_competences": [
+           {
+            "no": "1.3.1",
+            "page": 10,
+            "text": "Membantu menyusun anggaran perpustakaan"
+           },
+           {
+            "no": "1.3.2",
+            "page": 11,
+            "text": "Menggunakan anggaran secara efisien, efektif, dan bertanggung jawab"
+           },
+           {
+            "no": "1.3.3",
+            "page": 11,
+            "text": "Melaksanakan pelaporan penggunaan keuangan dan anggaran"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "2",
+        "key": "pengelolaan_informasi",
+        "label": "Kompetensi Pengelolaan Informasi",
+        "page": 11,
+        "competences": [
+         {
+          "no": "2.1",
+          "page": 11,
+          "text": "Mengembangkan koleksi perpustakaan sekolah/madrasah",
+          "sub_competences": [
+           {
+            "no": "2.1.1",
+            "page": 11,
+            "text": "Memiliki pengetahuan mengenai penerbitan"
+           },
+           {
+            "no": "2.1.2",
+            "page": 11,
+            "text": "Memiliki pengetahuan tentang karya sastra Indonesia dan dunia"
+           },
+           {
+            "no": "2.1.3",
+            "page": 11,
+            "text": "Memiliki pengetahuan tentang sumber biografi tokoh nasional dan dunia"
+           },
+           {
+            "no": "2.1.4",
+            "page": 11,
+            "text": "Menggunakan berbagai alat bantu seleksi untuk pemilihan materi perpustakaan"
+           },
+           {
+            "no": "2.1.5",
+            "page": 11,
+            "text": "Berkoordinasi dengan tenaga pendidik bidang studi terkait dalam pemilihan materi perpustakaan"
+           },
+           {
+            "no": "2.1.6",
+            "page": 11,
+            "text": "Melakukan pemesanan, penerimaan, dan pencatatan"
+           }
+          ]
+         },
+         {
+          "no": "2.2",
+          "page": 11,
+          "text": "Melakukan pengorganisasian informasi",
+          "sub_competences": [
+           {
+            "no": "2.2.1",
+            "page": 11,
+            "text": "Membuat deskripsi bibliografis (pengatalogan) sesuai dengan standar nasional"
+           },
+           {
+            "no": "2.2.2",
+            "page": 11,
+            "text": "Menentukan deskripsi subjek dan menggunakan Dewey Decimal Classification edisi ringkas"
+           },
+           {
+            "no": "2.2.3",
+            "page": 11,
+            "text": "Menggunakan daftar tajuk subjek dalam bahasa Indonesia"
+           },
+           {
+            "no": "2.2.4",
+            "page": 12,
+            "text": "Menjajarkan kartu katalog"
+           },
+           {
+            "no": "2.2.5",
+            "page": 12,
+            "text": "Memanfaatkan teknologi untuk pengorganisasian informasi dan penelusuran"
+           }
+          ]
+         },
+         {
+          "no": "2.3",
+          "page": 12,
+          "text": "Memberikan jasa dan sumber informasi",
+          "sub_competences": [
+           {
+            "no": "2.3.1",
+            "page": 12,
+            "text": "Memberikan layanan baca di tempat"
+           },
+           {
+            "no": "2.3.2",
+            "page": 12,
+            "text": "Memberikan jasa informasi dan referensi"
+           },
+           {
+            "no": "2.3.3",
+            "page": 12,
+            "text": "Menyelenggarakan jasa sirkulasi (peminjaman buku)"
+           },
+           {
+            "no": "2.3.4",
+            "page": 12,
+            "text": "Memberikan bimbingan penggunaan perpustakaan bagi komunitas sekolah/madrasah"
+           },
+           {
+            "no": "2.3.5",
+            "page": 12,
+            "text": "Melakukan kerja sama dengan perpustakaan lain"
+           }
+          ]
+         },
+         {
+          "no": "2.4",
+          "page": 12,
+          "text": "Menerapkan teknologi informasi dan komunikasi",
+          "sub_competences": [
+           {
+            "no": "2.4.1",
+            "page": 12,
+            "text": "Membimbing komunitas sekolah/madrasah dalam penggunaan teknologi informasi dan komunikasi"
+           },
+           {
+            "no": "2.4.2",
+            "page": 12,
+            "text": "Menggunakan teknologi informasi dan komunikasi sesuai dengan kebutuhan"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "3",
+        "key": "kependidikan",
+        "label": "Kompetensi Kependidikan",
+        "page": 12,
+        "competences": [
+         {
+          "no": "3.1",
+          "page": 12,
+          "text": "Memiliki wawasan kependidikan",
+          "sub_competences": [
+           {
+            "no": "3.1.1",
+            "page": 12,
+            "text": "Memahami tujuan dan fungsi sekolah/madrasah dalam konteks pendidikan nasional"
+           },
+           {
+            "no": "3.1.2",
+            "page": 12,
+            "text": "Memahami kebijakan pengembangan kurikulum yang berlaku"
+           },
+           {
+            "no": "3.1.3",
+            "page": 13,
+            "text": "Memahami peran perpustakaan sebagai sumber belajar"
+           },
+           {
+            "no": "3.1.4",
+            "page": 13,
+            "text": "Memfasilitasi peserta didik untuk belajar mandiri"
+           }
+          ]
+         },
+         {
+          "no": "3.2",
+          "page": 13,
+          "text": "Mengembangkan keterampilan memanfaatkan informasi",
+          "sub_competences": [
+           {
+            "no": "3.2.1",
+            "page": 13,
+            "text": "Menganalisis kebutuhan informasi komunitas sekolah/madrasah"
+           },
+           {
+            "no": "3.2.2",
+            "page": 13,
+            "text": "Memanfaatkan teknologi informasi dan komunikasi untuk memfasilitasi proses pembelajaran"
+           },
+           {
+            "no": "3.2.3",
+            "page": 13,
+            "text": "Membantu komunitas sekolah/madrasah menggunakan sumber informasi secara efektif"
+           }
+          ]
+         },
+         {
+          "no": "3.3",
+          "page": 13,
+          "text": "Melakukan promosi perpustakaan",
+          "sub_competences": [
+           {
+            "no": "3.3.1",
+            "page": 13,
+            "text": "Menginformasikan kepada komunitas sekolah/ madrasah tentang materi perpustakaan yang baru"
+           },
+           {
+            "no": "3.3.2",
+            "page": 13,
+            "text": "Membimbing komunitas sekolah/madrasah untuk memanfaatkan koleksi perpustakaan"
+           },
+           {
+            "no": "3.3.3",
+            "page": 13,
+            "text": "Mengorganisasi pajangan dan pameran materi perpustakaan"
+           },
+           {
+            "no": "3.3.4",
+            "page": 13,
+            "text": "Membuat dan menyebarkan media promosi jasa perpustakaan"
+           }
+          ]
+         },
+         {
+          "no": "3.4",
+          "page": 13,
+          "text": "Memberikan bimbingan literasi informasi",
+          "sub_competences": [
+           {
+            "no": "3.4.1",
+            "page": 13,
+            "text": "Mengidentifikasi kemampuan dasar literasi informasi pengguna"
+           },
+           {
+            "no": "3.4.2",
+            "page": 14,
+            "text": "Menyusun panduan dan materi bimbingan literasi informasi sesuai dengan kebutuhan pengguna"
+           },
+           {
+            "no": "3.4.3",
+            "page": 14,
+            "text": "Membimbing pengguna mencapai literasi informasi"
+           },
+           {
+            "no": "3.4.4",
+            "page": 14,
+            "text": "Mengevaluasi pencapaian bimbingan literasi informasi"
+           },
+           {
+            "no": "3.4.5",
+            "page": 14,
+            "text": "Memotivasi dan mengembangkan minat baca komunitas sekolah/madrasah"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "4",
+        "key": "kepribadian",
+        "label": "Kompetensi Kepribadian",
+        "page": 14,
+        "competences": [
+         {
+          "no": "4.1",
+          "page": 14,
+          "text": "Memiliki integritas yang tinggi",
+          "sub_competences": [
+           {
+            "no": "4.1.1",
+            "page": 14,
+            "text": "Disiplin, bersih, dan rapi"
+           },
+           {
+            "no": "4.1.2",
+            "page": 14,
+            "text": "Jujur dan adil"
+           },
+           {
+            "no": "4.1.3",
+            "page": 14,
+            "text": "Sopan, santun, sabar, dan ramah"
+           }
+          ]
+         },
+         {
+          "no": "4.2",
+          "page": 14,
+          "text": "Memiliki etos kerja yang tinggi",
+          "sub_competences": [
+           {
+            "no": "4.2.1",
+            "page": 14,
+            "text": "Mengikuti prosedur"
+           },
+           {
+            "no": "4.2.2",
+            "page": 14,
+            "text": "Mengupayakan hasil"
+           },
+           {
+            "no": "4.2.3",
+            "page": 14,
+            "text": "Bertindak secara tepat"
+           },
+           {
+            "no": "4.2.4",
+            "page": 14,
+            "text": "Fokus pada tugas"
+           },
+           {
+            "no": "4.2.5",
+            "page": 14,
+            "text": "Meningkatkan kinerja"
+           },
+           {
+            "no": "4.2.6",
+            "page": 14,
+            "text": "Melakukan evaluasi diri"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "5",
+        "key": "sosial",
+        "label": "Kompetensi Sosial",
+        "page": 14,
+        "competences": [
+         {
+          "no": "5.1",
+          "page": 14,
+          "text": "Membangun Hubungan sosial",
+          "sub_competences": [
+           {
+            "no": "5.1.1",
+            "page": 14,
+            "text": "Berinteraksi dengan komunitas sekolah/madrasah"
+           },
+           {
+            "no": "5.1.2",
+            "page": 14,
+            "text": "Bekerja sama dengan komunitas sekolah/madrasah"
+           }
+          ]
+         },
+         {
+          "no": "5.2",
+          "page": 14,
+          "text": "Membangun Komunikasi",
+          "sub_competences": [
+           {
+            "no": "5.2.1",
+            "page": 14,
+            "text": "Memberikan jasa untuk komunitas sekolah/madrasah"
+           },
+           {
+            "no": "5.2.2",
+            "page": 14,
+            "text": "Mengintensifkan komunikasi internal dan eksternal"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "no": "6",
+        "key": "pengembangan_profesi",
+        "label": "Kompetensi Pengembangan Profesi",
+        "page": 15,
+        "competences": [
+         {
+          "no": "6.1",
+          "page": 15,
+          "text": "Mengembangkan ilmu",
+          "sub_competences": [
+           {
+            "no": "6.1.1",
+            "page": 15,
+            "text": "Membuat karya tulis di bidang ilmu perpustakaan dan informasi"
+           },
+           {
+            "no": "6.1.2",
+            "page": 15,
+            "text": "Meresensi dan meresume buku"
+           },
+           {
+            "no": "6.1.3",
+            "page": 15,
+            "text": "Menyusun pedoman dan petunjuk teknis ilmu perpustakaan dan informasi"
+           },
+           {
+            "no": "6.1.4",
+            "page": 15,
+            "text": "Membuat indeks"
+           },
+           {
+            "no": "6.1.5",
+            "page": 15,
+            "text": "Membuat bibliografi"
+           },
+           {
+            "no": "6.1.6",
+            "page": 15,
+            "text": "Membuat abstrak"
+           }
+          ]
+         },
+         {
+          "no": "6.2",
+          "page": 15,
+          "text": "Menghayati etika profesi",
+          "sub_competences": [
+           {
+            "no": "6.2.1",
+            "page": 15,
+            "text": "Menerapkan kode etik profesi"
+           },
+           {
+            "no": "6.2.2",
+            "page": 15,
+            "text": "Menghormati hak atas kekayaan intelektual"
+           },
+           {
+            "no": "6.2.3",
+            "page": 15,
+            "text": "Menghormati privasi pengguna"
+           }
+          ]
+         },
+         {
+          "no": "6.3",
+          "page": 15,
+          "text": "Menunjukkan kebiasaan membaca",
+          "sub_competences": [
+           {
+            "no": "6.3.1",
+            "page": 15,
+            "text": "Menyediakan waktu untuk membaca setiap hari"
+           },
+           {
+            "no": "6.3.2",
+            "page": 15,
+            "text": "Gemar membaca"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "relation_to_p4": [
+   "Two issuers, two bases: P25 is a regulation of the education minister (2008) under the education standards (PP 19/2005 Pasal 35 ayat (2)); P4 is a regulation of Perpustakaan Nasional (2024) under the library law (UU 43/2007, PP 24/2014). Neither revokes, amends or cites the other; this set does not rank one above the other.",
+   "Both print the same condition for appointing a head of library: more than one staff member, more than six rombel, at least 1,000 titles (P25 Lampiran A, P4 6.1 b).",
+   "Head of library: P4 asks for at least D3 in library and information science, or D3 in another field with a library training certificate, plus a certificate of library management competence (6.2 a, b). P25 has two routes: a teacher (jalur pendidik) with at least D4/S1, a certificate of competence in school library management and 3 years of masa kerja; or non-teaching staff (jalur tenaga kependidikan) with D2 in library science and 4 years, or D2 in another field with the certificate and 4 years in a school library.",
+   "Library staff: P4 asks for at least D3 (as for the head) and sets staff numbers by rombel (6.1 a, 6.3 a); P25 asks for at least one staff member with SMA or equivalent and the certificate.",
+   "P4 defines tenaga perpustakaan as 'tenaga pendidik atau tenaga kependidikan' given the task (definition 2.39), which matches P25's two routes; P4 names the competences only (manajerial, sosial kultural, teknis, profesional for the head; kepribadian, sosial, profesional for staff); P25 lists six dimensions with their competences and sub-competences.",
+   "Apps show both texts side by side, each with its source and reference, and do not mark a person as qualified or not qualified on either text alone; which applies to a given school is for the school and its education office (dinas or Kemenag office)."
+  ]
+ },
  "related": {
   "komponen-bosp": "BOSP component 'pengembangan perpustakaan' (and 'pengembangan perpustakaan dan/atau layanan pojok baca' for PAUD): which books may be bought with BOSP and the book share. Not repeated here.",
   "sekolah": "NPSN, form and status of the school; rombel counts come from the app's own records or Dapodik.",
-  "tahun-ajaran": "School years for yearly reports and the 3-year windows of the accreditation."
+  "tahun-ajaran": "School years for yearly reports and the 3-year windows of the accreditation.",
+  "jenjang-buku": "Book reading levels (Kepmendikdasmen 225/2026, A1–E; the 2022 scheme for older books), for tagging and shelving books (F-049)."
  },
  "school_decides": [
   {
@@ -8825,8 +10312,8 @@
   },
   {
    "topic": "staffing",
-   "basis": "P4 Lampiran 6.1",
-   "note": "Whether a head of library is appointed ('dapat mengangkat') and who serves as staff: the school, within the conditions printed."
+   "basis": "P4 Lampiran 6.1; P25 Lampiran A",
+   "note": "Whether a head of library is appointed ('dapat mengangkat') and who serves as staff: the school, within the conditions printed (the same three in P4 and P25)."
   },
   {
    "topic": "accreditation",
@@ -8836,20 +10323,12 @@
  ],
  "pending": [
   {
-   "topic": "Permendiknas 25/2008 Standar Tenaga Perpustakaan Sekolah/Madrasah",
-   "note": "Qualifications of the head of library, including the teacher route, and of library staff. Listed as in force (berlaku) by the ministry's JDIH according to search listings; its D2/D4/S1 levels differ from P4's D3. No official copy reachable from this environment (sma.kemdikbud.go.id gone, JDIH Kemendikbud not answering). See the data request."
-  },
-  {
    "topic": "Permendikdasmen 11/2025 Pemenuhan Beban Kerja Guru",
-   "note": "Counts the task of kepala perpustakaan as teaching hours for a teacher (secondary listings say 12 JP per week, Pasal 11). Relevant to teachers who run the library; not yet read from an official copy."
+   "note": "Counts the task of kepala perpustakaan as teaching hours for a teacher (secondary listings say 12 JP per week, Pasal 11). Relevant to teachers who run the library; not yet read from an official copy (not uploaded as of 2026-11-30; data request R-24)."
   },
   {
    "topic": "Instruments for SMP/MTs and SMA/SMK/MA/MAK",
    "note": "Only the SD/MI instrument (K157) is in this set."
-  },
-  {
-   "topic": "Perjenjangan buku",
-   "note": "Book levels for reading (Pembaca Dini A1–A2, Pembaca Awal B1–B3, Semenjana C, Madya D, Mahir E) are set by Kepmendikdasmen 225/2026 Pedoman Perjenjangan Buku (set 2026-07-15, SIBI portal of the ministry, scanned SALINAN, SHA-256 in SOURCE.txt), which does not say it revokes Perkabadan 030/P/2022 (still listed as berlaku there). A separate set is proposed; apps that tag books with a level wait for it."
   }
  ],
  "summary_for_apps": {
@@ -8860,6 +10339,7 @@
   "services": "Opening hours per week, the four service kinds, ICT-based circulation and membership, visit and loan reports, promotions per year, surveys of needs and satisfaction.",
   "reports": "A written yearly report to the head of school (laporan_tahunan); the reading-interest measures (kegemaran_membaca_ukuran) and IPLM measures (iplm_ukuran) come from the visit and loan logs; the accreditation profile (accreditation_sd_mi.profile) lists the figures asked for.",
   "budget": "At least 5% of the school budget outside staff, maintenance and building upkeep (P4 8.3); BOSP spending on books follows komponen-bosp.",
+  "staff": "Show P4's qualification (D3; facts kualifikasi_*) and P25's routes (teacher: D4/S1 + certificate + 3 years masa kerja; non-teaching staff: D2 + 4 years; staff: SMA + certificate; facts with source P25) side by side with their sources (staff_standard.relation_to_p4). P25's six competence dimensions (staff_standard.lampiran.kompetensi) can serve as a self-check list for the teacher who runs the library.",
   "accreditation": "A self-assessment can use K157's indicators, options and scores (a=4…d=1); the instrument prints weights and NA bands but no formula from scores to NA, so an app labels any total as an estimate."
  },
  "errata": [
@@ -8953,6 +10433,34 @@
    "printed": "perpustakaaan",
    "resolved": true,
    "reason": "'perpustakaaan' for 'perpustakaan'."
+  },
+  {
+   "doc": "P25",
+   "where": "Lampiran B.1 (kepala) 1.4.2",
+   "printed": "sumberdaya",
+   "resolved": true,
+   "reason": "'sumberdaya' for 'sumber daya' (1.2.2, 1.3.2 and 1.5.2 print 'sumber daya')."
+  },
+  {
+   "doc": "P25",
+   "where": "Lampiran B.2 (tenaga) 4.2.1",
+   "printed": "Mengikuti prosedur",
+   "resolved": false,
+   "reason": "Shorter than the same item for the head ('Mengikuti prosedur kerja'); the rows of 4.2.1–4.2.5 on page 14 are one line high, so the cell text may have been cut. Kept as printed."
+  },
+  {
+   "doc": "P25",
+   "where": "Lampiran B.2 (tenaga) 4.2.2",
+   "printed": "Mengupayakan hasil",
+   "resolved": false,
+   "reason": "Shorter than the same item for the head ('Mengupayakan hasil kerja yang bermutu'); probably cut by the one-line row (page 14). Kept as printed."
+  },
+  {
+   "doc": "P25",
+   "where": "Lampiran B.2 (tenaga) 4.2.4",
+   "printed": "Fokus pada tugas",
+   "resolved": false,
+   "reason": "Shorter than the same item for the head ('Fokus pada tugas yang diberikan'); probably cut by the one-line row (page 14). Kept as printed."
   },
   {
    "doc": "PP24",

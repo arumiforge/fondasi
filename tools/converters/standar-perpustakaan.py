@@ -11,6 +11,8 @@ Sources (SOURCE.txt in sources/standar-perpustakaan/):
   UU43  UU 43/2007 tentang Perpustakaan (Setneg SALINAN, born-digital): Pasal 23 (school libraries), Pasal 29.
   PP24  PP 24/2014, Pelaksanaan UU 43/2007 (Kemenkeu JDIH full-text HTML, windows-1252) and its Penjelasan (PDF):
         Pasal 12, 13, 14, 83, 84, 86, 87.
+  P25   Permendiknas 25/2008, Standar Tenaga Perpustakaan Sekolah/Madrasah (set 2008-06-11, in force the same day).
+        SALINAN of Biro Hukum dan Organisasi Depdiknas, born-digital (2008); copy received from the user.
 
 How the set is made:
   * P4 is parsed, not typed: the text outside tables is read with pdfplumber, split into the articles of the body and
@@ -26,8 +28,12 @@ How the set is made:
     matched indicator by indicator and their question and options compared. The score table, score key and result
     bands are typed and checked against the text layer.
   * UU43 and PP24 provisions are typed and checked against their text.
+  * P25 is parsed: Pasal 1–3, Lampiran A (the opening paragraph and three qualification routes with their lettered
+    conditions) from the text, Lampiran B (two competence tables, kepala and tenaga: dimension, competence,
+    sub-competence) with the table finder; numbering, dimension labels and the counts per competence are checked.
   Every text unit is checked once more against pdftotext's reading of the same file (letters and digits only).
-  Printing errors are kept as printed and listed in `errata` (F-031). Version = date P4 was set (ditetapkan).
+  Printing errors are kept as printed and listed in `errata` (F-031). Version = the date the newest source in
+  the set was set (ditetapkan): K157, 2025-07-17.
 
   python3 -I tools/converters/standar-perpustakaan.py sources/standar-perpustakaan data
 """
@@ -52,6 +58,8 @@ FILES = {
              "af7050e3031220acd1fbf650bbdd7a74029048bbe4a1222a0cce7d0d6d5f89ed"),
     "PP24P": ("PP_No_24_Tahun_2014_Penjelasan.pdf",
               "7ca7291914a4361e2ba55e17661515fdbceded97838c7672b2d3331b02f37cd7"),
+    "P25": ("Permendiknas_No_25_Tahun_2008_Standar_Tenaga_Perpustakaan_Sekolah_Madrasah.pdf",
+            "36cae48054cd1243a9eb75b4827de0c9ed17279903026100cc081fd2085fdf55"),
 }
 
 LEVELS = [  # key, Lampiran, label as in the Lampiran title, short label used in the text, units
@@ -255,8 +263,9 @@ def split_tails(lines):
     return keep, join_lines(tail)
 
 
-def parse_body(lines):
-    """Pasal 1–7 of P4 (or any body): {'no','page','text'?,'items'?}; Pasal 1 holds numbered definitions."""
+def parse_body(lines, definitions=(1,)):
+    """Pasal 1–7 of P4 (or any body): {'no','page','text'?,'items'?}; the articles in `definitions` (P4: Pasal 1)
+    hold numbered definitions, the others ayat and huruf."""
     arts, cur = [], None
     for page, ln in lines:
         m = re.match(r"^Pasal (\d+)$", ln)
@@ -269,7 +278,7 @@ def parse_body(lines):
     out = []
     for a in arts:
         body, tail = split_tails(a["lines"])
-        kinds = ("angka",) if a["no"] == 1 else ("ayat", "huruf")
+        kinds = ("angka",) if a["no"] in definitions else ("ayat", "huruf")
         p = parse_list(body, kinds)
         art = {"ref": f"Pasal {a['no']}", "page": a["page"]}
         if "text" in p:
@@ -593,6 +602,116 @@ def build_k157(pdf):
     assert sum(c["weight"] for c in comps) == K157_TOTALS[2]
     return comps, differences
 
+# ------------------------------------------------------------------ P25: Permendiknas 25/2008, library staff standard
+
+P25_PAGES = 15
+# Lampiran A: the three qualification routes, titles as printed (route 2's title wraps onto a second line).
+P25_ROUTES = [("kepala_jalur_pendidik", "Kepala Perpustakaan Sekolah/Madrasah yang melalui Jalur Pendidik"),
+              ("kepala_jalur_tenaga_kependidikan",
+               "Kepala Perpustakaan Sekolah/Madrasah yang melalui Jalur Tenaga Kependidikan"),
+              ("tenaga", "Tenaga Perpustakaan Sekolah/Madrasah")]
+# Lampiran B: two competence tables (kepala, tenaga), each with six dimensions in this order.
+P25_GROUPS = [("kepala", "Kepala Perpustakaan Sekolah/Madrasah"), ("tenaga", "Tenaga Perpustakaan Sekolah/Madrasah")]
+P25_DIMENSIONS = [("manajerial", "Kompetensi Manajerial"),
+                  ("pengelolaan_informasi", "Kompetensi Pengelolaan Informasi"),
+                  ("kependidikan", "Kompetensi Kependidikan"), ("kepribadian", "Kompetensi Kepribadian"),
+                  ("sosial", "Kompetensi Sosial"), ("pengembangan_profesi", "Kompetensi Pengembangan Profesi")]
+# Expected shape: competences per dimension and sub-competences per competence, per group.
+P25_SHAPE = {"kepala": [[4, 3, 4, 3, 3], [10, 5, 4, 2], [4, 3, 3, 6], [3, 6], [2, 2], [6, 3, 2]],
+             "tenaga": [[4, 2, 3], [6, 5, 5, 2], [4, 3, 4, 5], [3, 6], [2, 2], [6, 3, 2]]}
+
+
+def join_cell_p25(cell):
+    """Join the lines of a P25 table cell: one space between lines, none after a line that ends with '/'
+    ('sekolah/' + 'madrasah'); a space printed inside a line ('sekolah/ madrasah') is kept."""
+    out = ""
+    for ln in (cell or "").split("\n"):
+        ln = re.sub(r"\s+", " ", ln).strip()
+        if not ln:
+            continue
+        out = ln if not out else out + ("" if out.endswith("/") else " ") + ln
+    return out
+
+
+def parse_p25_kualifikasi(lines):
+    """Lampiran A: the opening paragraph (when a head of library may be appointed) and the three routes, each with
+    its lead text and lettered conditions."""
+    p = parse_list(lines, kinds=("angka", "huruf"))
+    assert len(p["items"]) == 3, p
+    routes = []
+    for (key, title), it in zip(P25_ROUTES, p["items"]):
+        assert it["text"].startswith(title + " "), (title, it["text"])
+        r = {"no": it["no"], "key": key, "title": title, "page": it["page"], "text": it["text"][len(title) + 1:]}
+        if "items" in it:
+            r["items"] = it["items"]
+        routes.append(r)
+    assert [len(r.get("items", [])) for r in routes] == [3, 2, 0], routes
+    return {"page": p["page"], "text": p["text"], "routes": routes}
+
+
+def parse_p25_kompetensi(tables):
+    """Lampiran B: rows of the 3-column tables (DIMENSI KOMPETENSI | KOMPETENSI | SUB-KOMPETENSI); the header row
+    repeats on every page. Numbering restarts at dimension 1 for the second table (tenaga)."""
+    groups = []
+    dim = comp = None
+    for page, t in tables:
+        for row in t:
+            c1, c2, c3 = (join_cell_p25(c) for c in row)
+            if c1 == "DIMENSI KOMPETENSI":
+                assert (c2, c3) == ("KOMPETENSI", "SUB-KOMPETENSI"), row
+                continue
+            if c1:
+                m = re.match(r"^(\d)\. (.+)$", c1)
+                assert m, c1
+                if m.group(1) == "1":
+                    key, title = P25_GROUPS[len(groups)]
+                    groups.append({"no": str(len(groups) + 1), "key": key, "title": title, "dimensions": []})
+                dims = groups[-1]["dimensions"]
+                assert m.group(1) == str(len(dims) + 1), c1
+                dk, dl = P25_DIMENSIONS[len(dims)]
+                assert m.group(2) == dl, (m.group(2), dl)
+                dim = {"no": m.group(1), "key": dk, "label": m.group(2), "page": page, "competences": []}
+                dims.append(dim)
+                comp = None
+            if c2:
+                m = re.match(r"^(\d)\.(\d) (.+)$", c2)
+                assert m and m.group(1) == dim["no"] and m.group(2) == str(len(dim["competences"]) + 1), c2
+                comp = {"no": f"{m.group(1)}.{m.group(2)}", "page": page, "text": m.group(3), "sub_competences": []}
+                dim["competences"].append(comp)
+            m = re.match(r"^(\d)\.(\d)\.(\d{1,2}) (.+)$", c3)
+            assert m and f"{m.group(1)}.{m.group(2)}" == comp["no"], (c3, comp and comp["no"])
+            assert m.group(3) == str(len(comp["sub_competences"]) + 1), c3
+            comp["sub_competences"].append({"no": f"{comp['no']}.{m.group(3)}", "page": page, "text": m.group(4)})
+    assert [g["key"] for g in groups] == [k for k, _ in P25_GROUPS], groups
+    for g in groups:
+        shape = [[len(c["sub_competences"]) for c in d["competences"]] for d in g["dimensions"]]
+        assert shape == P25_SHAPE[g["key"]], (g["key"], shape)
+    return groups
+
+
+def build_p25(pdf):
+    assert len(pdf.pages) == P25_PAGES
+    lines = page_lines(pdf, 1, P25_PAGES, ncols=3)
+    txt = [ln for _, ln in lines]
+    i, e = txt.index("Pasal 1"), txt.index("Ditetapkan di Jakarta")
+    assert txt[e + 1] == "pada tanggal 11 Juni 2008", txt[e + 1]
+    articles = parse_body(lines[i:e], definitions=())
+    assert [a["ref"] for a in articles] == ["Pasal 1", "Pasal 2", "Pasal 3"], articles
+    assert len(articles[0]["items"]) == 2, articles[0]
+    a = txt.index("LAMPIRAN PERATURAN MENTERI PENDIDIKAN NASIONAL")
+    ka, kb = txt.index("A. KUALIFIKASI"), txt.index("B. KOMPETENSI")
+    heading = txt[a:ka]
+    assert heading == ["LAMPIRAN PERATURAN MENTERI PENDIDIKAN NASIONAL", "NOMOR 25 TAHUN 2008 TANGGAL 11 JUNI 2008",
+                       "STANDAR TENAGA PERPUSTAKAAN SEKOLAH/MADRASAH"], heading
+    kualifikasi = parse_p25_kualifikasi(lines[ka + 1:kb])
+    # the two competence tables are introduced by these lines, printed outside the tables
+    assert txt[kb + 1:kb + 3] == [f"{n}. {t}" for n, (_, t) in enumerate(P25_GROUPS, 1)], txt[kb + 1:kb + 3]
+    assert [pg for pg, _ in lines[kb + 1:kb + 3]] == [4, 10]
+    kompetensi = parse_p25_kompetensi(page_tables(pdf, 4, P25_PAGES, ncols=3))
+    return {"articles": articles, "heading": heading,
+            "kualifikasi": dict(ref="A. KUALIFIKASI", **kualifikasi),
+            "kompetensi": {"ref": "B. KOMPETENSI", "page": lines[kb][0], "groups": kompetensi}}
+
 # ------------------------------------------------------------------ facts: the numbers apps use, per level
 # Each level entry: (item path in that Lampiran, printed words that carry the value — one string or a list, all of
 # which must occur in that item's text —, value). Path = "subsection/huruf/butir"; "*" applies to every level.
@@ -773,20 +892,62 @@ FACTS = [
                                 "tenaga Perpustakaan"],
                       {"min": 3, "if_rombel_more_than": 3, "otherwise_may": 1})}},
     {"key": "kepala_perpustakaan_syarat_angkat", "topic": "tenaga", "unit": "syarat",
-     "note": "A school MAY appoint a head of library when all three conditions hold.",
+     "note": "A school MAY appoint a head of library when all three conditions hold. Permendiknas 25/2008 prints "
+             "the same three conditions (kepala_perpustakaan_syarat_angkat_p25).",
      "levels": every("6.1/b", ["lebih dari 1 (satu) orang", "lebih dari 6 (enam) rombongan belajar (rombel)",
                                "koleksi minimal 1.000 (seribu) judul"],
                      {"tenaga_more_than": 1, "rombel_more_than": 6, "koleksi_judul_min": 1000})},
     {"key": "kualifikasi_kepala_perpustakaan", "topic": "tenaga", "unit": "jenjang pendidikan",
+     "note": "P4's qualification. Permendiknas 25/2008 sets routes of its own (kepala_perpustakaan_jalur_pendidik, "
+             "kepala_perpustakaan_jalur_tenaga_kependidikan); staff_standard.relation_to_p4 says how the two relate.",
      "levels": every("6.2/a", ["paling rendah memiliki kualifikasi pendidikan diploma tiga (D3) di bidang ilmu "
                                "Perpustakaan dan informasi", "diploma tiga (D3) bidang lain yang sudah memperoleh "
                                "sertifikat pendidikan dan pelatihan di bidang ilmu Perpustakaan dan informasi"],
                      {"min": "D3", "or": "D3 lain + sertifikat diklat perpustakaan"})},
     {"key": "kualifikasi_tenaga_perpustakaan", "topic": "tenaga", "unit": "jenjang pendidikan",
+     "note": "P4's qualification. Permendiknas 25/2008 asks for SMA or equivalent with a certificate "
+             "(kualifikasi_tenaga_perpustakaan_p25); staff_standard.relation_to_p4 says how the two relate.",
      "levels": every("6.3/a", ["paling rendah memiliki kualifikasi pendidikan diploma tiga (D3) di bidang ilmu "
                                "Perpustakaan dan informasi", "diploma tiga (D3) bidang lain yang sudah memperoleh "
                                "sertifikat pendidikan dan pelatihan di bidang ilmu Perpustakaan dan informasi"],
                      {"min": "D3", "or": "D3 lain + sertifikat diklat perpustakaan"})},
+    # Permendiknas 25/2008 (source P25): one text for every level; paths into its Lampiran A
+    {"key": "kepala_perpustakaan_jalur_pendidik", "source": "P25", "topic": "tenaga", "unit": "syarat",
+     "note": "Permendiknas 25/2008: a teacher (jalur pendidik) may head the school library when all three "
+             "conditions hold. The masa kerja is printed without saying where it was served (route 2 says 'di "
+             "perpustakaan sekolah/madrasah'). The certificate must come from a body set by the government; the "
+             "text names none. P4's own qualification: kualifikasi_kepala_perpustakaan.",
+     "levels": every("A/1", ["Berkualifikasi serendah-rendahnya diploma empat (D4) atau sarjana (S1)",
+                             "Memiliki sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah dari lembaga "
+                             "yang ditetapkan oleh pemerintah", "Masa kerja minimal 3 (tiga) tahun"],
+                     {"all_of": True, "min_qualification": ["D4", "S1"],
+                      "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+                      "masa_kerja_min_years": 3})},
+    {"key": "kepala_perpustakaan_jalur_tenaga_kependidikan", "source": "P25", "topic": "tenaga", "unit": "syarat",
+     "note": "Permendiknas 25/2008: a non-teaching staff member (jalur tenaga kependidikan) may head the library "
+             "when one of the two conditions holds. Route a is printed 'bagi pustakawan'.",
+     "levels": every("A/2", ["Berkualifikasi diploma dua (D2) Ilmu Perpustakaan dan Informasi bagi pustakawan "
+                             "dengan masa kerja minimal 4 tahun", "Berkualifikasi diploma dua (D2) non-Ilmu "
+                             "Perpustakaan dan Informasi dengan sertifikat kompetensi pengelolaan perpustakaan "
+                             "sekolah/madrasah", "masa kerja minimal 4 tahun di perpustakaan sekolah/madrasah"],
+                     {"one_of": [{"qualification": "D2 Ilmu Perpustakaan dan Informasi", "masa_kerja_min_years": 4},
+                                 {"qualification": "D2 non-Ilmu Perpustakaan dan Informasi",
+                                  "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah",
+                                  "masa_kerja_min_years": 4,
+                                  "masa_kerja_at": "perpustakaan sekolah/madrasah"}]})},
+    {"key": "kualifikasi_tenaga_perpustakaan_p25", "source": "P25", "topic": "tenaga", "unit": "orang; jenjang",
+     "note": "Permendiknas 25/2008: at least one library staff member with SMA or equivalent and a certificate. "
+             "P4's own qualification (D3) and staff numbers: kualifikasi_tenaga_perpustakaan, tenaga_jumlah.",
+     "levels": every("A/3", ["sekurang-kurangnya satu tenaga perpustakaan sekolah/madrasah yang berkualifikasi SMA "
+                             "atau yang sederajat", "bersertifikat kompetensi pengelolaan perpustakaan "
+                             "sekolah/madrasah dari lembaga yang ditetapkan oleh pemerintah"],
+                     {"min": 1, "min_qualification": "SMA atau yang sederajat",
+                      "certificate": "sertifikat kompetensi pengelolaan perpustakaan sekolah/madrasah"})},
+    {"key": "kepala_perpustakaan_syarat_angkat_p25", "source": "P25", "topic": "tenaga", "unit": "syarat",
+     "note": "The same three conditions as P4 6.1 b (kepala_perpustakaan_syarat_angkat), printed in words.",
+     "levels": every("A", ["lebih dari satu orang", "lebih dari enam rombongan belajar (rombel)",
+                           "koleksi minimal 1000 (seribu) judul materi perpustakaan"],
+                     {"tenaga_more_than": 1, "rombel_more_than": 6, "koleksi_judul_min": 1000})},
     {"key": "pkb_kepala_per_tahun", "topic": "tenaga", "unit": "kali per tahun",
      "levels": {SD: ("6.2/d", "paling sedikit 1 (satu) kali dalam 1 (satu) tahun", {"min": 1}),
                 SMP: ("6.2/d", "paling sedikit 1 (satu) kali dalam 1 (satu) tahun", {"min": 1}),
@@ -978,31 +1139,21 @@ SCHOOL_DECIDES = [
     {"topic": "programmes and activities", "basis": "P4 Lampiran 9.2, 9.3, 10 e",
      "note": "Which innovation programmes, distinctive features and reading activities: the school chooses; the "
              "standard sets only counts and examples."},
-    {"topic": "staffing", "basis": "P4 Lampiran 6.1",
+    {"topic": "staffing", "basis": "P4 Lampiran 6.1; P25 Lampiran A",
      "note": "Whether a head of library is appointed ('dapat mengangkat') and who serves as staff: the school, "
-             "within the conditions printed."},
+             "within the conditions printed (the same three in P4 and P25)."},
     {"topic": "accreditation", "basis": "K157",
      "note": "Accreditation is applied for by the library through SiPAPI; the instrument does not oblige a school "
              "to apply. Apps may offer a self-assessment, never an official result."},
 ]
 
 PENDING = [
-    {"topic": "Permendiknas 25/2008 Standar Tenaga Perpustakaan Sekolah/Madrasah",
-     "note": "Qualifications of the head of library, including the teacher route, and of library staff. Listed as "
-             "in force (berlaku) by the ministry's JDIH according to search listings; its D2/D4/S1 levels differ "
-             "from P4's D3. No official copy reachable from this environment (sma.kemdikbud.go.id gone, JDIH "
-             "Kemendikbud not answering). See the data request."},
     {"topic": "Permendikdasmen 11/2025 Pemenuhan Beban Kerja Guru",
      "note": "Counts the task of kepala perpustakaan as teaching hours for a teacher (secondary listings say 12 "
-             "JP per week, Pasal 11). Relevant to teachers who run the library; not yet read from an official copy."},
+             "JP per week, Pasal 11). Relevant to teachers who run the library; not yet read from an official copy "
+             "(not uploaded as of 2026-11-30; data request R-24)."},
     {"topic": "Instruments for SMP/MTs and SMA/SMK/MA/MAK",
      "note": "Only the SD/MI instrument (K157) is in this set."},
-    {"topic": "Perjenjangan buku",
-     "note": "Book levels for reading (Pembaca Dini A1–A2, Pembaca Awal B1–B3, Semenjana C, Madya D, Mahir E) are "
-             "set by Kepmendikdasmen 225/2026 Pedoman Perjenjangan Buku (set 2026-07-15, SIBI portal of the "
-             "ministry, scanned SALINAN, SHA-256 in SOURCE.txt), which does not say it revokes Perkabadan "
-             "030/P/2022 (still listed as berlaku there). A separate set is proposed; apps that tag books with a "
-             "level wait for it."},
 ]
 
 # Printing errors (F-031): `printed` must occur in the data at `where` (a text the script finds).
@@ -1037,6 +1188,17 @@ ERRATA = [
      "reason": "'pengoorganisasian' for 'pengorganisasian'."},
     {"doc": "K157", "where": "indicator 5.3", "printed": "perpustakaaan", "resolved": True,
      "reason": "'perpustakaaan' for 'perpustakaan'."},
+    {"doc": "P25", "where": "Lampiran B.1 (kepala) 1.4.2", "printed": "sumberdaya", "resolved": True,
+     "reason": "'sumberdaya' for 'sumber daya' (1.2.2, 1.3.2 and 1.5.2 print 'sumber daya')."},
+    {"doc": "P25", "where": "Lampiran B.2 (tenaga) 4.2.1", "printed": "Mengikuti prosedur", "resolved": False,
+     "reason": "Shorter than the same item for the head ('Mengikuti prosedur kerja'); the rows of 4.2.1–4.2.5 on "
+               "page 14 are one line high, so the cell text may have been cut. Kept as printed."},
+    {"doc": "P25", "where": "Lampiran B.2 (tenaga) 4.2.2", "printed": "Mengupayakan hasil", "resolved": False,
+     "reason": "Shorter than the same item for the head ('Mengupayakan hasil kerja yang bermutu'); probably cut by "
+               "the one-line row (page 14). Kept as printed."},
+    {"doc": "P25", "where": "Lampiran B.2 (tenaga) 4.2.4", "printed": "Fokus pada tugas", "resolved": False,
+     "reason": "Shorter than the same item for the head ('Fokus pada tugas yang diberikan'); probably cut by the "
+               "one-line row (page 14). Kept as printed."},
     {"doc": "PP24", "where": "Pasal 83", "printed": "bersangkutan; dan", "resolved": True,
      "reason": "'dan' closes huruf d although e and f follow (as in the Kemenkeu JDIH text)."},
 ]
@@ -1059,10 +1221,50 @@ SOURCES = {
              "note": "E-signed original (BSrE), published by FPPTI Jawa Tengah; authenticity rests on the valid "
                      "signature of the Kepala Perpustakaan Nasional (see SOURCE.txt). Pages are PDF pages."},
     "UU43": LAW_DOCS["UU43"], "PP24": LAW_DOCS["PP24"],
+    "P25": {"title": "Peraturan Menteri Pendidikan Nasional Republik Indonesia Nomor 25 Tahun 2008 tentang Standar "
+                     "Tenaga Perpustakaan Sekolah/Madrasah", "kind": "regulation", "set": "2008-06-11",
+            "in_force": "2008-06-11", "pages": 15,
+            "basis": "Pasal 35 ayat (2) Peraturan Pemerintah Nomor 19 Tahun 2005 tentang Standar Nasional Pendidikan "
+                     "(Menimbang)",
+            "copy": "SALINAN 'sesuai dengan aslinya' of Biro Hukum dan Organisasi, Departemen Pendidikan Nasional "
+                    "(born-digital, 2008); copy received from the user 2026-11-30",
+            "note": "No Berita Negara number is printed. Pasal 3: in force on the day it was set."},
 }
-IN_FORCE_NOTE = ("As of 2026-11-29: P4 is the school library standard in force (no amendment or replacement found); "
+IN_FORCE_NOTE = ("As of 2026-11-30: P4 is the school library standard in force (no amendment or replacement found); "
                  "K157 is the SD/MI accreditation instrument in force since 2026-01-02; UU 43/2007 and PP 24/2014 are "
-                 "in force. P4 Pasal 7: in force on promulgation (2024-06-04).")
+                 "in force. P4 Pasal 7: in force on promulgation (2024-06-04). P25 (library staff, 2008): no revoking "
+                 "regulation found, status not confirmed from an official status page (staff_standard.status_note).")
+P25_STATUS_NOTE = (
+    "The SALINAN carries no status. No regulation revoking or amending P25 was found in the sources available to "
+    "this set; P4 (2024) does not mention it, and secondary search listings (not official) show it as 'berlaku' on "
+    "the ministry's JDIH, which did not answer from the cloud. Its legal basis, PP 19/2005 on Standar Nasional "
+    "Pendidikan, has since been replaced by later government regulations on the education standards; those were not "
+    "read for this set, so whether their transitional rules keep P25 in force is not recorded here. Treat P25 as "
+    "listed in force, unconfirmed. Pasal 2 gave schools 5 years from 2008-06-11 to apply it (until 2013-06-11).")
+P25_TRANSITION = {"ref": "Pasal 2", "years_after_set": 5, "until": "2013-06-11",
+                  "note": "'selambat-lambatnya 5 (lima) tahun setelah Peraturan Menteri ini ditetapkan': 5 years "
+                          "after 2008-06-11 (date computed). The period is over."}
+P25_RELATION_TO_P4 = [
+    "Two issuers, two bases: P25 is a regulation of the education minister (2008) under the education standards "
+    "(PP 19/2005 Pasal 35 ayat (2)); P4 is a regulation of Perpustakaan Nasional (2024) under the library law (UU "
+    "43/2007, PP 24/2014). Neither revokes, amends or cites the other; this set does not rank one above the other.",
+    "Both print the same condition for appointing a head of library: more than one staff member, more than six "
+    "rombel, at least 1,000 titles (P25 Lampiran A, P4 6.1 b).",
+    "Head of library: P4 asks for at least D3 in library and information science, or D3 in another field with a "
+    "library training certificate, plus a certificate of library management competence (6.2 a, b). P25 has two "
+    "routes: a teacher (jalur pendidik) with at least D4/S1, a certificate of competence in school library management "
+    "and 3 years of masa kerja; or non-teaching staff (jalur tenaga kependidikan) with D2 in library science and 4 "
+    "years, or D2 in another field with the certificate and 4 years in a school library.",
+    "Library staff: P4 asks for at least D3 (as for the head) and sets staff numbers by rombel (6.1 a, 6.3 a); P25 "
+    "asks for at least one staff member with SMA or equivalent and the certificate.",
+    "P4 defines tenaga perpustakaan as 'tenaga pendidik atau tenaga kependidikan' given the task (definition 2.39), "
+    "which matches P25's two routes; P4 names the competences only (manajerial, sosial kultural, teknis, profesional "
+    "for the head; kepribadian, sosial, profesional for staff); P25 lists six dimensions with their competences and "
+    "sub-competences.",
+    "Apps show both texts side by side, each with its source and reference, and do not mark a person as qualified "
+    "or not qualified on either text alone; which applies to a given school is for the school and its education "
+    "office (dinas or Kemenag office).",
+]
 SUMMARY_FOR_APPS = {
     "catalogue": "Catalogue to Peraturan Pengatalogan Indonesia, classify with DDC, add subject headings; give each "
                  "copy a call number, barcode (or RFID) and due-date slip (facts standar_pengolahan, "
@@ -1082,6 +1284,11 @@ SUMMARY_FOR_APPS = {
                "accreditation profile (accreditation_sd_mi.profile) lists the figures asked for.",
     "budget": "At least 5% of the school budget outside staff, maintenance and building upkeep (P4 8.3); BOSP "
               "spending on books follows komponen-bosp.",
+    "staff": "Show P4's qualification (D3; facts kualifikasi_*) and P25's routes (teacher: D4/S1 + certificate + 3 "
+             "years masa kerja; non-teaching staff: D2 + 4 years; staff: SMA + certificate; facts with source P25) "
+             "side by side with their sources (staff_standard.relation_to_p4). P25's six competence dimensions "
+             "(staff_standard.lampiran.kompetensi) can serve as a self-check list for the teacher who runs the "
+             "library.",
     "accreditation": "A self-assessment can use K157's indicators, options and scores (a=4…d=1); the instrument "
                      "prints weights and NA bands but no formula from scores to NA, so an app labels any total as an "
                      "estimate.",
@@ -1092,6 +1299,8 @@ RELATED = {
                      "here.",
     "sekolah": "NPSN, form and status of the school; rombel counts come from the app's own records or Dapodik.",
     "tahun-ajaran": "School years for yearly reports and the 3-year windows of the accreditation.",
+    "jenjang-buku": "Book reading levels (Kepmendikdasmen 225/2026, A1–E; the 2022 scheme for older books), for "
+                    "tagging and shelving books (F-049).",
 }
 
 
@@ -1118,10 +1327,23 @@ def ws(s):
     return re.sub(r"\s+", " ", s).strip()
 
 
-def build_facts(standards):
+def find_p25(kualifikasi, path):
+    """Path into P25 Lampiran A: 'A' (opening paragraph), 'A/1' (route 1), 'A/1/a' (its condition a)."""
+    parts = path.split("/")
+    assert parts[0] == "A", path
+    node = kualifikasi
+    for p in parts[1:]:
+        node = next((i for i in node.get("routes", node.get("items", [])) if i["no"] == p), None)
+        assert node is not None, path
+    return node
+
+
+def build_facts(standards, p25):
     out = []
     for f in FACTS:
-        fact = {k: f[k] for k in ("key", "topic", "unit") if k in f}
+        src = f.get("source", "P4")
+        fact = {"key": f["key"], "source": src}
+        fact.update({k: f[k] for k in ("topic", "unit") if k in f})
         if "note" in f:
             fact["note"] = f["note"]
         fact["levels"] = {}
@@ -1130,14 +1352,15 @@ def build_facts(standards):
             entries = f["levels"][lv] if f.get("tiers") else [f["levels"][lv]]
             done = []
             for path, quote, value in entries:
-                node = find_node(lam, path)
+                node = find_node(lam, path) if src == "P4" else find_p25(p25["lampiran"]["kualifikasi"], path)
                 text = ws(fulltext(node))
                 quotes = quote if isinstance(quote, list) else [quote]
                 for q in quotes:
                     assert ws(q) in text, (f["key"], lv, path, q, text)
                 for item in value.get("items", []):
                     assert norm(item) in norm(text), (f["key"], lv, item)
-                e = {"ref": f"{lam['lampiran']} {path.replace('/', ' ')}", "page": node.get("page"),
+                e = {"ref": f"{lam['lampiran'] if src == 'P4' else 'Lampiran'} {path.replace('/', ' ')}",
+                     "page": node.get("page"),
                      "printed": quotes}
                 e.update(value)
                 done.append(e)
@@ -1175,6 +1398,18 @@ def build(paths):
     with pdfplumber.open(paths["K157"]) as pdf:
         assert len(pdf.pages) == K157_PAGES
         comps, differences = build_k157(pdf)
+    with pdfplumber.open(paths["P25"]) as pdf:
+        p25 = build_p25(pdf)
+    staff = {"source": "P25", "articles": p25["articles"], "transition": P25_TRANSITION,
+             "status_note": P25_STATUS_NOTE,
+             "lampiran": {"heading": p25["heading"], "kualifikasi": p25["kualifikasi"],
+                          "kompetensi": p25["kompetensi"]},
+             "relation_to_p4": P25_RELATION_TO_P4}
+    # P25 items kept as printed although they look cut (errata): fail if a new reading changes them
+    tenaga = {s["no"]: s["text"] for d in p25["kompetensi"]["groups"][1]["dimensions"] for c in d["competences"]
+              for s in c["sub_competences"]}
+    assert [tenaga[n] for n in ("4.2.1", "4.2.2", "4.2.4")] == ["Mengikuti prosedur", "Mengupayakan hasil",
+                                                                 "Fokus pada tugas"], tenaga
     # expected shape of P4
     assert [a["ref"] for a in body] == [f"Pasal {n}" for n in range(1, 8)]
     assert len(body[0]["items"]) == 11 and len(body[5]["items"]) == 3, "Pasal 1 / Pasal 6"
@@ -1194,7 +1429,7 @@ def build(paths):
         lam["definitions"] = [{"no": d["no"], "term": d["title"], "text": d["text"], "page": d["page"]}
                               for d in lam["sections"][1].pop("subsections")]
         lam["level"] = {"key": lv[0], "label": lv[2], "short": lv[3], "units": lv[4]}
-    facts = build_facts(standards)
+    facts = build_facts(standards, staff)
     for code, what in differences:  # differing options must be explained; wording of questions is only recorded
         assert what == "question" or any(f"indicator {code}" in e["where"] for e in ERRATA if e["doc"] == "K157"), \
             (code, what)
@@ -1225,6 +1460,7 @@ def build(paths):
                                    for n, lab, fields in K157_PROFILE]},
         },
         "law": build_law(),
+        "staff_standard": staff,
         "related": RELATED,
         "school_decides": SCHOOL_DECIDES,
         "pending": PENDING,
@@ -1242,7 +1478,7 @@ SKIP = {"key", "note", "page", "ref", "doc", "where", "reason", "resolved", "kin
         "school_decides", "pending", "na_formula_note", "submission", "applies_to", "letter", "grade", "field",
         "indicator", "source", "label_en", "path", "levels", "facts", "sources", "totals", "score_key",
         "result_bands", "profile", "instructions", "errata", "law", "differences_between_parts", "columns",
-        "heading"}
+        "heading", "status_note", "transition", "relation_to_p4", "basis", "until"}
 
 
 def strings(obj, skip=SKIP):
@@ -1265,7 +1501,7 @@ def check(paths, data):
     if bad:
         sys.exit("\n".join(bad))
     corp = {}
-    for k in ("P4", "K157", "UU43", "PP24P"):
+    for k in ("P4", "K157", "UU43", "PP24P", "P25"):
         corp[k] = norm(pdftotext(paths[k])) + "|" + norm(pdftotext(paths[k], layout=True))
     raw = open(paths["PP24"], "rb").read().decode("cp1252")
     raw = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)
@@ -1297,6 +1533,18 @@ def check(paths, data):
         need(doc, [a.get("text", ""), a["items"]])
         if "explanation" in a:
             need("PP24P" if doc == "PP24" else doc, a["explanation"]["text"])
+    st = data["staff_standard"]
+    need("P25", [st["articles"], st["lampiran"]])
+    need("P25", [st["lampiran"]["heading"], [r["title"] for r in st["lampiran"]["kualifikasi"]["routes"]],
+                 [g["title"] for g in st["lampiran"]["kompetensi"]["groups"]]])
+    # sub-competence numbers in pdftotext's layout reading of the tables (pages 4-15) = those parsed
+    n_layout = len(re.findall(r"(?<![\d.])[1-6]\.[1-9]\.\d{1,2}(?![\d.])", subprocess.run(
+        ["pdftotext", "-layout", "-f", "4", "-l", str(P25_PAGES), paths["P25"], "-"], capture_output=True,
+        text=True, check=True).stdout))
+    n_parsed = sum(len(c["sub_competences"]) for g in st["lampiran"]["kompetensi"]["groups"] for d in g["dimensions"]
+                   for c in d["competences"])
+    if n_layout != n_parsed:
+        bad.append(f"P25: {n_parsed} sub-competences parsed, {n_layout} numbers in the text layer")
     # errata: each printed string occurs in the data
     alltext = "\n".join(strings(data, skip={"errata", "reason", "note", "notes"}))
     for e in ERRATA:
@@ -1322,10 +1570,13 @@ def main(src, out_dir):
     acc = data["accreditation_sd_mi"]
     n_ind = sum(len(c["indicators"]) for c in acc["components"])
     n_units = sum(1 for _ in strings(data, skip=set()))
+    comps = [c for g in data["staff_standard"]["lampiran"]["kompetensi"]["groups"] for d in g["dimensions"]
+             for c in d["competences"]]
+    n_comp, n_sub = len(comps), sum(len(c["sub_competences"]) for c in comps)
     print(f"standar-perpustakaan: {len(LEVELS)} levels, {len(data['regulation']['articles'])} articles, "
           f"{sum(len(s['definitions']) for s in data['standards'].values())} definitions, {len(FACTS)} facts, "
           f"{n_ind} accreditation indicators, {len(LAW)} law provisions, {len(SCHOOL_DECIDES)} school_decides, "
-          f"{len(ERRATA)} errata, {n_units} text units")
+          f"{len(ERRATA)} errata, {n_units} text units; P25: {n_comp} competences, {n_sub} sub-competences")
 
 
 if __name__ == "__main__":

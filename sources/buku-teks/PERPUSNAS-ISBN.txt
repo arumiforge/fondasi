@@ -1,0 +1,27 @@
+Perpusnas ISBN information page — data request R-25 (fallback lookup for `buku-teks`, F-048)
+
+URL given by the user: https://isbn.perpusnas.go.id/landing_page/isbn_info
+Checked: 2026-11-30 about 01:30 UTC, from the cloud session.
+
+Result: BLOCKED. The page could not be read, so nothing is known yet about what it says on ISBN, whether a public
+search or lookup exists, or its terms. R-25 stays open.
+
+Attempts (no sign-in, no search, no captcha):
+  1. curl (earlier in the session, reported by the coordinator): HTTP 403.
+  2. Playwright browser (headless Chromium, plain navigation to the URL): HTTP 403, page title
+     "Attention Required! | Cloudflare", body "Sorry, you have been blocked / You are unable to access
+     perpusnas.go.id ... This website is using a security service to protect itself from online attacks."
+     (Cloudflare block page; same answer for /favicon.ico).
+  3. WebFetch: "The server returned HTTP 403 Forbidden."
+  4. Not tried: other user agents, archived copies (e.g. the Wayback Machine) or any other way around the block;
+     the session's permission check stopped a further request to the host, and an archive copy would not be the
+     official page.
+  Earlier (buku-teks SOURCE.txt, 2026-11-29/30): isbn.perpusnas.go.id, opac.perpusnas.go.id, kin.perpusnas.go.id,
+  data.perpusnas.go.id and www.perpusnas.go.id gave the same Cloudflare 403; onesearch.id did not answer.
+
+What is needed (browser run on the user's own computer, as in R-25): open the URL above and save the page (HTML or
+PDF) with its date; follow at most one or two linked pages on terms ("ketentuan", "syarat", privacy, API or
+"cari ISBN"/search help) and save them; try one test ISBN at most if a public search exists, without signing in and
+without solving a captcha; note any stated limits on automated use. Put the files next to this note.
+
+Until then: F-048 stands (apps look up `buku-teks` first, then let the teacher type the record; no third-party lookup).
