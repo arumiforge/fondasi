@@ -48,3 +48,38 @@ R-23 (read 2026-11-30 by a cloud session with three research sub-agents; documen
 - PSKP Kemendikdasmen (pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/<id>, download
   /service/download.php?kategori=kebijakan&id=<id>): ids 521, 559, 568 (7 Jurus BK Hebat OJL report), 570, 573, 576,
   595, 599, 614, 620 → PN-20 … PN-29. The site search returns nothing; items were found by reading detail pages 380–700.
+
+R-23b (browser delivery by the user, intake 2026-11-30 by a cloud session with three sub-agents)
+The first zip held only the browser's SOURCE.txt and its helper assemble.py (not run); the five Kemenag PDFs were then
+uploaded directly and the Permendikbud copy fetched from a URL the user gave. Every file matched the browser's
+SOURCE.txt (SHA-256, size, page count). Official hosts: jdih.kemenag.go.id, appmadrasah.kemenag.go.id, peraturan.go.id
+(all reset the connection from the cloud). Kept here: only the SE (under 1 MB); the others are pinned in the items.
+- A1 KMA 736/2026: https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik
+  (keputusan-menteri-agama-736-2026_260819.pdf), sha256 d2141694af363d723c38f7d152b278d702c23b2d4c6b363c0f8f0ee7d3f254d0,
+  1540914 bytes, 17 pp., typed "ttd" scan. JDIH: Berlaku, amended by KMA 943/2026. Text identical to the Drive scan
+  (3ef05989…, which adds the cover letter B-99 as p. 1).
+- A2 KMA 943/2026: https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-943-tahun-2026-tentang-perubahan-atas-keputusan-menteri-agama-nomor-736-tahun-2026-tentang-pedoman-pemenuhan-beban-kerja-guru-madrasah-yang-bersertifikat-pendidik
+  (keputusan-menteri-agama-943-2026_260903.pdf), sha256 afd4074e0421620547e51f061c1abdb24aa6e1e9de2cd1ff876645fda9da6062,
+  1135511 bytes, 18 pp. (Lampiran included). JDIH: Berlaku. Text identical to the Drive scan (4550ca5e…).
+- B3 KMA 83/2023: https://jdih.kemenag.go.id/regulation-download/keputusan-menteri-agama-nomor-83-tahun-2023-tentang-pedoman-penanganan-kekerasan-seksual-di-satuan-pendidikan-pada-kementerian-agama
+  (2023kmagama083.pdf), sha256 fc36b525062d7b1bba4b73bbc4c8ce2c35f62b7ff5696ce5948afee991646202, 3265619 bytes, 9 pp.,
+  electronically signed scan, no text layer (read from page images). JDIH: Berlaku, 25 January 2023.
+- B5 Pedoman Satuan Pendidikan Ramah Anak (KemenPPPA, 2021): https://appmadrasah.kemenag.go.id/diversifikasi/dokumen/60_Pedoman_Satuan_Pendidikan_Ramah_Anak.pdf
+  sha256 a71c2f6c13a9a3e700f71c2aa2f3e11651642d79d5c6b7c9d8a0bb8cfea156fb, 16949387 bytes, 136 pp. Not a Kemenag KSKK
+  Madrasah Ramah Anak juknis (PG-KEMENPPPA-SRA-2021).
+- B6 SE Sekjen Kemenag 19/2026: kept here as surat-edaran-19-2026_260907.pdf, from
+  https://jdih.kemenag.go.id/regulation-download/surat-edaran-sekretaris-jenderal-kementerian-agama-nomor-19-tahun-2026-tentang-pembatasan-penggunaan-gawai-di-satuan-pendidikan-pada-kementerian-agama
+  sha256 4730eb62ab3b6174c98493389a3e660286818ea4fb9b6a8f13fe64da3e5263cf, 344482 bytes, 5 pp., scan without a text
+  layer (so not in the converter's DOCS: its quotes were checked by eye). JDIH: Berlaku, 31 August 2026.
+- C8 Permendikbud 111/2014, official Berita Negara copy https://peraturan.go.id/files/bn1544-2014.pdf
+  (page https://peraturan.go.id/id/permendikbud-no-111-tahun-2014), sha256
+  17eafa64f634e120583f332b5290273a3bde41b1da86c8d2645f3ceed7c3534c, 43505683 bytes, 53 pp. (body 1-8, Lampiran 9-52,
+  53 blank); the bytes reached the cloud through a re-upload on a school site the user gave, identical by hash. Status
+  Berlaku on peraturan.go.id and JDIH Kemendikdasmen (no amendment or revocation recorded). Compared page by page with
+  the two mirror files above: differences in the converter's DOCS ("differences_from_official"); 23 of 25 quotes
+  verbatim, 2 differ by spacing only. Not kept (43 MB); quotes stay checked against the mirror.
+Not found on any *.go.id host (browser searches listed in regulasi.json not_found): a decree forming Kemenag's Satgas
+Anti Kekerasan or a madrasah violence team 2024-2026, the decree forming the ministry's Satgas PPKS (KMA 83 Diktum
+KEENAM), a Kemenag BK guideline for madrasah, a KSKK Madrasah Ramah Anak juknis, the Ditjen Pendis cover letter B-99,
+and the Kemenkes letter of 10 July 2025 on the MMYS (cited as KJ.02.02/B.III/1107/2025; developer and licence unknown).
+No text in any delivered file addressed an AI or agent.

@@ -5,6 +5,17 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `bimbingan-konseling` 2026-11-30, R-23b intake (F-051): the official JDIH Kemenag copies of KMA 736/2026 and KMA
+  943/2026 replace the blog scans as first sources (same text; 943's unread pages add the rintisan exception, Guru TIK
+  in the 2-rombel floor, the KBC core team and the SKBK issuer), new `RE-KEMENAG-KMA83-2023` (sexual-violence handling
+  guideline) and `PG-KEMENPPPA-SRA-2021` (Satuan Pendidikan Ramah Anak guideline, good practice), `RE-KEMENAG-SE-SEKJEN-19-2026`
+  rewritten from the official text (kept in `sources/`), `RE-KEMENAG-PERLINDUNGAN-MADRASAH` revised; the MMYS letter and
+  IN-060 record that no `*.go.id` host has the letter; the official Berita Negara copy of Permendikbud 111/2014 compared
+  with the mirror (differences in the converter's `DOCS`). The version stays 2026-11-30 (read date).
+- `docs/counselling.md` §7 revised (F-051): KMA 83/2023 intake with an optional receiving officer or team, Berita
+  Acara Klarifikasi, outside partners and the report line to the ministry's Satgas PPKS; the report form is the
+  madrasah's own channel with AMAN as escalation; madrasah phone rules cite SE Sekjen 19/2026; the SRA guideline is
+  good practice only. Brief R-23b closed.
 - `bimbingan-konseling` 2026-11-30 (R-23, F-050): Kemenag rules for madrasah (PMA 73/2022; KMA 736/2026 and its
   amendment KMA 943/2026 with the violence prevention and handling team per madrasah, guru BK workload in rombel and
   guru wali for MTs; Matamuda 2026; AMAN; Gernas RANA for madrasah; SE Sekjen 19/2026); Kemenkes CKG Sekolah juknis
