@@ -1,0 +1,21 @@
+{
+ "version": "2026-11-30",
+ "description": "Need-assessment questionnaire for guidance and counselling (angket kebutuhan BK) written by Arumi Studios (docs/counselling.md I-02, F-049): need statements ('Aku ingin ...') on a 4-point scale (3-point with pictures for SD/MI kelas 1-3), by the four bidang (pribadi, sosial, belajar, karier) and the ten SKKPD aspects; three versions (sd-awal, sd-atas, smp); an optional safety block for named mode only (sd-atas, smp) routed to ADM-21 or ADM-40; intro and closing texts per version and mode; administration, scoring and calibration rules.",
+ "status": "uji-coba (not calibrated: for class and grade programme planning only until the pilot is done)",
+ "source": "Written by Arumi Studios (sources/angket-kebutuhan-bk/angket.json); SKKPD aspect names from data/bimbingan-konseling instrumen.json IN-001 and IN-002 (Ditjen GTK 2016 guides).",
+ "licence": "Proprietary, (c) Arumi Studios (LICENSE); SKKPD aspect names from public government documents",
+ "procedure": "python3 -I tools/converters/angket-kebutuhan-bk.py sources/angket-kebutuhan-bk data (checks the writing rules, equal items per bidang, SKKPD coverage and names), then tools/data-check --write.",
+ "counts": {
+  "sd-awal": 12,
+  "sd-atas": 24,
+  "smp": 40,
+  "aman-sd": 4,
+  "aman-smp": 5,
+  "items": 76,
+  "safety_items": 9
+ },
+ "files": [
+  "angket-kebutuhan-bk.json"
+ ],
+ "related": "ADM-21 in docs/school-admin.md and docs/counselling.md (K-03, K-14, I-02); bimbingan-konseling (SKKPD, struktur-layanan); answers are pupils' personal data (docs/school-data.md)."
+}

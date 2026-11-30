@@ -298,8 +298,9 @@ RE-BSAN-SE3-2026, RE-BEBANKERJA-KM221-2025]
   7 Jurus BK Hebat modules (IN-020 … IN-031, with the source errors kept in the data and corrected display labels).
 - **I-02** Arumi Studios writes its own need-assessment questionnaire (*angket kebutuhan*) in Indonesian, by the four
   bidang and the SKKPD aspects, separate for SD (read aloud or parent-assisted for the lower grades) and SMP, piloted and
-  then calibrated (item analysis, reliability) before it is used for decisions. It becomes the planned Fondasi content
-  set `angket-kebutuhan-bk`; nothing is copied from AUM, DCM or other owned instruments.
+  then calibrated (item analysis, reliability) before it is used for decisions. It is the content set
+  `angket-kebutuhan-bk` (F-049: three versions, need statements, a safety block only in named mode; status `uji-coba`);
+  nothing is copied from AUM, DCM or other owned instruments.
 - **I-03** Copyrighted instruments (AUM, DCM, ITP/ATP, SDQ, CDI 2, SCARED, PSC) are not built. A school with the right to
   use one may import its own item bank with a *sumber dan izin* field, or record results as an uploaded external report
   (instrument, version, source, date, consent), never re-scored. [IN-040, IN-042, IN-044, IN-047, IN-048, PN-12]
