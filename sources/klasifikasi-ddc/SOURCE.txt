@@ -1,0 +1,47 @@
+klasifikasi-ddc (built into data/klasifikasi-ddc by tools/converters/klasifikasi-ddc.py) — Dewey Decimal
+Classification captions, DDC 23 Summaries (10 main classes, 100 divisions, 1,000 sections), catalog feature ADM-27
+(Perpustakaan). Retrieved 2026-11-30 by a cloud session.
+
+Licence: DDC captions © OCLC, Inc. Used under a permission held by Arumi Studios for education and community service
+(the permission document is kept outside the repository). Not public government data and not an open licence: the
+captions are for Arumi Studios apps only, not for redistribution. Every file and screen that shows captions carries
+OCLC's notice (manifest.json `notice`).
+
+Not kept here (OCLC copyright; the converter downloads it into its cache folder and checks the SHA-256)
+ddc23-summaries.pdf  17 pages, 1,791,716 bytes
+  SHA-256 87d9b5a163404878b05b675271a4b86ec3218e7646aa155657beac303c2bc455
+  OCLC, "DDC 23 Summaries": introduction (p. 1-5), Main Classes (p. 6), Second Summary: Hundred Divisions (p. 7),
+  Third Summary: Thousand Sections (p. 8-17, one page per main class). Every summary page prints "Consult schedules
+  for complete and exact headings". No date and no copyright notice are printed in the document. PDF metadata:
+  created 2015-02-18 (Microsoft Word 2013), modified 2024-08-01 (D:20240801105021-04'00'). HTTP Last-Modified
+  2026-11-28 (a re-upload: the same SHA-256 was downloaded on 2026-11-29 by an earlier session).
+  URL:  https://www.oclc.org/content/dam/oclc/dewey/ddc23-summaries.pdf
+  Page: https://www.oclc.org/en/dewey/resources.html ("Dewey Summaries", the only summaries file OCLC links)
+  Text layer: born-digital, clean; read with pdftotext -layout and cross-checked with pdftotext -raw.
+
+Notice wording (not printed in the Summaries; taken from OCLC's own published terms, read 2026-11-30)
+  WebDewey Commercial License Agreement, version date 2026-07-10, section 4.2 (posting the DDC23 Summaries, "the
+  first three levels of the DDC"): "The Dewey Decimal Classification is © 2003–[YYYY] OCLC, Inc. Used with
+  Permission. DDC, Dewey, Dewey Decimal Classification and WebDewey are registered trademarks/service marks of OCLC,
+  Inc." ("Company will update [YYYY] annually as appropriate.")
+  https://policies.oclc.org/en/partner/webdewey-commercial-license-agreement.html
+  Older institutional wording, for comparison only: OCLC Schedule 8 (WebDewey, EN-US, August 2024) section 3.1:
+  "The Dewey Decimal Classification is © 2003-2024* OCLC, Inc. Used with Permission. DDC, Dewey, Dewey Decimal
+  Classification and WebDewey are registered trademarks/service marks of OCLC Online Computer Library Center, Inc."
+  https://policies.oclc.org/content/dam/legal/schedules/en_us/Schedule-08-WebDewey-EN-US.pdf
+
+Indonesian captions: none reached from an official source (every label_id is null). Checked:
+  Perpustakaan Nasional RI, Pedoman Pengolahan Bahan Perpustakaan (ed. rev. 2013, ISBN 978-979-008-458-2), copy on
+    repository.unsri.ac.id/37116, 112 pages, 2,507,459 bytes,
+    SHA-256 690d3426a8dc73013f11f16043e37b6cc0f9c1de17d7292e57a8660f53ec7bdd: names DDC 23 (3.12.2), prints a few
+    full notations for Indonesian subjects (3.12.3); no main classes, divisions or sections.
+  Perpustakaan Nasional RI, Perluasan dan penyesuaian notasi DDC untuk wilayah Indonesia, Ed. 4 (2015, ISBN
+    978-979-008-680-7), copy on lib.unair.ac.id/wplib/wp-content/uploads/2023/07/PERPUSNAS_DDC_2015.pdf, 130 pages,
+    509,595 bytes, SHA-256 44f0b6d367a62b66c043689969ce5e219e40f68f7ce1d593350ed49486d39a4a: area table -598 only.
+  Peraturan Perpustakaan Nasional 4/2024 (sources/standar-perpustakaan/): names the DDC, no captions.
+Not reached: the Perpusnas translations "Terjemahan Klasifikasi Desimal Dewey: DDC ringkas edisi ke-14" (2011/2013)
+  and "… edisi ke-15" (2018 per a library catalogue record; OCLC lists an Indonesian Abridged Edition 15 by the
+  National Library of Indonesia) — print books, no digital copy found; perpusnas.go.id, jdih.perpusnas.go.id,
+  ejournal.perpusnas.go.id, opac.perpusnas.go.id answer Cloudflare 403 (curl and headless browser).
+Not used: university modules, theses, Wikipedia-style pages and school sites that print Indonesian class names
+  (not official; captions differ from one to the next).

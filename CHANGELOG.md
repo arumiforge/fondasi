@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `klasifikasi-ddc` 2024-08-01 (F-050; ADM-27): Dewey Decimal Classification captions from OCLC's DDC 23 Summaries:
+  10 main classes, 100 divisions and 1,000 sections with number, level, parent, English caption as printed, status
+  (1 division and 86 sections unassigned, 11 optional numbers) and page; the OCLC notice every screen and file with
+  captions must show; 4 resolved errata (captions split across lines in the PDF). Indonesian captions only from an
+  official Perpusnas source: none reachable yet (R-26), `label_id` null. The OCLC PDF is not kept; the converter
+  downloads it and checks its SHA-256.
 - `buku-teks` 2026-11-24 (F-048; ADM-27): every book listed on SIBI (buku.kemendikdasmen.go.id), crawled 2026-11-29/30
   from the portal's public APIs: 1,668 books to read (K-13, Kurikulum Merdeka, nonteks; PDF links) and 9,445 assessed
   books of Hasil Penilaian (841 BTU, 1,372 BTP, 7,232 BNT; SK number, HET per zone, page count). Printed and

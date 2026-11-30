@@ -1,0 +1,41 @@
+{
+ "version": "2024-08-01",
+ "description": "Dewey Decimal Classification captions for school libraries (ADM-27): the DDC 23 Summaries in full, 10 main classes, 100 divisions and 1,000 sections, each with number (three-digit string as printed), level, parent, the English caption exactly as OCLC prints it, status as printed (assigned, '[Unassigned]', '(Optional number)') and page; the OCLC notice apps must show; the Summaries' own caveat ('Consult schedules for complete and exact headings'); 4 errata. Indonesian captions (label_id) only from an official Perpustakaan Nasional source with its page: none was reachable, so every label_id is null (nothing translated by Arumi Studios). Apps store the class number on each catalogue record and show captions from here, with the notice.",
+ "status": "partial: English captions ready (1,110 entries); Indonesian captions blocked (no official Perpusnas copy reachable; label_id null throughout)",
+ "source": "OCLC, DDC 23 Summaries (ddc23-summaries.pdf, 17 pages, SHA-256 87d9b5a1…c455), linked as 'Dewey Summaries' from oclc.org/en/dewey/resources.html. Not kept in sources/ (OCLC copyright): the converter downloads it and checks the SHA-256. Notice wording: OCLC WebDewey Commercial License Agreement, version date 2026-07-10, section 4.2. SOURCE.txt in sources/klasifikasi-ddc/.",
+ "licence": "DDC captions © OCLC, used under a permission held by Arumi Studios for education and community service (document kept outside the repository); not for redistribution outside Arumi Studios apps. The Dewey Decimal Classification is © 2003–2026 OCLC, Inc. Used with Permission. DDC, Dewey, Dewey Decimal Classification and WebDewey are registered trademarks/service marks of OCLC, Inc.",
+ "notice": "The Dewey Decimal Classification is © 2003–2026 OCLC, Inc. Used with Permission. DDC, Dewey, Dewey Decimal Classification and WebDewey are registered trademarks/service marks of OCLC, Inc.",
+ "notice_rules": [
+  "Every app screen, print-out and file that shows DDC captions (label_en or label_id) shows `notice` verbatim, on the first screen where captions appear.",
+  "Update the second year each January (template in klasifikasi-ddc.json `notice_template`, '[YYYY]'); a data refresh is not needed for that.",
+  "Class numbers alone (catalogue record, call number, spine label, MARC 082) need no notice.",
+  "Captions stay inside Arumi Studios apps (F-050): no public API, open download or published list of the captions. Exports for other systems (MARC 082, INLISLite Excel NO_DDC) need only the number; any export or label sheet that does include captions carries the notice.",
+  "If the permission held by Arumi Studios prescribes another wording, that wording wins; change NOTICE_TEMPLATE in the converter and rebuild."
+ ],
+ "procedure": "python3 -I tools/converters/klasifikasi-ddc.py sources/klasifikasi-ddc data/klasifikasi-ddc CACHE_DIR. Downloads the Summaries PDF into CACHE_DIR when missing and stops unless the SHA-256 matches; parses pdftotext -layout (p. 6 main classes, p. 7 divisions, p. 8-17 sections, two columns); stops unless every line parses, the levels hold exactly 000-900 / 000-990 / 000-999 once each and in order, each section page's heading is its class number, every parent exists, every number-caption pair equals an independent reading of the word coordinates (pdfplumber), and each of the 4 errata applies once. Unassigned and optional counts were also checked against a plain count of '[Unassigned]' (87) and '(Optional number)' (11) in the text. Version = the PDF's last modification date (metadata ModDate 2024-08-01): the Summaries print no date; the edition is DDC 23 (2011).",
+ "counts": {
+  "entries": 1110,
+  "classes": 10,
+  "divisions": 100,
+  "sections": 1000,
+  "divisions_unassigned": 1,
+  "sections_unassigned": 86,
+  "sections_optional": 11,
+  "assigned": 1012,
+  "label_id_filled": 0,
+  "errata": 4
+ },
+ "files": [
+  "klasifikasi-ddc.json"
+ ],
+ "format": {
+  "klasifikasi-ddc.json": "name, edition, publisher, notice (verbatim, current year), notice_template ('[YYYY]'), notice_rules[], caption_note (printed on every summary page), caption_note_intro (from the introduction), levels{class|division|section:{summary,count,number,page|pages}}, numbering, status_values{assigned,unassigned,optional}, entries[{number ('000'-'999'), level ('class'|'division'|'section'), parent (number one level up | null), label_en (caption as printed; as meant where an erratum applies), label_en_printed? (only with an erratum), label_id (null: no official Indonesian caption), label_id_source (null; when filled: {title, publisher, year, page}), status ('assigned'|'unassigned'|'optional'), page (PDF page)}] ordered by level then number, indonesian{status,rule,checked[],not_reached[],copyright}, errata[{level,number,page,printed,meant,reason,status}], source{title,publisher,url,page,sha256,pages,pdf_created,pdf_modified,printed_date,kept_in_sources}. 000, 100 … 900 occur at all three levels with different captions: identify an entry by level + number."
+ },
+ "notes": [
+  "The Summaries' captions 'have been edited for browsing purposes, and do not necessarily match the complete headings found in the schedules' (OCLC introduction). They are shelf and browse labels, not the full DDC: classifying a book to more digits needs the schedules (WebDewey or a print edition), which are not in Fondasi.",
+  "'(Optional number)' (298, 789, 819, 921-928) prints no caption: the number is an option to standard practice (921-928: biography by subject, used by some libraries; 92 / 920 is the Perpusnas practice for biography, Pedoman Pengolahan Bahan Perpustakaan 2013, 3.12.5).",
+  "Indonesian school libraries often show 10 or 100 Indonesian class names; until an official Perpusnas caption list is transcribed (label_id), an app shows label_en with the notice, or the school's own short names (school data, not Fondasi data).",
+  "Perpusnas 4/2024 (standar-perpustakaan) requires the DDC for SD/MI processing; Perpusnas practice for Indonesian subjects (499.221, 899.221, 959.8, area table -598) is in its 2013 and 2015 guides, listed under indonesian.checked."
+ ],
+ "related": "ADM-27 (Perpustakaan) in docs/school-admin.md and docs/school-library.md (class number and call number); standar-perpustakaan (Perpusnas 4/2024: DDC named as the classification); jenjang-buku (reading levels); buku-teks (books by ISBN)."
+}

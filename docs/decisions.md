@@ -371,3 +371,9 @@ Summaries; Indonesian names only from an official Indonesian source, none invent
 outside the repository; the set's manifest states the use and OCLC's notice, and every screen, label sheet and
 export that shows captions carries that notice. Captions are used only inside Arumi Studios apps for education and
 community service, never published as a list of their own. This replaces the numbers-only rule of F-047.
+The set's version is the Summaries PDF's last modification date (2024-08-01); the notice follows OCLC's current
+published wording (WebDewey Commercial License Agreement §4.2) unless Arumi Studios' permission prescribes another,
+with the year updated each January. The OCLC PDF is not kept in the repository (downloaded and checked by SHA-256).
+Exports for other systems (MARC 082, INLISLite) carry numbers only. `label_id` stays null until a Perpusnas caption
+list is transcribed (R-26); whether the permission covers Perpusnas's Indonesian translation (also © OCLC) is to be
+confirmed by the user before it is used.
