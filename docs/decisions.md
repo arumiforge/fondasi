@@ -356,3 +356,22 @@ Decision:
    need-assessment questionnaire by the four bidang and SKKPD, piloted and calibrated, as the planned content set
    `angket-kebutuhan-bk`; copyrighted instruments are not built (a licensed school imports its own items or uploads
    results); no clinical screening in school apps (CKG belongs to the health system).
+
+## F-049 — `angket-kebutuhan-bk`: need statements, three versions, a safety block only in named mode (2026-11-30)
+Status: accepted (user, 2026-11-30: "susun angket-kebutuhan-bk sekarang"; interview answers: need statements on a
+4-point scale, the safety items as a separate optional block, versions SD awal, SD atas and SMP)
+Context: F-048 (I-02) asked Arumi Studios to write its own need-assessment questionnaire, because the official guides
+print only the instrument types and a tabulation example, and AUM, DCM and ITP are owned by others.
+Decision: The content set `angket-kebutuhan-bk` holds the questionnaire written by Arumi Studios: every item is a need
+statement starting with "Aku ingin" (a skill or knowledge to gain, never a problem or label), answered *Tidak perlu,
+Sedikit perlu, Perlu, Sangat perlu*; SD/MI kelas 1–3 use three options with pictures, read aloud by the teacher or a
+parent while the child chooses (12 items), SD/MI kelas 4–6 have 24 items, SMP/MTs 40, equal per bidang, every SKKPD
+aspect covered in the two upper versions. Results are class and grade profiles (percent "needed", mean per bidang,
+item ranking, at least 5 answers); in named mode the penanggung jawab BK sees each pupil's "Sangat perlu" items as
+suggestions, with no total score and no ranking. The safety block ("Kalau kamu ingin bicara": being hurt, unsafe at
+home, unwanted touching, persistent sadness for SMP, wanting to talk now) appears only in named mode in SD kelas 4–6
+and SMP, only when the school confirms follow-up within one school day; each "Ya" is a private task routed to ADM-21's
+high-risk protocol or ADM-40, never a class statistic. No safety block for kelas 1–3. Every version ends with the help
+lines (SAPA 129, Healing119 for SMP, 112). Status `uji-coba` until the calibration steps in the set are done
+(read-through with pupils, pilot of at least 150 pupils per version, item-total r ≥ 0.30, alpha ≥ 0.70 per bidang);
+until then it plans classical and group guidance only.

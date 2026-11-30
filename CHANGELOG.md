@@ -5,6 +5,12 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
 ## [Unreleased]
 
 ### Added
+- `angket-kebutuhan-bk` 2026-11-30 (F-049; `docs/counselling.md` I-02): need-assessment questionnaire for BK written
+  by Arumi Studios. 76 need statements ("Aku ingin …") on a 4-point scale (3-point with pictures for SD/MI kelas 1–3)
+  by bidang and SKKPD aspect: SD awal 12, SD atas 24, SMP/MTs 40; a safety block for named mode only (SD atas 4, SMP 5
+  items, each "Ya" a private task to ADM-21 or ADM-40); intro texts per mode, closing help lines, administration,
+  scoring and calibration rules; `tools/converters/angket-kebutuhan-bk.py` checks the writing rules and the SKKPD names.
+  Status `uji-coba` until piloted and calibrated.
 - `docs/counselling.md` (F-048): review of the BK research map. Rules for ADM-21 Bimbingan konseling, ADM-40 Budaya
   sekolah aman (replacing TPPK under Permendikdasmen 6/2026 and Kepmendikdasmen 17/2026) and ADM-41 Pendampingan guru
   wali: shared data, consent and messaging rules, roles and access per level (SD mode run by the guru kelas),

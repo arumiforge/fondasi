@@ -1,0 +1,260 @@
+{
+ "title": "Angket Kebutuhan Bimbingan dan Konseling",
+ "author": "Arumi Studios",
+ "written": "2026-11-30",
+ "status": "uji-coba",
+ "status_note": "Written by Arumi Studios for docs/counselling.md I-02 (F-048, F-049). Not calibrated yet: use it to plan classical and group guidance, not to decide anything about a single pupil, until the pilot in `calibration` is done and the version is marked `terkalibrasi`.",
+ "framework": {
+  "bidang": [
+   {"key": "pribadi", "label": "Pribadi", "aspek": [1, 2, 3, 7]},
+   {"key": "sosial", "label": "Sosial", "aspek": [5, 6, 10]},
+   {"key": "belajar", "label": "Belajar", "aspek": [4]},
+   {"key": "karier", "label": "Karier", "aspek": [8, 9]}
+  ],
+  "aspek_source": "SKKPD, 10 aspects as printed in the Panduan Operasional Penyelenggaraan BK SD and SMP (Ditjen GTK 2016): data/bimbingan-konseling/instrumen.json IN-001 (SD/MI) and IN-002 (SMP/MTs)",
+  "aspek": {
+   "1": "Landasan Hidup Religius", "2": "Landasan Perilaku Etis", "3": "Kematangan Emosi",
+   "4": "Kematangan Intelektual", "5": "Kesadaran Tanggung Jawab Sosial", "6": "Kesadaran Gender",
+   "7": "Pengembangan Pribadi", "8": "Perilaku Kewirausahaan/ Kemandirian Perilaku Ekonomis",
+   "9": "Wawasan dan Kesiapan Karir", "10": "Kematangan Hubungan dengan Teman Sebaya"
+  }
+ },
+ "scales": {
+  "perlu4": {"options": [
+   {"value": 1, "label": "Tidak perlu"},
+   {"value": 2, "label": "Sedikit perlu"},
+   {"value": 3, "label": "Perlu"},
+   {"value": 4, "label": "Sangat perlu"}],
+   "needed_from": 3, "skip_label": "Tidak mau menjawab"},
+  "perlu3": {"options": [
+   {"value": 1, "label": "Tidak perlu", "picture": "wajah tenang"},
+   {"value": 2, "label": "Sedikit perlu", "picture": "wajah tersenyum kecil dengan satu tangan terangkat"},
+   {"value": 3, "label": "Perlu", "picture": "wajah tersenyum dengan dua tangan terangkat"}],
+   "needed_from": 3, "skip_label": "Lewati"},
+  "yatidak": {"options": [
+   {"value": 1, "label": "Ya"},
+   {"value": 0, "label": "Tidak"}],
+   "skip_label": "Tidak mau menjawab"}
+ },
+ "versions": [
+  {"key": "sd-awal", "label": "SD/MI kelas 1–3", "levels": ["SD", "MI"], "grades": [1, 2, 3], "scale": "perlu3",
+   "filled_by": "murid, dibacakan guru kelas di kelas atau dibacakan orang tua di rumah",
+   "minutes": 10, "safety_block": null,
+   "stem": "Apakah kamu ingin dibantu dalam hal ini?",
+   "intro": {
+    "dibacakan_guru": [
+     "Anak-anak, hari ini kita mengisi lembar \"Aku ingin dibantu\".",
+     "Ini bukan ulangan. Tidak ada jawaban yang benar atau salah.",
+     "Ibu atau Bapak membacakan satu kalimat, lalu kamu memilih satu gambar.",
+     "Pilih \"Tidak perlu\" kalau kamu sudah bisa. Pilih \"Perlu\" kalau kamu ingin dibantu.",
+     "Jawabanmu hanya dibaca guru kelasmu."
+    ],
+    "dibacakan_orang_tua": [
+     "Bacakan setiap kalimat kepada anak Anda, lalu biarkan anak memilih sendiri.",
+     "Jangan memilihkan jawaban untuk anak. Kalau anak bingung, ulangi kalimatnya dengan kata Anda sendiri.",
+     "Jawaban hanya dibaca guru kelas untuk menyusun kegiatan bimbingan di kelas."
+    ]
+   },
+   "items": [
+    {"id": "DW-P01", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin bisa tenang saat marah atau sedih."},
+    {"id": "DW-P02", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin lebih berani."},
+    {"id": "DW-P03", "bidang": "pribadi", "aspek": 1, "text": "Aku ingin belajar berdoa dan beribadah sesuai agamaku.", "sensitive": true},
+    {"id": "DW-S01", "bidang": "sosial", "aspek": 10, "text": "Aku ingin punya lebih banyak teman bermain."},
+    {"id": "DW-S02", "bidang": "sosial", "aspek": 5, "text": "Aku ingin bisa berbagi dan bergantian dengan teman."},
+    {"id": "DW-S03", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu harus berbuat apa kalau teman mengejek atau memukulku."},
+    {"id": "DW-B01", "bidang": "belajar", "aspek": 4, "text": "Aku ingin lebih lancar membaca."},
+    {"id": "DW-B02", "bidang": "belajar", "aspek": 4, "text": "Aku ingin lebih lancar berhitung."},
+    {"id": "DW-B03", "bidang": "belajar", "aspek": 4, "text": "Aku ingin bisa memperhatikan guru lebih lama."},
+    {"id": "DW-K01", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu macam-macam pekerjaan, misalnya dokter, petani, atau guru."},
+    {"id": "DW-K02", "bidang": "karier", "aspek": 9, "text": "Aku ingin bercerita tentang cita-citaku."},
+    {"id": "DW-K03", "bidang": "karier", "aspek": 8, "text": "Aku ingin bisa merapikan barang-barangku sendiri."}
+   ]},
+  {"key": "sd-atas", "label": "SD/MI kelas 4–6", "levels": ["SD", "MI"], "grades": [4, 5, 6], "scale": "perlu4",
+   "filled_by": "murid", "minutes": 15, "safety_block": "aman-sd",
+   "stem": "Seberapa perlu kamu dibantu dalam hal ini?",
+   "intro": {
+    "anonim": [
+     "Angket ini menanyakan hal yang ingin kamu pelajari atau ingin dibantu.",
+     "Ini bukan ulangan. Tidak ada jawaban yang benar atau salah.",
+     "Namamu tidak dicatat. Gurumu hanya melihat jawaban seluruh kelas untuk menyusun kegiatan bimbingan.",
+     "Kamu boleh melewati kalimat yang tidak ingin kamu jawab. Waktunya sekitar 15 menit."
+    ],
+    "bernama": [
+     "Angket ini menanyakan hal yang ingin kamu pelajari atau ingin dibantu.",
+     "Ini bukan ulangan. Tidak ada jawaban yang benar atau salah.",
+     "Namamu dicatat supaya gurumu bisa membantumu langsung. Jawabanmu hanya dibaca guru kelasmu atau guru BK, bukan temanmu.",
+     "Kamu boleh melewati kalimat yang tidak ingin kamu jawab. Waktunya sekitar 15 menit."
+    ]
+   },
+   "items": [
+    {"id": "DA-P01", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin tahu cara menenangkan diri saat marah."},
+    {"id": "DA-P02", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin tahu cara mengatasi rasa takut atau gugup, misalnya saat ulangan."},
+    {"id": "DA-P03", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin lebih percaya diri."},
+    {"id": "DA-P04", "bidang": "pribadi", "aspek": 2, "text": "Aku ingin bisa memilih yang benar walaupun teman mengajak berbuat salah."},
+    {"id": "DA-P05", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin bisa membagi waktu antara bermain HP atau gim dan kegiatan lain."},
+    {"id": "DA-P06", "bidang": "pribadi", "aspek": 1, "text": "Aku ingin lebih rajin beribadah sesuai agamaku.", "sensitive": true},
+    {"id": "DA-S01", "bidang": "sosial", "aspek": 10, "text": "Aku ingin lebih mudah berteman."},
+    {"id": "DA-S02", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu cara berbaikan setelah bertengkar dengan teman."},
+    {"id": "DA-S03", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu yang harus kulakukan kalau ada teman yang mengejek atau menyakitiku."},
+    {"id": "DA-S04", "bidang": "sosial", "aspek": 5, "text": "Aku ingin belajar bekerja sama dalam kelompok."},
+    {"id": "DA-S05", "bidang": "sosial", "aspek": 6, "text": "Aku ingin bisa bermain dan bekerja sama dengan teman laki-laki dan perempuan."},
+    {"id": "DA-S06", "bidang": "sosial", "aspek": 5, "text": "Aku ingin bisa menghargai teman yang berbeda agama, suku, atau kebiasaan."},
+    {"id": "DA-B01", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara belajar yang mudah dan menyenangkan."},
+    {"id": "DA-B02", "bidang": "belajar", "aspek": 4, "text": "Aku ingin bisa membagi waktu untuk belajar, bermain, dan istirahat."},
+    {"id": "DA-B03", "bidang": "belajar", "aspek": 4, "text": "Aku ingin lebih lancar membaca dan memahami bacaan."},
+    {"id": "DA-B04", "bidang": "belajar", "aspek": 4, "text": "Aku ingin lebih paham berhitung dan matematika."},
+    {"id": "DA-B05", "bidang": "belajar", "aspek": 4, "text": "Aku ingin berani bertanya kepada guru saat belum paham."},
+    {"id": "DA-B06", "bidang": "belajar", "aspek": 4, "text": "Aku ingin bisa mengerjakan PR dengan rapi dan tepat waktu."},
+    {"id": "DA-K01", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu bakat dan kesukaanku."},
+    {"id": "DA-K02", "bidang": "karier", "aspek": 9, "text": "Aku ingin mengenal macam-macam pekerjaan orang dewasa."},
+    {"id": "DA-K03", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu yang perlu dipelajari untuk mencapai cita-citaku."},
+    {"id": "DA-K04", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu seperti apa sekolah di SMP atau MTs."},
+    {"id": "DA-K05", "bidang": "karier", "aspek": 8, "text": "Aku ingin belajar menabung dan memakai uang jajan dengan bijak."},
+    {"id": "DA-K06", "bidang": "karier", "aspek": 8, "text": "Aku ingin belajar tidak mudah menyerah saat mengerjakan sesuatu."}
+   ]},
+  {"key": "smp", "label": "SMP/MTs kelas 7–9", "levels": ["SMP", "MTs"], "grades": [7, 8, 9], "scale": "perlu4",
+   "filled_by": "murid", "minutes": 20, "safety_block": "aman-smp",
+   "stem": "Seberapa perlu kamu dibantu dalam hal ini?",
+   "intro": {
+    "anonim": [
+     "Angket ini menanyakan hal yang ingin kamu pelajari atau ingin dibantu.",
+     "Ini bukan ujian. Tidak ada jawaban yang benar atau salah.",
+     "Namamu tidak dicatat. Guru BK hanya melihat jawaban seluruh kelas untuk menyusun kegiatan BK.",
+     "Kamu boleh melewati pertanyaan yang tidak ingin kamu jawab. Waktunya sekitar 20 menit."
+    ],
+    "bernama": [
+     "Angket ini menanyakan hal yang ingin kamu pelajari atau ingin dibantu.",
+     "Ini bukan ujian. Tidak ada jawaban yang benar atau salah.",
+     "Namamu dicatat supaya guru BK bisa membantumu langsung. Jawabanmu hanya dibaca guru BK, bukan teman atau guru lain.",
+     "Kamu boleh melewati pertanyaan yang tidak ingin kamu jawab. Waktunya sekitar 20 menit."
+    ]
+   },
+   "items": [
+    {"id": "MP-P01", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin tahu cara menenangkan diri saat sedang marah atau kesal."},
+    {"id": "MP-P02", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin tahu cara menghadapi rasa cemas, misalnya sebelum ujian atau tampil di depan kelas."},
+    {"id": "MP-P03", "bidang": "pribadi", "aspek": 3, "text": "Aku ingin bisa menceritakan perasaanku dengan cara yang baik."},
+    {"id": "MP-P04", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin lebih mengenal kelebihan dan kekuranganku."},
+    {"id": "MP-P05", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin lebih percaya diri."},
+    {"id": "MP-P06", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin memahami perubahan tubuh dan perasaan di masa remaja."},
+    {"id": "MP-P07", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin bisa mengatur waktu memakai HP dan media sosial."},
+    {"id": "MP-P08", "bidang": "pribadi", "aspek": 7, "text": "Aku ingin tahu cara bangkit lagi setelah gagal atau kecewa."},
+    {"id": "MP-P09", "bidang": "pribadi", "aspek": 2, "text": "Aku ingin bisa memilih yang benar walaupun teman mengajak berbuat salah."},
+    {"id": "MP-P10", "bidang": "pribadi", "aspek": 1, "text": "Aku ingin lebih rajin beribadah sesuai agamaku.", "sensitive": true},
+    {"id": "MP-S01", "bidang": "sosial", "aspek": 10, "text": "Aku ingin lebih mudah berteman dan bergaul."},
+    {"id": "MP-S02", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu cara menyelesaikan masalah dengan teman tanpa bertengkar."},
+    {"id": "MP-S03", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu cara menolak ajakan teman yang tidak baik."},
+    {"id": "MP-S04", "bidang": "sosial", "aspek": 10, "text": "Aku ingin tahu yang bisa kulakukan kalau aku atau temanku dirundung."},
+    {"id": "MP-S05", "bidang": "sosial", "aspek": 10, "text": "Aku ingin bisa berteman dengan baik di internet dan media sosial."},
+    {"id": "MP-S06", "bidang": "sosial", "aspek": 5, "text": "Aku ingin lebih berani menyampaikan pendapat di kelas atau di kelompok."},
+    {"id": "MP-S07", "bidang": "sosial", "aspek": 5, "text": "Aku ingin belajar bekerja sama dalam kelompok."},
+    {"id": "MP-S08", "bidang": "sosial", "aspek": 6, "text": "Aku ingin bisa bekerja sama dengan teman laki-laki dan perempuan dengan saling menghargai."},
+    {"id": "MP-S09", "bidang": "sosial", "aspek": 5, "text": "Aku ingin bisa menghargai teman yang berbeda agama, suku, atau kebiasaan."},
+    {"id": "MP-S10", "bidang": "sosial", "aspek": 5, "text": "Aku ingin hubunganku dengan orang tua atau keluargaku lebih baik.", "sensitive": true},
+    {"id": "MP-B01", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara belajar yang cocok untukku."},
+    {"id": "MP-B02", "bidang": "belajar", "aspek": 4, "text": "Aku ingin bisa membagi waktu antara belajar, bermain, dan istirahat."},
+    {"id": "MP-B03", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara mengingat pelajaran lebih lama."},
+    {"id": "MP-B04", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara menyiapkan diri sebelum ulangan atau ujian."},
+    {"id": "MP-B05", "bidang": "belajar", "aspek": 4, "text": "Aku ingin lebih bersemangat belajar."},
+    {"id": "MP-B06", "bidang": "belajar", "aspek": 4, "text": "Aku ingin bisa memusatkan perhatian saat belajar."},
+    {"id": "MP-B07", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara membuat catatan pelajaran yang mudah dipahami."},
+    {"id": "MP-B08", "bidang": "belajar", "aspek": 4, "text": "Aku ingin berani bertanya saat belum paham."},
+    {"id": "MP-B09", "bidang": "belajar", "aspek": 4, "text": "Aku ingin dibantu pada pelajaran yang terasa sulit bagiku."},
+    {"id": "MP-B10", "bidang": "belajar", "aspek": 4, "text": "Aku ingin tahu cara mencari dan memeriksa informasi untuk tugas, termasuk dari internet."},
+    {"id": "MP-K01", "bidang": "karier", "aspek": 9, "text": "Aku ingin mengenal minat dan bakatku."},
+    {"id": "MP-K02", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu pilihan sekolah setelah lulus, misalnya SMA, SMK, MA, atau MAK."},
+    {"id": "MP-K03", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu cara memilih sekolah lanjutan yang cocok untukku."},
+    {"id": "MP-K04", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu cara mendaftar ke sekolah lanjutan."},
+    {"id": "MP-K05", "bidang": "karier", "aspek": 9, "text": "Aku ingin mengenal macam-macam pekerjaan dan yang perlu dipelajari untuk itu."},
+    {"id": "MP-K06", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu pelajaran yang berguna untuk cita-citaku."},
+    {"id": "MP-K07", "bidang": "karier", "aspek": 9, "text": "Aku ingin membicarakan rencana masa depanku dengan orang tua."},
+    {"id": "MP-K08", "bidang": "karier", "aspek": 9, "text": "Aku ingin tahu cara mengembangkan bakatku lewat kegiatan di sekolah, misalnya ekstrakurikuler."},
+    {"id": "MP-K09", "bidang": "karier", "aspek": 8, "text": "Aku ingin belajar menabung dan memakai uang dengan bijak."},
+    {"id": "MP-K10", "bidang": "karier", "aspek": 8, "text": "Aku ingin belajar tekun dan tidak mudah menyerah saat mengerjakan sesuatu."}
+   ]}
+ ],
+ "safety_blocks": [
+  {"key": "aman-sd", "for_version": "sd-atas", "title": "Kalau kamu ingin bicara",
+   "follow_up_by": "guru kelas yang menjadi penanggung jawab BK, atau guru BK gugus, bersama kepala sekolah",
+   "intro": [
+    "Bagian ini boleh kamu lewati.",
+    "Jawabanmu hanya dibaca gurumu yang menangani bimbingan. Gurumu akan menemuimu paling lambat besok di sekolah."
+   ],
+   "scale": "yatidak",
+   "items": [
+    {"id": "AS-01", "text": "Ada orang yang sering menyakiti atau mengejekku.", "route": "ADM-40"},
+    {"id": "AS-02", "text": "Aku merasa takut di rumah.", "route": "ADM-21 protokol risiko tinggi"},
+    {"id": "AS-03", "text": "Ada orang yang menyentuh tubuhku dan membuatku tidak nyaman.", "route": "ADM-21 protokol risiko tinggi dan ADM-40"},
+    {"id": "AS-04", "text": "Aku ingin bicara dengan guru secepatnya.", "route": "ADM-21"}
+   ]},
+  {"key": "aman-smp", "for_version": "smp", "title": "Kalau kamu ingin bicara",
+   "follow_up_by": "guru BK, bersama kepala sekolah untuk AM-01, AM-02 dan AM-03",
+   "intro": [
+    "Bagian ini boleh kamu lewati.",
+    "Jawabanmu hanya dibaca guru BK. Guru BK akan menemuimu paling lambat besok di sekolah."
+   ],
+   "scale": "yatidak",
+   "items": [
+    {"id": "AM-01", "text": "Ada orang yang sering menyakiti, mengancam, atau mengejekku, di sekolah, di rumah, atau di internet.", "route": "ADM-40"},
+    {"id": "AM-02", "text": "Aku merasa tidak aman di rumah.", "route": "ADM-21 protokol risiko tinggi"},
+    {"id": "AM-03", "text": "Ada orang yang menyentuh tubuhku atau meminta foto tubuhku, dan itu membuatku tidak nyaman.", "route": "ADM-21 protokol risiko tinggi dan ADM-40"},
+    {"id": "AM-04", "text": "Akhir-akhir ini aku sering merasa sangat sedih, takut, atau putus asa.", "route": "ADM-21 protokol risiko tinggi"},
+    {"id": "AM-05", "text": "Aku ingin bicara dengan guru BK secepatnya.", "route": "ADM-21"}
+   ],
+   "open_question": "Kalau mau, tulis hal yang ingin kamu ceritakan kepada guru BK."}
+ ],
+ "closing": {
+  "sd-awal": ["Terima kasih sudah mengisi. Kalau kamu ingin bercerita, kamu boleh datang ke gurumu kapan saja."],
+  "sd-atas": [
+   "Terima kasih sudah mengisi.",
+   "Kalau kamu sedang dalam bahaya atau takut, ceritakan kepada guru atau orang dewasa yang kamu percaya.",
+   "Kamu juga bisa menelepon 129 (SAPA 129). Kalau ada bahaya sekarang, telepon 112."
+  ],
+  "smp": [
+   "Terima kasih sudah mengisi.",
+   "Kalau kamu merasa dalam bahaya atau ingin menyakiti diri sendiri, kamu tidak sendirian.",
+   "Hubungi 119 lalu tekan 8 (Healing119), atau SAPA 129 di nomor 129 dan WhatsApp 08111-129-129.",
+   "Kalau ada bahaya sekarang, telepon 112."
+  ]
+ },
+ "administration": {
+  "when": "Awal tahun ajaran (setelah MPLS) untuk menyusun program; boleh diulang di awal semester genap untuk melihat perubahan.",
+  "modes": [
+   {"key": "anonim", "label": "Tanpa nama", "use": "default; class and grade profiles for programme planning", "safety_block": false},
+   {"key": "bernama", "label": "Dengan nama", "use": "when the school wants individual follow-up; needs a penanggung jawab BK who can follow up within one school day", "safety_block": true}
+  ],
+  "rules": [
+   "The safety block is shown only in named mode, and only when the school has confirmed who follows up and that they can meet the pupil within one school day (docs/counselling.md K-14).",
+   "Every 'Ya' in a safety block creates a private task for the named responder the same day, routed as given in `route`; it is never counted in class statistics shown to anyone else.",
+   "SD/MI grades 1-3 have no safety block: questions read aloud in class are not private. Their teachers use observation and the 'aku ingin bicara' channel instead.",
+   "Parents of grades 1-3 may read the sheet to their child at home; the record notes 'dibacakan orang tua' and the child chooses.",
+   "Answers in named mode are seen only by the penanggung jawab BK (guru BK; guru kelas in SD/MI); items marked `sensitive` are never shown per pupil to anyone else, and religion items are reported only as class aggregates.",
+   "Pupils may skip any item; skipped items are left out of the denominator.",
+   "The open question is a counselling record (docs/counselling.md G-01)."
+  ]
+ },
+ "scoring": {
+  "item": "For each item: number answering, mean, and percent 'needed' (answers at or above `needed_from` of the version's scale) over those answering.",
+  "bidang": "For each bidang: mean of its item means, percent 'needed' over all its answers, and the items ranked by percent 'needed'.",
+  "class_profile": "Shown per class and per grade only when at least 5 pupils answered; in anonymous mode a class with fewer than 5 answers is merged into its grade.",
+  "plan": "The top items per bidang propose topics for classical guidance; items 'needed' by a small group propose group guidance (docs/counselling.md K-03, K-05).",
+  "pupil": "Named mode only: the items a pupil marked 'Sangat perlu' (or 'Perlu' in sd-awal) are listed for the penanggung jawab BK as suggestions for individual or group services. There is no total score per pupil and no ranking of pupils.",
+  "compare": "Compare rounds only within the same version key and `version` date; results of different versions or scales are never averaged together."
+ },
+ "calibration": {
+  "status": "not started",
+  "steps": [
+   "Read-through with 5 to 8 pupils per version (cognitive interviews): each pupil says in their own words what each item asks; rewrite items that two or more pupils misread.",
+   "Pilot in at least 3 schools per version (SD and MI, SMP and MTs, urban and rural), at least 150 pupils per version.",
+   "Item analysis per bidang: corrected item-total correlation of at least 0.30; drop or rewrite weaker items.",
+   "Reliability per bidang: Cronbach's alpha of at least 0.70 for sd-atas and smp; sd-awal is used only for class profiles.",
+   "Check floor and ceiling: an item answered 'Tidak perlu' by more than 90% of pupils in every school is replaced.",
+   "Record the results in this set, bump the version date, mark the version `terkalibrasi`."
+  ]
+ },
+ "writing_rules": [
+  "Every item starts with 'Aku ingin' and names a skill or knowledge to gain, never a problem or a label.",
+  "Plain everyday Indonesian (bahasa-indonesia-plain); at most 16 words per item, 12 for sd-awal.",
+  "No words that shame or label (nakal, malas, bodoh, bermasalah, stres, depresi, gangguan).",
+  "Inclusive: religion items say 'sesuai agamaku'; no item assumes a family form, income or place."
+ ]
+}

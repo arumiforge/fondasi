@@ -127,7 +127,7 @@ HOTLINES = {
     "081110027727",  # KPAI pengaduan (WhatsApp, since 13 May 2024; kpai.go.id)
     "081218040427",  # ULT Kemendikdasmen (WhatsApp; kemendikdasmen.go.id)
 }
-PHONE = re.compile(r"(?<![\d.])(?:\+62|62|0)8\d[\d \-]{6,12}\d(?![\d.])")
+PHONE = re.compile(r"(?<![\d.])(?:\+62|62|0)8\d[\d \-]{6,12}\d(?!\d)")
 NIK = re.compile(r"(?<!\d)\d{16}(?!\d)")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 
