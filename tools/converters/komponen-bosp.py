@@ -5,6 +5,7 @@ Source (sources/komponen-bosp/, SOURCE.txt):
   Permendikdasmen 8/2026 (set 2026-02-05, promulgated and in force 2026-02-06, BN 2026 Nomor 89), Petunjuk Teknis
   Pengelolaan Dana Bantuan Operasional Satuan Pendidikan; it revokes Permendikdasmen 8/2025. SALINAN of the Biro
   Hukum, 46 pages, clean text layer (Word export).
+  Rumah Pendidikan publishes the ARKAS 4 activity tables and the account rules for selected Reguler components.
 
 The script reads the PDF's text layer (pdftotext -layout), drops page numbers, and parses the printed lists by their
 markers: ayat "(1)", huruf "a.", angka "1.", butir "1)", sub-butir "a)", Lampiran parts "A.". Nothing is typed by
@@ -19,11 +20,120 @@ import os
 import re
 import subprocess
 import sys
+from html.parser import HTMLParser
+from pathlib import Path
 
 PDF = "Permendikdasmen_No_8_Tahun_2026_Juknis_Pengelolaan_Dana_BOSP.pdf"
 PDF_SHA256 = "f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c"
+PDF_URL = "https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf"
 REF = "Permendikdasmen 8/2026"
 PAGES = 46
+ARKAS_ARTICLES = {
+    52436049920153: "6861176b5a183a0c8991b011cdbb92ca7de53e7f413f0aff94769b2a76869f94",
+    55390563223065: "65ceca3b15fb9254f4a9fd6262ecd9b41882d9ba36605e24a0d4d6d3509d7594",
+}
+ARKAS_TABLES = (
+    ("bos", "Uraian Kegiatan Baru", 156),
+    ("bop_paud", "Uraian Baru", 49),
+    ("bop_kesetaraan", "Uraian Baru Penyesuaian", 101),
+)
+ARKAS_ACCOUNT_RULES = (
+    ("pembayaran_honor", "5.1.02.02.01.0013", "Belanja Jasa Tenaga Pendidikan / Honorarium Guru", "account"),
+    ("pemeliharaan_sarana_prasarana", "5.1", "Belanja operasi", "group"),
+    ("pemeliharaan_sarana_prasarana", "5.2.02.05.02.0001", "Belanja modal mebel", "account"),
+)
+
+
+class ArkasArticle(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.tables = []
+        self.text = []
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "table":
+            self.tables.append([])
+        elif tag == "tr":
+            self.tables[-1].append([])
+        elif tag in ("td", "th"):
+            if dict(attrs).keys() & {"rowspan", "colspan"}:
+                sys.exit("ARKAS: unexpected merged table cell")
+            self.cell = []
+            self.tables[-1][-1].append(self.cell)
+        elif tag == "br" and self.cell is not None:
+            self.cell.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th"):
+            self.cell = None
+
+    def handle_data(self, text):
+        self.text.append(text)
+        if self.cell is not None:
+            self.cell.append(text)
+
+
+def read_arkas_article(src, article_id):
+    path = Path(src, f"{article_id}.snapshot.json")
+    raw = path.read_bytes()
+    sha = ARKAS_ARTICLES[article_id]
+    if hashlib.sha256(raw).hexdigest() != sha:
+        sys.exit(f"{path}: SHA-256 differs from the pinned source")
+    article = json.loads(raw)["article"]
+    if article["id"] != article_id or article["draft"] or article["outdated"]:
+        sys.exit(f"{path}: unexpected article metadata")
+    parsed = ArkasArticle()
+    parsed.feed(article["body"])
+    parsed.close()
+    source = {"title": article["title"], "url": article["html_url"], "edited": article["edited_at"][:10],
+              "file": path.name, "sha256": sha}
+    return parsed, source
+
+
+def build_arkas(src):
+    tables, activity_source = read_arkas_article(src, 52436049920153)
+    guidance, account_source = read_arkas_article(src, 55390563223065)
+    if len(tables.tables) != len(ARKAS_TABLES):
+        sys.exit("ARKAS: expected three activity tables")
+    activity_codes = {}
+    for table, (fund, description_header, count) in zip(tables.tables, ARKAS_TABLES):
+        header, *rows = [[" ".join("".join(cell).split()) for cell in row] for row in table]
+        if header != ["Kode Baru", "SNP Baru", "Komponen Baru", description_header] or len(rows) != count:
+            sys.exit(f"ARKAS {fund}: unexpected headers or row count")
+        records = []
+        for row in rows:
+            printed_code, snp, component, description = row
+            code = printed_code.removesuffix(".")
+            if re.fullmatch(r"[0-9]{1,2}:[0-9]{2}:[0-9]{2}", code):
+                code = code.replace(":", ".").zfill(8)
+            if not re.fullmatch(r"[0-9]{2}\.[0-9]{2}\.[0-9]{2}", code) or not description:
+                sys.exit(f"ARKAS {fund}: invalid activity row {row}")
+            record = {"code": code, "snp": snp or None, "component": component or None,
+                      "description": description}
+            if printed_code != code:
+                record["printed_code"] = printed_code
+            records.append(record)
+        activity_codes[fund] = records
+
+    guidance_text = " ".join(" ".join(guidance.text).split())
+    account_rules = []
+    for component, code, label, kind in ARKAS_ACCOUNT_RULES:
+        printed = f"{code} - {label}" if component == "pembayaran_honor" else f"{label} ({code})"
+        if printed not in guidance_text:
+            sys.exit(f"ARKAS Reguler: missing {printed}")
+        account_rules.append({"component": component, "code": code, "label": label, "kind": kind})
+    return {
+        "activity_source": activity_source,
+        "activity_codes": activity_codes,
+        "activity_note": "Tabel referensi kegiatan ARKAS 4 untuk BOS, BOP PAUD, dan BOP Kesetaraan. Urutan, "
+                         "kode yang berulang, dan sel kosong mengikuti tabel. Bentuk asli kode yang dirapikan "
+                         "tersimpan di printed_code. Artikel tidak menetapkan tahun anggaran atau jenis dana "
+                         "(Reguler, Kinerja, Afirmasi) untuk setiap baris.",
+        "account_source": account_source,
+        "account_scope": {"year": 2026, "fund_kind": "Reguler", "complete": False},
+        "account_rules": account_rules,
+    }
 
 # Articles kept in full, as printed (component articles, use, reporting, management, prohibitions).
 ARTICLES = [2, 3, 4, 8, 14, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56,
@@ -546,15 +656,15 @@ def build(src):
             "revokes": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2025 tentang Petunjuk Teknis "
                        "Pengelolaan Dana Bantuan Operasional Satuan Pendidikan (Berita Negara Republik Indonesia "
                        "Tahun 2025 Nomor 325)",
-            "revokes_ref": "Pasal 75", "file": PDF, "sha256": PDF_SHA256,
+            "revokes_ref": "Pasal 75", "file": PDF, "sha256": PDF_SHA256, "url": PDF_URL,
         },
         "codes": {
             "printed": False,
             "note": "Permendikdasmen 8/2026 prints no account codes (kode rekening), activity codes or spending "
-                    "types (jenis belanja). Planning, spending and reports go through the ministry's application "
-                    "(Pasal 62 ayat (2), Lampiran II; ARKAS), which keeps its own reference lists; those are not in "
-                    "this set. A component is identified by its set key and its printed letter (no).",
+                    "types (jenis belanja). A component is identified by its set key and printed letter (no). "
+                    "The arkas field contains the application's separately published references.",
         },
+        "arkas": build_arkas(src),
         "definitions": definitions,
         "funds": funds,
         "sets": sets,
@@ -606,7 +716,9 @@ def build(src):
     counts = {"funds": len(funds), "sets": len(sets), "components": n_components,
               "lampiran_examples": n_examples, "articles": len(arts), "definitions": len(definitions),
               "prohibitions": sum(len(p["items"]) for p in prohibitions), "deadlines": len(deadlines),
-              "late_reductions": len(reductions), "errata": len(ERRATA), "text_units_checked": n_units}
+              "late_reductions": len(reductions), "errata": len(ERRATA), "text_units_checked": n_units,
+              "arkas_activity_rows": sum(len(rows) for rows in data["arkas"]["activity_codes"].values()),
+              "arkas_account_rules": len(data["arkas"]["account_rules"])}
     return data, counts
 
 

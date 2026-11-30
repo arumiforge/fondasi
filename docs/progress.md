@@ -114,11 +114,12 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
    public pages of more online services (register `Pr`), record the user's field observations (register `La`, no
    personal data), find the official documents (register `Re`), and update each feature's Basis. The five data
    follow-ups are built (2026-11-29, PR #42): `skema-ptk` (F-041), `komponen-bosp` (F-042), `klasifikasi-arsip`
-   (F-043), `kebiasaan-anak-hebat` (F-044), `asesmen-rapor` (F-045, partial). Their open ends are browser briefs
-   R-19 (BOSP: ministry copy and ARKAS codes), R-20 (newer Kemenag archive KMA, optional), R-21 (SE Sesjen 14/2025,
-   optional), R-22 (madrasah report guideline, Panduan Kokurikuler 2025), plus the R-07 codes for `skema-ptk`'s 30
-   pending lists and pangkat/golongan from BKN. Possible next: tata naskah dinas (letter layout) and JRA retention
-   schedules for ADM-24; per-habit tips for `kebiasaan-anak-hebat`.
+   (F-043), `kebiasaan-anak-hebat` (F-044), `asesmen-rapor` (F-045, partial). The 2026-12-01 follow-up verified
+   the ministry's BOSP PDF against the existing copy, added the official ARKAS activity tables and limited
+   Reguler account rules (R-19), verified the use of Kemenag archive codes under PMA 12/2026 (R-20), added
+   parent tips from the Orang Tua/Wali guide (R-21), and added the 2025 Kokurikuler guidance (R-22). Pending:
+   the complete 2026 ARKAS spending-account catalog, a signed final SE Sesjen 14/2025, official madrasah report
+   guidance, and the R-07 codes for `skema-ptk`'s 30 pending lists and pangkat/golongan from BKN.
 9. **BK** (F-047 research map, F-048 review): rules in `docs/counselling.md` (ADM-21, ADM-40 replacing TPPK, ADM-41).
    `angket-kebutuhan-bk` 2026-11-30 is written (F-049, status `uji-coba`): next, the read-through with pupils and the
    pilot in `calibration` when a school app runs it;

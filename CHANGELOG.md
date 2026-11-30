@@ -16,6 +16,16 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
   Acara Klarifikasi, outside partners and the report line to the ministry's Satgas PPKS; the report form is the
   madrasah's own channel with AMAN as escalation; madrasah phone rules cite SE Sekjen 19/2026; the SRA guideline is
   good practice only. Brief R-23b closed.
+- `komponen-bosp` 2026-07-08 (ADM-29, R-19): verified the ministry's copy of Permendikdasmen 8/2026 against the
+  existing PDF. Added 306 Rumah Pendidikan ARKAS activity rows and the published Reguler rules for two spending
+  accounts and one account group. The full spending-account catalog is pending.
+- `klasifikasi-arsip` 2026-07-13 (ADM-24, R-20): added PMA 12/2026 references for classification use and madrasah
+  numbering authority. The source review found no replacement for the KMA 44/2010 code schedule.
+- `kebiasaan-anak-hebat` 2026-12-01 (ADM-17, R-21): added seven parent tips from the Orang Tua/Wali guide.
+  A signed final SE Sesjen 14/2025 is still needed.
+- `asesmen-rapor` 2026-12-01 (ADM-11, R-22): added the 2025 Panduan Kokurikuler assessment and reporting guidance
+  and matched the madrasah assessment wording to the official KMA 1503/2025 circulation. Madrasah report details
+  remain partial.
 - `bimbingan-konseling` 2026-11-30 (R-23, F-050): Kemenag rules for madrasah (PMA 73/2022; KMA 736/2026 and its
   amendment KMA 943/2026 with the violence prevention and handling team per madrasah, guru BK workload in rombel and
   guru wali for MTs; Matamuda 2026; AMAN; Gernas RANA for madrasah; SE Sekjen 19/2026); Kemenkes CKG Sekolah juknis

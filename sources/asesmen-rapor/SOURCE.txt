@@ -33,13 +33,27 @@ Permendikdasmen_No_10_Tahun_2025_Standar_Kompetensi_Lulusan.pdf  12 pages, 828,6
   (https://guru.kemendikdasmen.go.id/dokumen/pyl6pXP6wA), but its file is Permendikdasmen 12/2025 (Standar Isi),
   SHA-256 184497add24f2baaf72e94d1fddfd842d1e3656d8bb37bb222bd41eaa7dbdd16: mislabelled there, not used.
 
-Reused from sources/mapel/ (not copied; the converter checks their SHA-256):
+1753779343_manage_file.pdf  74 pages, 4,453,889 bytes
+  SHA-256 340d1fc4ffb35572acc4da8b452fb295161021a2147e948f54f76ebf77f7ee46
+  Panduan Kokurikuler Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah,
+  BSKAP, Kemendikdasmen (2025); retrieved 2026-11-30T19:02:46Z. PDF page = printed page + 6.
+  File: https://kurikulum.kemendikdasmen.go.id/file/1753779343_manage_file.pdf
+  Repository entry: https://repositori.kemendikdasmen.go.id/33287/
+  Used: Bab III §2–3 (printed pp. 55–56, PDF pp. 61–62) on assessment and report descriptions.
+
+Reused from sources/mapel/ (the converter checks their SHA-256):
   Permendikdasmen_No_13_Tahun_2025_Perubahan_Permendikbudristek_12_2024_Kurikulum.pdf
     SHA-256 2fab2e91fc07efd3243b83c6bec383b6997083079fcada9b13359f4aff357325 — Pasal 16, 17 (kokurikuler) and the
     Lampiran on ekstrakurikuler assessment (PDF p. 74).
   KMA_No_1503_Tahun_2025_Pedoman_Implementasi_Kurikulum_Madrasah.pdf
     SHA-256 3d523b12ed975efefe3c9b90fd9a9765bc58c2d1996ae7318fbc009544d25527 — Lampiran I p. 13 (dimensions) and
     Lampiran II BAB IV C Asesmen, p. 67. Scanned: read on page images.
+    Cross-checked on 2026-12-01 against the copy circulated by Ditjen Pendis with letter
+    B-249/Dt.I.I.1/Dt.I.I/PP.00/10/2025 (2025-10-20), published by Kanwil Kemenag Sulawesi Tengah:
+    https://sulteng.kemenag.go.id/files/show/20251020162801surat-penyampaian-kma-kurikulum-2025%2Blampiran_compressed-tzR.pdf
+    The dimensions agree. On printed p. 68 the circulated copy gives a fuller first principle (terpadu) and uses
+    "Sementara itu" where the stored scan has "Sedangkan". The data uses the circulation wording for both.
+    Read in the web-indexed official document; direct PDF downloads failed, so no byte comparison was possible.
 
 Tried and not used:
   jdih.kemendikdasmen.go.id, peraturan.go.id, kurikulum.kemdikbud.go.id, kurikulum.kemendikdasmen.go.id,
@@ -47,4 +61,7 @@ Tried and not used:
   ditpsd/ditsma/ditsmk subdomains, pendis.kemenag.go.id: no answer from this cloud. Blogs and shops that offer copies
   (kurikulummerdeka.com, bukuyunandra.com, bloggeografi.id, komunitasbelajar.id, datadikdasmen.com) were used only to
   locate documents. Not found on a reachable official host: the madrasah Panduan Pembelajaran dan Asesmen (Ditjen
-  Pendidikan Islam, letter B-572/Dt.I.I/PP.00/11/2025), Panduan Kokurikuler 2025, e-Rapor documentation.
+  Pendidikan Islam, letter B-572/Dt.I.I/PP.00/11/2025), a separate madrasah rapor guideline, or an e-Rapor
+  manual applicable to these report structures.
+  Kanwil Kemenag DKI Jakarta confirms the madrasah guide was presented, but the announcement links no file:
+  https://dki.kemenag.go.id/berita/kemenag-sosialisasikan-kma-1503-tahun-2025-perkuat-implementasi-kurikulum-madrasah-TQt3E

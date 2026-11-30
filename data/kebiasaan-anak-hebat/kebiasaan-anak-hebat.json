@@ -99,7 +99,7 @@
    "url": "https://jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/SE_SESJEN_No_14_Tahun_2025_tentang_Optimalisasi_Pelaksanaan_Gerakan_Tujuh_Kebiasaan_Anak_Indonesia_Hebat_di_Satuan_Pendidikan.pdf",
    "url_published": "https://s.id/se_optimalisasi7kaih",
    "announced": "2025-09-12 (ministry press release on cerdasberkarakter.kemendikdasmen.go.id)",
-   "status": "not retrieved: jdih.kemendikdasmen.go.id gives no answer from this environment; nothing from it is stored (data-requests brief)"
+   "status": "signed final copy pending; official downloads are marked DRAFT and excluded from the rules"
   }
  ],
  "habits": [
@@ -132,6 +132,15 @@
      }
     }
    ],
+   "parent_tip": {
+    "text": "Buat rutinitas pagi yang menyenangkan dan libatkan anak dalam persiapannya.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      22
+     ]
+    }
+   },
    "recommended_time": {
     "from": "04:00",
     "to": "06:00",
@@ -179,7 +188,16 @@
       "ortu": 26
      }
     }
-   ]
+   ],
+   "parent_tip": {
+    "text": "Beri teladan dengan beribadah secara konsisten setiap hari.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      29
+     ]
+    }
+   }
   },
   {
    "no": 3,
@@ -209,7 +227,16 @@
       "ortu": 33
      }
     }
-   ]
+   ],
+   "parent_tip": {
+    "text": "Sediakan waktu khusus untuk olahraga rutin. Sepakati waktunya bersama anak usia SMP atau SMA/SMK.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      36
+     ]
+    }
+   }
   },
   {
    "no": 4,
@@ -246,7 +273,16 @@
       "ortu": 40
      }
     }
-   ]
+   ],
+   "parent_tip": {
+    "text": "Ajak anak usia SMP atau SMA/SMK memilih menu sehat, berbelanja, dan ikut memasak.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      43
+     ]
+    }
+   }
   },
   {
    "no": 5,
@@ -276,7 +312,16 @@
       "ortu": 47
      }
     }
-   ]
+   ],
+   "parent_tip": {
+    "text": "Bacakan cerita secara rutin dan pilih permainan edukatif yang menyenangkan.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      50
+     ]
+    }
+   }
   },
   {
    "no": 6,
@@ -313,7 +358,16 @@
       "slb": 78
      }
     }
-   ]
+   ],
+   "parent_tip": {
+    "text": "Ajari anak mengantre untuk melatih disiplin dan menghargai orang lain.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      57
+     ]
+    }
+   }
   },
   {
    "no": 7,
@@ -351,6 +405,15 @@
      }
     }
    ],
+   "parent_tip": {
+    "text": "Biasakan anak berhenti menggunakan gawai sebelum tidur, idealnya satu jam sebelumnya.",
+    "source": {
+     "doc": "ortu",
+     "pages": [
+      63
+     ]
+    }
+   },
    "recommended_time": {
     "printed": "disesuaikan dengan kebutuhan ideal waktu tidur anak",
     "see": "sleep_need_by_age"
