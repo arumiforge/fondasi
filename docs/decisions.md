@@ -316,3 +316,22 @@ exception to the password rules holds only inside such a session, for one class,
 only. Pass criteria are starting values to calibrate after a pilot. Lessons and word banks are written in Indonesian
 by Arumi Studios, nothing copied from other tutors, and become the planned Fondasi content set `latihan-mengetik`.
 Apps build the module (F-015).
+
+## F-047 — `bimbingan-konseling`: a draft research map first, the decision on what becomes Fondasi later (2026-11-30)
+Status: accepted (user, 2026-11-29: map everything 2024–2026 on BK for SD/MI and SMP/MTs, make it data in Fondasi,
+then review whether it should become Fondasi "karena kaitannya dengan implementasi di sistem"; interview answers:
+everything as data sets; all four kinds of online services; copy instrument items when the owner publishes them;
+fewer items read in depth)
+Context: ADM-21 (F-040) was `usulan` with no source. BK changed a lot in 2025–2026: Permendikdasmen 11/2025 (guru
+BK workload, guru wali from SMP up), the 7 Jurus BK Hebat programme (Kepdirjen GTKPG 17/B/HK.03.01/2025), and
+Permendikdasmen 6/2026, which ended TPPK and Satgas on 9 January 2026 and moved serious cases to regional Pokja.
+Permendikbud 111/2014 is still the base and is being reconceptualised.
+Decision: `data/bimbingan-konseling` holds the map as a **draft** set: the official structure of BK services with
+every quote checked against pinned documents (`struktur-layanan.json`), curated research notes per kind (regulations
+and programmes, studies, good practices, apps and online services from public pages only, webinars, instruments) and
+27 candidate features with their basis (`fitur-sistem.json`); `docs/bimbingan-konseling.md` summarises it with the
+questions for the review. Nothing in it binds an app yet: ADM-21 stays the catalog entry until the user decides which
+parts become rules or reference data. Instrument items are stored only when the owner publishes them openly
+(government modules); copyrighted instruments are references only. No personal data: officials by role, researchers
+as published authors, official hotline numbers only. Version = the read date (2026-11-29), since the set mixes many
+sources; each item keeps its own dates.

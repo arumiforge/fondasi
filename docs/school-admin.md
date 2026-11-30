@@ -87,7 +87,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-18 | Piket guru | Duty roster, duty log: late students, permits to leave, incidents | guru piket, wakasek | P | — | Lanjutan | Pr P-01 |
 | ADM-19 | Ekstrakurikuler dan OSIS | Groups, members, schedules, attendance, grades for the report, certificates with QR | pembina, siswa | P | `web-baseline.md` §11 (QR) | Lanjutan | Pr P-01 |
 | ADM-20 | Pemilihan OSIS | Candidates and voting for the student council, one vote per student, results after closing | siswa, pembina OSIS | P | `web-baseline.md` (permissions, audit log) | Tambahan | Pr P-01 |
-| ADM-21 | Bimbingan konseling | Counselling notes, home visits, referrals, follow-up | guru BK | **S** | `school-data.md` in full; see "Counselling records" | Tambahan | usulan |
+| ADM-21 | Bimbingan konseling | BK programme from a need assessment, session records, counselling notes, internal referral, tiered support, home visits, case conferences, external referral, guru wali mentoring (SMP/MTs), safety cases under Permendikdasmen 6/2026; SD/MI run by the guru kelas. Candidate features and their basis: `bimbingan-konseling.md` (F-047, under review) | guru BK, guru kelas, guru wali, wali kelas, kepala sekolah, orang tua | **S** | `school-data.md` in full; see "Counselling records"; `bimbingan-konseling` (draft) | Tambahan | Re Permendikbud 111/2014, Permendikdasmen 11/2025 and 6/2026; Pr P-03 |
 | ADM-22 | Kesehatan siswa (UKS) | Health screening, visits to the health room, allergies and emergency contacts | petugas UKS, wali kelas | **S** | `skema-siswa` (health group), `school-data.md` | Tambahan | usulan |
 | ADM-23 | Prestasi dan lomba | Competitions entered, results, certificates, school achievements page | pembina, wakasek kesiswaan | P | `atletik-nomor`, `atletik-kelompok-umur`, `atletik-hasil`, `atletik-rekor` | Tambahan | usulan |
 
@@ -203,6 +203,7 @@ How to record what a school does today, so observations can be compared:
 | --- | --- | --- | --- | --- |
 | P-01 | SiTuntas (situntas.id), web app for school administration | 2026-11-28 | home, harga, syarat-ketentuan, tentang | Public list of modules and their purpose |
 | P-02 | Typing.com, online typing tutor with a teacher portal | 2026-11-29 | home, teachers (the student lessons page shows no content without signing in) | Schools use typing tutors with classes, assigned lessons and tests, speed and accuracy minimums, practice-time goals, automatic grading thresholds and reports. Its lessons are grouped by grade; ADM-39 groups them by skill level instead (F-046) |
+| P-03 | 35 BK-related services: 9 school BK apps (MySCH, APPSO, Sipandai, SiTuntas e-Poin, SiBK and others), 11 online counselling services, 7 official complaint channels, 8 interest and career tests (`data/bimbingan-konseling/aplikasi.json`) | 2026-11-29 | home, features, pricing, FAQ, terms, privacy | All 9 school apps centre on violation points with escalating sanctions; few have need assessment, home visits or confidentiality levels; no commercial counselling service is designed for children alone (F-047) |
 
 Add other services the same way (public pages only, date read). Comparing several services shows which tasks are
 common and which are one vendor's idea.

@@ -58,7 +58,13 @@
     "struktur:mekanisme_pengelolaan",
     "struktur:alokasi_waktu",
     "PN-03",
-    "PN-04"
+    "PN-04",
+    "IN-001",
+    "IN-002",
+    "IN-003",
+    "IN-040",
+    "IN-041",
+    "IN-042"
    ]
   },
   {
@@ -83,7 +89,8 @@
     "struktur:alokasi_waktu",
     "struktur:komponen_layanan",
     "struktur:bidang_layanan",
-    "PN-02"
+    "PN-02",
+    "IN-012"
    ]
   },
   {
@@ -112,7 +119,10 @@
     "PN-18",
     "WB-03",
     "WB-04",
-    "PB-04"
+    "PB-04",
+    "IN-006",
+    "IN-007",
+    "IN-008"
    ]
   },
   {
@@ -140,7 +150,9 @@
     "PN-17",
     "PR-sibk-mkreatif",
     "PR-situntas-epoin",
-    "PR-appso-bk"
+    "PR-appso-bk",
+    "IN-004",
+    "IN-005"
    ]
   },
   {
@@ -187,7 +199,8 @@
    "priority": "Lanjutan",
    "basis": [
     "struktur:dukungan_bertingkat",
-    "PN-18"
+    "PN-18",
+    "IN-030"
    ]
   },
   {
@@ -210,7 +223,8 @@
    "priority": "Lanjutan",
    "basis": [
     "struktur:kegiatan_ekuivalensi",
-    "struktur:dukungan_bertingkat"
+    "struktur:dukungan_bertingkat",
+    "IN-010"
    ]
   },
   {
@@ -231,7 +245,8 @@
    "sensitivity": "S",
    "priority": "Lanjutan",
    "basis": [
-    "struktur:kegiatan_ekuivalensi"
+    "struktur:kegiatan_ekuivalensi",
+    "IN-010"
    ]
   },
   {
@@ -254,7 +269,8 @@
    "priority": "Inti",
    "basis": [
     "struktur:kegiatan_ekuivalensi",
-    "PN-17"
+    "PN-17",
+    "IN-010"
    ]
   },
   {
@@ -280,7 +296,8 @@
     "RE-BSAN-KM17-2026",
     "PN-08",
     "PR-himpsi-cari-psikolog",
-    "PB-07"
+    "PB-07",
+    "IN-010"
    ]
   },
   {
@@ -313,7 +330,8 @@
     "WB-01",
     "WB-02",
     "PR-ult-kemendikdasmen",
-    "PR-aman-kemenag"
+    "PR-aman-kemenag",
+    "IN-051"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -426,7 +444,10 @@
     "PR-rencanamu",
     "PR-potensiku",
     "WB-07",
-    "PB-03"
+    "PB-03",
+    "IN-011",
+    "IN-021",
+    "IN-029"
    ]
   },
   {
@@ -452,7 +473,14 @@
     "struktur:dukungan_bertingkat",
     "PN-06",
     "PN-19",
-    "PB-01"
+    "PB-01",
+    "IN-020",
+    "IN-022",
+    "IN-023",
+    "IN-024",
+    "IN-025",
+    "IN-043",
+    "IN-050"
    ]
   },
   {
@@ -499,7 +527,9 @@
    "basis": [
     "PN-08",
     "PB-08",
-    "WB-15"
+    "WB-15",
+    "IN-044",
+    "IN-045"
    ]
   },
   {
@@ -523,7 +553,9 @@
     "struktur:kegiatan_ekuivalensi",
     "RE-BSAN-P6-2026",
     "RE-BSAN-KM17-2026",
-    "PN-14"
+    "PN-14",
+    "IN-009",
+    "IN-013"
    ]
   },
   {
@@ -547,7 +579,9 @@
    "basis": [
     "RE-BSAN-P6-2026",
     "RE-BSAN-KM17-2026",
-    "RE-GAWAI-SE18-2026"
+    "RE-GAWAI-SE18-2026",
+    "IN-031",
+    "IN-051"
    ]
   },
   {
@@ -694,6 +728,6 @@
  ],
  "not_found": [],
  "notes": [
-  "Ids from aplikasi.json, webinar.json, praktik-baik.json and instrumen.json are added to `basis` when those files are merged."
+  "Basis ids from every research file merged on 2026-11-30."
  ]
 }
