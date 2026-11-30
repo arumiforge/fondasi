@@ -222,7 +222,8 @@ def scan_personal(obj, where, errors):
     for m in NIK.finditer(text):
         errors.append(f"{where}: 16-digit number {m.group(0)!r} (NIK?)")
     for m in EMAIL.finditer(text):
-        errors.append(f"{where}: e-mail address {m.group(0)!r}")
+        if not m.group(0).lower().endswith(".go.id"):  # official channels of government bodies are allowed
+            errors.append(f"{where}: e-mail address {m.group(0)!r}")
 
 
 def check_item(item, prefixes, fname, errors):
@@ -235,7 +236,10 @@ def check_item(item, prefixes, fname, errors):
     bad = set(item.get("levels") or []) - LEVELS
     if bad:
         errors.append(f"{fname} {iid}: unknown levels {sorted(bad)}")
-    if item.get("confidence") not in CONFIDENCE:
+    if fname == "fitur-sistem.json":
+        if item.get("sensitivity") not in {"R", "P", "S"} or item.get("priority") not in {"Inti", "Lanjutan", "Tambahan"}:
+            errors.append(f"{fname} {iid}: sensitivity R/P/S and priority Inti/Lanjutan/Tambahan")
+    elif item.get("confidence") not in CONFIDENCE:
         errors.append(f"{fname} {iid}: confidence {item.get('confidence')!r}")
     for s in item.get("sources") or []:
         if not s.get("url") or s.get("kind") not in KINDS or s.get("read") not in READS:
