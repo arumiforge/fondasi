@@ -7,19 +7,20 @@ implications of the high- and medium-confidence items became rules in **`counsel
 split into ADM-21, ADM-40 and ADM-41. This page and the data set remain the evidence behind those rules.
 
 Data: `data/bimbingan-konseling/` (rebuild: `python3 -I tools/converters/bimbingan-konseling.py
-sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30.
+sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30; brief R-23 added Kemenag, Kemenkes and PSKP
+sources on 2026-11-30 (version 2026-11-30, F-050).
 
 ## What the set holds
 
 | File | Content | Items |
 | --- | --- | --- |
 | `struktur-layanan.json` | The official structure of BK services, transcribed and checked against the documents: definitions, aim, 10 functions, 11 asas, 11 principles, 4 components, 4 fields, strategies, management and problem-solving steps, programme systematics, time split per level, 22 activities with their evidence and hour equivalents, who delivers BK per level, rooms, the 2025 workload and guru wali rules, the 7 Jurus BK Hebat competences, the tiered support model (MTSS) with referral flow and a 6-step collaboration procedure | — |
-| `regulasi.json` | Regulations, official guidelines, programmes and services (`RE-`, `PG-`) | 17 |
-| `penelitian.json` | Studies and reports 2024–2026 (`PN-`), most read in full | 19 |
+| `regulasi.json` | Regulations, official guidelines, programmes and services (`RE-`, `PG-`) | 28 |
+| `penelitian.json` | Studies and reports 2024–2026 (`PN-`), most read in full; PN-20 … PN-29 from PSKP | 29 |
 | `praktik-baik.json` | Documented good practices (`PB-`) | 10 |
 | `aplikasi.json` | School BK apps, online counselling, official complaint channels, interest and career tests (`PR-`); public pages only | 35 |
 | `webinar.json` | Webinars and training events with summaries (`WB-`) | 16 |
-| `instrumen.json` | Assessment instruments (`IN-`): items only when the owner publishes them openly (government modules); references only for copyrighted ones | 36 |
+| `instrumen.json` | Assessment instruments (`IN-`): items only when the owner publishes them openly (government modules); references only for copyrighted ones or ones the owner forbids copying (IN-060) | 37 |
 | `fitur-sistem.json` | Candidate features of a counselling module (`FS-`), each with the ids that support it | 27 |
 | `dokumen.json` | The pinned documents (title, date, URL, SHA-256) | — |
 
@@ -39,11 +40,18 @@ Every research item has `sources` (with how far each was read), `summary`, `key_
 | PP 17/2025 (PP Tunas) | Child protection in electronic systems: age bands, parental consent; pupil-to-pupil messaging raises a service's risk; providers comply by 27 March 2027 | `RE-PPTUNAS-PP17-2025` |
 | Deteksi Dini MPLS Ramah 2026 | Official start-of-year pupil data and character surveys (parents fill SD, pupils fill SMP); access limited to wali kelas, guru BK, wakasek kesiswaan | `PG-MPLS-DETEKSIDINI-2026` |
 
-Madrasah (MI/MTs) are under Kemenag. No Kemenag BK guideline for 2024–2026 was found from the cloud (Kemenag hosts do
-not connect); news gives PMA 73/2022 on sexual violence as the base and 2,665 Madrasah Ramah Anak
-(`RE-KEMENAG-PERLINDUNGAN-MADRASAH`, low confidence), and Kemenag's complaint channel AMAN (July 2026) is in
-`aplikasi.json`. Whether Kemenag adopts the Permendikdasmen 6/2026 workflow
-must be checked before an app applies it to madrasah.
+Madrasah (MI/MTs) are under Kemenag, which did **not** adopt Permendikdasmen 6/2026 (R-23, F-050). KMA 736/2026 and
+its amendment KMA 943/2026 (teacher workload) still credit a violence prevention and handling team in every madrasah,
+sized by pupil numbers, count guru BK work in rombel (at least 3 per year) and give guru wali to MTs/MA/MAK; PMA 73/2022
+sets the sexual-violence procedure (kepala madrasah, clarification within 1×24 hours, police report when confirmed);
+complaints escalate to Kemenag's Satgas Anti Kekerasan through AMAN; Matamuda replaced MATSAMA in 2026
+(`RE-KEMENAG-*`, `PG-KEMENAG-*`). The 2026 KMA texts come from secondary scans; no Kemenag BK guideline for 2024–2026
+was found. Rules: `counselling.md` §7.
+
+| Health (Kemenkes) | What it settles for an app | Ids |
+| --- | --- | --- |
+| Kepmenkes HK.01.07/MENKES/770/2025 Juknis CKG Sekolah | CKG for pupils is run at school by the puskesmas; mental health is a self-filled questionnaire (SD helped by a parent or teacher) in SATUSEHAT Mobile or WhatsApp; the school does lists, parent notice and completion checks; results go to the pupil or parent, not the school; "Berisiko" → referral to the puskesmas | `PG-CKG-SEKOLAH-JUKNIS-2025`, `PG-CKG-SEKOLAH-2025-2026` |
+| Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja (Kemenkes, October 2026) | The MMYS V.1: 6 yes/no items (anxiety 1–3, depression 4–6), parents fill it for ages 7–9, self-report 10–18; three result categories; education packages 1 and 2; referral to the puskesmas; reproduction forbidden, so no items in the data | `RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026`, `IN-060` |
 
 ## Main findings
 
@@ -67,6 +75,11 @@ must be checked before an app applies it to madrasah.
 - **No commercial online counselling is designed for children alone**: age limits 15+, 17+ or 18+, or parental
   consent. Pupils should be pointed to the free government services: SAPA 129 (call 129, WhatsApp 08111-129-129),
   Healing119 (119 ext 8), and 112/110 in emergencies (`PR-sapa129`, `PR-healing119`).
+- **The 2025 BK training reached schools unevenly.** PSKP's early evaluation of the on-the-job phase of 7 Jurus BK
+  Hebat (15 schools in 5 regions): the short ARKA flow was welcomed, but many schools have no scheduled classical BK
+  hours, monitoring by the dinas and BGTK was fragmented, and guru wali often exists only as an SK without schedule or
+  records (`PN-20`, `PN-21`). Schools rated "Baik" on safety in the Rapor Pendidikan fell from 90.0 % (2023) to 69.7 %
+  (2025) (`PN-28`).
 - **Evidence of what works is thin.** Only Roots (UNICEF evaluation: perpetration −29%, victimisation −20% in Sulawesi
   Selatan) and the Surabaya peer counsellors show outcome data (`PB-01`, `PB-02`).
 
@@ -96,14 +109,21 @@ guru wali mentoring (SMP/MTs). The others are Lanjutan or Tambahan. All handle s
    research notes through their filtered implications (high and medium confidence only). All in `counselling.md`.
 2. ADM-21 split in three: ADM-21 Bimbingan konseling, ADM-40 Budaya sekolah aman, ADM-41 Pendampingan guru wali.
 3. Madrasah: Kemendikdasmen workflows as practice with a visible note; AMAN added; guru wali in MTs off by default.
+   Revised by F-050 after R-23: a Kemenag profile (school team, PMA 73/2022 steps, AMAN), guru wali in MTs on by default.
 4. Instruments: open government instruments only, plus Arumi's own need-assessment questionnaire (content set
    `angket-kebutuhan-bk`, planned); copyrighted instruments not built; no clinical screening.
 
 ## Gaps and blocked sources
 
 Not reachable from the cloud on 2026-11-29/30: `peraturan.go.id` (resets), `peraturan.bpk.go.id` (403),
-`jdih.kemenag.go.id` and `kemenag.go.id`, `laporsapa129.kemenpppa.go.id` and `kemenpppa.go.id` (403),
-`aduankonten.id`, `pusmendik.kemdikbud.go.id`, `healing119.id` (browser only), `bbgtkjabar.kemendikdasmen.go.id`
-(503 on the second day), InfoPublik (503). Missing: a Kemenag BK guideline for madrasah, ABKIN position papers, SD
-career-awareness studies, evaluated anti-bullying programmes for SD, studies of referral to puskesmas, the PSKP report
-on 7 Jurus BK Hebat. Each file's `not_found` has the exact searches.
+`jdih.kemenag.go.id`, `pendis.kemenag.go.id`, `jdih.kemendikdasmen.go.id`, `sehatnegeriku.kemkes.go.id`,
+`keswa.kemkes.go.id` (502), `laporsapa129.kemenpppa.go.id` and `kemenpppa.go.id` (403), `aduankonten.id`,
+`pusmendik.kemdikbud.go.id`, `healing119.id` (browser only), `bbgtkjabar.kemendikdasmen.go.id` (503 on the second
+day), InfoPublik (503). `kemenag.go.id`, `jdih.kemkes.go.id` and `pskp.kemendikdasmen.go.id` answer since 2026-11-30.
+Found by R-23: the PSKP report on 7 Jurus BK Hebat (PN-20), the CKG Sekolah juknis, the MMYS V.1 book, Kemenag's
+KMA 736/943 and PMA 73/2022. Still missing: official copies of KMA 736/943 and Permendikbud 111/2014 (a second copy
+on a school site is text-identical to the mirror, 45 of 45 pages), KMA 83/2023, a Madrasah Ramah Anak juknis, a
+Kemenag BK guideline, the decree on Kemenag's Satgas Anti Kekerasan, the Kemenkes letter of 10 July 2025 on the MMYS
+and the instrument's developer and licence; ABKIN position papers, SD career-awareness studies, evaluated
+anti-bullying programmes for SD, studies of referral to puskesmas (brief R-23b). Each file's `not_found` has the exact
+searches.

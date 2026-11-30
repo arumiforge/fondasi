@@ -605,6 +605,628 @@
         "Where SD has no BK teacher, these activities are done by the class teacher; templates must be usable by non-specialists."
       ],
       "confidence": "medium"
+    },
+    {
+      "id": "PN-20",
+      "title": "Menumbuhkan Budaya Pendampingan: Potret Implementasi Awal Program 7 Jurus BK Hebat dan Kebijakan Guru Wali di Sekolah",
+      "year": 2025,
+      "levels": [
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Rozy, Y. F., Fitriyana, P. A., Murdiani, D., Hanifah, L., & Solihin, L. (PSKP, with MAARIF Institute)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan (PSKP), BSKAP, Kemendikdasmen; study report (category 'Buku' on the PSKP site), first printing October 2025, xii + 54 pp.; published with MAARIF Institute for Culture and Humanity",
+      "sinta_or_index": "not applicable (government study report; no ISBN shown in the extracted text)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/568",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-10-20",
+          "note": "PSKP government-report. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=568",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1761549669_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2025-10-20",
+          "sha256": "5fef72f705e540220dd0e8f49f33f3c6f95b744fb4ec6a06a8203811ecec1140",
+          "bytes": 1945098,
+          "pdf_pages": 66,
+          "pages_read": "all (printed pp. v-54)",
+          "note": "PSKP government-report."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=571",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1765853474_file.pdf",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-12-15",
+          "sha256": "d341f5161441e88eaa71341254fbb598865076bd2c6f90fad3bfd728f09a43ee",
+          "bytes": 4766716,
+          "pdf_pages": 206,
+          "pages_read": "executive summary 'Menumbuhkan Budaya Pendampingan' in 'Menguatkan Kebijakan Berbasis Bukti dalam Mendukung Pendidikan Bermutu untuk Semua: Kumpulan Ringkasan Eksekutif' (PSKP, December 2025), incl. Tabel 3.2 recommendations: classical BK schedule, more Fasda, IHT/KKG dissemination with pengawas, operational guru wali guide, clearer UPT/dinas monitoring roles",
+          "note": "PSKP government-report. Read: executive summary of this study only."
+        }
+      ],
+      "method": "Qualitative early evaluation (not an impact study). Semi-structured in-depth interviews (recorded, transcribed, with signed consent) and observation, plus review of policy documents and literature; thematic analysis; source and material triangulation; informants anonymised by role. Purposive sampling of regions that had finished the Bimtek for candidate regional facilitators (calon Fasda) and were in the OJL phase. Fieldwork 28 September - 1 October 2025; report published 20 October 2025. Interview guides for dinas, UPT (BGTK), principals (7 JBH and guru wali) and candidate Fasda (knowledge/skills/attitude per jurus, OJL implementation) are printed in the appendix.",
+      "sample": {
+        "n": "44 informants (one candidate Fasda in Manado could not be interviewed)",
+        "level": "BGTK (UPT), provincial and city/regency education offices, principals and candidate Fasda (BK teachers) of one SMP, one SMA and one SMK per site",
+        "region": "Kota Mataram (NTB), Kota Pekanbaru (Riau), Kota Banjarmasin (Kalimantan Selatan), Kota Manado (Sulawesi Utara), Kabupaten Bandung (Jawa Barat)"
+      },
+      "summary": "This is the PSKP report on the on-the-job learning (OJL) phase of 7 Jurus BK Hebat that earlier searches could not find; it also covers the first months of the guru wali policy (Permendikdasmen 11/2025). The programme design it describes: self-study in the LMS Ruang GTK, four days of face-to-face training (30 JP), then about four weeks of OJL (20 JP) in which each participant must apply at least two of the seven jurus with pupils, share them with colleagues and upload a portfolio; Fasnas or the UPT supervise; 2025 targets were 1,200 Fasnas, 18,000 Fasda and dissemination to 270,000 teachers. Findings: the ARKA flow (aktivitas, refleksi, konseptual, aplikasi) is welcomed as short and interactive and pupils were reported to be more engaged; schools added phone-based quick assessments, a 30-day mood tracker and a gratitude journal. Barriers: no scheduled classical BK hours in many schools, so OJL ran in 'jam kosong' (one school had 1 JP per week); too few Fasda for the number of pupils; power and projector problems; Fasda reluctant to train senior colleagues; monitoring fragmented because dinas left it to BGTK and BGTK monitored mostly online for lack of travel funds. On guru wali: almost all sampled schools had issued an SK (one waited for the dinas), but many treated it as an administrative label with no schedule, hour equivalence, SOP or records; one principal called it a formality driven by Dapodik input. Recommendations go to the ministry, UPT, dinas and schools.",
+      "key_points": [
+        "OJL design: at least 2 of 7 jurus applied with pupils, dissemination to colleagues, portfolio uploaded to the LMS; 4-day training (30 JP) then about 4 weeks OJL (20 JP); certificate through the LMS (pp. 13-14).",
+        "Scale stated: 2025 targets 1,200 Fasnas, 18,000 Fasda, dissemination to 270,000 teachers; cumulative 2,686,261 participants projected by 2029 (p. 13).",
+        "Context figures cited (secondary): about 58,000 guru BK for about 45 million pupils, need near 300,000 at 1:150, deficit about 242,000 (Kemenko PMK via Antara 2024); Serang study: 40% of guru BK serve more than 300 pupils, only 3.6% meet 1:150 (p. 1).",
+        {
+          "quote": "Banyak guru BK yang juga peserta Bimtek Calon Fasda tidak memiliki sesi klasikal di kelas, sehingga mereka hanya memanfaatkan jam kosong di sekolah.",
+          "ref": "BGTK Provinsi Sulawesi Utara, p. 29"
+        },
+        {
+          "quote": "Seluruh proses monitoring OJL semua dipantau oleh BGTK, Dinas hanya fokus untuk merekomendasikan peserta Bimtek saja.",
+          "ref": "Dinas Pendidikan Kota Manado, p. 32"
+        },
+        "Innovations reported: phone links for Jurus 1 assessment with instant results; a school app (AkuPintar) for an academic test and choosing extracurriculars; a 30-box monthly mood tracker coloured daily plus a daily gratitude journal recapped every 30 days (pp. 27-28).",
+        "Guru wali practice ranges from all teachers named by SK (SMA, large school) to ratios of about 19-21 pupils per guru wali with an SOP, and a monthly perwalian schedule with JP equivalence (p. 35).",
+        {
+          "quote": "Peran Guru Wali belum memiliki jadwal baku maupun ekuivalensi jam yang terstruktur… jadwal temu/pendampingan tidak tercatat secara rutin dalam kalender resmi sekolah.",
+          "ref": "Kepala sekolah, SMAN 1 Mataram, p. 37"
+        },
+        "Recommendations: ministry - tiered training (core, thematic coaching clinic, refreshment), national SOP OJL, monitoring form and implementation template, a pocket guide for guru wali, ratio and hour-equivalence rules; UPT - scheduled hybrid monitoring, monthly coordination with dinas and MKKS/MGMP BK; dinas - set classical BK JP per class, issue assignment letters for Fasda, APBD budget for monitoring and coaching, Fasda quota by pupil numbers; schools - SOP OJL, internal monitoring, SK guru wali with ratio, routine schedule and weekly JP equivalence, forum for guru BK, guru wali and wali kelas (pp. 40-42).",
+        "The guru wali interview guide asks about an SOP flow 'dukungan awal → asesmen singkat → rujukan' and about 'kalender temu, catatan singkat' as documentation (p. 49)."
+      ],
+      "findings": "Early OJL shows positive reception of ARKA and the seven jurus and some local innovation, but implementation depends on whether schools give BK a scheduled classical slot, on Fasda capacity and legitimacy, and on monitoring that dinas and BGTK did not jointly fund or carry out. Guru wali exists mostly on paper (SK) without schedules, hour equivalence, SOP or records.",
+      "limitations": "Early-phase, qualitative, purposive sample of 15 schools in 5 cities/regencies (SMP/SMA/SMK only, no SD); regions were at different OJL stages; informants were adults (no pupil data); no outcome measurement. Text and appendix disagree on one sampled SMK in Banjarmasin (text quotes SMKN 2 Banjarmasin; appendix table 1 lists SMK Negeri 1 Banjarmasin). PDF page 1 carries a stray cover titled 'Kajian Akademik Sistem Evaluasi Pendidikan Indonesia' before the real cover.",
+      "system_implications": [
+        "Treat classical BK sessions as scheduled, recorded activities per class (date, JP, jurus used, ARKA phases, attendance count) so that OJL evidence and BK hours become visible to the principal and dinas.",
+        "Offer a portfolio export per teacher of jurus sessions (plan, short assessment results, reflection, follow-up) matching what the LMS OJL portfolio asks for.",
+        "Guru wali module: SK reference, ratio per guru wali, recurring meeting schedule (for example monthly), weekly JP equivalence, and a short meeting note per pupil; a simple flow 'dukungan awal → asesmen singkat → rujukan' to guru BK.",
+        "Allow a class-level mood tracker (30-day grid) and a gratitude-journal recap as optional, non-clinical wellbeing activities; aggregate only, with no labels on individual pupils.",
+        "Give the principal and dinas a monitoring view (sessions held, jurus covered, schools without classical BK hours) to replace the missing shared monitoring form."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "PN-21",
+      "title": "Mendukung Kesehatan Mental Murid: Peran dan Tantangan Praktik Bimbingan Konseling di Satuan Pendidikan",
+      "year": 2025,
+      "levels": [
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Fitriyana, P. A., Rozy, Y. F., Murdiani, D., Hanifah, L., & Solihin, L. (PSKP, with MAARIF Institute)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan (PSKP), BSKAP, Kemendikdasmen; study report (category 'Buku'), first printing November 2025, xiv + 46 pp.; published with MAARIF Institute for Culture and Humanity",
+      "sinta_or_index": "not applicable (government study report)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/570",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-11-20",
+          "note": "PSKP government-report. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=570",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1763604925_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2025-11-20",
+          "sha256": "fc49c588612e7c0e66022a053a7429c1b8c6bc0765ceac890ed5450b1bf311c5",
+          "bytes": 1605007,
+          "pdf_pages": 60,
+          "pages_read": "all text pages (printed pp. vii-40); appendix interview guides skimmed",
+          "note": "PSKP government-report."
+        }
+      ],
+      "method": "Qualitative policy-implementation evaluation of Permendikbud 111/2014 (BK) and Permendikbudristek 46/2023 (PPKSP) as they bear on pupils' mental health. In-depth interviews, FGDs and observation with a facility checklist; same fieldwork window (28 September - 1 October 2025) and same 15 schools and 5 regions as PN-20; purposive selection of regions with a Satgas PPK and school TPPK that had finished 7 JBH Fasda training; thematic analysis with triangulation; informants anonymised; signed consent.",
+      "sample": {
+        "n": "78 informants",
+        "level": "provincial and city/regency education offices, principals, guru BK, TPPK members and pupils of SMP, SMA and SMK (one of each per region)",
+        "region": "Kota Pekanbaru (Riau), Kabupaten Bandung (Jawa Barat), Kota Banjarmasin (Kalimantan Selatan), Kota Mataram (NTB), Kota Manado (Sulawesi Utara)"
+      },
+      "summary": "PSKP's companion study to PN-20, on how BK supports pupils' mental health and safe schools. It reports four good practices (two local governments budgeting for mental health in their 2026 plans, a dinas working with health and communication offices and CSR after a data-based priority mapping, a school 'rapor well-being' for pupils, teachers and staff, and BK use of apps such as 'Sosiometri' and 'Aku Pintar') and eight challenges: uneven socialisation of policy, little local government support, BK misread as discipline ('polisi sekolah', 'pemadam kebakaran') or replaced by character, religious or even military-barracks programmes, no scheduled classical BK time, BK ratios far above 1:150 in every sampled school (up to about 650 pupils per guru BK), programmes and TPPK run for paperwork (SK made to unlock BOS funds, principals wrongly listed as TPPK members, violence read as bullying only, cases handled only when serious or viral, little victim support, one case of verbal sexual harassment by a teacher settled 'secara kekeluargaan'), no dinas instrument to monitor BK (unlike PPKSP), and facility gaps (no counselling room, CCTV away from risk spots, unsafe girls' toilets). It also stresses mental health support for teachers and staff.",
+      "key_points": [
+        "Table 3.1: none of the 15 schools meets 1:150; e.g. 4 guru BK for about 2,600 pupils (SMKN, Pekanbaru), 2 for about 1,020 (SMAN, Kab. Bandung), 5 for about 2,200 (SMAN, Manado), 2 for about 900 (SMKN, Manado) (p. 19).",
+        "Most schools give no scheduled classical BK time; guru BK enter classes only in empty periods (p. 18).",
+        {
+          "quote": "Kalau untuk layanan BK yang terkait isu kesehatan mental, kami tidak punya instrumen monitoring dan evaluasi. Biasanya yang kami lakukan ketika berkunjung ke sekolah hanya bertanya dan kemudian mencatat.",
+          "ref": "staff of the city education office, Pekanbaru, p. 24"
+        },
+        "The report notes that Permendikbud 111/2014 has no monitoring and evaluation instrument in its Lampiran, while the Permendikbudristek 46/2023 juknis does (p. 24).",
+        "Teachers sit on many school teams at once (TPPK, Satgas Ramah Anak, Aman Bencana, Hemat Energi, Sekolah Sehat, Siaga Kependudukan); one principal said the new guru wali SK made pupil issues less clear because BK already exists per department (p. 22).",
+        "A school in Mataram has used a 'rapor well-being' for pupils, teachers and staff for several years to steer decisions (pp. 13-14); recommended to all schools (p. 33).",
+        "Context figures (secondary): I-NAMHS 2022 - about 15.5 million adolescents (34.9%) with a mental health problem; KPAI 2024 - 265 sexual violence reports against children, 240 physical/psychological violence cases (pp. 2-3).",
+        "Recommendations: structured mass socialisation; tiered, continuing training for BK and non-BK teachers (non-BK teachers should recognise early psychosocial signs and give first support before referral to guru BK); mental health support for teachers and staff and less admin load; BK capacity for dinas and UPT; school revitalisation per Permendikbudristek 22/2023; cross-ministry review of the many school task forces; dinas budgets, standard monitoring instruments and scheduled visits; schools to schedule classical BK, place CCTV at risk spots, make girls' toilets safe and provide a private space for counselling (pp. 28-33)."
+      ],
+      "findings": "BK in the sampled SMP/SMA/SMK is under-staffed, unscheduled, misunderstood and monitored by no one; anti-violence structures exist on paper but act late and protect the school's image more than victims. Good practice exists where local government budgets for mental health and where schools measure wellbeing.",
+      "limitations": "Same 15 schools as PN-20 (only SMP/SMA/SMK, cities plus one regency); qualitative, no measured mental health outcomes; ratios given as approximate counts; study limited to the two regulations named.",
+      "system_implications": [
+        "Record the guru BK to pupil ratio per school and show it against 1:150 on the school and dinas dashboards.",
+        "Provide the missing BK monitoring instrument: per-school indicators (classical sessions held per class, individual and group services, referrals, home visits) that a dinas can review on visits.",
+        "Offer an optional 'rapor well-being' survey for pupils, teachers and staff with aggregate-only results for the principal.",
+        "Let non-BK teachers (guru wali, wali kelas) log early concerns and hand them to guru BK in a few taps, so first support and referral are traceable.",
+        "In the safe-school module, include a facility checklist (counselling space, CCTV at risk spots, girls' toilets, dark corridors) and a case flow that records victim support and recovery, not only closure."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "PN-22",
+      "title": "Tantangan dan Peluang Mewujudkan Lingkungan Belajar yang Aman, Nyaman, dan Menggembirakan",
+      "year": 2025,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Krisna, F. N., Rachmat, H., Azizah, S. N., Hidayatillah, R., Samosir, I., Wicaksono, M. E., Rahmadanty, P., Dewi, E., Oktaviani, M., Ayunda, D. A.A.S., Maurits, R. H., & Maulana, T. (PSKP)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan (PSKP), BSKAP, Kemendikdasmen; policy study report (category 'Buku'), first printing December 2025, xii + 134 pp.",
+      "sinta_or_index": "not applicable (government study report)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/576",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-12-01",
+          "note": "PSKP government-report. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=576",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1770706785_file.pdf",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-12-01",
+          "sha256": "efd4e818064186f2b8155f4b67f0e562ad8b3567f3882abbdfd162ee784e033f",
+          "bytes": 7457665,
+          "pdf_pages": 146,
+          "pages_read": "front matter, method (pp. 29-32), bullying data and regression (pp. 33-53), sexual-violence data (pp. 57-60), good practice, conclusions and recommendations (pp. 95-107)",
+          "note": "PSKP government-report."
+        }
+      ],
+      "method": "Explanatory sequential mixed methods. Quantitative: Asesmen Nasional 2022 (Survei Lingkungan Belajar, iklim keamanan and kebinekaan indicators; 4,472,586 pupils after cleaning; 10% sample of schools for inference) with multilevel binary logistic regression of reaching minimum literacy/numeracy on bullying, physical punishment, sexual violence, substance exposure, tolerance, sex and SES. Qualitative: interviews with principals, wali kelas, guru BK, pupils and provincial education offices in 9 schools (2 SD, 3 SMP, 3 SMA, 1 SMK) in Kabupaten Sidoarjo, Kota Balikpapan and Kota Bukittinggi chosen by maximum-variance sampling.",
+      "sample": {
+        "n": "4,472,586 pupils (AN 2022) for descriptives; 9 schools for interviews (number of interviewees not totalled)",
+        "level": "SD, SMP, SMA, SMK",
+        "region": "national (AN 2022); field: Kabupaten Sidoarjo (Jawa Timur), Kota Balikpapan (Kalimantan Timur), Kota Bukittinggi (Sumatera Barat)"
+      },
+      "summary": "PSKP's main 2025 study on bullying, sexual violence and intolerance at school and their link with learning. Nationally, 63.69% of pupils are 'aman' from bullying, 21.33% 'waspada' and 14.98% 'rawan'; SMP is the least safe level (41.61% waspada plus rawan) and SD has the highest 'rawan' share for bullying (17.60%). For sexual violence 15.39% are 'rawan', highest at SMP (24.68%). Boys report more bullying, physical punishment and sexual violence than girls. In the regressions, feeling safe from bullying raises the odds of reaching minimum competence at every level, and the school-level safety climate is a strong predictor (odds ratio 1.42 for SMP literacy, 2.03 for SMA literacy), while anti-bullying programmes and policies as reported mostly show no significant effect. Field good practice includes guru BK building rapport outside the counselling room, counselling victims, guiding the PIK-R peer extracurricular, mediation, CCTV at strategic points, complaint boxes and hotlines, separated toilets, QR codes to sexual-violence material and partnerships with puskesmas, police, DP3A and psychologists. Recommendations: deep learning pedagogy, data-based school policy that accounts for SES, stronger guru BK roles with need-based training, a rapid-response team and a transparent, confidential reporting system in every school, whole-school character education and cross-sector partnership.",
+      "key_points": [
+        "Bullying (AN 2022, rawan / waspada / aman): national 14.98 / 21.33 / 63.69%; SD 17.60 / 18.01 / 64.38; SMP 14.01 / 27.60 / 58.39; SMA 10.13 / 20.58 / 69.30; SMK 9.15 / 21.18 / 69.67 (Grafik 4.1, p. 35).",
+        "Bullying by sex and level (rawan): SD boys 21.46% vs girls 13.43%; SMP boys 17.71% vs girls 9.98% (Grafik 4.3, p. 38).",
+        "Sexual violence (rawan / waspada / aman): national 15.39 / 19.12 / 65.49%; SMP 24.68 / 15.78 / 59.53; SD 8.56 / 22.53 / 68.92 (Grafik 5.1, p. 58); the authors flag SD answers as possibly inconsistent.",
+        "Regression, SD: +1 SD in feeling safe from bullying raises the odds of minimum literacy by 13.67% and numeracy by 14.58%; anti-bullying programme variables not significant (p. 50).",
+        "Regression, SMA: +1 SD in school safety climate raises the odds of minimum literacy by 103.17% (OR 2.0317) (pp. 52-53).",
+        {
+          "quote": "Satuan tugas (tim respons cepat) dan sistem pelaporan yang transparan harus dikembangkan di setiap sekolah untuk menangani kasus kekerasan secara lebih efisien dan preventif.",
+          "ref": "Rekomendasi, p. 106"
+        },
+        {
+          "quote": "Kepastian bahwa pelapor akan tetap rahasia juga penting disampaikan agar setiap warga satuan pendidikan berani menyuarakan jika menemukan ataupun mengalami kasus kekerasan.",
+          "ref": "Rekomendasi, p. 107"
+        },
+        "Guru BK good practice (Bukittinggi SMA and SMK): rapport outside the counselling room, confidential counselling for victims of sexual violence, PIK-R extracurricular on adolescent issues, mediation in bullying and intolerance cases, documentation (photos, 'catatan sikap') (pp. 100-101)."
+      ],
+      "findings": "Feeling safe at school is consistently and strongly associated with reaching minimum literacy and numeracy, and SMP pupils and boys are the most exposed to bullying and sexual violence; school programmes as currently reported do not show measurable effects, so the report calls for stronger BK, confidential reporting and whole-school approaches.",
+      "limitations": "Uses AN 2022 perception categories (aman/waspada/rawan) that mix pupil experience with staff capacity; cross-sectional associations, not causal effects; only 9 field schools in 3 districts and only 1 SMK. Grafik 4.2 (p. 38) prints the boys' row as 9.15 / 21.18 / 69.67%, which repeats the SMK row and contradicts the text (boys 18.61 / 24.13 / 57.26%). Table 2 pseudonymises schools as A-I but prints their NPSN, which identifies them.",
+      "system_implications": [
+        "Use the Rapor Pendidikan safety categories (aman/waspada/rawan) for bullying, physical punishment and sexual violence as school-level context in the BK dashboard, with SMP and boys flagged as higher-risk groups for prevention planning, never as labels on individual pupils.",
+        "Provide a confidential reporting channel (form, complaint box log, hotline log) with a guarantee shown to the reporter, routed to the school team and guru BK.",
+        "Record victim support (counselling sessions, referral to psychologist or puskesmas) separately from the disciplinary track.",
+        "Support peer programmes such as PIK-R as an extracurricular linked to BK, with session logs."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "PN-23",
+      "title": "Mewujudkan Satuan Pendidikan yang Aman bagi Seluruh Peserta Didik (Risalah Kebijakan Nomor 06, Mei 2024)",
+      "year": 2024,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Rachmat, H., Krisna, F. N., Hidayatillah, R., Ekowati, D. R., Noviah, E., & Mardiah, A. (Tim Penyusun, PSKP)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan, BSKAP, Kemendikbudristek; Risalah Kebijakan No. 06, May 2024 (posted 7 August 2024), 11 pp.",
+      "sinta_or_index": "not applicable (policy brief)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/521",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2024-08-07",
+          "note": "PSKP policy-brief. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=521",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1723044304_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2024-08-07",
+          "sha256": "f740cfbb1a914531bc6a95fe09c962c30c8fb0db4e7e54438d5012216ed48516",
+          "bytes": 877509,
+          "pdf_pages": 11,
+          "pages_read": "1-11",
+          "note": "PSKP policy-brief."
+        }
+      ],
+      "method": "Secondary analysis of the Survei Lingkungan Belajar 2022 (iklim keamanan: bullying, physical punishment, sexual violence, exposure to cigarettes/alcohol/drugs) by level and sex, plus interviews and observation in 9 schools with good safety-climate scores in Kabupaten Sidoarjo, Kota Balikpapan and Kota Bukittinggi (October 2023).",
+      "sample": {
+        "n": "Sulingjar 2022 pupil respondents (number not stated); 9 schools for the field study",
+        "level": "SD, SMP, SMA, SMK",
+        "region": "national; field: Sidoarjo, Balikpapan, Bukittinggi"
+      },
+      "summary": "An earlier PSKP brief, the precursor of PN-22, using the same national figures. Most pupils report a school safe from bullying, physical punishment and sexual violence, but substance exposure is the most common risk (15.79% rawan, only 47.91% aman); boys are more exposed to every risk, including sexual violence, which the brief links to under-reporting by male victims; SMP is the least safe level. Good practice: a school task force with teachers, committee and pupils that also mediates conflicts; the PIK-R extracurricular with peer counselling that reports to guru BK; and a tiered case-handling system (wali kelas, guru BK, principal, parents, dinas, psychologist) written into an SOP, with commitment statements for the pupil who acted and psychological support for the victim. Recommendations: a task force and SOP per school based on Permendikbudristek 46/2023, tiered referral (school mediation, therapist, police, hospital), and dinas/pengawas support for guru BK.",
+      "key_points": [
+        "National (rawan / waspada / aman): bullying 14.98 / 21.33 / 63.69%; physical punishment 10.04 / 16.87 / 73.10; sexual violence 15.39 / 19.12 / 65.49; cigarettes, alcohol and drugs 15.79 / 36.31 / 47.91 (Gambar 1, p. 3).",
+        "Boys vs girls, rawan: bullying 18.61% vs 11.07%; sexual violence 18.26% vs 12.29%; physical punishment 12.97% vs 6.88% (Gambar 4, p. 4).",
+        "Cites UNICEF 2021 bullying prevalence 27% SD, 32% SMP, 20% SMA, and SNPHAR 2021: 20% of boys and 25.4% of girls aged 13-17 experienced violence in the past 12 months (p. 2).",
+        {
+          "quote": "mulai dari individu (pelaku dan korban) yang dimediasi oleh pihak satuan pendidikan, rujukan kepada terapis (jika terdapat trauma akibat kekerasan), rujukan kepada pihak berwenang (kepolisian), rujukan penanganan lebih lanjut ke rumah sakit (jika terdapat kondisi serius), dan seterusnya",
+          "ref": "Rekomendasi, sistem berjenjang, p. 9"
+        },
+        "PIK-R gives pupils peer counselling and passes reports to guru BK (p. 7)."
+      ],
+      "findings": "Safety climate data show SMP and boys as most at risk and substance exposure as the most frequent risk; schools with good climate use pupil-inclusive task forces, peer counselling and a written tiered handling and referral procedure.",
+      "limitations": "Descriptive; field schools were chosen because they already scored well; written before Permendikdasmen 6/2026 replaced TPPK arrangements, so the task-force terminology is dated.",
+      "system_implications": [
+        "Model case handling as tiers (wali kelas, guru BK, principal with parents, dinas/external) with the referral step recorded (therapist, police, hospital) and the reason for escalation.",
+        "Allow peer-counsellor (PIK-R) reports to reach guru BK through a simple, non-public form."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "PN-24",
+      "title": "Fenomena “Strawberry Generation”: Bagaimana Memitigasi Potensi Kesehatan Mental Remaja yang Rentan?",
+      "year": 2025,
+      "levels": [
+        "SMP",
+        "SMA",
+        "semua"
+      ],
+      "authors": "Rakhmah, D. N. (Analis Kebijakan Ahli Muda, PSKP)",
+      "venue": "PSKP, BSKAP, Kemendikdasmen with Tanoto Foundation; Risalah Kebijakan, special edition of winners of the BSKAP-Tanoto data-based policy brief competition (first prize), April 2025, 8 pp.",
+      "sinta_or_index": "not applicable (policy brief)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/559",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-04-30",
+          "note": "PSKP policy-brief. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=559",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1749005521_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2025-04-30",
+          "sha256": "f2d35fab57d2c3b39dcbe53a2f21d9ed4d364660b0e756e2e5d71fe8fc1be2b8",
+          "bytes": 884101,
+          "pdf_pages": 8,
+          "pages_read": "1-8",
+          "note": "PSKP policy-brief."
+        }
+      ],
+      "method": "Desk-based policy analysis of secondary sources (I-NAMHS 2022, a systematic review, a 2025 Jakarta SMA screening report, news cases) with a pros/cons comparison of two policy options.",
+      "sample": {
+        "n": "not applicable (secondary data)",
+        "level": "adolescents (SMP/SMA age)",
+        "region": "Indonesia"
+      },
+      "summary": "A short ministry-published brief that names under-performing school counselling and character education as the two policy-tractable roots of adolescent mental-health problems. It cites that only 8.8% of pupils would tell a teacher about a problem and that 67% of SMA pupils avoid the BK room because it is seen as a place for 'problem' pupils, that BK is reactive and early detection rare because teachers are untrained, and that counselling is left to guru BK alone. It prefers optimising school counselling over character-education programmes and recommends: revise the BK implementation guide with practical service-management strategies and example early-detection instruments for mental health; integrate Pendidikan Nilai and BK into PPG so every teacher can act as a counsellor; let dinas, pengawas, learning groups and BGTK build counselling capacity, with puskesmas and social services helping with screening and education; and involve parents in monitoring pupils' mental and emotional development.",
+      "key_points": [
+        "Cites I-NAMHS 2022: 34.9% of Indonesian adolescents had a mental health problem (p. 2).",
+        {
+          "quote": "Hanya 8,8% siswa yang mau menyampaikan masalahnya kepada guru (Nugroho dkk., 2021), sementara 67% siswa SMA mengaku enggan mengunjungi ruang BK apalagi untuk berkonsultasi karena menganggap ruang tersebut hanya untuk siswa bermasalah (Zona Mendengar Jiwa, 2025).",
+          "ref": "p. 4"
+        },
+        "States that guru BK currently have one lesson hour per week to enter classes (Tabel 2, p. 5); this differs from the 2 JP per class per week set in the Lampiran of Permendikbud 111/2014 and is not sourced.",
+        {
+          "quote": "penyempurnaan Panduan Implementasi BK dengan memasukkan strategi optimalisasi pengelolaan layanan BK serta contoh-contoh instrumen deteksi dini kesehatan mental yang dapat digunakan sekolah",
+          "ref": "Ringkasan, p. 1"
+        },
+        "Mentions the minister's plan (13 November 2024) to put Pendidikan Nilai and BK into PPG (p. 6)."
+      ],
+      "findings": "Argues that the quickest policy lever for adolescent mental health is a friendlier, proactive school counselling service with early detection, shared by all teachers and linked to parents and puskesmas.",
+      "limitations": "Competition policy brief, not original research; relies on secondary and partly non-academic sources (news, a foundation report); the one-hour-per-week statement is unsourced.",
+      "system_implications": [
+        "Make BK visible as a help service, not a discipline office: a simple 'minta bicara' request for pupils and a short explanation of BK on pupil pages.",
+        "If an early-detection questionnaire is offered, use a validated, licensed instrument and treat results as a prompt for a conversation, with referral steps to puskesmas, not as a diagnosis.",
+        "Give parents a channel to share concerns with guru BK or guru wali."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "PN-25",
+      "title": "Optimalisasi Pembelajaran Sosial Emosional (SEL) untuk Meningkatkan Hasil Belajar pada Murid",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA"
+      ],
+      "authors": "Gunawan, V., Meyrinda, J., Nurdin, Dedik, Dianti, T., Kammis, H. A. A., & Nurmahmudah, F. (KIX EMAP RCCS national experts)",
+      "venue": "PSKP website, Risalah Kebijakan, 5 October 2026; product of GPE KIX EMAP Rapid Customised Country Support 'Use of Data for Policy Analysis' with PSPK; English version 'Optimizing Social and Emotional Learning (SEL) to Improve Student Learning Outcomes' (detail/613)",
+      "sinta_or_index": "not applicable (policy brief)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/614",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2026-10-05",
+          "note": "PSKP policy-brief. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=614",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1792718242_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-10-05",
+          "sha256": "a8b479ef47cc29e4eacaa6ba5166cc1ad41f7e31887d6562d452fe352e2129bb",
+          "bytes": 8059938,
+          "pdf_pages": 12,
+          "pages_read": "1-12",
+          "note": "PSKP policy-brief. Read: text layer; recommendation graphics on p. 8 are images and were not read."
+        }
+      ],
+      "method": "Secondary analysis of Asesmen Nasional 2024 pupil survey data: correlations and regression/path model between teachers' positive discipline, pupils' socio-emotional competence, psychological wellbeing and literacy; plus literature.",
+      "sample": {
+        "n": "AN 2024 respondents (number not stated)",
+        "level": "SD, SMP, SMA",
+        "region": "national"
+      },
+      "summary": "Using AN 2024, the brief reports that teachers' positive discipline has a strong direct effect on pupils' psychological wellbeing (coefficient 0.744) and that pupils' socio-emotional competence also contributes (0.303), and that socio-emotional competence is associated with literacy. Bullying experience scores are worst at SMP. SEL in current policy (curriculum, projects, Sekolah Aman dan Nyaman) is implicit, uneven and reactive. It asks for aligning existing policies rather than adding programmes: clearer SEL standards by developmental stage (prosocial habits and emotion management in SD; empathy, conflict resolution and responsible decisions in SMP/SMA), stronger teacher roles, and systematic use of AN data for school planning.",
+      "key_points": [
+        "AN 2024 path model: positive discipline to psychological wellbeing 0.744; socio-emotional competence to wellbeing 0.303 (p. 3).",
+        "In the AN dataset the bullying-experience variable is reverse-coded (higher score = less bullying) (footnote, p. 2).",
+        "SEL focus by level: SD prosocial habits and emotion management; SMP/SMA empathy, conflict resolution, responsible decision-making (p. 6)."
+      ],
+      "findings": "Positive discipline and socio-emotional competence are linked with pupil wellbeing and literacy in national data; current safe-school implementation is reactive.",
+      "limitations": "Cross-sectional survey data; model details and sample size not reported in the brief; authors are participants in a capacity-building learning cycle, not PSKP staff; published by PSKP with a disclaimer that views are the authors'.",
+      "system_implications": [
+        "Offer level-appropriate classical guidance topics (emotion management for SD; empathy and conflict resolution for SMP) in the BK topic bank.",
+        "When importing Rapor Pendidikan or AN indicators, keep the coding direction explicit (bullying experience is reverse-coded)."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "PN-26",
+      "title": "Kesetaraan Gender dalam Pendidikan: Dapatkah Lingkungan Belajar yang Aman dan Inklusif Mengatasi Kesenjangan Hasil Belajar di Tingkat Sekolah Dasar?",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "MI"
+      ],
+      "authors": "Rachmat, H., Samosir, I., Fitriana, C. E., Farisiyah, U., Bahar, R., et al. (KIX EMAP RCCS national experts; author list on p. 11 partly cut in the text layer)",
+      "venue": "PSKP website, Risalah Kebijakan, 5 October 2026; GPE KIX EMAP RCCS with PSPK; English version at detail/619",
+      "sinta_or_index": "not applicable (policy brief)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/620",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2026-10-05",
+          "note": "PSKP policy-brief. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=620",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1791532201_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-10-05",
+          "sha256": "c0543c3a51ce8d4ebf0d0df779b25fa8b661a48cb2a5d6b4258e1bb3ac76d6fc",
+          "bytes": 7285175,
+          "pdf_pages": 12,
+          "pages_read": "1-12",
+          "note": "PSKP policy-brief."
+        }
+      ],
+      "method": "Multilevel modelling of Rapor Pendidikan 2024 SD/MI data (543,936 pupils: 490,178 SD, 53,758 MI/SDTK) with sex at pupil level, safety and inclusivity climate and school SES at school level, and region type.",
+      "sample": {
+        "n": 543936,
+        "level": "SD and MI/SDTK",
+        "region": "national"
+      },
+      "summary": "Girls in SD outperform boys in literacy (4-6 points) and numeracy (1.7-2.2 points) every year 2022-2024. As the school safety and inclusivity climate improves, boys' scores rise more steeply and the gap narrows. Recommendations: implement Permendikdasmen 6/2026 on Budaya Sekolah Aman dan Nyaman with operational guidance and objective measurement, put violence-prevention indicators into regional planning and budgets, prioritise BOS for prevention and handling, gender-responsive pedagogy in PPG and in-service training, public disaggregated school-safety data, and affirmative support for schools at risk.",
+      "key_points": [
+        "Cites AN 2022: 36.3% of pupils potentially experience bullying, 34.5% sexual violence and 26.9% physical punishment across levels (PSKP 2023) (p. 3).",
+        "Boys' learning is more responsive to improvements in safety and inclusivity climate (Gambar 2, p. 5).",
+        "Recommends Permendikdasmen 6/2026 as the policy umbrella and BOS priority for violence prevention (p. 7)."
+      ],
+      "findings": "A safe and inclusive school climate is associated with higher SD literacy and numeracy and with a smaller boy-girl gap.",
+      "limitations": "Observational school-level climate measures; effect sizes shown only as plots in the text layer; policy brief from a capacity-building cycle.",
+      "system_implications": [
+        "Report school safety indicators disaggregated by sex (aggregate only) so SD prevention work can target boys' exposure to bullying and physical punishment."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "PN-27",
+      "title": "Infografis - Peran Guru BK dan Layanan Pendidikan Berdiferensiasi dalam Pencegahan dan Penanganan ATS di Kabupaten Pangkajene dan Kepulauan (Pangkep) (Inspirasi Aksi Nomor 02, Juli 2026)",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP"
+      ],
+      "authors": "PSKP (no individual authors shown)",
+      "venue": "PSKP 'Inspirasi Aksi: Praktik Baik untuk Pendidikan Bermutu' series No. 02, July 2026 (infographic), based on a PSKP qualitative study of out-of-school children in four regencies, August-September 2025",
+      "sinta_or_index": "not applicable (infographic)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/595",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2026-07-10",
+          "note": "PSKP government-infographic. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=595",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1785743402_file.pdf",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-07-10",
+          "sha256": "5c3ec6add9e0d7af5b21d27319c31a10b560eec2175fff4db5cba900444e6fe7",
+          "bytes": 933468,
+          "pdf_pages": 1,
+          "pages_read": "1",
+          "note": "PSKP government-infographic."
+        }
+      ],
+      "method": "Good-practice summary from a qualitative field study (August-September 2025).",
+      "sample": {
+        "n": "one regency; one SMP named for the BK practice",
+        "level": "SMP (BK early warning); SD/SMP (differentiated services)",
+        "region": "Kabupaten Pangkajene dan Kepulauan, Sulawesi Selatan"
+      },
+      "summary": "Describes how guru BK at one SMP in Pangkep have, since 2021, kept a list of pupils at risk of dropping out, watched daily attendance and, after several consecutive absences, made home visits with the wali kelas, as part of the regency's early warning system for out-of-school children (Perbup 6/2023 on RAD PPATS). It also describes differentiated services (home-visit teaching, 'Kelas Perahu' and 'Bagang Cerdas' for children at sea with parents, 'Kelas Musim' for planting/harvest seasons) and cites more than 2.5 million out-of-school children aged 7-18 (Dasbor Verval ATS, December 2025).",
+      "key_points": [
+        "Three-step BK early warning: data on pupils at risk of dropping out, daily attendance monitoring, home visit and follow-up with the wali kelas.",
+        "Critical note: differentiated services need quality assurance and evaluation of learning."
+      ],
+      "findings": "Guru BK can anchor a school-level dropout early warning system using attendance data and home visits.",
+      "limitations": "One-page infographic; no numbers on outcomes.",
+      "system_implications": [
+        "Alert guru BK and wali kelas after N consecutive unexplained absences, with a home-visit record (date, who went, outcome, follow-up) linked to the pupil's BK file.",
+        "Keep a 'rentan putus sekolah' watch list visible only to guru BK, wali kelas and the principal."
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "PN-28",
+      "title": "Rapor Pendidikan Indonesia: Potret, Tantangan, dan Langkah Perbaikan Berdasarkan Data Capaian Mutu Layanan Pendidikan Tahun 2025",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Samosir, I., Ekowati, D. R., Purnama, J., Krismahardika, B. G., Wicaksono, M. E., Waruwu, H., Rihardika, A., Ardiansyah, D., Izzati, A. Z., Setiawan, D. I., & Narendragharini, K. S. (PSKP)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan, Badan Kebijakan Pendidikan Dasar dan Menengah (BKPDM), Kemendikdasmen; first printing July 2026, liv + 324 pp.",
+      "sinta_or_index": "not applicable (government report)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/599",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2026-07-31",
+          "note": "PSKP government-report. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=599",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1789612765_file.pdf",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2026-07-31",
+          "sha256": "89400744dfee21dfa765e66a4714b8cebd3ca7a8480de94ea0ae029711e34279",
+          "bytes": 42075496,
+          "pdf_pages": 380,
+          "pages_read": "credits, key findings (pp. xliv-xlv), Iklim Keamanan chapter (pp. 142-144), conclusions and recommendations (pp. 166-168 and the recommendation list), per-level annex on Iklim Keamanan (pp. 285-291); searched for perundungan, kesejahteraan psikologis, guru BK",
+          "note": "PSKP government-report."
+        }
+      ],
+      "method": "Descriptive analysis of Rapor Pendidikan 2023-2025 (Asesmen Nasional and Survei Lingkungan Belajar) as the share of schools in category 'Baik' per indicator, with heatmaps and Sankey flows for schools measured in all years; some regressions on learning outcomes.",
+      "sample": {
+        "n": "all schools in Rapor Pendidikan 2023-2025 (count not restated in the pages read)",
+        "level": "SD/MI, SMP/MTs, SMA/MA, SMK/MAK",
+        "region": "national"
+      },
+      "summary": "The newest PSKP national report shows the share of schools rated 'Baik' on the safety climate falling from 90.0% (2023) to 83.6% (2024) and 69.7% (2025). In 2025 only 54.1% of schools were 'Baik' on pupils' bullying experience (88.7% in 2023), 35.3% on sexual-violence experience/knowledge (77.2% in 2023), 73.2% on physical punishment and 63.5% on cigarettes, alcohol and drugs. The drop appears at every level, including SD (bullying 92.3% to 53.3%). The authors give two readings: real deterioration, or greater awareness leading to more honest reporting after years of under-reporting, and treat protection as an urgent priority either way. In contrast, 'Dukungan Psikologis' in learning quality rose from 51.5% to 65.0%. Recommendations include fulfilling and strengthening guru BK (availability, capacity for character development and psychosocial support), implementing Budaya Sekolah Aman dan Nyaman with early detection, reporting and case handling, safe complaint channels and fast response, and integrating mental health into counselling services and social-emotional learning.",
+      "key_points": [
+        "Iklim Keamanan 'Baik' (all levels): 90.0% (2023), 83.6% (2024), 69.7% (2025) (p. 142).",
+        "Per level 2023 to 2025: SD 93.7% to 71.4%; SMP 82.6% to 65.0%; SMA 83.5% to 67.8%; SMK 92.7% to 74.5% (pp. 285-291).",
+        "Bullying experience 'Baik', 2023 to 2025: SD 92.3% to 53.3%; SMP 79.2% to 48.9%; SMA 87.9% to 64.7%; SMK 91.2% to 66.5%.",
+        "Sexual-violence experience/knowledge 'Baik' in 2025: SD 44.0%, SMP 22.2%, SMK 16.3% (after 84.0% and 90.3% in 2024 for SMP and SMK).",
+        {
+          "quote": "Memperkuat layanan pengembangan karakter melalui ketersediaan dan optimalisasi guru BK secara bertahap, terutama di daerah dengan keterbatasan layanan.",
+          "ref": "Rekomendasi 3, 'Pemenuhan kebutuhan dan penguatan peran guru BK'"
+        },
+        "The executive summary (p. xlv) gives the national bullying figure as 81.8% (2024) to 54.1% (2025), while p. 143 gives 88.7% (2023) to 54.1% (2025); both are consistent with a 2024 rise, but readers should cite the year pair explicitly."
+      ],
+      "findings": "School safety indicators fell sharply in Rapor Pendidikan 2025 at all levels, most for sexual violence and bullying; the report calls for stronger guru BK, BSAN implementation and reporting systems.",
+      "limitations": "School-level categories derived from pupil surveys; the 2024-2025 swings (for example SMP substance exposure 6.8% to 62.0%) suggest instrument or scoring changes, which the pages read do not explain; percentages are shares of schools, not of pupils.",
+      "system_implications": [
+        "Show each school its own Rapor Pendidikan safety sub-indicators (bullying, physical punishment, sexual violence, substances) next to BK and BSAN activity, so planning (Perencanaan Berbasis Data) links to BK programmes.",
+        "Expect a rise in reports when awareness grows; dashboards should not present more reports as worse performance without context."
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "PN-29",
+      "title": "Rapor Pendidikan Indonesia 2025: Capaian dan Agenda Perbaikan",
+      "year": 2025,
+      "levels": [
+        "SD",
+        "SMP",
+        "SMA",
+        "SMK"
+      ],
+      "authors": "Pratiwi, I., Samosir, I., Ekowati, D. R., Wicaksono, M. E., Krismahardika, B. G., Rihardika, A., Krisna, F. N., & Martak, Y. F. (PSKP)",
+      "venue": "Pusat Standar dan Kebijakan Pendidikan, BSKAP, Kemendikdasmen; first printing December 2025, xx + 174 pp. (analysis of Rapor Pendidikan 2022-2024)",
+      "sinta_or_index": "not applicable (government report)",
+      "doi": null,
+      "sources": [
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/573",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-12-01",
+          "note": "PSKP government-report. Read: landing page."
+        },
+        {
+          "url": "https://pskp.kemendikdasmen.go.id/service/download.php?kategori=kebijakan&id=573",
+          "file_url": "https://pskp.kemendikdasmen.go.id/file/kebijakan/1768184990_file.pdf",
+          "kind": "official",
+          "read": "partial",
+          "date_published": "2025-12-01",
+          "sha256": "78fc3fa0ef83f3e7e53df0342b505882b2aff1b6f5a76c90bd07693bf8903671",
+          "bytes": 10952294,
+          "pdf_pages": 198,
+          "pages_read": "credits, Iklim Keamanan sections per level and recommendations (searched for perundungan, kesejahteraan psikologis, guru BK); many numbers in the text layer are font-garbled and could not be read",
+          "note": "PSKP government-report."
+        }
+      ],
+      "method": "Descriptive analysis of Rapor Pendidikan 2022-2024 (share of schools 'Baik' per indicator) and regressions of literacy on safety-climate sub-indicators.",
+      "sample": {
+        "n": "all schools in Rapor Pendidikan 2022-2024",
+        "level": "SD, SMP, SMA, SMK",
+        "region": "national"
+      },
+      "summary": "Lists the ten sub-indicators of the Iklim Keamanan in the Survei Lingkungan Belajar: pupil wellbeing, teacher wellbeing, understanding of and attitudes to bullying, bullying experience, attitudes to and experience of physical punishment, teachers' understanding of sexual violence, pupils' experience/knowledge of sexual violence, and understanding of and experience with drugs. At SMP the share of schools 'Baik' on pupil psychological wellbeing rose from 19% (2022) to 41% (2023) and fell to 38.1% (2024); teacher wellbeing fell sharply in 2024. Pupil wellbeing is associated with literacy (coefficient 0.224 at SMA). Recommendations: an anti-violence, anti-bullying and sexual-violence SOP in every school; safe, accessible reporting channels for pupils (complaint box, digital channel, independent third party); a proactive TPPK rather than case-by-case; cooperation with health, social affairs and law enforcement; safety as a supervision indicator; and mental-health programmes for teachers (counselling, stress management, peer spaces) and review of teacher workload.",
+      "key_points": [
+        "Ten Iklim Keamanan sub-indicators named on p. 55 (SD chapter), including 'Kesejahteraan Psikologis (Wellbeing) Murid' and 'Kesejahteraan Psikologis (Wellbeing) Guru'.",
+        "SMP pupil wellbeing 'Baik': 19% (2022), 41% (2023), 38.1% (2024) (p. 82).",
+        {
+          "quote": "Menyusun kanal pelaporan yang aman dan mudah diakses murid (kotak pengaduan, kanal digital, pihak ketiga independen).",
+          "ref": "Rekomendasi 6b, p. 170"
+        },
+        {
+          "quote": "Mengimplementasikan program kesehatan mental untuk guru berupa layanan konseling, stress management, atau meningkatkan dukungan komunitas.",
+          "ref": "Rekomendasi 7b, p. 170"
+        }
+      ],
+      "findings": "Pupil wellbeing is a measured, low-scoring indicator at SMP and is linked to literacy; the report asks for SOPs, safe reporting channels and teacher mental-health support.",
+      "limitations": "Partly unreadable text layer (garbled numbers); school-level shares; superseded for 2025 data by PN-28.",
+      "system_implications": [
+        "Offer pupils at least two reporting routes (in-app/digital and a physical box log) plus the option of an independent external channel listed on the help page.",
+        "Include staff wellbeing in the school wellbeing view (aggregate), since the national data show teacher wellbeing falling."
+      ],
+      "confidence": "medium"
     }
   ],
   "not_found": [
@@ -622,7 +1244,67 @@
     {"query_or_url": "https://jurnal.unipasby.ac.id/jurnal_buana_pendidikan/article/view/12028 (web-based RIASEC, 47 grade 9 students, SMPN 4 Kota Bengkulu, Buana Pendidikan 22(2) 2026, DOI 10.36456/bp.vol22.no2.a12028)", "date": "2026-11-29", "result": "found by search only; full text not opened"},
     {"query_or_url": "https://journal2.um.ac.id/index.php/icsar/article/download/60341/14840 (Dewi 2025, BK for special-needs students in DKI Jakarta inclusive schools, DOI 10.17977/um005v9i22025p258-265)", "date": "2026-11-29", "result": "HTTP 403"},
     {"query_or_url": "https://ojs.unpkediri.ac.id/index.php/efektor/article/download/22091/3984 (career guidance SMP to SMA/SMK, n 186)", "date": "2026-11-29", "result": "HTTP 468 block"},
-    {"query_or_url": "https://jppipa.unram.ac.id/index.php/jppipa/article/download/8643/5758/46645 (Pontianak junior high DASS-Y 2024, n 277)", "date": "2026-11-29", "result": "HTTP 403"}
+    {"query_or_url": "https://jppipa.unram.ac.id/index.php/jppipa/article/download/8643/5758/46645 (Pontianak junior high DASS-Y 2024, n 277)", "date": "2026-11-29", "result": "HTTP 403"},
+    {
+      "query_or_url": "https://pskp.kemendikdasmen.go.id/ajax_kebijakan.php with keywords (konseling, bimbingan, perundungan, kekerasan, kesehatan mental, kesejahteraan, guru wali, BK) and filter empty",
+      "where": "PSKP site search (POST)",
+      "date": "2026-11-30",
+      "result": "'Tidak ditemukan hasil.' for every keyword; the listing only works with filter=all, and keyword search returned nothing; items were found by enumerating /analisis-kebijakan/detail/380-700 instead"
+    },
+    {
+      "query_or_url": "https://pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/562-567, 581-582, 612, 627-700",
+      "where": "PSKP detail pages",
+      "date": "2026-11-30",
+      "result": "empty template pages (no title); unpublished or removed ids"
+    },
+    {
+      "query_or_url": "https://repositori.kemendikdasmen.go.id/ and https://repositori.kemdikbud.go.id/",
+      "where": "curl",
+      "date": "2026-11-30",
+      "result": "connection failed (000)"
+    },
+    {
+      "query_or_url": "https://bskap.kemendikdasmen.go.id/",
+      "where": "curl",
+      "date": "2026-11-30",
+      "result": "home page reachable; no separate BK, wellbeing or bullying study found there (PSKP publications cover BSKAP/BKPDM output)"
+    },
+    {
+      "query_or_url": "Pusmendik / BSKAP official report on Survei Lingkungan Belajar 2025 (kesejahteraan psikologis, perundungan)",
+      "where": "WebSearch",
+      "date": "2026-11-30",
+      "result": "no Pusmendik report found; only news on Rapor Pendidikan 2025 release; PSKP reports PN-28 and PN-29 carry the national figures"
+    },
+    {
+      "query_or_url": "Puslitjak study 2024-2026 on BK or pupils' mental health",
+      "where": "WebSearch and PSKP listing",
+      "date": "2026-11-30",
+      "result": "none; Puslitjak was merged into PSKP, whose list from 2024 onward was checked in full"
+    },
+    {
+      "query_or_url": "https://internal-portal.kemdikbud.go.id/download/file/1455 (found by search)",
+      "where": "not opened (same host returned 502 for other ids)",
+      "date": "2026-11-30",
+      "result": "host unreachable"
+    },
+    {
+      "query_or_url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info Singkat-XVII-22-II-P3DI-November-2025-2416.pdf",
+      "where": "not retried (403 on 2026-11-29)",
+      "date": "2026-11-30",
+      "result": "out of scope for Kemendikdasmen; still listed in penelitian.json not_found"
+    },
+    {
+      "query_or_url": "PSKP 'Inspirasi Aksi' or study report on out-of-school children (ATS) in four regencies, Aug-Sep 2025 (source of PN-27)",
+      "where": "PSKP detail pages 380-700",
+      "date": "2026-11-30",
+      "result": "only infographics (detail/594, 595) published; full ATS report (detail/587 is a 2026 policy brief) not read"
+    },
+    {
+      "query_or_url": "Recommendation graphics on p. 8 of PSKP detail/614 (SEL brief)",
+      "where": "pdftotext",
+      "date": "2026-11-30",
+      "result": "image-only, not read"
+    }
   ],
   "notes": [
     "19 items; 18 opened as full text (PN-15 and PN-19 partly read), PN-16 abstract only, PN-06 secondary only.",
@@ -630,6 +1312,12 @@
     "Many Indonesian BK journal PDFs carry inconsistent dates (accepted before submitted, two months in headers, issue year before fieldwork). Recorded as printed; treat dates with care.",
     "Quality of the evidence is mostly small qualitative single-school studies; the strongest quantitative sources are CKG screening data (PN-08), Kaligis et al. 2025 (PN-09), Salju et al. (PN-03) and JPPI monitoring (PN-05).",
     "Theme coverage: 1 SD without BK (PN-01, PN-02, PN-19); 2 need assessment/data-driven (PN-03, PN-04); 3 bullying/violence (PN-05, PN-06, PN-07); 4 mental health (PN-08, PN-09); 5 digital/AI (PN-10, PN-11); 6 career (PN-12); 7 guru wali (PN-13); 8 7 Jurus BK Hebat (PN-14, PN-15, PN-16); 9 parents/collaboration (PN-17, partly PN-07, PN-08); 10 madrasah (PN-10, PN-17, PN-02); 11 inclusive (PN-18, PN-19).",
-    "Downloads are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-penelitian/ (one folder per item)."
+    "Downloads are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-penelitian/ (one folder per item).",
+    "R-23 (2026-11-30): The PSKP report on the OJL phase of 7 Jurus BK Hebat (not found on 2026-11-29) is PN-20, published 20 October 2025 as a 'Buku' at pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/568. Its companion study on BK and mental health from the same fieldwork is PN-21 (detail/570). Both were done with MAARIF Institute; PN-15 (Sosioedukasi 2026) analyses PN-20.",
+    "R-23 (2026-11-30): PSKP listing and search pages are filled by POST requests to /ajax_kebijakan.php (fields action=ajax_kebijakan, cat=buku|risalah|jurnal|infografis|standar-pelayanan, cari, susun, filter=all, current=C, moves). Keyword search returned no results; items were found by enumerating /analisis-kebijakan/detail/380-700 and reading the <title>. Files download from /service/download.php?kategori=kebijakan&id=<id>, which redirects to /file/kebijakan/<timestamp>_file.pdf.",
+    "R-23 (2026-11-30): Other PSKP items seen but not added (outside BK/wellbeing or duplicates): 613/615/619 (English versions of 614/616/620), 616 'Urgensi Penguatan Kebijakan Pembelajaran Sosial-Emosional Murid Melalui Umpan Balik Guru' (same SEL theme as PN-25, not read), 587 'Membangun Ekosistem ... Pencegahan dan Penanganan Anak Tidak Sekolah' (not read), 571 compilation (used as a second source for PN-20).",
+    "R-23 (2026-11-30): PN-20 and PN-21 name sampled public schools (institutions) and quote adults by role; no pupil is named. PN-21 recounts one unnamed case of verbal sexual harassment by a teacher; PN-24 cites news cases of violence by children (news references only). Do not copy case details into the app.",
+    "R-23 (2026-11-30): No document contained text addressed to AI or automated readers.",
+    "R-23 (2026-11-30): Downloads (one folder each) are in /tmp/claude-0/-home-user-fondasi/b2f3850f-ff4b-59f1-81fe-274fe121f878/scratchpad/agentC/dl/pskp-<id>/doc.pdf with doc.txt from pdftotext -layout."
   ]
 }

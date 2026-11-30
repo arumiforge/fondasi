@@ -94,7 +94,9 @@
     "struktur:komponen_layanan",
     "struktur:bidang_layanan",
     "PN-02",
-    "IN-012"
+    "IN-012",
+    "PN-20",
+    "PN-21"
    ]
   },
   {
@@ -126,7 +128,8 @@
     "PB-04",
     "IN-006",
     "IN-007",
-    "IN-008"
+    "IN-008",
+    "PN-20"
    ]
   },
   {
@@ -204,7 +207,9 @@
    "basis": [
     "struktur:dukungan_bertingkat",
     "PN-18",
-    "IN-030"
+    "IN-030",
+    "PN-21",
+    "PN-24"
    ]
   },
   {
@@ -340,7 +345,9 @@
     "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
     "RE-KEMENAG-PMA73-2022",
     "RE-KEMENAG-KMA736-2026",
-    "PG-KEMENAG-AMAN-2026"
+    "PG-KEMENAG-AMAN-2026",
+    "PN-22",
+    "PN-23"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -429,7 +436,8 @@
     "RE-BEBANKERJA-KM221-2025",
     "PN-13",
     "RE-KEMENAG-KMA736-2026",
-    "RE-KEMENAG-KMA943-2026"
+    "RE-KEMENAG-KMA943-2026",
+    "PN-20"
    ]
   },
   {
@@ -498,7 +506,9 @@
     "IN-025",
     "IN-043",
     "IN-050",
-    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN"
+    "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
+    "PN-20",
+    "PN-25"
    ]
   },
   {
@@ -522,7 +532,8 @@
    "basis": [
     "RE-BSAN-KM17-2026",
     "struktur:dukungan_bertingkat",
-    "PG-MPLS-DETEKSIDINI-2026"
+    "PG-MPLS-DETEKSIDINI-2026",
+    "PN-28"
    ]
   },
   {
@@ -581,7 +592,9 @@
     "IN-013",
     "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
     "PG-GURU-BK-JUMLAH-2025",
-    "RE-KEMENAG-PMA73-2022"
+    "RE-KEMENAG-PMA73-2022",
+    "PN-20",
+    "PN-21"
    ]
   },
   {
@@ -608,7 +621,9 @@
     "RE-GAWAI-SE18-2026",
     "IN-031",
     "IN-051",
-    "RE-KEMENAG-SE-SEKJEN-19-2026"
+    "RE-KEMENAG-SE-SEKJEN-19-2026",
+    "PN-23",
+    "PN-26"
    ]
   },
   {

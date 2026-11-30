@@ -25,3 +25,26 @@ data/bimbingan-konseling/dokumen.json. Not used: board game, poster, kartu capai
 Research notes (regulasi.json, penelitian.json, praktik-baik.json, aplikasi.json, webinar.json, instrumen.json,
 fitur-sistem.json) were written in this session from the sources each item lists, with the read date in `read_on`.
 Online services: public pages only (no sign-up, no trial accounts).
+
+R-23 (read 2026-11-30 by a cloud session with three research sub-agents; documents pinned in the items, not kept here)
+- Permendikbud 111/2014, second copy: https://smkti-baliglobal.sch.id/file/regulasi/JMT9Y8.pdf (school website, not
+  official), one 45-page PDF merging body and Lampiran (iLovePDF), sha256
+  716557872a2e2f66a6bee1b6686d88e5dac0f6cc45c8dd442f9619aaed03a6a1, 493163 bytes. Text layer compared page by page
+  with the two mirror files above (whitespace removed): 45 of 45 pages identical. Same SALINAN of the Biro Hukum dan
+  Organisasi (BN 2014 No 1544). No official government copy reachable: peraturan.go.id, jdih.kemendikdasmen.go.id,
+  peraturan.bpk.go.id (403), sma.kemdikbud.go.id, repositori and web.archive.org failed. No revoking or amending
+  regulation found; news of 18 September 2026 says the ministry is reconceptualising it.
+- Kemenkes (official hosts): Kepmenkes HK.01.07/MENKES/770/2025 Juknis CKG Sekolah
+  (jdih.kemkes.go.id/storage/documents/pdfs/2025kepmenkes770.pdf, sha256 44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613,
+  50 pp.); SE HK.02.01/MENKES/731/2025 (provincial health office copy, sha256
+  7b026af3bfab4eb5f3ef5b93097e7759a89cae5f17e526496fefbf232658bd1a, 6 pp.); Buku Saku Skrining Kesehatan Jiwa pada
+  Anak dan Remaja (Kemenkes, Oktober 2026; repository.kemkes.go.id/book/1545, Drive file
+  10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL, sha256 48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf, 32 pp.;
+  "Hak Cipta Dilindungi", reproduction forbidden: the MMYS V.1 items are NOT copied, IN-060 is a reference).
+- Kemenag: PMA 73/2022 (scanned SALINAN on psga.uin-malang.ac.id, sha256
+  3dd730f750e8042af9162f3887a722ed870c0a23948016d8984b1788444a8699); KMA 736/2026 and KMA 943/2026 and the Matamuda 2026 juknis and panduan
+  (scans on Google Drive linked from teacher blogs, with blog footers; recorded as secondary, full hashes in the items);
+  aman.kemenag.go.id public scripts and /api/ticket-types. jdih.kemenag.go.id and pendis.kemenag.go.id unreachable.
+- PSKP Kemendikdasmen (pskp.kemendikdasmen.go.id/analisis-kebijakan/detail/<id>, download
+  /service/download.php?kategori=kebijakan&id=<id>): ids 521, 559, 568 (7 Jurus BK Hebat OJL report), 570, 573, 576,
+  595, 599, 614, 620 → PN-20 … PN-29. The site search returns nothing; items were found by reading detail pages 380–700.

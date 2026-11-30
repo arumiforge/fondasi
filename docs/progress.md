@@ -34,7 +34,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 | `pw/amazing-maxwell-r8cl0x` | session typing-module | F-046 `docs/typing-practice.md`: typing practice module spec (ADM-39) | PR open |
 | `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | Catalog follow-ups in parallel sub-agents: `skema-ptk`, `kebiasaan-anak-hebat`, `komponen-bosp`, `klasifikasi-arsip`, `asesmen-rapor` (each only its own `data/`, `sources/`, converter) | all five built; PR #42 |
 | `nty/intelligent-newton-xmgfuk` | session bk-research (2026-11-29) | Research map of guidance and counselling (BK) at SD/MI and SMP/MTs, 2024–2026, as draft data set `bimbingan-konseling` (regulations, research, practices, apps, webinars, public instruments); review later whether it becomes Fondasi (ADM-21); five parallel sub-agents | PRs #45, #47, #48 merged (F-047, F-048, F-049); session ended 2026-11-30, R-23 handed to a new session |
-| `nty/zen-fermat-ekkwtx` | session bk-r23 (2026-11-30) | R-23: Kemenag BK and safety rules for madrasah, Juknis CKG Sekolah and its mental-health instrument, PSKP report on 7 Jurus BK Hebat, official 111/2014 copy; three parallel sub-agents; only `sources/bimbingan-konseling/`, `data/bimbingan-konseling/`, its converter and BK docs | in progress |
+| `nty/zen-fermat-ekkwtx` | session bk-r23 (2026-11-30) | R-23: Kemenag BK and safety rules for madrasah, Juknis CKG Sekolah and its mental-health instrument, PSKP report on 7 Jurus BK Hebat, official 111/2014 copy; three parallel sub-agents; only `sources/bimbingan-konseling/`, `data/bimbingan-konseling/`, its converter and BK docs | done (F-050); PR open |
 | `pw/exciting-goldberg-mqpkx5` | akun-2 | R-18 support: `tools/checks/batas-wilayah.py` (coverage, areas, cross-regency arcs, `--big`, `--render`), docs/data.md "Using boundaries in apps", `fondasi-data` line. Does not touch the converter or `data/batas-wilayah/` | PR #29 merged |
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
@@ -121,18 +121,13 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 9. **BK** (F-047 research map, F-048 review): rules in `docs/counselling.md` (ADM-21, ADM-40 replacing TPPK, ADM-41).
    `angket-kebutuhan-bk` 2026-11-30 is written (F-049, status `uji-coba`): next, the read-through with pupils and the
    pilot in `calibration` when a school app runs it;
-   **R-23 handoff (user, 2026-11-30: start it in a new session with maximum resources and parallel sub-agents).**
-   Host check from the cloud on 2026-11-30: reachable `kemenag.go.id` (200, was refused before), `pskp.kemendikdasmen.go.id`,
-   `jdih.kemkes.go.id`, `ayosehat.kemkes.go.id`; still unreachable `jdih.kemenag.go.id`, `pendis.kemenag.go.id`,
-   `ditpai.kemenag.go.id`, `madrasah.kemenag.go.id`, `peraturan.go.id`, `jdih.kemendikdasmen.go.id`,
-   `sehatnegeriku.kemkes.go.id`; `peraturan.bpk.go.id` 403. Suggested split, one sub-agent each, writing to the
-   scratchpad in the `bimbingan-konseling` schema (`sources/bimbingan-konseling/` files show it): (1) Kemenag BK and
-   anti-violence rules for madrasah via `kemenag.go.id` and Drive/Kanwil mirrors; (2) Juknis CKG Sekolah and the
-   mental-health instrument via `jdih.kemkes.go.id` and `ayosehat.kemkes.go.id`; (3) the PSKP report on 7 Jurus BK Hebat
-   via `pskp.kemendikdasmen.go.id`, plus an official copy of Permendikbud 111/2014 from any reachable government host.
-   What stays blocked goes to the user's browser (brief R-23). Then add items to `regulasi.json`/`instrumen.json`,
-   rebuild, and revise `docs/counselling.md` §7 if Kemenag rules are found. browser brief R-23 (Kemenag BK and
-   safety rules for madrasah, Juknis CKG Sekolah, official 111/2014 copy) and then revise `counselling.md` §7. When
+   **R-23 done from the cloud (2026-11-30, F-050)**: three sub-agents found Kemenag's PMA 73/2022 and KMA 736/943/2026
+   (secondary scans; Kemenag keeps a school violence team), the CKG Sekolah juknis (Kepmenkes 770/2025) and the MMYS
+   V.1 book (IN-060, no items), and ten PSKP reports (PN-20 … PN-29, incl. the 7 Jurus BK Hebat OJL evaluation);
+   `counselling.md` §7 is the Kemenag profile now. Host check 2026-11-30: reachable `kemenag.go.id`, `jdih.kemkes.go.id`,
+   `ayosehat.kemkes.go.id`, `kemkes.go.id`, `pskp.kemendikdasmen.go.id`; unreachable `jdih.kemenag.go.id`,
+   `pendis.kemenag.go.id`, `sehatnegeriku.kemkes.go.id`, `jdih.kemendikdasmen.go.id`, `peraturan.go.id`. Left: browser
+   brief R-23b (official KMA 736/943, KMA 83/2023, Satgas decree, official 111/2014, the MMYS letter), optional. When
    Permendikbud 111/2014 is replaced, rebuild `struktur-layanan.json` and review the rules. Rebuild the set: `python3
    -I tools/converters/bimbingan-konseling.py sources/bimbingan-konseling data CACHE_DIR` (≈ 76 MB of module PDFs into
    CACHE_DIR), then `tools/data-check --write`.
@@ -153,7 +148,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
     building `batas-wilayah` in GitHub CI ("tidak perlu dulu").
   - School administration catalog (F-040): more online services and field observations ("bisa ditunda dulu",
     2026-11-28). The framework in `docs/school-admin.md` stays; continue from its registers.
-- Hosts blocked from cloud sessions: `jateng.kemenag.go.id` (times out since 2026-11-25; R-06 brief), `kemenag.go.id` (refused), `jdih.kemendagri.go.id` (no answer, 2026-11-26), `emis.kemenag.go.id`, `pddikti.kemdiktisaintek.go.id`, `kurikulum.kemendikdasmen.go.id`
+- Hosts blocked from cloud sessions: `jateng.kemenag.go.id` (times out since 2026-11-25; R-06 brief), `jdih.kemenag.go.id` and `pendis.kemenag.go.id` (no answer; `kemenag.go.id` answers since 2026-11-30), `jdih.kemendagri.go.id` (no answer, 2026-11-26), `emis.kemenag.go.id`, `pddikti.kemdiktisaintek.go.id`, `kurikulum.kemendikdasmen.go.id`
   (and `disdikbud.jatengprov.go.id`, replaced by `pdk.jatengprov.go.id`) → browser briefs.
 - R-10b leftovers (PASI U14/U16, POPNAS handbook): the 2026-11-27 browser run found no official copy; see
   `sources/atletik/R-10b-SOURCE-2026-11-27.txt` for every place searched. PASI's real domain is www.pbpasi.org
@@ -162,6 +157,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — R-23 with three parallel sub-agents (one usage-limit stop, resumed): Kemenag (PMA 73/2022, KMA 736/943/2026, Matamuda, AMAN), Kemenkes (CKG Sekolah juknis 770/2025, MMYS V.1 as reference only), PSKP (PN-20 … PN-29); quotes and the KMA scans checked; interview → F-050 Kemenag profile in `counselling.md` §7, guru wali on in MTs; brief R-23b.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — Session ended at the user's request; R-23 handoff with a host check and a sub-agent split in Next steps 9.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-049: `angket-kebutuhan-bk` written by Arumi (interview: need statements on a 4-point scale, safety block separate and only in named mode, versions SD awal/SD atas/SMP); 76 items plus 9 safety items, converter checks writing rules and SKKPD names; status uji-coba.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-048 review with the user: structure, safe-school workflow (replacing TPPK) and roles per level become rules; research implications filtered (high/medium confidence) into `docs/counselling.md` (105 evidence ids checked); ADM-21 split into ADM-21, ADM-40, ADM-41; madrasah as practice with a note; instruments: open government ones plus Arumi's own questionnaire (planned `angket-kebutuhan-bk`).
@@ -171,4 +167,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-28 · session admin-catalog · `pw/dazzling-curie-jk6us8` — F-040: `docs/school-admin.md`, a map of school administration needs from three sources (public pages of online services, field observation, official documents); 38 features with sensitivity, Fondasi rules and data, priority and basis; situntas.id read as the first service.
 - 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #39 merged (`referensi-dapodik` labels). Session ended at the user's request; Dapodik codes, PDDikti list and PASI U14/U16 rules deferred (Blockers).
 - 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #38 merged (`ekspor-dapodik`). `referensi-dapodik` 2026-10-13 from the user's read-only Dapodik tool: 11 option lists (labels only), GTK detail categories, web service fields (F-039); codes still to come.
-- 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #37: pbpasi.org has no U14/U16 rule or Kejurnas handbook; Kejurnas 2024/2025 programmes from PASI's result books (books not kept, minors). R-09: BIMA e-catalog partial, user waits for PDDikti. R-07: Dapodik 2027 guide and five exports hold no codes; `ekspor-dapodik` (column layouts only, F-038).
