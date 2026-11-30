@@ -1,10 +1,10 @@
 {
- "version": "2022-09-12",
- "description": "Archive classification codes (kode klasifikasi arsip) that schools use to number letters and file records (ADM-24 Surat masuk dan keluar). kemendagri.json: the whole classification of Permendagri 83/2022, Lampiran A (Kementerian Dalam Negeri) and B (Pemerintah Daerah), every code with its label as printed, level, parent and page; public schools of regional governments use section B, whose education branch is 400.3 PENDIDIKAN. kemenag.json: the classification of KMA 44/2010 (Kementerian Agama), fasilitatif and substantif codes with headings, and the descriptions of PP PENDIDIKAN DAN PENGAJARAN; madrasah negeri use it. Which school uses which scheme: `schemes` below.",
+ "version": "2026-07-13",
+ "description": "Archive classification codes (kode klasifikasi arsip) that schools use to number letters and file records (ADM-24 Surat masuk dan keluar). kemendagri.json: the whole classification of Permendagri 83/2022, Lampiran A (Kementerian Dalam Negeri) and B (Pemerintah Daerah), every code with its label as printed, level, parent and page; public schools of regional governments use section B, whose education branch is 400.3 PENDIDIKAN. kemenag.json: the classification of KMA 44/2010 (Kementerian Agama), fasilitatif and substantif codes with headings, and the descriptions of PP PENDIDIKAN DAN PENGAJARAN; madrasah negeri use it. Which school uses which scheme: `schemes` below. PMA 12/2026 confirms how Kemenag classification codes are used and who numbers madrasah documents.",
  "status": "ready (Kemenag scheme transcribed from a scan; no retention schedule: neither regulation contains one)",
- "source": "Permendagri 83/2022 (2022-09-12, BN 2022/969), SALINAN from JDIH Kota Bandung; KMA 44/2010 (2010-04-23), Ditjen Bimas Islam printing from Kanwil Kemenag Sulawesi Tengah. Raw PDFs and SOURCE.txt in sources/klasifikasi-arsip/",
+ "source": "Permendagri 83/2022 (2022-09-12, BN 2022/969), SALINAN from JDIH Kota Bandung; KMA 44/2010 (2010-04-23), Ditjen Bimas Islam printing from Kanwil Kemenag Sulawesi Tengah; PMA 12/2026 (2026-07-13), JDIH BPK. Raw PDFs and SOURCE.txt in sources/klasifikasi-arsip/",
  "licence": "Public government documents",
- "procedure": "python3 -I tools/converters/klasifikasi-arsip.py sources/klasifikasi-arsip data/klasifikasi-arsip. Kemendagri: parsed from the PDF text layer (pdftotext -layout, Lampiran p. 6-129); the script stops unless codes are unique, every parent exists, children are numbered 1..n without gaps, primaries are 000-900 in both sections, the count equals an independent count over pdftotext -raw (3,981), and every listed erratum applies once. A second copy of the same SALINAN (Bireuen) has the same 3,981 code lines in the same order (9 unreadable there). Kemenag: headings typed from the page images (100-dpi scan, PDF p. 41-73) into tools/converters/klasifikasi_arsip_kemenag.py; each code and at least 70 % of each heading's words (80 % of each PP description's words) must be found in the scan's OCR layer of that page, and sub-subjects must be numbered without gaps. Version = date the main regulation (Permendagri 83/2022) was set.",
+ "procedure": "python3 -I tools/converters/klasifikasi-arsip.py sources/klasifikasi-arsip data/klasifikasi-arsip. Kemendagri: parsed from the PDF text layer (pdftotext -layout, Lampiran p. 6-129); the script stops unless codes are unique, every parent exists, children are numbered 1..n without gaps, primaries are 000-900 in both sections, the count equals an independent count over pdftotext -raw (3,981), and every listed erratum applies once. Kemenag: headings typed from the page images (100-dpi scan, PDF p. 41-73) into tools/converters/klasifikasi_arsip_kemenag.py; each code and at least 70 % of each heading's words (80 % of each PP description's words) must be found in the scan's OCR layer of that page, and sub-subjects must be numbered without gaps. The converter pins all three PDF hashes and checks the classification-use references on PMA pp. 52–53. Version = date of the newest source (PMA 12/2026).",
  "schemes": {
   "kemendagri": {
    "file": "kemendagri.json",
@@ -21,7 +21,7 @@
    "used_by": [
     "RA, MI, MTs, MA and MAK negeri (satuan kerja/UPT of the Kementerian Agama)"
    ],
-   "basis": "KMA 44/2010 Diktum KESATU-KEDUA: the guideline for archive management 'di lingkungan Kementerian Agama'; its classification is alphanumeric. PMA 12/2026 (Tata Naskah Dinas pada Kementerian Agama, read in a secondary copy) counts madrasah among the UPT that number their own letters with Kemenag classification codes. No newer Kemenag classification was found."
+   "basis": "KMA 44/2010 Diktum KESATU–KEDUA provides the classification guideline for Kemenag. PMA 12/2026 Lampiran pp. 52–53 confirms use of alphanumeric archive codes and includes madrasah among UPT whose tata usaha numbers their head-signed official documents. The 2026-12-01 source review found no newer classification schedule (R-20)."
   },
   "kemendikdasmen": {
    "file": null,
@@ -46,7 +46,8 @@
   "kemenag_codes": 174,
   "kemenag_by_level": {"1": 12, "2": 65, "3": 97},
   "kemenag_pp_descriptions": 22,
-  "kemenag_errata": 6
+  "kemenag_errata": 6,
+  "kemenag_classification_use_rules": 2
  },
  "files": [
   "kemendagri.json",
@@ -54,10 +55,10 @@
  ],
  "format": {
   "kemendagri.json": "scheme ('kemendagri'), title, regulation{type,number,set,promulgated,gazette,in_force,replaces,purpose}, code_format, retention (null), sections[{key ('A'|'B'), title, used_by, codes[{code, printed_code?, level (1-4), parent (code|null), label (as printed, spaces collapsed, incl. 'Antara lain: …' lists), children (count), page (PDF page = printed page)}]}] in printed order, errata[{section, page, printed, code, label?, reason, status ('resolved'|'kept_as_printed')}]. `printed_code` appears only where the printed code is a printing error (F-031); `code` is then the code the structure requires.",
-  "kemenag.json": "scheme ('kemenag'), title, regulation{type,number,title,set,in_force,replaces,part,edition}, code_format, transcription, retention (null), codes[{code ('PP', 'PP.00', 'PP.00.5'), level (1-3), parent, group ('fasilitatif'|'substantif'), label (heading as printed), description? and items? (PP only), children, page (PDF page)}] in printed order, errata[{code, page, printed, reason, status ('resolved'|'kept_as_printed'|'unresolved')}]."
+  "kemenag.json": "scheme ('kemenag'), title, regulation{type,number,title,set,in_force,replaces,part,edition}, code_format, transcription, retention (null), codes[{code ('PP', 'PP.00', 'PP.00.5'), level (1-3), parent, group ('fasilitatif'|'substantif'), label (heading as printed), description? and items? (PP only), children, page (PDF page)}] in printed order, errata[{code, page, printed, reason, status ('resolved'|'kept_as_printed'|'unresolved')}]. classification_use{source{title,set,file,sha256,url},rules[{page,ref,text}]} summarizes PMA 12/2026."
  },
  "notes": [
-  "Neither regulation sets the layout of a letter number; that is in the tata naskah dinas rules (Permendagri on tata naskah dinas for regional governments, PMA 12/2026 for Kemenag), which this set does not cover.",
+  "Letter-number layouts are in the applicable tata naskah dinas rules. The PMA 12/2026 references here cover classification use and numbering authority.",
   "Retention periods (JRA) are in separate regulations and are not part of this set.",
   "Section B lists codes for every regional affair; for school letters the useful branches are 000 UMUM (000.1 ketatausahaan, 000.2 perlengkapan, 000.4 perpustakaan, 000.5 kearsipan), 400.3 PENDIDIKAN, 400.14 HUBUNGAN MASYARAKAT, 800 KEPEGAWAIAN and 900 KEUANGAN. This is Fondasi's reading for app defaults, not part of the regulation."
  ],

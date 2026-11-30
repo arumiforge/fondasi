@@ -10,11 +10,1908 @@
   "revokes": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 8 Tahun 2025 tentang Petunjuk Teknis Pengelolaan Dana Bantuan Operasional Satuan Pendidikan (Berita Negara Republik Indonesia Tahun 2025 Nomor 325)",
   "revokes_ref": "Pasal 75",
   "file": "Permendikdasmen_No_8_Tahun_2026_Juknis_Pengelolaan_Dana_BOSP.pdf",
-  "sha256": "f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c"
+  "sha256": "f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c",
+  "url": "https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf"
  },
  "codes": {
   "printed": false,
-  "note": "Permendikdasmen 8/2026 prints no account codes (kode rekening), activity codes or spending types (jenis belanja). Planning, spending and reports go through the ministry's application (Pasal 62 ayat (2), Lampiran II; ARKAS), which keeps its own reference lists; those are not in this set. A component is identified by its set key and its printed letter (no)."
+  "note": "Permendikdasmen 8/2026 prints no account codes (kode rekening), activity codes or spending types (jenis belanja). A component is identified by its set key and printed letter (no). The arkas field contains the application's separately published references."
+ },
+ "arkas": {
+  "activity_source": {
+   "title": "Kode Referensi Pada ARKAS 4",
+   "url": "https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52436049920153-Kode-Referensi-Pada-ARKAS-4",
+   "edited": "2026-03-10",
+   "file": "52436049920153.snapshot.json",
+   "sha256": "6861176b5a183a0c8991b011cdbb92ca7de53e7f413f0aff94769b2a76869f94"
+  },
+  "activity_codes": {
+   "bos": [
+    {
+     "code": "02.02.01",
+     "snp": "Isi",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Kegiatan pemberdayaan perpustakaan terutama untuk pengembangan minat baca peserta didik"
+    },
+    {
+     "code": "02.03.01",
+     "snp": "Isi",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Kurikulum"
+    },
+    {
+     "code": "02.03.02",
+     "snp": null,
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan kurikulum kompetensi keahlian"
+    },
+    {
+     "code": "02.06.01",
+     "snp": "Isi",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Kegiatan diskusi kolaborasi pengembangan RPP dalam Komunitas Belajar (termasuk KKG/MGMP/MGMPS/MGPMPK)"
+    },
+    {
+     "code": "03.01.01",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan Pendaftaran Peserta Didik Baru (PPDB)"
+    },
+    {
+     "code": "03.01.02",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pendataan ulang bagi Peserta Didik lama"
+    },
+    {
+     "code": "03.01.03",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan kegiatan orientasi siswa baru yang bersifat akademik dan pengenalan lingkungan tanpa kekerasan"
+    },
+    {
+     "code": "03.02.01",
+     "snp": "Proses",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pelaksanaan kegiatan publikasi berkala sekolah (Majalah Sekolah, Majalah Dinding)"
+    },
+    {
+     "code": "03.02.02",
+     "snp": "Proses",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pembeliaan Buku Lembar Kerja Siswa"
+    },
+    {
+     "code": "03.02.03",
+     "snp": "Proses",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Penyediaan atau pembiayaan langganan platform perpustakaan digital"
+    },
+    {
+     "code": "03.03.01",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Silabus / Tujuan Pembelajaran"
+    },
+    {
+     "code": "03.03.01",
+     "snp": "PTK",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Silabus / Tujuan Pembelajaran"
+    },
+    {
+     "code": "03.03.02",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengembangan Kegiatan Literasi dan Numerasi"
+    },
+    {
+     "code": "03.03.04",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengembangan pembelajaran berbasis projek (termasuk P5)"
+    },
+    {
+     "code": "03.03.05",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Perbaikan/Pengayaan (Remedial)"
+    },
+    {
+     "code": "03.03.06",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Ekstrakurikuler Kepramukaan"
+    },
+    {
+     "code": "03.03.06",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pelaksanaan Ekstrakurikuler Kepramukaan"
+    },
+    {
+     "code": "03.03.07",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Kegiatan Ekstrakurikuler (diluar Kepramukaan)"
+    },
+    {
+     "code": "03.03.07",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pelaksanaan Kegiatan Ekstrakurikuler (diluar Kepramukaan)"
+    },
+    {
+     "code": "03.03.08",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Program Pembinaan Kesiswaan dan Kepemimpinan Siswa"
+    },
+    {
+     "code": "03.03.10",
+     "snp": null,
+     "component": null,
+     "description": "Pengembangan program pencegahan dan penanganan kekerasan di satuan pendidikan (termasuk Program Roots)"
+    },
+    {
+     "code": "03.03.11",
+     "snp": null,
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penerapan Program Pencegahan Perundungan"
+    },
+    {
+     "code": "03.03.12",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan: pencegahan penyalahgunaan narkotika, psikotropika, zat adiktif (narkoba), minuman keras, merokok, dan HIV AIDS"
+    },
+    {
+     "code": "03.03.13",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Konsultasi peningkatan mutu pendidikan (Konsultan & Psikolog)"
+    },
+    {
+     "code": "03.03.14",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Pesantren Kilat dan Kegiatan Keagamaan Sejenis"
+    },
+    {
+     "code": "03.03.15",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengembangan kegiatan pelibatan orang tua/wali/keluarga di pembelajaran"
+    },
+    {
+     "code": "03.03.16",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Pembagian Tugas Guru dan Jadwal Pelajaran"
+    },
+    {
+     "code": "03.03.17",
+     "snp": null,
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pembiayaan untuk partisipasi kegiatan berbagi praktik baik"
+    },
+    {
+     "code": "03.03.18",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengayaan TIK untuk memfasilitasi kegiatan pembelajaran"
+    },
+    {
+     "code": "03.03.19",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Lomba Lomba"
+    },
+    {
+     "code": "03.03.20",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Program-Program Sekolah Lainnya"
+    },
+    {
+     "code": "03.03.21",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Perayaan Hari Besar Agama, Nasional, dan Daerah"
+    },
+    {
+     "code": "03.03.22",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Pembelajaran aktif, kreatif, efektif, dan nyaman"
+    },
+    {
+     "code": "03.04.01",
+     "snp": "Proses",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Pelaksanaan supervisi pembelajaran semua mapel/guru di sekolah"
+    },
+    {
+     "code": "03.04.02",
+     "snp": "Proses",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Pelaksanaan Evaluasi kegiatan ekstrakurikuler"
+    },
+    {
+     "code": "03.05.01",
+     "snp": null,
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Kegiatan koordinasi dan pelaporan untuk mendukung Program Prioritas Pusat (Program Indonesia Pintar, BOSP, Sekolah Penggerak, dll.)"
+    },
+    {
+     "code": "03.05.02",
+     "snp": "Proses",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan UKS, penyediaan alat peralatan UKS dan bahan/obat-obatan penunjang kesehatan sekolah"
+    },
+    {
+     "code": "03.10.01",
+     "snp": "Proses",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Pengembangan kerja sama industri dalam rangka peningkatan kompetensi keahlian di SMK atau SMALB"
+    },
+    {
+     "code": "03.10.02",
+     "snp": "Proses",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Pengembangan Ruang Lingkup Skema Sertifikasi"
+    },
+    {
+     "code": "03.11.01",
+     "snp": null,
+     "component": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan",
+     "description": "Pembelajaran terkait budaya kerja"
+    },
+    {
+     "code": "03.11.02",
+     "snp": "Proses",
+     "component": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan",
+     "description": "Penyelenggaraan bursa kerja khusus SMK atau SMALB"
+    },
+    {
+     "code": "03.11.03",
+     "snp": "Proses",
+     "component": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan",
+     "description": "Pemantauan kebekerjaan lulusan (tracer study) SMK atau SMALB"
+    },
+    {
+     "code": "03.11.04",
+     "snp": "Proses",
+     "component": "Penyelenggaraan kegiatan dalam mendukung keterserapan lulusan",
+     "description": "Penyelenggaraan Pendidikan Kejuruan bagi Peserta Didik SMK/SMALB"
+    },
+    {
+     "code": "04.06.01",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pelaksanaan kegiatan komunitas belajar di satuan pendidikan"
+    },
+    {
+     "code": "04.06.02",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Kegiatan Komunitas Belajar antar sekolah (termasuk KKG, MGMP, MGMPS, MGMPK, KKKS, atau MKKS)"
+    },
+    {
+     "code": "04.06.03",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pengembangan diri guru dan tenaga kependidikan materi lain di luar GTK"
+    },
+    {
+     "code": "04.06.04",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pengembangan diri guru dan tenaga kependidikan materi lain melalui GTK"
+    },
+    {
+     "code": "04.06.05",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru"
+    },
+    {
+     "code": "04.06.06",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Kepala Sekolah"
+    },
+    {
+     "code": "04.06.07",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pembinaan dan Peningkatan Kompetensi Tenaga Pelaksana Sekolah (Tenaga Ekstrakurikuler, TU, Laboratorium, Perustakaan, dan UKS)"
+    },
+    {
+     "code": "04.06.08",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Fasilitasi kepesertaan Guru dalam berbagai kegiatan prestasi guru"
+    },
+    {
+     "code": "04.06.09",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Kegiatan Magang Guru di Sekolah Lain"
+    },
+    {
+     "code": "04.06.11",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk keterlibatan orangtua/wali dan masyarakat dalam pembelajaran"
+    },
+    {
+     "code": "04.06.12",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk pengelolaan lingkungan pembelajaran yang aman dan nyaman"
+    },
+    {
+     "code": "04.06.13",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memperkuat numerasi"
+    },
+    {
+     "code": "04.06.14",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memperkuat literasi"
+    },
+    {
+     "code": "04.06.22",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami konten pembelajaran dan cara mengajarkannya"
+    },
+    {
+     "code": "04.06.23",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami Kurikulum dan cara menggunakannya"
+    },
+    {
+     "code": "04.06.24",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk pengembangan diri melalui kebiasaan refleksi"
+    },
+    {
+     "code": "04.06.25",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk pembelajaran berorientasi pada peserta didik"
+    },
+    {
+     "code": "04.06.26",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami kematangam moral, emosi, dan spiritual untuk berperilaku sesuai kode etik guru"
+    },
+    {
+     "code": "04.06.27",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk asesmen, umpan balik dan pelaporan yang berpusat pada peserta didik"
+    },
+    {
+     "code": "04.06.31",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Bertakwa Kepada Tuhan YME dan Berakhlak Mulia"
+    },
+    {
+     "code": "04.06.31",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Bertakwa Kepada Tuhan YME dan Berakhlak Mulia"
+    },
+    {
+     "code": "04.06.31",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Bertakwa Kepada Tuhan YME dan Berakhlak Mulia"
+    },
+    {
+     "code": "04.06.32",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Gotong Royong"
+    },
+    {
+     "code": "04.06.33",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Kreativitas"
+    },
+    {
+     "code": "04.06.34",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Nalar Kritis"
+    },
+    {
+     "code": "04.06.35",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Kebinekaan Global"
+    },
+    {
+     "code": "04.06.36",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk Pemahaman Profil Pelajar Pancasila: Kemandirian"
+    },
+    {
+     "code": "04.06.41",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami tentang perundungan, kekerasan, dan kekerasan seksual"
+    },
+    {
+     "code": "04.06.42",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami tentang disiplin positif (dan menghindari hukuman fisik)"
+    },
+    {
+     "code": "04.06.43",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami penyalahgunaan narkotika, psikotropika, zat adiktif (narkoba), minuman keras, merokok, dan HIV AIDS"
+    },
+    {
+     "code": "04.06.44",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami toleransi/kesetaraan/moderasi beragama dan budaya"
+    },
+    {
+     "code": "04.06.45",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami komitmen dan nilai-nilai kebangsaan"
+    },
+    {
+     "code": "04.06.46",
+     "snp": "PTK",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami sikap inklusif, toleran, dan kesetaraan gender (termasuk pendidikan inklusif/disabilitas)"
+    },
+    {
+     "code": "05.02.01",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pemeliharaan buku/koleksi perpustakaan"
+    },
+    {
+     "code": "05.02.02",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan buku/koleksi perpustakaan (selain buku teks, pengayaan, dan referensi)"
+    },
+    {
+     "code": "05.02.03",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan Buku Teks Utama/Pendamping Peserta Didik"
+    },
+    {
+     "code": "05.02.04",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan Buku Teks Utama/Pendamping Guru"
+    },
+    {
+     "code": "05.02.05",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan buku pengayaan dan referensi"
+    },
+    {
+     "code": "05.05.01",
+     "snp": "Sarpras",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyediaan atau pembuatan media pembelajaran"
+    },
+    {
+     "code": "05.05.02",
+     "snp": "Sarpras",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan sekolah sehat, sekolah aman, sekolah ramah anak, sekolah inklusi, sekolah adiwiyata dan sejenisnya"
+    },
+    {
+     "code": "05.08.01",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Prasarana Lahan, Bangunan dan Ruang"
+    },
+    {
+     "code": "05.08.02",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Peralatan Sekolah diluar diluar komponen penyediaan alat multimedia pembelajaran"
+    },
+    {
+     "code": "05.08.03",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Peralatan Sekolah"
+    },
+    {
+     "code": "05.08.04",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Perlengkapan Sekolah diluar komponen penyediaan alat multimedia pembelajaran"
+    },
+    {
+     "code": "05.08.05",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Perlengkapan Sekolah"
+    },
+    {
+     "code": "05.08.06",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Penyediaan prasarana akses/fasilitas bagi Peserta Didik Penyandang Disabilitas"
+    },
+    {
+     "code": "05.08.07",
+     "snp": null,
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Peralatan untuk menunjang pembelajaran Peserta Didik Penyandang Disabilitas"
+    },
+    {
+     "code": "05.08.08",
+     "snp": null,
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Sarana Perlengkapan untuk mendukung Peserta Didik Disabilitas"
+    },
+    {
+     "code": "05.08.09",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Perlengkapan Daya dan Jasa Sekolah (instalasi air, listrik, telepon, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.10",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Perlengkapan Daya dan Jasa Sekolah (instalasi air, listrik, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.11",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan seragam untuk peserta didik, pendidik, dan tenaga kependidikan yang menjadi inventaris sekolah"
+    },
+    {
+     "code": "05.08.12",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Tindakan tanggap darurat dampak bencana (tidak termasuk perbaikan setelah lewat tanggap darurat)"
+    },
+    {
+     "code": "05.09.01",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Komputer Desktop/Work-station untuk Pembelajaran, Administrasi dan Perpustakaan"
+    },
+    {
+     "code": "05.09.02",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Komputer Laptop, Notebook untuk Pembelajaran, Administrasi dan Perpustakaan"
+    },
+    {
+     "code": "05.09.04",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Printer, Printer+Scanner, dan Scanner"
+    },
+    {
+     "code": "05.09.05",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Proyektor, Layar Proyektor, dan Layar LCD/LED >= 32\""
+    },
+    {
+     "code": "06.05.01",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyusunan perencanaan program satuan pendidikan (Visi Misi Sekolah, RKJM, RKT, RKAS)"
+    },
+    {
+     "code": "06.05.02",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan dan Pelaksanaan Program Kerja Kepala Sekolah"
+    },
+    {
+     "code": "06.05.03",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pendataan Dapodik"
+    },
+    {
+     "code": "06.05.04",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pelaksanaan Monitoring Program/Kegiatan Sekolah"
+    },
+    {
+     "code": "06.05.05",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pelaksanaan Supervisi Administrasi Tata Usaha"
+    },
+    {
+     "code": "06.05.06",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Konsumsi Rapat Kedinasan dan Tamu Sekolah (diluar kegiatan lain)"
+    },
+    {
+     "code": "06.05.07",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengadaan Bahan Pembelajaran dan Praktik (termasuk Kejuruan/Bengkel)"
+    },
+    {
+     "code": "06.05.08",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pembelian Bahan Habis Pakai untuk mendukung pembelajaran dan administrasi sekolah (termasuk ATK, Tinta Printer, Kabel Ekstension, dsb)"
+    },
+    {
+     "code": "06.05.09",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pembelian bahan habis pakai/alat penunjang kebersihan dan sanitasi sekolah"
+    },
+    {
+     "code": "06.05.10",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pembelian Bahan Habis Pakai (termasuk Suku Cadang Alat) untuk Kegiatan Rumah Tangga Sekolah"
+    },
+    {
+     "code": "06.05.11",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengelolaan dan operasional rutin sekolah dalam pembelajaran jarak jauh"
+    },
+    {
+     "code": "06.05.12",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan dan pemeliharaan Website Sekolah (termasuk media sosial sekolah)"
+    },
+    {
+     "code": "06.05.13",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan Sistem Informasi untuk menunjang Manajemen Sekolah"
+    },
+    {
+     "code": "06.05.14",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Transportasi atau perjalanan dinas dalam rangka koordinasi dan pelaporan ke Dinas Pendidikan"
+    },
+    {
+     "code": "06.06.01",
+     "snp": "Pengelolaan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Kegiatan kerjasama dengan sekolah bertaraf internasional untuk peningkatan kompetensi guru"
+    },
+    {
+     "code": "06.07.01",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran daya listrik"
+    },
+    {
+     "code": "06.07.02",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Penambahan daya listrik"
+    },
+    {
+     "code": "06.07.03",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran langganan air"
+    },
+    {
+     "code": "06.07.04",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran biaya telepon"
+    },
+    {
+     "code": "06.07.05",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran jasa internet"
+    },
+    {
+     "code": "06.07.06",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Penambahan daya internet"
+    },
+    {
+     "code": "06.07.07",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembelian Bahan Bakar Minyak/Gas untuk keperluan pembelajaran/RT Sekolah"
+    },
+    {
+     "code": "06.07.08",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran Retribusi keamanan dan sampah"
+    },
+    {
+     "code": "06.07.09",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran langganan koran dan majalah"
+    },
+    {
+     "code": "06.07.10",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Sewa genset"
+    },
+    {
+     "code": "06.07.12",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Belanja Sewa Rumah/Gedung/Gudang/Parkir/tanah (diluar bangunan utama sekolah, kecuali untuk Sekolah Swasta)"
+    },
+    {
+     "code": "07.05.01",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Bea materai, administrasi bank"
+    },
+    {
+     "code": "07.05.02",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penggandaan laporan dan/atau surat-menyurat"
+    },
+    {
+     "code": "07.05.03",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan sosialisasi dan pelaporan program, kegiatan hasil-hasil, dan pengelolaan keuangan sekolah"
+    },
+    {
+     "code": "07.05.04",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan kegiatan inventarisasi dan pendokumentasian nilai aset semua sarpras sekolah pada tahun berjalan"
+    },
+    {
+     "code": "07.05.05",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penggalangan, pengelolaan dan pelaporan pendanaan dari pihak ketiga (masyarakat umum, dunia industri, dan CSR)"
+    },
+    {
+     "code": "07.05.06",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Perjalanan dinas dalam rangka mengambil dana BOS di Bank (untuk sekolah terpencil)"
+    },
+    {
+     "code": "07.10.01",
+     "snp": "Pembiayaan",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Kegiatan pemagangan guru dan/atau Peserta Didik di industri"
+    },
+    {
+     "code": "07.10.02",
+     "snp": null,
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Penyelenggaraan praktik kerja industri atau lapangan bagi Peserta Didik SMK atau SMALB"
+    },
+    {
+     "code": "07.10.03",
+     "snp": "Pembiayaan",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Penyelenggaraan kegiatan uji kompetensi kemampuan bahasa asing (termasuk bahasa inggris)"
+    },
+    {
+     "code": "07.10.04",
+     "snp": "Pembiayaan",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Penyelenggaraan Lembaga Sertifikasi Profesi Pihak Pertama"
+    },
+    {
+     "code": "07.10.05",
+     "snp": "Pembiayaan",
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Penyelenggaraan kegiatan uji kompetensi keahlian, sertifikasi kejuruan Peserta Didik SMK atau SMALB"
+    },
+    {
+     "code": "07.11.01",
+     "snp": null,
+     "component": "Penyelenggaraan kegiatan peningkatan kompetensi keahlian",
+     "description": "Pengembangan Pembelajaran Teaching Factory"
+    },
+    {
+     "code": "07.11.02",
+     "snp": null,
+     "component": null,
+     "description": "Penyelenggaraan Kegiatan Sertifikasi Kompetensi Peserta Didik"
+    },
+    {
+     "code": "07.12.01",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Guru/Pendidik"
+    },
+    {
+     "code": "07.12.02",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Tenaga Kependidikan (selain pendidik)"
+    },
+    {
+     "code": "07.12.03",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran Honor tenaga administrasi"
+    },
+    {
+     "code": "07.12.04",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Tenaga Penunjang atau pelaksana"
+    },
+    {
+     "code": "08.03.01",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Seleksi Siswa Program Bilingual"
+    },
+    {
+     "code": "08.03.02",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Seleksi Peserta Didik Program Kelas Akselerasi"
+    },
+    {
+     "code": "08.04.01",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Persiapan, uji coba, simulasi, dan pelaksanaan Asesmen Nasional"
+    },
+    {
+     "code": "08.04.02",
+     "snp": null,
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyiapan dan Pelaksanaan Asesmen di Awal Pembelajaran"
+    },
+    {
+     "code": "08.04.03",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyusunan kisi-kisi dan penyusunan soal penilaian formatif (ulangan harian)"
+    },
+    {
+     "code": "08.04.04",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Pelaksanaan penilaian formatif (ulangan harian)"
+    },
+    {
+     "code": "08.04.05",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyusunan kisi-kisi dan penyusunan soal penilaian sumatif (ulangan tengah semester/akhir semester/kenaikan kelas)"
+    },
+    {
+     "code": "08.04.06",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Pelaksanaan penilaian sumatif (ulangan tengah semester/akhir semester/kenaikan kelas)"
+    },
+    {
+     "code": "08.04.07",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyusunan Kisi-Kisi dan Penyusunan Soal Penilaian/Asesmen Sekolah (Akhir Sekolah)"
+    },
+    {
+     "code": "08.04.08",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyiapan, Uji Coba, dan Pelaksanaan Penilaian/Asesmen Sekolah (Akhir Sekolah) - Termasuk Asesmen Sekolah Berbasis Komputer"
+    },
+    {
+     "code": "08.04.09",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyusunan Kriteria Kenaikan Kelas"
+    },
+    {
+     "code": "08.04.10",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyusunan Kompetensi Ketuntasan Minimal"
+    },
+    {
+     "code": "08.04.11",
+     "snp": null,
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Pengembangan Perangkat Asesmen Kejuruan"
+    },
+    {
+     "code": "08.06.01",
+     "snp": "Penilaian",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Fasilitasi pengembangan kompetensi guru melalui diseminasi PSP (IHT, Pelatihan, Penugasan, Pengembangan Portofolio, Pelaksanaan P5, dan Workshop)"
+    }
+   ],
+   "bop_paud": [
+    {
+     "code": "02.02.01",
+     "snp": "Standar Isi",
+     "component": "Pengembangan perpustakaan dan/atau layanan pojok baca",
+     "description": "Kegiatan pemberdayaan perpustakaan dan/atau layanan pojok baca terutama untuk pengembangan minat baca peserta didik"
+    },
+    {
+     "code": "02.03.01",
+     "snp": "Standar Isi",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Penyusunan Kurikulum"
+    },
+    {
+     "code": "03.01.01",
+     "snp": "Standar Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan Pendaftaran Peserta Didik Baru (PPDB)"
+    },
+    {
+     "code": "03.01.02",
+     "snp": "Standar Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pendataan ulang bagi Peserta Didik lama"
+    },
+    {
+     "code": "03.01.03",
+     "snp": "Standar Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan kegiatan orientasi bagi peserta didik baru dan orangtua yang bersifat akademik dan pengenalan lingkungan"
+    },
+    {
+     "code": "03.03.01",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Penyusunan Silabus / Tujuan Pembelajaran"
+    },
+    {
+     "code": "03.03.18",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Pengayaan TIK untuk memfasilitasi kegiatan pembelajaran"
+    },
+    {
+     "code": "03.03.19",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Pelaksanaan Lomba Lomba"
+    },
+    {
+     "code": "03.03.20",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Pelaksanaan Program-Program Satuan Pendidikan Lainnya"
+    },
+    {
+     "code": "03.03.22",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Penyelenggaraan Pembelajaran aktif, kreatif, efektif, dan nyaman"
+    },
+    {
+     "code": "03.05.02",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Penyelenggaraan UKS, penyediaan alat peralatan UKS dan bahan/obat-obatan penunjang kesehatan satuan pendidikan"
+    },
+    {
+     "code": "04.06.01",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pelaksanaan kegiatan komunitas belajar di satuan pendidikan"
+    },
+    {
+     "code": "04.06.02",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Kegiatan komunitas belajar antar satuan pendidikan (termasuk gugus, KKG,MGMP, MGMPS, MGMPK, KKKS, atau MKKS)"
+    },
+    {
+     "code": "04.06.04",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pengembangan diri guru dan tenaga kependidikan materi lain melalui Ruang GTK"
+    },
+    {
+     "code": "04.06.05",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru"
+    },
+    {
+     "code": "04.06.06",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Kepala Satuan Pendidikan"
+    },
+    {
+     "code": "04.06.07",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Pembinaan dan Peningkatan Kompetensi Tenaga Pelaksana Satuan Pendidikan (Tenaga Ekstrakurikuler, TU, Laboratorium, Perustakaan, dan UKS)"
+    },
+    {
+     "code": "04.06.11",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk keterlibatan orangtua/wali dan masyarakat dalam pembelajaran"
+    },
+    {
+     "code": "04.06.14",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memperkuat literasi"
+    },
+    {
+     "code": "04.06.22",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk memahami konten pembelajaran dan cara mengajarkannya"
+    },
+    {
+     "code": "04.06.24",
+     "snp": "Standar Tenaga Kependidikan",
+     "component": "Pengembangan profesi guru dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru untuk pengembangan diri melalui kebiasaan refleksi"
+    },
+    {
+     "code": "05.02.03",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pengembangan perpustakaan dan/atau layanan pojok baca",
+     "description": "Pengadaan Buku Teks Utama/Pendamping Peserta Didik"
+    },
+    {
+     "code": "05.05.01",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Penyediaan atau pembuatan media pembelajaran selain APE"
+    },
+    {
+     "code": "05.08.01",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pemeliharaan Prasarana Lahan, Bangunan dan Ruang"
+    },
+    {
+     "code": "05.08.04",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pengadaan Perlengkapan Satuan Pendidikan selain alat multimedia pembelajaran"
+    },
+    {
+     "code": "05.08.05",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pemeliharaan Perlengkapan Satuan Pendidikan"
+    },
+    {
+     "code": "05.08.06",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Penyediaan prasarana akses/fasilitas bagi Peserta Didik Penyandang Disabilitas"
+    },
+    {
+     "code": "05.08.09",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pengadaan Perlengkapan Daya dan Jasa Satuan Pendidikan (instalasi air, listrik, telepon, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.10",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pemeliharaan Perlengkapan Daya dan Jasa Satuan pendidikan (instalasi air, listrik, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.11",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "Pengadaan alat permainan edukatif (APE)"
+    },
+    {
+     "code": "05.08.12",
+     "snp": "Standar Sarana dan Prasarana",
+     "component": "Pemeliharaan sarana dan prasarana Satuan Pendidikan",
+     "description": "pemeliharaan/perbaikan Alat Permainan Edukatif (APE)"
+    },
+    {
+     "code": "06.05.01",
+     "snp": "Standar Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Penyusunan perencanaan program satuan pendidikan (Visi Misi Sekolah, RKJM, RKT, RKAS)"
+    },
+    {
+     "code": "06.05.01",
+     "snp": "Standar Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "kegiatan pertemuan orang tua/wali (termasuk parenting)",
+     "printed_code": "06.05.01."
+    },
+    {
+     "code": "06.05.10",
+     "snp": "Standar Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Pembelian Bahan Habis Pakai (termasuk Suku Cadang Alat) untuk Kegiatan Rumah Tangga Satuan Pendidikan"
+    },
+    {
+     "code": "06.07.01",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran daya listrik"
+    },
+    {
+     "code": "06.07.02",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Penambahan daya listrik"
+    },
+    {
+     "code": "06.07.03",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran langganan air"
+    },
+    {
+     "code": "06.07.04",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran biaya telepon"
+    },
+    {
+     "code": "06.07.05",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran jasa internet"
+    },
+    {
+     "code": "06.07.10",
+     "snp": "Standar Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Sewa genset"
+    },
+    {
+     "code": "07.05.03",
+     "snp": "Standar Pembiayaan",
+     "component": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain",
+     "description": "penyediaan laporan capaian tingkat perkembangan anak"
+    },
+    {
+     "code": "07.09.01",
+     "snp": "Standar Pembiayaan",
+     "component": "Penyelenggaraan kegiatan kesehatan, gizi, dan kebersihan",
+     "description": "Penyediaan Makanan Tambahan Anak",
+     "printed_code": "07.09.01."
+    },
+    {
+     "code": "07.12.01",
+     "snp": "Standar Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Guru/Pendidik"
+    },
+    {
+     "code": "07.12.03",
+     "snp": "Standar Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran Honor tenaga administrasi"
+    },
+    {
+     "code": "08.04.02",
+     "snp": "Standar Penilaian",
+     "component": "Pelaksanaan evaluasi/asesmen pembelajaran dan bermain",
+     "description": "pelaksanaan refleksi pembelajaran termasuk survei lingkungan belajar"
+    },
+    {
+     "code": "07.05.06",
+     "snp": "Standar Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Biaya perjalanan dinas dalam rangka menunjang program prioritas nasional (PIP, BOS, dll)",
+     "printed_code": "7:05:06"
+    },
+    {
+     "code": "03.03.11",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Penerapan program pencegahan perundungan"
+    },
+    {
+     "code": "03.05.01",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Kegiatan koordinasi dan pelaporan untuk mendukung program prioritas pusat (program indonesia pintar, BOSP, sekolah penggerak, dll.)"
+    },
+    {
+     "code": "03.03.10",
+     "snp": "Standar Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan bermain",
+     "description": "Pengembangan program pencegahan dan penanganan kekerasan di satuan pendidikan (termasuk program roots)"
+    }
+   ],
+   "bop_kesetaraan": [
+    {
+     "code": "02.02.01",
+     "snp": "Standar Isi",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Kegiatan pemberdayaan perpustakaan terutama untuk pengembangan minat baca peserta didik/warga belajar"
+    },
+    {
+     "code": "02.06.01",
+     "snp": "Isi",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Kegiatan diskusi kolaborasi pengembangan RPP dalam Komunitas Belajar (termasuk Forum Tutor, Forum PKBM, Forum SKB )"
+    },
+    {
+     "code": "03.01.01",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan Pendaftaran Peserta Didik Baru (PPDB)"
+    },
+    {
+     "code": "03.01.02",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pendataan ulang bagi Peserta Didik lama"
+    },
+    {
+     "code": "03.01.03",
+     "snp": "Proses",
+     "component": "Penerimaan Peserta Didik Baru",
+     "description": "Pelaksanaan kegiatan orientasi siswa baru yang bersifat akademik dan pengenalan lingkungan tanpa kekerasan"
+    },
+    {
+     "code": "03.02.01",
+     "snp": "Proses",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pelaksanaan kegiatan publikasi berkala satuan pendidikan (Majalah satuan pendidikan, Majalah Dinding)"
+    },
+    {
+     "code": "03.02.03",
+     "snp": "Proses",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Penyediaan atau pembiayaan langganan platform perpustakaan digital"
+    },
+    {
+     "code": "03.03.01",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Silabus / Tujuan Pembelajaran"
+    },
+    {
+     "code": "03.03.04",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengembangan pembelajaran berbasis projek (termasuk P5)"
+    },
+    {
+     "code": "03.03.05",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Perbaikan/Pengayaan (Remedial)"
+    },
+    {
+     "code": "03.03.06",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Ekstrakurikuler Kepramukaan"
+    },
+    {
+     "code": "03.03.07",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Kegiatan Ekstrakurikuler (diluar Kepramukaan)"
+    },
+    {
+     "code": "03.03.08",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Program Pembinaan Kesiswaan dan Kepemimpinan Siswa"
+    },
+    {
+     "code": "03.03.14",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Pesantren Kilat dan Kegiatan Keagamaan Sejenis"
+    },
+    {
+     "code": "03.03.16",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyusunan Pembagian Tugas Guru/Tutor dan Jadwal Pelajaran"
+    },
+    {
+     "code": "03.03.18",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengayaan TIK untuk memfasilitasi kegiatan pembelajaran"
+    },
+    {
+     "code": "03.03.19",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Lomba Lomba"
+    },
+    {
+     "code": "03.03.20",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pelaksanaan Program-Program Satuan Pendidikan Lainnya"
+    },
+    {
+     "code": "03.03.22",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penyelenggaraan Pembelajaran aktif, kreatif, efektif, dan nyaman"
+    },
+    {
+     "code": "03.04.01",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pelaksanaan supervisi pembelajaran semua mapel/guru/tutor di satuan pendidikan"
+    },
+    {
+     "code": "03.04.02",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pelaksanaan Evaluasi kegiatan ekstrakurikuler"
+    },
+    {
+     "code": "03.05.01",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Biaya perjalanan dinas dalam rangka menunjang program prioritas nasional (PIP, BOS, dll)"
+    },
+    {
+     "code": "03.05.02",
+     "snp": "Proses",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan UKS, penyediaan alat peralatan UKS dan bahan/obat-obatan penunjang kesehatan satuan pendidikan"
+    },
+    {
+     "code": "04.06.02",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Kegiatan Komunitas Belajar antar satuan pendidikan (termasuk Forum Tutor, Forum PKBM, Forum SKB )"
+    },
+    {
+     "code": "04.06.05",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor"
+    },
+    {
+     "code": "04.06.06",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Kepala Satuan Pendidikan"
+    },
+    {
+     "code": "04.06.07",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Pembinaan dan Peningkatan Kompetensi Tenaga Pelaksana Satuan Pendidikan (Tenaga Ekstrakurikuler, TU, Laboratorium, Perustakaan, dan UKS)"
+    },
+    {
+     "code": "04.06.08",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Fasilitasi kepesertaan Guru/Tutor dalam berbagai kegiatan prestasi guru/tutor"
+    },
+    {
+     "code": "04.06.11",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor untuk keterlibatan orangtua/wali dan masyarakat dalam pembelajaran"
+    },
+    {
+     "code": "04.06.12",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Workshop peningkatan kompetensi pengelolaan kelas bagi guru/tutor"
+    },
+    {
+     "code": "04.06.14",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor untuk memperkuat literasi"
+    },
+    {
+     "code": "04.06.22",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor untuk memahami konten pembelajaran dan cara mengajarkannya"
+    },
+    {
+     "code": "04.06.23",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor untuk memahami Kurikulum dan cara mengajarkannya"
+    },
+    {
+     "code": "04.06.25",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Workshop peningkatan kompetensi semua guru/tutor mapel tentang analisis input peserta didik/warga belajar dalam penentuan KKM"
+    },
+    {
+     "code": "04.06.27",
+     "snp": "PTK",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Peningkatan Kompetensi Guru/Tutor untuk asesmen, umpan balik dan pelaporan yang berpusat pada peserta didik"
+    },
+    {
+     "code": "05.02.03",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan Buku Teks Utama/Pendamping Peserta Didik"
+    },
+    {
+     "code": "05.02.04",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan Buku Teks Utama/Pendamping Guru"
+    },
+    {
+     "code": "05.02.05",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Pengadaan buku pengayaan dan referensi"
+    },
+    {
+     "code": "05.05.01",
+     "snp": "Sarpras",
+     "component": "Pengembangan Perpustakaan",
+     "description": "Penyediaan atau pembuatan media pembelajaran / modul pembelajaran"
+    },
+    {
+     "code": "05.05.02",
+     "snp": "Sarpras",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan satuan pendidikan sehat/aman/ramah anak/inklusi/adiwiyata dan sejenisnya"
+    },
+    {
+     "code": "05.08.01",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Prasarana Lahan, Bangunan dan Ruang"
+    },
+    {
+     "code": "05.08.02",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Peralatan Satuan Pendidikan diluar komponen penyediaan alat multimedia pembelajaran"
+    },
+    {
+     "code": "05.08.03",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Peralatan Satuan Pendidikan"
+    },
+    {
+     "code": "05.08.04",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Perlengkapan Satuan Pendidikan diluar komponen penyediaan alat multimedia pembelajaran"
+    },
+    {
+     "code": "05.08.05",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Perlengkapan Satuan Pendidikan"
+    },
+    {
+     "code": "05.08.06",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Penyediaan prasarana akses/fasilitas bagi Peserta Didik/warga belajar Penyandang Disabilitas"
+    },
+    {
+     "code": "05.08.09",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan Perlengkapan Daya dan Jasa Satuan Pendidikan (instalasi air, listrik, telepon, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.10",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pemeliharaan Perlengkapan Daya dan Jasa Satuan Pendidikan (instalasi air, listrik, internet, termasuk genset/panel surya)"
+    },
+    {
+     "code": "05.08.11",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan seragam untuk peserta didik/warga belajar, pendidik/tutor, dan tenaga kependidikan yang menjadi inventaris sekolah"
+    },
+    {
+     "code": "05.08.12",
+     "snp": "Sarpras",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Tindakan tanggap darurat dampak bencana (tidak termasuk perbaikan setelah lewat tanggap darurat)"
+    },
+    {
+     "code": "05.09.01",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Komputer Desktop/Work-station untuk Pembelajaran, Administrasi dan Perpustakaan"
+    },
+    {
+     "code": "05.09.02",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Komputer Laptop, Notebook untuk Pembelajaran, Administrasi dan Perpustakaan"
+    },
+    {
+     "code": "05.09.04",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Printer, Printer+Scanner, dan Scanner"
+    },
+    {
+     "code": "05.09.05",
+     "snp": "Sarpras",
+     "component": "Penyediaan alat multimedia pembelajaran",
+     "description": "Pengadaan Proyektor, Layar Proyektor, dan Layar LCD/LED >= 32\""
+    },
+    {
+     "code": "06.05.01",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyusunan perencanaan program satuan pendidikan (Visi Misi Sekolah, RKJM, RKT, RKAS)"
+    },
+    {
+     "code": "06.05.02",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan dan Pelaksanaan Program Kerja Kepala Satuan Pendidikan"
+    },
+    {
+     "code": "06.05.03",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pendataan Dapodik"
+    },
+    {
+     "code": "06.05.04",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pelaksanaan Monitoring Program/Kegiatan Satuan Pendidikan"
+    },
+    {
+     "code": "06.05.05",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pelaksanaan Supervisi Administrasi Tata Usaha"
+    },
+    {
+     "code": "06.05.06",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Konsumsi Rapat Kedinasan dan Tamu Satuan Pendidikan (diluar kegiatan lain)"
+    },
+    {
+     "code": "06.05.07",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengadaan Bahan Pembelajaran dan Praktik (termasuk Kejuruan/Bengkel)"
+    },
+    {
+     "code": "06.05.08",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pembelian Bahan Habis Pakai untuk mendukung pembelajaran dan administrasi sekolah (termasuk ATK, Tinta Printer, Kabel Ekstension, dsb)"
+    },
+    {
+     "code": "06.05.09",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pembelian bahan habis pakai/alat penunjang kebersihan dan sanitasi satuan pendidikan"
+    },
+    {
+     "code": "06.05.12",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan dan pemeliharaan Website satuan pendidikan (termasuk media sosial satuan pendidikan)"
+    },
+    {
+     "code": "06.05.13",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Pengembangan Sistem Informasi untuk menunjang Manajemen Satuan Pendidikan"
+    },
+    {
+     "code": "06.05.14",
+     "snp": "Pengelolaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Transportasi atau perjalanan dinas dalam rangka koordinasi dan pelaporan ke Dinas Pendidikan"
+    },
+    {
+     "code": "06.07.01",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran daya listrik"
+    },
+    {
+     "code": "06.07.02",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Penambahan daya listrik"
+    },
+    {
+     "code": "06.07.03",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran langganan air"
+    },
+    {
+     "code": "06.07.04",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran biaya telepon"
+    },
+    {
+     "code": "06.07.05",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran jasa internet"
+    },
+    {
+     "code": "06.07.06",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Penambahan daya internet"
+    },
+    {
+     "code": "06.07.07",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembelian Bahan Bakar Minyak/Gas untuk keperluan pembelajaran/Rumah Tangga Satuan Pendidikan"
+    },
+    {
+     "code": "06.07.09",
+     "snp": "Pengelolaan",
+     "component": "Pembiayaan langganan daya dan jasa",
+     "description": "Pembayaran langganan koran dan majalah"
+    },
+    {
+     "code": "07.05.01",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Bea materai, administrasi bank"
+    },
+    {
+     "code": "07.05.02",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penggandaan laporan dan/atau surat-menyurat"
+    },
+    {
+     "code": "07.05.03",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan sosialisasi dan pelaporan program, kegiatan hasil-hasil, dan pengelolaan keuangan satuan pendidikan"
+    },
+    {
+     "code": "07.05.04",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penyelenggaraan kegiatan inventarisasi dan pendokumentasian nilai aset semua sarpras satuan pendidikan pada tahun berjalan"
+    },
+    {
+     "code": "07.05.05",
+     "snp": "Pembiayaan",
+     "component": "Pelaksanaan administrasi kegiatan sekolah",
+     "description": "Penggalangan, pengelolaan dan pelaporan pendanaan dari pihak ketiga (masyarakat umum, dunia industri, dan CSR)"
+    },
+    {
+     "code": "07.12.01",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Guru/Pendidik/Tutor"
+    },
+    {
+     "code": "07.12.03",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran Honor tenaga administrasi"
+    },
+    {
+     "code": "07.12.04",
+     "snp": "Pembiayaan",
+     "component": "Pembayaran Honor",
+     "description": "Pembayaran honor Tenaga Penunjang atau pelaksana"
+    },
+    {
+     "code": "08.04.01",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Persiapan, uji coba, simulasi, dan pelaksanaan Asesmen Nasional"
+    },
+    {
+     "code": "08.04.03",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Penyusunan kisi-kisi dan penyusunan soal penilaian formatif (ulangan harian)"
+    },
+    {
+     "code": "08.04.04",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pelaksanaan penilaian formatif (ulangan harian)"
+    },
+    {
+     "code": "08.04.05",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Penyusunan kisi-kisi dan penyusunan soal penilaian sumatif (ulangan tengah semester/akhir semester/kenaikan kelas)"
+    },
+    {
+     "code": "08.04.06",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pelaksanaan penilaian sumatif (ujian modul)"
+    },
+    {
+     "code": "08.04.08",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Penyiapan, Uji Coba, dan Pelaksanaan Penilaian/Asesmen Satuan Pendidikan (Akhir Satuan Pendidikan) - Termasuk Asesmen Berbasis Komputer"
+    },
+    {
+     "code": "08.04.09",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Penyusunan Kriteria Kenaikan Kelas"
+    },
+    {
+     "code": "08.04.10",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Penyusunan Kompetensi Ketuntasan Minimal"
+    },
+    {
+     "code": "08.06.01",
+     "snp": "Penilaian",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Fasilitasi pengembangan kompetensi guru melalui diseminasi (IHT, Pelatihan, Penugasan, Pengembangan Portofolio, Pelaksanaan P5, dan Workshop)"
+    },
+    {
+     "code": "08.04.11",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pelaksanaan uji kesetaraan",
+     "printed_code": "8:04:11"
+    },
+    {
+     "code": "08.04.12",
+     "snp": "Penilaian",
+     "component": "Pelaksanaan kegiatan asesmen dan evaluasi pembelajaran",
+     "description": "Pembelajaran kelas jauh",
+     "printed_code": "8:04:12"
+    },
+    {
+     "code": "03.03.17",
+     "snp": "Pengembangan Standar Proses",
+     "component": "Pelaksanaan Kegiatan Pembelajaran dan Ekstrakurikuler",
+     "description": "Pembiayaan untuk partisipasi kegiatan berbagi praktik baik",
+     "printed_code": "3:03:17"
+    },
+    {
+     "code": "03.03.11",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Penerapan program pencegahan perundungan"
+    },
+    {
+     "code": "08.04.02",
+     "snp": "Pengembangan dan implementasi sistem penilaian",
+     "component": "Pelaksanaan Kegiatan Asesmen dan Evaluasi Pembelajaran",
+     "description": "Penyiapan dan pelaksanaan asesmen di awal pembelajaran",
+     "printed_code": "8:04:02"
+    },
+    {
+     "code": "03.05.01",
+     "snp": "Proses",
+     "component": "Pelaksanaan administrasi kegiatan satuan pendidikan",
+     "description": "Kegiatan koordinasi dan pelaporan untuk mendukung program prioritas pusat (program indonesia pintar, BOSP, sekolah penggerak, dll.)"
+    },
+    {
+     "code": "05.08.07",
+     "snp": "Pengembangan sarana dan prasarana sekolah",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan peralatan untuk menunjang pembelajaran peserta didik penyandang disabilitas",
+     "printed_code": "5:08:07"
+    },
+    {
+     "code": "05.08.08",
+     "snp": "Pengembangan sarana dan prasarana sekolah",
+     "component": "Pemeliharaan Sarana dan Prasarana Sekolah",
+     "description": "Pengadaan sarana perlengkapan untuk mendukung peserta didik disabilitas",
+     "printed_code": "5:08:08"
+    },
+    {
+     "code": "03.03.10",
+     "snp": "Proses",
+     "component": "Pelaksanaan kegiatan pembelajaran dan ekstrakurikuler",
+     "description": "Pengembangan program pencegahan dan penanganan kekerasan di satuan pendidikan (termasuk program roots)"
+    },
+    {
+     "code": "04.06.01",
+     "snp": "Pengembangan pendidik dan tenaga kependidikan",
+     "component": "Pengembangan profesi pendidik dan tenaga kependidikan",
+     "description": "Pelaksanaan kegiatan komunitas belajar di satuan pendidikan",
+     "printed_code": "4:06:01"
+    }
+   ]
+  },
+  "activity_note": "Tabel referensi kegiatan ARKAS 4 untuk BOS, BOP PAUD, dan BOP Kesetaraan. Urutan, kode yang berulang, dan sel kosong mengikuti tabel. Bentuk asli kode yang dirapikan tersimpan di printed_code. Artikel tidak menetapkan tahun anggaran atau jenis dana (Reguler, Kinerja, Afirmasi) untuk setiap baris.",
+  "account_source": {
+   "title": "Implementasi Permendikdasmen No 8 /2026 (Juknis BOSP 2026) dalam Penggunaan Dana BOSP Reguler",
+   "url": "https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/55390563223065-Implementasi-Permendikdasmen-No-8-2026-Juknis-BOSP-2026-dalam-Penggunaan-Dana-BOSP-Reguler",
+   "edited": "2026-07-08",
+   "file": "55390563223065.snapshot.json",
+   "sha256": "65ceca3b15fb9254f4a9fd6262ecd9b41882d9ba36605e24a0d4d6d3509d7594"
+  },
+  "account_scope": {
+   "year": 2026,
+   "fund_kind": "Reguler",
+   "complete": false
+  },
+  "account_rules": [
+   {
+    "component": "pembayaran_honor",
+    "code": "5.1.02.02.01.0013",
+    "label": "Belanja Jasa Tenaga Pendidikan / Honorarium Guru",
+    "kind": "account"
+   },
+   {
+    "component": "pemeliharaan_sarana_prasarana",
+    "code": "5.1",
+    "label": "Belanja operasi",
+    "kind": "group"
+   },
+   {
+    "component": "pemeliharaan_sarana_prasarana",
+    "code": "5.2.02.05.02.0001",
+    "label": "Belanja modal mebel",
+    "kind": "account"
+   }
+  ]
  },
  "definitions": [
   {

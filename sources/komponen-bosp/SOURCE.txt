@@ -11,9 +11,35 @@ Permendikdasmen_No_8_Tahun_2026_Juknis_Pengelolaan_Dana_BOSP.pdf  46 pages, 348,
   published by Dinas Pendidikan Kabupaten Lebak on its own page
   https://disdik.lebakkab.go.id/berita/detail/pahami-juknis-bosp-2026-kelola-dana-tepat-sasaran (2026-02-13).
 
-Tried and not reachable from this environment (2026-11-29):
-  https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf  (ministry copy, linked by
-    the Buku Saku below; connection reset; WebFetch 503)
+  The Direktorat Sekolah Dasar copy retrieved 2026-11-30T19:02:44Z is byte-identical (same length and SHA-256).
+  Ministry page: https://ditsd.kemendikdasmen.go.id/hal/bos
+  File URL: https://ditsd.kemendikdasmen.go.id/upload/pages/permendikdasmen-8-2026_1770859958.pdf
+
+ARKAS snapshots retain public article content and source metadata. Reproduce from each downloaded JSON with:
+  jq -c '{article: (.article | {id, title, html_url, edited_at, draft, outdated, body})}'
+
+52436049920153.snapshot.json  224,801 bytes
+  SHA-256 6861176b5a183a0c8991b011cdbb92ca7de53e7f413f0aff94769b2a76869f94
+  Original API response: 225,354 bytes, SHA-256 206e313b7c61b6a29e0fe3947aef351a2c836a28160204d6c3dd7a8131549402
+  Kode Referensi Pada ARKAS 4, Rumah Pendidikan, edited 2026-03-10, retrieved 2026-11-30T19:04:23Z.
+  Page: https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52436049920153-Kode-Referensi-Pada-ARKAS-4
+  File: https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/api/v2/help_center/id/articles/52436049920153.json
+  The public article's three activity tables have 156 BOS, 49 BOP PAUD and 101 BOP Kesetaraan rows. They give no
+  fiscal-year or funding-kind assignment per row. Repeated rows or codes and empty cells are retained. Ten rows
+  display a trailing dot or time-style colon separators. The converter normalizes the notation, retaining the
+  literal value as printed_code.
+
+55390563223065.snapshot.json  12,700 bytes
+  SHA-256 65ceca3b15fb9254f4a9fd6262ecd9b41882d9ba36605e24a0d4d6d3509d7594
+  Original API response: 13,319 bytes, SHA-256 57730d3520820246697da0cf92189805743ace3a6191f6501915f91c78a15eb4
+  Implementasi Permendikdasmen No 8 /2026 (Juknis BOSP 2026) dalam Penggunaan Dana BOSP Reguler, Rumah Pendidikan.
+  Content edited 2026-07-08, API metadata updated 2026-11-25, retrieved 2026-11-30T19:05:41Z.
+  Page: https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/55390563223065-Implementasi-Permendikdasmen-No-8-2026-Juknis-BOSP-2026-dalam-Penggunaan-Dana-BOSP-Reguler
+  File: https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/api/v2/help_center/id/articles/55390563223065.json
+  The article identifies two spending accounts and one account group for the honor and maintenance components.
+  A complete 2026 spending-account catalog for all three funds remains open (R-19).
+
+Other paths tried on 2026-11-29:
   https://peraturan.go.id/files/Permendikdasmen-no-8-tahun-2026.pdf  (connection reset; WebFetch 503)
   https://peraturan.bpk.go.id/Details/345734/permendikdasmen-no-8-tahun-2026  (403; lists set 05-02-2026,
     promulgated 06-02-2026, BN 2026 (89), 46 hlm, as found by web search)

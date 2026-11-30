@@ -127,7 +127,7 @@ TEMPLATES = [
 TEMPLATES_FOLDER = {"url": "https://bit.ly/template7kaih",
                     "resolves_to": "https://drive.google.com/drive/folders/1TCxL5egwEXvzl8tzN9YRJlmA1Tu5QK-M",
                     "listed": "2026-11-29"}
-# Referenced but not retrieved (its only official copy is on jdih.kemendikdasmen.go.id, unreachable from here).
+# The ministry's published copies are drafts. A signed final text is still needed for R-21.
 NOT_RETRIEVED = [{
     "title": "Surat Edaran Sekretaris Jenderal Nomor 14 Tahun 2025 tentang Optimalisasi Pelaksanaan Gerakan Tujuh "
              "Kebiasaan Anak Indonesia Hebat di Satuan Pendidikan",
@@ -135,8 +135,7 @@ NOT_RETRIEVED = [{
            "Optimalisasi_Pelaksanaan_Gerakan_Tujuh_Kebiasaan_Anak_Indonesia_Hebat_di_Satuan_Pendidikan.pdf",
     "url_published": "https://s.id/se_optimalisasi7kaih",
     "announced": "2025-09-12 (ministry press release on cerdasberkarakter.kemendikdasmen.go.id)",
-    "status": "not retrieved: jdih.kemendikdasmen.go.id gives no answer from this environment; nothing from it is "
-              "stored (data-requests brief)",
+    "status": "signed final copy pending; official downloads are marked DRAFT and excluded from the rules",
 }]
 
 LEVEL_DOCS = ["paud", "sd", "smp", "sma", "slb", "ortu"]
@@ -274,6 +273,24 @@ RCHK_LABEL = {"beribadah": "Taat Beribadah", "bermasyarakat": "Aktif Bermasyarak
               "makan_sehat_dan_bergizi": "Makan Sehat dan Bergizi"}
 
 
+PARENT_TIPS = {
+    "bangun_pagi": (22, "Membuat Rutinitas Pagi yang Menyenangkan",
+                    "Buat rutinitas pagi yang menyenangkan dan libatkan anak dalam persiapannya."),
+    "beribadah": (29, "Membiasakan diri untuk beribadah setiap hari",
+                  "Beri teladan dengan beribadah secara konsisten setiap hari."),
+    "berolahraga": (36, "Menjadwalkan waktu khusus untuk rutin berolahraga",
+                    "Sediakan waktu khusus untuk olahraga rutin. Sepakati waktunya bersama anak usia SMP atau SMA/SMK."),
+    "makan_sehat_dan_bergizi": (43, "melibatkan dalam proses memasak",
+                              "Ajak anak usia SMP atau SMA/SMK memilih menu sehat, berbelanja, dan ikut memasak."),
+    "gemar_belajar": (50, "Membacakan cerita secara rutin",
+                     "Bacakan cerita secara rutin dan pilih permainan edukatif yang menyenangkan."),
+    "bermasyarakat": (57, "Mengajarkan budaya mengantre",
+                      "Ajari anak mengantre untuk melatih disiplin dan menghargai orang lain."),
+    "tidur_cepat": (63, "sebaiknya 1 jam sebelum tidur",
+                    "Biasakan anak berhenti menggunakan gawai sebelum tidur, idealnya satu jam sebelumnya."),
+}
+
+
 def habits():
     out = []
     for i, (key, label, summary, defs) in enumerate(HABITS):
@@ -283,6 +300,9 @@ def habits():
              "label_recap": RECAP_LABEL.get(key, label), "summary": summary,
              "summary_source": "Mengapa Kebiasaan? (all six guides, e.g. SD p. 15)",
              "definition": []}
+        page, evidence, tip = PARENT_TIPS[key]
+        t("ortu", page, evidence)
+        h["parent_tip"] = {"text": tip, "source": ref("ortu", page)}
         seen = set()
         for text, docs in defs:
             for d in docs:
