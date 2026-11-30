@@ -1,9 +1,10 @@
 # Guidance and counselling (BK) for SD/MI and SMP/MTs: research map (F-047)
 
 A map of what governs, studies, sells and teaches guidance and counselling (*bimbingan dan konseling*, BK) in
-Indonesian primary and lower-secondary schools, 2024–2026, collected so that school apps can adapt it. It is **draft
-material for a review**: the user decides later which parts become Fondasi rules or reference data and which stay
-notes (F-047). Until then no app relies on it as a rule; ADM-21 in `school-admin.md` stays the catalog entry.
+Indonesian primary and lower-secondary schools, 2024–2026, collected so that school apps can adapt it. The user reviewed it
+on 2026-11-30 (F-048): the structure of BK services, the safe-school workflow, the roles per level and the filtered
+implications of the high- and medium-confidence items became rules in **`counselling.md`**, which apps follow; ADM-21
+split into ADM-21, ADM-40 and ADM-41. This page and the data set remain the evidence behind those rules.
 
 Data: `data/bimbingan-konseling/` (rebuild: `python3 -I tools/converters/bimbingan-konseling.py
 sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30.
@@ -89,13 +90,14 @@ handling and referral to Pokja (replacing TPPK), FS-13 complaint and help channe
 guru wali mentoring (SMP/MTs). The others are Lanjutan or Tambahan. All handle specific personal data
 (`school-data.md` in full) except the programme, rules and roles.
 
-## Questions for the review
+## Review (F-048, 2026-11-30)
 
-1. Which parts become Fondasi? Candidates: `struktur-layanan` as reference data (official, stable); the BSAN case
-   workflow (FS-12) as a shared rule, since every school app needs it now that TPPK has ended; roles per level (FS-01).
-2. Should ADM-21 split into several catalog entries (BK programme, counselling records, safety cases, guru wali)?
-3. Madrasah: wait for a Kemenag document, or apply the Kemendikdasmen workflow to MI/MTs with a note?
-4. Instruments: which licensed instruments (if any) will apps offer, or only the openly published government ones?
+1. Fondasi: `struktur-layanan` and SKKPD as reference data; the safe-school workflow and roles per level as rules; the
+   research notes through their filtered implications (high and medium confidence only). All in `counselling.md`.
+2. ADM-21 split in three: ADM-21 Bimbingan konseling, ADM-40 Budaya sekolah aman, ADM-41 Pendampingan guru wali.
+3. Madrasah: Kemendikdasmen workflows as practice with a visible note; AMAN added; guru wali in MTs off by default.
+4. Instruments: open government instruments only, plus Arumi's own need-assessment questionnaire (content set
+   `angket-kebutuhan-bk`, planned); copyrighted instruments not built; no clinical screening.
 
 ## Gaps and blocked sources
 

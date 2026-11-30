@@ -335,3 +335,24 @@ parts become rules or reference data. Instrument items are stored only when the 
 (government modules); copyrighted instruments are references only. No personal data: officials by role, researchers
 as published authors, official hotline numbers only. Version = the read date (2026-11-29), since the set mixes many
 sources; each item keeps its own dates.
+
+## F-048 — BK review: structure, safe-school workflow and roles become Fondasi; ADM-21 splits in three (2026-11-30)
+Status: accepted (user, 2026-11-30, review of F-047, four questions answered in turn)
+Context: F-047 put the BK research map in as a draft and asked four questions.
+Decision:
+1. **What becomes Fondasi.** (A) `struktur-layanan.json` and the SKKPD lists (`instrumen.json` IN-001, IN-002) are
+   reference data apps follow. (B) The safe-school case workflow that replaces TPPK (Permendikdasmen 6/2026,
+   Kepmendikdasmen 17/2026) and (C) the roles per level with their access become shared rules. (D) The research notes
+   become rules only through the `system_implications` of high- and medium-confidence items, filtered, merged and
+   rewritten with their ids; low-confidence items stay notes. All of it is written in `docs/counselling.md`, which is
+   binding for apps that build these features; the data set stays as the evidence behind it.
+2. **Catalog.** ADM-21 splits in three: ADM-21 Bimbingan konseling (guru BK; guru kelas in SD/MI), ADM-40 Budaya
+   sekolah aman (owner kepala sekolah, Inti, a legal duty since January 2026), ADM-41 Pendampingan guru wali (SMP/MTs
+   and up).
+3. **Madrasah.** MI/MTs use the Kemendikdasmen workflows as good practice, with a visible note on the legal basis;
+   Kemenag's channel AMAN is added; guru wali in MTs is available but off by default; brief R-23 looks for Kemenag rules
+   and the section is revised when found.
+4. **Instruments.** Apps build only openly published government instruments; Arumi Studios writes its own
+   need-assessment questionnaire by the four bidang and SKKPD, piloted and calibrated, as the planned content set
+   `angket-kebutuhan-bk`; copyrighted instruments are not built (a licensed school imports its own items or uploads
+   results); no clinical screening in school apps (CKG belongs to the health system).

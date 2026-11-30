@@ -8,7 +8,8 @@
 | [assets.md](assets.md) | Minify served copies only, keep originals, version every asset against stale caches |
 | [ai-assistant.md](ai-assistant.md) | AI help assistant: order of answers, OpenAI-compatible providers, round robin, Gemini, limits, privacy |
 | [school-admin.md](school-admin.md) | School administration feature catalog: 39 features with users, data sensitivity, Fondasi rules and data, priority; rules for biometric attendance, counselling, reports, money, notifications |
-| [bimbingan-konseling.md](bimbingan-konseling.md) | Research map of guidance and counselling (BK) for SD/MI and SMP/MTs, 2024–2026: legal frame, findings, level differences, candidate features, questions for the review (F-047, draft) |
+| [counselling.md](counselling.md) | Rules for the guidance and counselling (ADM-21), safe-school (ADM-40, replacing TPPK) and guru wali (ADM-41) modules: roles per level, access, workflows, instruments, madrasah (F-048) |
+| [bimbingan-konseling.md](bimbingan-konseling.md) | Research map of guidance and counselling (BK) for SD/MI and SMP/MTs, 2024–2026: legal frame, findings, level differences, candidate features, review result (F-047, F-048) |
 | [typing-practice.md](typing-practice.md) | Typing practice module (Latihan mengetik, ADM-39): levels by skill, presentation by age group, measurement, placement test, charts, assignments, targets, grades, lab sessions |
 | [school-data.md](school-data.md) | Detailed student data in internal school apps: agreement, permissions per group, protection, retention; schema `skema-siswa` |
 | [guides.md](guides.md) | In-app guide pages in the GitHub Docs "Get started" pattern |

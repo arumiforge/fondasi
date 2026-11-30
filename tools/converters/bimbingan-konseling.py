@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Build the draft data set `bimbingan-konseling` (ADM-21): a research map of guidance and counselling (BK) for SD/MI and
-SMP/MTs, 2024-2026, to be reviewed before any part of it becomes a Fondasi rule (F-047).
+"""Build the data set `bimbingan-konseling` (ADM-21, ADM-40, ADM-41): a research map of guidance and counselling (BK) for
+SD/MI and SMP/MTs, 2024-2026 (F-047), reviewed in F-048: the structure and SKKPD are reference data, the notes are the
+evidence behind docs/counselling.md.
 
 Inputs (sources/bimbingan-konseling/):
   - struktur-layanan.json   normative structure of BK services, transcribed from the official documents in DOCS below;
@@ -334,8 +335,8 @@ def main(src, out_dir, cache):
             by_kind[k] = by_kind.get(k, 0) + 1
     manifest = {
         "version": VERSION,
-        "description": "Draft research map of guidance and counselling (bimbingan dan konseling, BK) for SD/MI and SMP/MTs, "
-                       "2024-2026, for review before any part becomes a Fondasi rule (F-047; docs/bimbingan-konseling.md). "
+        "description": "Research map of guidance and counselling (bimbingan dan konseling, BK) for SD/MI and SMP/MTs, "
+                       "2024-2026 (F-047, reviewed in F-048; docs/bimbingan-konseling.md, rules in docs/counselling.md). "
                        "struktur-layanan.json: the official structure of BK services (definitions, aim, functions, asas, "
                        "principles, components, fields, strategies, management and problem-solving steps, programme "
                        "systematics, time split per level, 22 activities with evidence and hour equivalents, who delivers BK "
@@ -345,7 +346,7 @@ def main(src, out_dir, cache):
                        "(PN), praktik-baik.json (PB), aplikasi.json (PR, public pages only), webinar.json (WB), instrumen.json "
                        "(IN; items only when the owner publishes them openly), fitur-sistem.json (FS candidate features with "
                        "their basis). dokumen.json: the pinned documents.",
-        "status": "draft (research notes, not rules; to be reviewed by the user, F-047)",
+        "status": "reviewed (F-048): struktur-layanan.json and the SKKPD lists (instrumen.json IN-001, IN-002) are reference data apps follow; the research notes are the evidence behind the rules in docs/counselling.md, not rules themselves",
         "source": "Permendikbud 111/2014 and Lampiran, Permendikdasmen 11/2025, Kepdirjen GTKPG 17/B/HK.03.01/2025 and the "
                   "7 Jurus BK Hebat materials (pinned in dokumen.json; small ones kept in sources/bimbingan-konseling/); "
                   "the sources listed in every item (official documents, journals, reports, news, public pages of online "
@@ -360,7 +361,7 @@ def main(src, out_dir, cache):
                      "then tools/data-check --write.",
         "counts": dict(sorted(by_kind.items()), **{"documents": len(DOCS), "quotes_checked": quotes_checked(struktur)}),
         "files": sorted(out),
-        "related": "ADM-21 (Bimbingan konseling) in docs/school-admin.md; ADM-15, ADM-16, ADM-11 for early detection; "
+        "related": "ADM-21 (Bimbingan konseling), ADM-40 (Budaya sekolah aman), ADM-41 (Pendampingan guru wali) in docs/school-admin.md and docs/counselling.md; ADM-15, ADM-16, ADM-11 for early detection; "
                    "school-data.md (counselling records are specific personal data); kalender from tahun-ajaran; "
                    "schools by NPSN from sekolah; Pokja contacts per regency from wilayah codes.",
     }

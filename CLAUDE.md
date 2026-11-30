@@ -18,7 +18,7 @@ Shared foundation for every **Arumi Studios** application (education, athletics,
 | In-app guide pages (GitHub Docs style, richly decorated by Codex) | — | `docs/guides.md` |
 | Detailed student data in internal school apps; student data schema | `data/skema-siswa/` | `docs/school-data.md` |
 | School administration feature catalog (attendance, timetable, journal, reports, letters, finance, parents' portal…) | — | `docs/school-admin.md` |
-| Guidance and counselling (BK) research map for SD/MI and SMP/MTs, 2024–2026 (draft, under review) | `data/bimbingan-konseling/` | `docs/bimbingan-konseling.md` |
+| Guidance, counselling and safe-school modules (BK, Budaya sekolah aman replacing TPPK, guru wali): rules; BK research map 2024–2026 | `data/bimbingan-konseling/` | `docs/counselling.md`, `docs/bimbingan-konseling.md` |
 | Typing practice module (Latihan mengetik): skill levels, age groups, tracking, charts, assignments and grades | — | `docs/typing-practice.md` |
 | Adopting Fondasi in another repository: audit, interview, base setup | `templates/repo/` | `docs/adopting.md` |
 | Agent skills shared by every repo (`fondasi-adopt`, `fondasi-session`, `-server`, `-data`, `-web`, `-ui`, `-feedback`, `-visual`, `-ai`, `-guides`, `bahasa-indonesia-plain`) | `.claude/skills/` | below |
