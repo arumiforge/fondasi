@@ -118,9 +118,9 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
    schedules for ADM-24; per-habit tips for `kebiasaan-anak-hebat`.
 9. **School library (ADM-27)** done 2026-11-30 (PR #44): rules in `docs/school-library.md`; sets
    `standar-perpustakaan` (Perpusnas 4/2024, partial), `buku-teks` (SIBI, 11,113 entries), `jenjang-buku`
-   (225/2026 + 030/P/2022), `klasifikasi-ddc` (English captions; Indonesian blocked). Open: R-23 (BMD asset codes,
+   (225/2026 + 030/P/2022), `klasifikasi-ddc` (English and Indonesian captions). Open: R-23 (BMD asset codes,
    KIB E, INLISLite terms), R-24 (library staff standard, teacher workload credit), R-25 (Perpusnas ISBN lookup
-   terms), R-26 (Indonesian DDC captions; the user confirms the OCLC permission covers them). Next with the user:
+   terms), R-26 done (the user sent an Indonesian list; permission covers the translation). Next with the user:
    assets (ADM-26) for SD negeri, reported in the regional government's asset application.
 10. Later (in app repositories, not here): SPMB `check-app` adapter, SPMB income list migration (F-024), SPMB data
    via `fondasi-sync`.

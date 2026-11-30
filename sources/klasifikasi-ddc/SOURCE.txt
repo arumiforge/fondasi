@@ -1,10 +1,20 @@
 klasifikasi-ddc (built into data/klasifikasi-ddc by tools/converters/klasifikasi-ddc.py) — Dewey Decimal
-Classification captions, DDC 23 Summaries (10 main classes, 100 divisions, 1,000 sections), catalog feature ADM-27
-(Perpustakaan). Retrieved 2026-11-30 by a cloud session.
+Classification captions, DDC 23 Summaries (10 main classes, 100 divisions, 1,000 sections), English (OCLC) and
+Indonesian (label_id), catalog feature ADM-27 (Perpustakaan). Retrieved 2026-11-30 by a cloud session; Indonesian
+captions added 2026-11-30 at the user's request ("buatkan nama indonesia dari nama english, karena izin termasuk
+terjemahan indo dari perpusnas").
+
+Files here
+  SOURCE.txt          this file
+  daftar-ddc.pdf      the Indonesian list received from the user (below)
+  daftar-errata.tsv   printing errors of that list (wrong numbers, misprints, non-KBBI spellings), read by the converter
+  label-id.tsv        the Indonesian caption of every entry (level, number, label_id_source, label_id, note), the
+                      reviewable mapping the converter reads; no caption is written in the converter itself
 
 Licence: DDC captions © OCLC, Inc. Used under a permission held by Arumi Studios for education and community service
-(the permission document is kept outside the repository). Not public government data and not an open licence: the
-captions are for Arumi Studios apps only, not for redistribution. Every file and screen that shows captions carries
+(the permission document is kept outside the repository; per the user, 2026-11-30, it covers Perpusnas's Indonesian
+translation, so the Indonesian captions are translations of the DDC under that permission). Not public government
+data and not an open licence: the captions are for Arumi Studios apps only, not for redistribution. Every file and screen that shows captions carries
 OCLC's notice (manifest.json `notice`).
 
 Not kept here (OCLC copyright; the converter downloads it into its cache folder and checks the SHA-256)
@@ -30,7 +40,31 @@ Notice wording (not printed in the Summaries; taken from OCLC's own published te
   Classification and WebDewey are registered trademarks/service marks of OCLC Online Computer Library Center, Inc."
   https://policies.oclc.org/content/dam/legal/schedules/en_us/Schedule-08-WebDewey-EN-US.pdf
 
-Indonesian captions: none reached from an official source (every label_id is null). Checked:
+Indonesian list (kept here: the user's file, covered by Arumi Studios' permission; private repository)
+daftar-ddc.pdf  18 pages, 690,924 bytes (the file kept here)
+  SHA-256 d3ee0963e930e9c27537670575286e63d2cbc007f8220318387f36d8a64b1012
+  As received from the user on 2026-11-30 (upload in the work session): 678,661 bytes,
+  SHA-256 cd16ed009d7892eaf2b4c22948e5bdbec9f09238dc5ce0c3214e488b08fec970; origin not stated.
+  Cleaned 2026-11-30 because the metadata named a person (Fondasi keeps no names of people): removed the document
+  information field /Author and the XMP metadata streams (/Metadata of the document catalog, whose dc:creator held
+  the same name, and four other /Metadata streams referenced from resources: title, rights). Kept: /CreationDate,
+  /ModDate, /Producer, /Creator (Microsoft Office Excel 2007). Tool: pypdf 6.17.0 (clone, drop the /Metadata keys,
+  remove unreferenced objects, write; PDF header 1.4 kept). Checked: page content streams byte-identical,
+  pdftotext -layout and -raw output of all 18 pages byte-identical, pdfinfo shows no Author and no metadata stream,
+  no copy of the name in the file (plain or in any Flate stream).
+  Page header "Dewey Decimal Classification"; no title page, publisher, date or edition printed. PDF dates:
+  created and modified 2011-02-02 (Microsoft Office Excel 2007).
+  Content: 10 classes, 99 divisions (040 missing) and 893 section lines with Indonesian captions, 77 of them
+  "(Belum digunakan)"; nine lines under division 350 all printed "351" (meant 351-359, daftar-errata.tsv); a
+  cross-reference "2X0 AGAMA ISLAM" after 299 and, on pp. 17-18, an Islam expansion "KLASIFIKASI AGAMA ISLAM"
+  2X0-2X9 with one decimal each (100 notations, 16 blank). The captions follow DDC editions before 22 (Christianity
+  at 201-209, comparative religion at 291, life sciences at 574) with local options (Bahasa Indonesia 410,
+  Indonesian literature 810, Indonesia at 031/051/061/071/081). Not known to be a Perpustakaan Nasional publication.
+  Text layer: born-digital, read with pdftotext -layout and cross-checked with pdfplumber word coordinates.
+  Use: label_id_source 'daftar' where its caption means the same as DDC 23, 'daftar_disesuaikan' where it is adjusted,
+  otherwise Arumi Studios translates the English caption ('terjemahan', label-id.tsv).
+
+Official Indonesian captions searched before the list arrived (none reached). Checked:
   Perpustakaan Nasional RI, Pedoman Pengolahan Bahan Perpustakaan (ed. rev. 2013, ISBN 978-979-008-458-2), copy on
     repository.unsri.ac.id/37116, 112 pages, 2,507,459 bytes,
     SHA-256 690d3426a8dc73013f11f16043e37b6cc0f9c1de17d7292e57a8660f53ec7bdd: names DDC 23 (3.12.2), prints a few

@@ -1,0 +1,1116 @@
+# label_id for every DDC 23 entry of klasifikasi-ddc (one row each, in the set's order), read by
+# tools/converters/klasifikasi-ddc.py. label_id_source: daftar (the Indonesian list's caption, same meaning;
+# misprints and spelling per daftar-errata.tsv), daftar_disesuaikan (the list's caption adjusted to DDC 23; note
+# says why), terjemahan (translated from OCLC's English caption by Arumi Studios). Title case (EYD), KBBI spelling.
+# Edit here and rerun the converter; it checks every row (see its docstring).
+level	number	label_id_source	label_id	note
+class	000	daftar_disesuaikan	Ilmu Komputer, Informasi, dan Karya Umum	the list's 'KARYA UMUM' is the caption of editions before computer science and information were named in class 000; DDC 23 names them
+class	100	daftar	Filsafat dan Psikologi	
+class	200	daftar	Agama	
+class	300	daftar	Ilmu-Ilmu Sosial	
+class	400	daftar	Bahasa	
+class	500	terjemahan	Sains	the list's 'ILMU-ILMU MURNI' follows the older caption 'Pure sciences'; DDC 23 'Science'
+class	600	daftar_disesuaikan	Teknologi	the list adds '(ILMU TERAPAN)' from the older caption 'Technology (Applied sciences)'; DDC 23 class caption is 'Technology'
+class	700	daftar	Kesenian, Hiburan, Olahraga	
+class	800	daftar	Kesusastraan	
+class	900	daftar	Geografi dan Sejarah	
+division	000	terjemahan	Ilmu Komputer, Pengetahuan, dan Sistem	the list's 'KARYA UMUM' follows an older edition; DDC 23 'Computer science, knowledge & systems'
+division	010	daftar	Bibliografi	
+division	020	daftar	Ilmu Perpustakaan dan Informasi	
+division	030	daftar_disesuaikan	Ensiklopedia dan Buku Fakta	DDC 23 adds books of facts; 'ensiklopedi' written 'ensiklopedia' (KBBI)
+division	040	terjemahan	(Belum digunakan)	not in the list
+division	050	daftar_disesuaikan	Majalah, Jurnal, dan Terbitan Berseri	the list's 'TERBITAN BERSERI UMUM'; DDC 23 names magazines and journals
+division	060	daftar_disesuaikan	Asosiasi, Organisasi, dan Museum	the list's 'ORGANISASI UMUM DAN MUSEUM'; DDC 23 adds associations
+division	070	daftar_disesuaikan	Media Berita, Jurnalisme, dan Penerbitan	the list's 'JURNALISME, SURAT KABAR'; DDC 23 'News media, journalism & publishing'
+division	080	daftar	Kumpulan Karya Umum	
+division	090	daftar	Naskah-Naskah dan Buku-Buku Langka	
+division	100	daftar	Filsafat	
+division	110	daftar	Metafisika	
+division	120	daftar	Epistemologi	
+division	130	terjemahan	Parapsikologi dan Okultisme	the list's 'FENOMENA PARANORMAL' follows the older caption 'Paranormal phenomena'
+division	140	daftar	Aliran-Aliran Filsafat Khusus	
+division	150	daftar	Psikologi	
+division	160	daftar_disesuaikan	Logika Filsafat	DDC 23 'Philosophical logic'; the list has 'LOGIKA'
+division	170	daftar	Etika (Filsafat Moral)	
+division	180	daftar	Filsafat Kuno, Abad Pertengahan, Filsafat Timur	
+division	190	daftar	Filsafat Barat Modern	
+division	200	daftar	Agama	
+division	210	terjemahan	Filsafat dan Teori Agama	the list's 'AGAMA ALAM' (natural theology) follows an older edition
+division	220	daftar	Alkitab	
+division	230	terjemahan	Agama Kristen	the list's 'TEOLOGI KRISTEN' follows the older caption 'Christian theology'; DDC 23 'Christianity'
+division	240	terjemahan	Praktik dan Pengamalan Kristen	the list's 'MORAL KRISTEN & TEOLOGI KEBAKTIAN' follows the older caption 'Christian moral & devotional theology'
+division	250	terjemahan	Pelayanan Pastoral dan Ordo Keagamaan Kristen	the list's 'GEREJA KRISTEN SETEMPAT DAN JEMAAT' follows an older edition
+division	260	terjemahan	Organisasi, Pelayanan Sosial, dan Ibadah Kristen	the list's 'TEOLOGI SOSIAL KRISTEN' follows an older edition
+division	270	daftar	Sejarah Gereja	
+division	280	daftar_disesuaikan	Denominasi Kristen	DDC 23 'Christian denominations'; the list adds 'DAN SEKTE-SEKTE'
+division	290	daftar_disesuaikan	Agama-Agama Lain	comparative religion (the list's 'DAN PERBANDINGAN AGAMA') moved to 200 in DDC 22
+division	300	daftar_disesuaikan	Ilmu-Ilmu Sosial, Sosiologi, dan Antropologi	DDC 23 adds sociology and anthropology
+division	310	daftar	Statistik	
+division	320	daftar	Ilmu Politik	
+division	330	daftar	Ilmu Ekonomi	
+division	340	daftar	Ilmu Hukum	
+division	350	daftar_disesuaikan	Administrasi Negara dan Ilmu Kemiliteran	DDC 23 adds military science; the list has 'ADMINISTRASI NEGARA'
+division	360	daftar_disesuaikan	Masalah Sosial dan Layanan Sosial	the list's 'LAYANAN SOSIAL ASOSIASI' follows the older caption 'Social services; association'
+division	370	daftar	Pendidikan	
+division	380	daftar	Perdagangan, Komunikasi, Pengangkutan	
+division	390	daftar_disesuaikan	Adat Istiadat, Etiket, dan Folklor	the list's 'ADAT ISTIADAT & KEBIASAAN, ETIKET FOLKLOR' (missing comma); DDC 23 'Customs, etiquette & folklore'
+division	400	daftar_disesuaikan	Bahasa	DDC 23 division 400 is 'Language'; linguistics (the list's '& LINGUISTIK') is 410
+division	410	terjemahan	Linguistik	the list uses 410 for Bahasa Indonesia, a local practice outside DDC 23 (Perpusnas classes Indonesian at 499.221)
+division	420	daftar_disesuaikan	Bahasa Inggris dan Inggris Kuno	DDC 23 adds Old English
+division	430	daftar_disesuaikan	Bahasa Jerman dan Bahasa Serumpun	DDC 23 adds related languages
+division	440	daftar_disesuaikan	Bahasa Prancis dan Bahasa Serumpun	DDC 23 adds related languages
+division	450	daftar_disesuaikan	Bahasa Italia, Rumania, dan Bahasa Serumpun	DDC 23 adds Romanian and related languages
+division	460	daftar_disesuaikan	Bahasa Spanyol, Portugis, dan Galisia	DDC 23 adds Galician
+division	470	daftar_disesuaikan	Bahasa Latin dan Bahasa Italik	DDC 23 adds the Italic languages
+division	480	daftar_disesuaikan	Bahasa Yunani Klasik dan Yunani Modern	DDC 23 adds modern Greek
+division	490	daftar	Bahasa-Bahasa Lain	
+division	500	terjemahan	Sains	the list's 'ILMU-ILMU MURNI' follows the older caption 'Pure sciences'; DDC 23 'Science'
+division	510	daftar	Matematika	
+division	520	daftar	Astronomi	
+division	530	daftar	Fisika	
+division	540	daftar	Kimia	
+division	550	daftar_disesuaikan	Ilmu Kebumian dan Geologi	the list's 'ILMU PENGETAHUAN TENTANG BUMI'; DDC 23 adds geology
+division	560	daftar	Paleontologi	
+division	570	daftar_disesuaikan	Biologi	the list's 'ILMU-ILMU TENTANG KEHIDUPAN' follows the older caption 'Life sciences'; DDC 23 'Biology'
+division	580	daftar_disesuaikan	Tumbuhan (Botani)	the list's 'ILMU-ILMU TENTANG TUMBUH-TUMBUHAN'; DDC 23 'Plants (Botany)'
+division	590	daftar_disesuaikan	Hewan (Zoologi)	the list's 'ILMU-ILMU TENTANG HEWAN'; DDC 23 'Animals (Zoology)'
+division	600	daftar_disesuaikan	Teknologi	the list adds '(ILMU TERAPAN)' from the older caption; DDC 23 'Technology'
+division	610	daftar_disesuaikan	Kedokteran dan Kesehatan	the list's 'ILMU KEDOKTERAN'; DDC 23 adds health
+division	620	daftar	Ilmu Teknik	
+division	630	daftar_disesuaikan	Pertanian	DDC 23 'Agriculture'; the list keeps the older '& TEKNOLOGI YANG BERKAITAN'
+division	640	daftar_disesuaikan	Pengelolaan Rumah Tangga dan Keluarga	the list's 'KESEJAHTERAAN RUMAH TANGGA' follows the older caption 'Home economics & family living'
+division	650	daftar_disesuaikan	Manajemen dan Hubungan Masyarakat	DDC 23 adds public relations
+division	660	daftar	Teknologi Kimia	
+division	670	terjemahan	Manufaktur	the list's 'PABRIK-PABRIK' (factories); DDC 23 'Manufacturing'
+division	680	daftar	Pembuatan Produk untuk Penggunaan Khusus	
+division	690	daftar_disesuaikan	Konstruksi Bangunan	the list's 'BANGUNAN' follows the older caption 'Buildings'; DDC 23 'Construction of buildings'
+division	700	daftar_disesuaikan	Kesenian	the list's 'KESENIAN DAN SENI DEKORASI' follows the older caption 'The arts; fine and decorative arts'; DDC 23 'Arts'
+division	710	terjemahan	Perencanaan Wilayah dan Arsitektur Lanskap	the list's 'SENI PERKOTAAN & PERTAMANAN' follows the older caption 'Civic & landscape art'
+division	720	daftar	Arsitektur	
+division	730	daftar_disesuaikan	Seni Pahat, Keramik, dan Seni Logam	the list's 'SENI PLASTIK, SENI PAHAT PATUNG' follows the older caption 'Plastic arts; sculpture'
+division	740	terjemahan	Desain dan Seni yang Berkaitan	the list's 'MENGGAMBAR & SENI DEKORASI' follows the older caption 'Drawing & decorative arts'
+division	750	daftar	Seni Lukis dan Lukisan	
+division	760	daftar_disesuaikan	Seni Grafis dan Cetakan	the list's 'SENI GRAFIKA, CETAKAN'; 'seni grafis' is the KBBI term
+division	770	daftar_disesuaikan	Fotografi, Seni Komputer, Film, dan Video	the list's 'FOTOGRAFI DAN FOTO'; DDC 23 adds computer art, film and video
+division	780	daftar	Musik	
+division	790	terjemahan	Olahraga, Permainan, dan Hiburan	the list's 'SENI REKREASI DAN PERTUNJUKAN' follows the older caption 'Recreational & performing arts'
+division	800	daftar_disesuaikan	Kesusastraan, Retorika, dan Kritik	DDC 23 adds rhetoric and criticism
+division	810	terjemahan	Kesusastraan Amerika dalam Bahasa Inggris	the list uses 810 for Indonesian literature, a local practice outside DDC 23 (Perpusnas classes Indonesian literature at 899.221)
+division	820	daftar	Kesusastraan Inggris dan Anglo-Saxon	
+division	830	daftar_disesuaikan	Kesusastraan Jerman dan Kesusastraan Serumpun	DDC 23 adds related literatures
+division	840	daftar_disesuaikan	Kesusastraan Prancis dan Kesusastraan Serumpun	DDC 23 adds related literatures
+division	850	daftar_disesuaikan	Kesusastraan Italia, Rumania, dan Kesusastraan Serumpun	DDC 23 adds Romanian and related literatures
+division	860	daftar_disesuaikan	Kesusastraan Spanyol, Portugis, dan Galisia	DDC 23 adds Galician
+division	870	daftar_disesuaikan	Kesusastraan Latin dan Italik	DDC 23 adds the Italic literatures
+division	880	daftar_disesuaikan	Kesusastraan Yunani Klasik dan Yunani Modern	DDC 23 'Classical & modern Greek literatures'
+division	890	daftar	Kesusastraan Bahasa-Bahasa Lain	
+division	900	daftar_disesuaikan	Sejarah	DDC 23 division 900 is 'History'; the list's 'GEOGRAFI UMUM DAN SEJARAH UMUM' follows an older edition
+division	910	daftar_disesuaikan	Geografi dan Perjalanan	the list's 'GEOGRAFI UMUM PERJALANAN' (a word is missing); DDC 23 'Geography & travel'
+division	920	daftar_disesuaikan	Biografi dan Silsilah	the list's 'BIOGRAFI UMUM, SILSILAH'; DDC 23 'Biography & genealogy'
+division	930	daftar_disesuaikan	Sejarah Dunia Purba (sampai sekitar Tahun 499)	DDC 23 adds the end date
+division	940	daftar	Sejarah Umum Eropa	
+division	950	daftar	Sejarah Umum Asia	
+division	960	daftar	Sejarah Umum Afrika	
+division	970	daftar	Sejarah Umum Amerika Utara	
+division	980	daftar	Sejarah Umum Amerika Selatan	
+division	990	daftar	Sejarah Umum Bagian Lain dari Bumi	
+section	000	terjemahan	Ilmu Komputer, Informasi, dan Karya Umum	not in the list; wording of class 000
+section	001	daftar	Ilmu Pengetahuan Umum	
+section	002	daftar	Buku	
+section	003	daftar	Sistem-Sistem	
+section	004	daftar	Pengolahan Data, Komputer	
+section	005	daftar_disesuaikan	Pemrograman Komputer, Program, dan Data	the list's 'Program Komputer'; DDC 23 adds programming and data
+section	006	daftar	Metode Komputer Khusus	
+section	007	daftar	(Belum digunakan)	
+section	008	daftar	(Belum digunakan)	
+section	009	daftar	(Belum digunakan)	
+section	010	terjemahan	Bibliografi	not in the list; wording of the list's division 010
+section	011	daftar_disesuaikan	Bibliografi dan Katalog	the list's 'Bibliografi Umum'; DDC 23 'Bibliographies and catalogs'
+section	012	daftar	Bibliografi Karya Perorangan	
+section	013	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Bibliografi kelompok pengarang khusus'
+section	014	daftar	Bibliografi Karya Anonim dan Pseudonim	
+section	015	daftar_disesuaikan	Bibliografi Karya dari Wilayah Tertentu	the list's 'Bibliografi karya-karya wilayah'; DDC 23 'Of works from specific places'
+section	016	daftar	Bibliografi Subjek	
+section	017	daftar	Katalog Subjek Umum	
+section	018	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Katalog Pengarang'
+section	019	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Katalog bentuk kamus'
+section	020	daftar	Perpustakaan dan Ilmu Informasi	
+section	021	daftar_disesuaikan	Hubungan Perpustakaan dan Arsip	DDC 23 adds archives
+section	022	daftar_disesuaikan	Pengelolaan Gedung dan Sarana Fisik	the list's 'Gedung perpustakaan'; DDC 23 'Administration of physical plant'
+section	023	daftar_disesuaikan	Manajemen Personalia	the list's 'Personalia perpustakaan'; DDC 23 'Personnel management'
+section	024	daftar	(Belum digunakan)	
+section	025	daftar_disesuaikan	Kegiatan Operasional Perpustakaan dan Arsip	the list's 'Pelayanan dan pengelolaan perpustakaan'; DDC 23 'Operations of libraries and archives'
+section	026	daftar_disesuaikan	Perpustakaan dan Arsip Bidang Khusus	DDC 23 adds archives and 'devoted to specific subjects'
+section	027	daftar_disesuaikan	Perpustakaan dan Arsip Umum	DDC 23 adds archives
+section	028	daftar_disesuaikan	Membaca dan Penggunaan Media Informasi Lain	DDC 23 adds other information media
+section	029	daftar	(Belum digunakan)	
+section	030	terjemahan	Karya Ensiklopedis Umum	not in the list
+section	031	terjemahan	Karya Ensiklopedis Umum dalam Bahasa Inggris Amerika	the list uses 031 for Indonesian, a local practice outside DDC 23
+section	032	daftar	Ensiklopedia dalam Bahasa Inggris	
+section	033	daftar_disesuaikan	Ensiklopedia dalam Bahasa Jermanik Lain	the list's 'bahasa Jerman'; in DDC 23 German itself is in 033 with the other Germanic languages
+section	034	daftar_disesuaikan	Ensiklopedia dalam Bahasa Prancis, Oksitan, dan Katalan	DDC 23 adds Occitan and Catalan
+section	035	daftar_disesuaikan	Ensiklopedia dalam Bahasa Italia, Rumania, dan Bahasa Serumpun	DDC 23 adds Romanian and related languages
+section	036	daftar_disesuaikan	Ensiklopedia dalam Bahasa Spanyol, Portugis, dan Galisia	DDC 23 adds Galician
+section	037	daftar	Ensiklopedia dalam Bahasa Slavia	
+section	038	daftar	Ensiklopedia dalam Bahasa Skandinavia	
+section	039	daftar	Ensiklopedia dalam Bahasa Lainnya	
+section	040	terjemahan	(Belum digunakan)	not in the list
+section	041	terjemahan	(Belum digunakan)	not in the list
+section	042	terjemahan	(Belum digunakan)	not in the list
+section	043	terjemahan	(Belum digunakan)	not in the list
+section	044	terjemahan	(Belum digunakan)	not in the list
+section	045	terjemahan	(Belum digunakan)	not in the list
+section	046	terjemahan	(Belum digunakan)	not in the list
+section	047	terjemahan	(Belum digunakan)	not in the list
+section	048	terjemahan	(Belum digunakan)	not in the list
+section	049	terjemahan	(Belum digunakan)	not in the list
+section	050	terjemahan	Terbitan Berseri Umum	not in the list; wording of the list's division 050
+section	051	terjemahan	Terbitan Berseri Umum dalam Bahasa Inggris Amerika	the list uses 051 for Indonesian, a local practice outside DDC 23
+section	052	daftar_disesuaikan	Terbitan Berseri Umum dalam Bahasa Inggris	the list prints only 'Dalam bahasa Inggris' under 050; the head noun is added so the caption stands alone
+section	053	daftar_disesuaikan	Terbitan Berseri dalam Bahasa Jermanik Lain	the list's 'Dalam bahasa Jerman'; DDC 23 'Serials in other Germanic languages'
+section	054	daftar_disesuaikan	Terbitan Berseri dalam Bahasa Prancis, Oksitan, dan Katalan	DDC 23 adds Occitan and Catalan; head noun added
+section	055	daftar_disesuaikan	Terbitan Berseri dalam Bahasa Italia, Rumania, dan Bahasa Serumpun	DDC 23 adds Romanian and related languages; head noun added
+section	056	daftar_disesuaikan	Terbitan Berseri dalam Bahasa Spanyol, Portugis, dan Galisia	DDC 23 adds Galician; head noun added
+section	057	daftar_disesuaikan	Terbitan Berseri Umum dalam Bahasa Slavia	head noun added
+section	058	daftar_disesuaikan	Terbitan Berseri dalam Bahasa Skandinavia	head noun added
+section	059	daftar_disesuaikan	Terbitan Berseri Umum dalam Bahasa Lain	head noun added
+section	060	terjemahan	Organisasi Umum dan Museologi	not in the list
+section	061	terjemahan	Organisasi Umum di Amerika Utara	the list uses 061 for Indonesia, a local practice outside DDC 23
+section	062	daftar_disesuaikan	Organisasi Umum di Kepulauan Britania	the list's 'di Inggris'; DDC 23 'in British Isles'; head noun added
+section	063	daftar_disesuaikan	Organisasi Umum di Jerman dan Eropa Tengah	DDC 23 adds Central Europe; head noun added
+section	064	daftar_disesuaikan	Organisasi Umum di Prancis dan Monako	DDC 23 adds Monaco; head noun added
+section	065	daftar_disesuaikan	Organisasi Umum di Italia	head noun added
+section	066	daftar_disesuaikan	Organisasi Umum di Spanyol	the list adds Portugal; DDC 23 'in Spain'; head noun added
+section	067	daftar_disesuaikan	Organisasi Umum di Rusia dan Eropa Timur	head noun added
+section	068	daftar_disesuaikan	Organisasi Umum di Wilayah Lain	the list's 'di lain-lain'; head noun added
+section	069	daftar	Museologi	
+section	070	terjemahan	Media Dokumenter, Pendidikan, dan Berita; Jurnalisme	not in the list
+section	071	terjemahan	Jurnalisme dan Surat Kabar di Amerika Utara	the list uses 071 for Indonesia, a local practice outside DDC 23
+section	072	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Kepulauan Britania	the list's 'di Inggris'; DDC 23 'in British Isles'; head noun added
+section	073	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Jerman	head noun added
+section	074	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Prancis dan Monako	DDC 23 adds Monaco; head noun added
+section	075	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Italia	head noun added
+section	076	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Spanyol	the list adds Portugal; DDC 23 'in Spain'; head noun added
+section	077	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Rusia	the list adds Eastern Europe; DDC 23 'in Russia'; head noun added
+section	078	daftar_disesuaikan	Jurnalisme dan Surat Kabar di Skandinavia	head noun added
+section	079	daftar_disesuaikan	Surat Kabar di Wilayah Lain	head noun added
+section	080	terjemahan	Kumpulan Karya Umum	not in the list; wording of the list's division 080
+section	081	terjemahan	Kumpulan Karya Umum dalam Bahasa Inggris Amerika	the list uses 081 for Indonesian, a local practice outside DDC 23
+section	082	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Inggris	the list prints only 'Bahasa Inggris' under 080; head noun added
+section	083	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Jermanik Lain	the list's 'Bahasa Jerman'; DDC 23 'in other Germanic languages'
+section	084	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Prancis, Oksitan, dan Katalan	DDC 23 adds Occitan and Catalan; head noun added
+section	085	daftar_disesuaikan	Kumpulan Karya dalam Bahasa Italia, Rumania, dan Bahasa Serumpun	DDC 23 adds Romanian and related languages; head noun added
+section	086	daftar_disesuaikan	Kumpulan Karya dalam Bahasa Spanyol, Portugis, dan Galisia	DDC 23 adds Galician; head noun added
+section	087	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Slavia	head noun added
+section	088	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Skandinavia	head noun added
+section	089	daftar_disesuaikan	Kumpulan Karya Umum dalam Bahasa Lain	head noun added
+section	090	terjemahan	Naskah-Naskah dan Buku-Buku Langka	not in the list; wording of the list's division 090
+section	091	daftar	Naskah-Naskah (Manuskrip)	
+section	092	daftar	Buku-Buku Blok	
+section	093	daftar	Inkunabula	
+section	094	daftar	Buku-Buku Tercetak	
+section	095	daftar	Buku-Buku Jilidan Khusus	
+section	096	daftar_disesuaikan	Buku dengan Ilustrasi dan Bahan Khusus	DDC 23 adds materials
+section	097	daftar	Buku-Buku Pemilik Khusus atau Asal Mula	
+section	098	daftar_disesuaikan	Karya Terlarang, Pemalsuan, dan Hoaks	the list's 'Buku-buku terlarang'; DDC 23 adds forgeries and hoaxes
+section	099	daftar	Buku-Buku Berformat Khusus	
+section	100	daftar_disesuaikan	Filsafat dan Psikologi	DDC 23 section 100 carries the class caption 'Philosophy & psychology'; the list has 'Filsafat'
+section	101	daftar	Teori Filsafat	
+section	102	daftar	Aneka Ragam Filsafat	
+section	103	daftar_disesuaikan	Kamus dan Ensiklopedia	DDC 23 'Dictionaries & encyclopedias'; the list adds concordances
+section	104	daftar	(Belum digunakan)	
+section	105	daftar_disesuaikan	Terbitan Berseri Filsafat	the list's 'Terbitan berseri (majalah)'; DDC 23 'Serial publications of philosophy'
+section	106	daftar_disesuaikan	Organisasi dan Manajemen	the list's 'Organisasi di bidang filsafat'; DDC 23 adds management
+section	107	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	108	daftar_disesuaikan	Kelompok Orang	the list's wording follows the older caption 'Treatment among groups of persons'; DDC 23 'Groups of people'
+section	109	daftar_disesuaikan	Sejarah dan Biografi Kolektif	the list's 'Sejarah filsafat'; DDC 23 adds collected biography
+section	110	terjemahan	Metafisika	not in the list; wording of the list's division 110
+section	111	daftar	Ontologi	
+section	112	daftar	(Belum digunakan)	
+section	113	daftar	Kosmologi	
+section	114	daftar	Ruang	
+section	115	daftar	Waktu	
+section	116	daftar	Perubahan	
+section	117	daftar	Struktur	
+section	118	daftar	Gaya dan Energi	
+section	119	daftar	Bilangan dan Kuantitas	
+section	120	terjemahan	Epistemologi, Kausalitas, dan Manusia	not in the list
+section	121	daftar_disesuaikan	Epistemologi (Teori Pengetahuan)	the list's 'Teori ilmu pengetahuan'; DDC 23 'Epistemology (Theory of knowledge)'
+section	122	daftar	Sebab Akibat	
+section	123	daftar_disesuaikan	Determinisme dan Indeterminisme	the list's 'Determinasi dan indeterminasi yang berkaitan'; DDC 23 'Determinism and indeterminism'
+section	124	daftar	Teleologi	
+section	125	daftar	(Belum digunakan)	
+section	126	daftar	Diri dan Kepribadian	
+section	127	daftar	Tidak Sadar dan Bawah Sadar	
+section	128	daftar	Manusia	
+section	129	daftar	Asal Mula dan Nasib Jiwa Orang	
+section	130	terjemahan	Parapsikologi dan Okultisme	not in the list
+section	131	daftar_disesuaikan	Metode Parapsikologi dan Okultisme	the list's 'Metode okultus untuk memperoleh sukses' follows an older edition
+section	132	daftar	(Belum digunakan)	
+section	133	daftar_disesuaikan	Topik Khusus Parapsikologi dan Okultisme	DDC 23 'Specific topics in parapsychology & occultism'
+section	134	daftar	(Belum digunakan)	
+section	135	daftar	Mimpi dan Misteri	
+section	136	daftar	(Belum digunakan)	
+section	137	daftar_disesuaikan	Grafologi Peramalan	the list's 'Grafologi kedewaan'; DDC 23 'Divinatory graphology'
+section	138	daftar	Fisiognomi	
+section	139	daftar	Frenologi	
+section	140	terjemahan	Aliran-Aliran Filsafat Khusus	not in the list; wording of the list's division 140
+section	141	daftar_disesuaikan	Idealisme dan Sistem yang Berkaitan	DDC 23 adds related systems
+section	142	daftar	Filsafat Kritis	
+section	143	daftar	Intuisionisme dan Bergsonisme	
+section	144	daftar_disesuaikan	Humanisme dan Sistem yang Berkaitan	the list's 'Humanisme dan yang berkaitan'; 'sistem' added as in DDC 23
+section	145	daftar	Sensasionalisme	
+section	146	daftar_disesuaikan	Naturalisme dan Sistem yang Berkaitan	the list's 'Naturalisme dan yang berkaitan'; 'sistem' added as in DDC 23
+section	147	daftar_disesuaikan	Panteisme dan Sistem yang Berkaitan	the list's 'Panteisme dan system-sistem'; DDC 23 'Pantheism and related systems'
+section	148	daftar	Liberalisme, Eklektisisme, Tradisionalisme	
+section	149	daftar_disesuaikan	Sistem dan Doktrin Filsafat Lain	the list's 'Lain-lain system filsafat'; DDC 23 adds doctrines
+section	150	terjemahan	Psikologi	not in the list; wording of the list's division 150
+section	151	daftar	(Belum digunakan)	
+section	152	daftar_disesuaikan	Persepsi, Gerakan, Emosi, dan Dorongan	DDC 23 adds drives
+section	153	daftar_disesuaikan	Proses Mental Sadar dan Inteligensi	DDC 23 'Conscious mental processes & intelligence'
+section	154	daftar	Bawah Sadar dan Keadaan yang Berubah	
+section	155	daftar	Psikologi Diferensial dan Perkembangan	
+section	156	daftar	Psikologi Perbandingan	
+section	157	daftar	(Belum digunakan)	
+section	158	daftar	Psikologi Terapan	
+section	159	daftar	(Belum digunakan)	
+section	160	terjemahan	Logika Filsafat	not in the list
+section	161	daftar	Induksi	
+section	162	daftar	Deduksi	
+section	163	daftar	(Belum digunakan)	
+section	164	daftar	(Belum digunakan)	
+section	165	daftar	Kekeliruan dan Sumber Kesalahan	
+section	166	daftar	Silogisme	
+section	167	daftar	Hipotesis	
+section	168	daftar	Argumen dan Persuasi	
+section	169	daftar	Analogi	
+section	170	terjemahan	Etika (Filsafat Moral)	not in the list; wording of the list's division 170
+section	171	daftar_disesuaikan	Sistem Etika	the list's 'Sistem dan doktrin'; DDC 23 'Ethical systems'
+section	172	daftar	Etika Politik	
+section	173	daftar	Etika Hubungan Keluarga	
+section	174	daftar_disesuaikan	Etika Profesi	the list's 'Etika ekonomi dan professional'; DDC 23 'Occupational ethics'
+section	175	daftar_disesuaikan	Etika Rekreasi dan Waktu Luang	DDC 23 adds leisure
+section	176	daftar_disesuaikan	Etika Seks dan Reproduksi	DDC 23 adds reproduction
+section	177	daftar	Etika Hubungan Sosial	
+section	178	daftar	Etika Konsumsi	
+section	179	daftar	Lain-Lain Norma Etik	
+section	180	terjemahan	Filsafat Kuno, Abad Pertengahan, Filsafat Timur	not in the list; wording of the list's division 180
+section	181	daftar	Filsafat Timur	
+section	182	daftar	Filsafat Yunani sebelum Sokrates	
+section	183	daftar_disesuaikan	Filsafat Sofis, Sokrates, dan yang Berkaitan	DDC 23 'Sophistic, Socratic, related philosophies'
+section	184	daftar_disesuaikan	Filsafat Plato	DDC 23 'Platonic philosophy'; the list has 'Plato'
+section	185	daftar_disesuaikan	Filsafat Aristoteles	DDC 23 'Aristotelian philosophy'; the list has 'Aristoteles'
+section	186	daftar_disesuaikan	Filsafat Skeptis dan Neoplatonisme	DDC 23 'Skeptic and Neoplatonic philosophies'
+section	187	daftar_disesuaikan	Filsafat Epikuros	DDC 23 'Epicurean philosophy'; the list has 'Epikuria'
+section	188	daftar_disesuaikan	Filsafat Stoik	DDC 23 'Stoic philosophy'; the list has 'Stoik'
+section	189	daftar_disesuaikan	Filsafat Barat Abad Pertengahan	the list's 'Filsafat Barat dan abad pertengahan' (spurious 'dan'); DDC 23 'Medieval western philosophy'
+section	190	terjemahan	Filsafat Barat Modern	not in the list; wording of the list's division 190
+section	191	daftar	Filsafat Amerika Serikat dan Kanada	
+section	192	daftar_disesuaikan	Filsafat Kepulauan Britania	the list's 'Filsafat Inggris'; DDC 23 'Philosophy of British Isles'
+section	193	daftar	Filsafat Jerman dan Austria	
+section	194	daftar	Filsafat Prancis	
+section	195	daftar	Filsafat Italia	
+section	196	daftar	Filsafat Spanyol dan Portugal	
+section	197	daftar	Filsafat Rusia	
+section	198	daftar_disesuaikan	Filsafat Skandinavia dan Finlandia	DDC 23 adds Finland
+section	199	daftar	Filsafat Lain-Lain Wilayah	
+section	200	terjemahan	Agama	not in the list
+section	201	terjemahan	Mitologi Agama dan Teologi Sosial	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	202	terjemahan	Doktrin	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	203	terjemahan	Ibadah Umum dan Praktik Lain	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	204	terjemahan	Pengalaman, Kehidupan, dan Praktik Keagamaan	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	205	terjemahan	Etika Agama	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	206	terjemahan	Pemimpin dan Organisasi	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	207	terjemahan	Misi dan Pendidikan Agama	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	208	terjemahan	Sumber Ajaran	the list's 201-209 are Christianity numbers of editions before DDC 22; DDC 23 'Sources'
+section	209	terjemahan	Sekte dan Gerakan Pembaruan	the list's 201-209 are Christianity numbers of editions before DDC 22
+section	210	terjemahan	Filsafat dan Teori Agama	not in the list
+section	211	daftar	Konsep tentang Tuhan	
+section	212	daftar_disesuaikan	Eksistensi, Pengenalan, dan Sifat Tuhan	DDC 23 adds knowability
+section	213	daftar_disesuaikan	Penciptaan	the list's 'Ciptaan' (the thing created); DDC 23 'Creation' (the act)
+section	214	daftar	Teodisi	
+section	215	daftar	Sains dan Agama	
+section	216	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Baik dan Jahat'
+section	217	daftar	(Belum digunakan)	
+section	218	daftar	Manusia	
+section	219	daftar	(Belum digunakan)	
+section	220	terjemahan	Alkitab	not in the list; wording of the list's division 220
+section	221	daftar_disesuaikan	Perjanjian Lama (Tanakh)	DDC 23 adds 'Tanakh'
+section	222	daftar	Buku Sejarah dari Perjanjian Lama	
+section	223	daftar	Buku Puisi dari Perjanjian Lama	
+section	224	daftar	Buku Nabi dari Perjanjian Lama	
+section	225	daftar	Perjanjian Baru	
+section	226	daftar_disesuaikan	Injil dan Kisah Para Rasul	the list's 'Kisah para rasul'; DDC 23 adds the Gospels
+section	227	daftar	Surat-Surat Rasul	
+section	228	daftar	Wahyu	
+section	229	daftar_disesuaikan	Kitab Apokrifa dan Pseudepigrafa	the list's 'Buku apokrif'; DDC 23 adds pseudepigrapha
+section	230	terjemahan	Agama Kristen	not in the list
+section	231	daftar	Allah	
+section	232	daftar_disesuaikan	Yesus Kristus dan Keluarganya	DDC 23 adds his family
+section	233	daftar	Manusia	
+section	234	daftar_disesuaikan	Keselamatan dan Anugerah	the list's 'Penyelamatan Manusia'; DDC 23 'Salvation and grace'
+section	235	daftar	Makhluk-Makhluk Spiritual	
+section	236	daftar	Eskatologi	
+section	237	daftar	(Belum digunakan)	
+section	238	daftar_disesuaikan	Pengakuan Iman dan Katekismus	the list's 'Pengakuan dan Katekismus'; 'iman' added for 'creeds'
+section	239	daftar	Apologetika dan Polemik	
+section	240	terjemahan	Teologi Moral dan Kebaktian Kristen	not in the list as a section; cf. the list's division 240 'MORAL KRISTEN & TEOLOGI KEBAKTIAN'
+section	241	daftar_disesuaikan	Etika Kristen	the list's 'Teologi Moral'; DDC 23 'Christian ethics'
+section	242	daftar	Bacaan-Bacaan untuk Ibadah	
+section	243	daftar_disesuaikan	Tulisan Penginjilan untuk Perorangan	the list's 'Penginjilan untuk pribadi dan keluarga'; DDC 23 'Evangelistic writings for individuals'
+section	244	daftar	(Belum digunakan)	
+section	245	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Teks-teks dari Himme'
+section	246	daftar_disesuaikan	Penggunaan Seni dalam Agama Kristen	the list's 'Kesenian dalam Kristiani'; DDC 23 'Use of art in Christianity'
+section	247	daftar_disesuaikan	Perabotan Gereja dan Benda yang Berkaitan	DDC 23 adds related articles
+section	248	daftar	Pengalaman, Praktik dan Hidup Kristiani	
+section	249	daftar	Ketaatan Kristen dalam Kehidupan Keluarga	
+section	250	terjemahan	Gereja Kristen Setempat dan Ordo Keagamaan	not in the list as a section; cf. the list's division 250
+section	251	daftar	Khotbah (Homiletika)	
+section	252	daftar	Naskah-Naskah Khotbah	
+section	253	daftar_disesuaikan	Karya Pastoral (Teologi Pastoral)	DDC 23 'Pastoral work (Pastoral theology)'
+section	254	daftar_disesuaikan	Administrasi Gereja Setempat	the list's 'Pengurusan & Administrasi Jemaah'; DDC 23 'Local church administration'
+section	255	daftar	Kongregasi dan Ordo Keagamaan	
+section	256	daftar	(Belum digunakan)	
+section	257	daftar	(Belum digunakan)	
+section	258	daftar	(Belum digunakan)	
+section	259	terjemahan	Pelayanan Pastoral bagi Keluarga dan Kelompok Orang	the list's 'Kegiatan parokial' follows an older edition
+section	260	terjemahan	Teologi Sosial dan Gerejawi Kristen	not in the list as a section; cf. the list's division 260 'TEOLOGI SOSIAL KRISTEN'
+section	261	daftar_disesuaikan	Teologi Sosial dan Hubungan Antaragama	DDC 23 adds interreligious relations
+section	262	daftar	Eklesiologi	
+section	263	daftar	Waktu dan Tempat untuk Menjalankan Ibadah	
+section	264	daftar	Ibadah Umum	
+section	265	daftar	Sakramen, Lain-Lain Tata Ibadah	
+section	266	daftar	Misi Kristiani	
+section	267	daftar_disesuaikan	Perkumpulan untuk Pelayanan Keagamaan	the list's 'Perkumpulan-perkumpulan'; DDC 23 'Associations for religious work'
+section	268	daftar	Latihan dan Pengajaran Agama	
+section	269	daftar	Penyegaran Rohani	
+section	270	terjemahan	Sejarah, Kajian Geografis, dan Biografi	not in the list
+section	271	daftar_disesuaikan	Ordo Keagamaan dalam Sejarah Gereja	the list's 'Kongregasi dan orde keagamaan'; DDC 23 'Religious orders in church history'
+section	272	daftar_disesuaikan	Penganiayaan dalam Sejarah Gereja	DDC 23 'Persecutions in general church history'
+section	273	daftar_disesuaikan	Kontroversi Doktrin dan Bidat	the list's 'Bidah-bidah dalam sejarah gereja'; DDC 23 adds doctrinal controversies; 'bidat' is the KBBI term for a heresy
+section	274	daftar	Sejarah Gereja di Eropa	
+section	275	daftar	Sejarah Gereja di Asia	
+section	276	daftar	Sejarah Gereja di Afrika	
+section	277	daftar	Sejarah Gereja di Amerika Utara	
+section	278	daftar	Sejarah Gereja di Amerika Selatan	
+section	279	daftar	Sejarah Gereja di Wilayah Lain	
+section	280	terjemahan	Denominasi dan Sekte Gereja Kristen	not in the list as a section; cf. the list's division 280 'DENOMINASI DAN SEKTE-SEKTE'
+section	281	daftar	Gereja Purba dan Timur	
+section	282	daftar	Gereja Roma Katolik	
+section	283	daftar	Gereja Anglikan	
+section	284	daftar	Gereja Protestan Asal Kontinental	
+section	285	daftar_disesuaikan	Gereja Presbiterian, Reformasi, dan Kongregasional	the list's 'Gereja Prebiterian'; DDC 23 adds Reformed and Congregational
+section	286	daftar_disesuaikan	Gereja Baptis, Restorasi, dan Advent	DDC 23 adds Restoration and Adventist
+section	287	daftar_disesuaikan	Gereja Metodis dan Gereja yang Berkaitan	DDC 23 adds related churches
+section	288	daftar	(Belum digunakan)	
+section	289	daftar	Lain-Lain Denominasi dan Sekte	
+section	290	terjemahan	Agama-Agama Lain	not in the list
+section	291	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Perbandingan Agama'
+section	292	daftar	Agama Yunani dan Romawi Kuno	
+section	293	daftar	Agama Jermanik	
+section	294	daftar	Agama-Agama Asal India	
+section	295	daftar	Zoroastrianisme	
+section	296	daftar	Agama Yahudi	
+section	297	terjemahan	Islam, Babisme, dan Bahai	the list leaves 297 unused because it classes Islam in its own expansion 2X0-2X9 (perluasan_islam)
+section	298	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints '(Belum Digunakan)'
+section	299	daftar_disesuaikan	Agama Lain yang Tidak Disebut di Tempat Lain	the list's 'Lain-lain'; DDC 23 'Religions not provided for elsewhere'
+section	300	terjemahan	Ilmu-Ilmu Sosial	not in the list; wording of the list's class 300
+section	301	daftar	Sosiologi dan Antropologi	
+section	302	daftar	Interaksi Sosial	
+section	303	daftar	Proses-Proses Sosial	
+section	304	daftar	Faktor-Faktor yang Memengaruhi Tingkah Laku Sosial	
+section	305	daftar	Kelompok-Kelompok Sosial	
+section	306	daftar	Kebudayaan dan Lembaga-Lembaga	
+section	307	daftar	Masyarakat, Persekutuan Hidup	
+section	308	daftar	(Belum digunakan)	
+section	309	daftar	(Belum digunakan)	
+section	310	terjemahan	Kumpulan Statistik Umum	not in the list
+section	311	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Teori & Konsep Statistik'
+section	312	daftar	(Belum digunakan)	
+section	313	daftar	(Belum digunakan)	
+section	314	daftar	Statistik Umum Eropa	
+section	315	daftar	Statistik Umum Asia	
+section	316	daftar	Statistik Umum Afrika	
+section	317	daftar_disesuaikan	Statistik Umum Amerika Utara	the list's 'Statistik umum Amerika'; DDC 23 'of North America'
+section	318	daftar	Statistik Umum Amerika Selatan	
+section	319	daftar	Statistik Umum Lain-Lain Wilayah	
+section	320	terjemahan	Ilmu Politik (Politik dan Pemerintahan)	not in the list
+section	321	daftar	Sistem-Sistem Pemerintahan dan Negara	
+section	322	daftar	Hubungan Negara dengan Kelompok Terorganisasi	
+section	323	daftar	Hak-Hak Sipil dan Politik	
+section	324	daftar	Proses-Proses Politik	
+section	325	daftar_disesuaikan	Migrasi Internasional dan Kolonisasi	DDC 23 adds colonization
+section	326	daftar	Perbudakan dan Emansipasi Perbudakan	
+section	327	daftar	Hubungan Internasional	
+section	328	daftar	Proses-Proses Legislatif	
+section	329	daftar	(Belum digunakan)	
+section	330	terjemahan	Ilmu Ekonomi	not in the list; wording of the list's division 330
+section	331	daftar	Ekonomi Perburuhan	
+section	332	daftar	Ekonomi Keuangan	
+section	333	daftar_disesuaikan	Ekonomi Tanah dan Energi	DDC 23 adds energy
+section	334	daftar	Koperasi	
+section	335	daftar_disesuaikan	Sosialisme dan Sistem yang Berkaitan	DDC 23 adds related systems
+section	336	daftar	Keuangan Negara	
+section	337	daftar	Ekonomi Internasional	
+section	338	daftar	Produksi dan Industri	
+section	339	daftar_disesuaikan	Makroekonomi dan Topik yang Berkaitan	DDC 23 adds related topics
+section	340	terjemahan	Ilmu Hukum	not in the list; wording of the list's division 340
+section	341	daftar	Hukum Internasional	
+section	342	daftar_disesuaikan	Hukum Tata Negara dan Hukum Administrasi Negara	DDC 23 adds administrative law
+section	343	terjemahan	Hukum Militer, Pajak, Perdagangan, dan Industri	the list's 'Aneka ragam hokum public' follows an older edition
+section	344	daftar_disesuaikan	Hukum Perburuhan, Sosial, Pendidikan, dan Kebudayaan	the list's 'Hukum social'; DDC 23 'Labor, social, education & cultural law'
+section	345	daftar	Hukum Pidana	
+section	346	daftar	Hukum Perdata	
+section	347	daftar_disesuaikan	Hukum Acara dan Pengadilan	the list's 'Hukum acara perdata dan pengadilan'; DDC 23 'Procedure and courts' (not only civil)
+section	348	daftar	Undang-Undang, Peraturan-Peraturan, Perkara-Perkara	
+section	349	daftar_disesuaikan	Hukum Yurisdiksi dan Wilayah Tertentu	the list's 'Hukum Negara bangsa tertentu'; DDC 23 'Law of specific jurisdictions & areas'
+section	350	terjemahan	Administrasi Negara dan Ilmu Kemiliteran	not in the list
+section	351	terjemahan	Administrasi Negara	the list's 'Pemerintah pusat' follows the older caption 'Central governments'
+section	352	terjemahan	Aspek Umum Administrasi Negara	the list prints this line as 351 'Pemerintah local' (older edition: local governments)
+section	353	terjemahan	Bidang Khusus Administrasi Negara	the list prints this line as 351 'Pemerintah pusat Indonesia' (local adaptation of an older edition)
+section	354	terjemahan	Administrasi Ekonomi dan Lingkungan Hidup	the list prints this line as 351 'Organisasi internasional' (older edition)
+section	355	daftar	Ilmu Kemiliteran	
+section	356	daftar_disesuaikan	Infanteri dan Peperangan Darat	the list's 'Infanteri' (printed as 351); DDC 23 'Foot forces & warfare'
+section	357	daftar_disesuaikan	Kavaleri dan Peperangan Berkuda	the list's 'Kavaleri' (printed as 351); DDC 23 'Mounted forces & warfare'
+section	358	daftar_disesuaikan	Angkatan Udara dan Pasukan Khusus Lain	the list's 'Pasukan berlapis baja, Zeni angkatan darat, pasukan udara' (printed as 351); DDC 23 'Air & other specialized forces'
+section	359	daftar_disesuaikan	Angkatan Laut dan Peperangan Laut	the list's 'Angkatan laut' (printed as 351); DDC 23 adds warfare
+section	360	terjemahan	Masalah Sosial dan Layanan Sosial; Asosiasi	not in the list
+section	361	daftar_disesuaikan	Masalah Sosial dan Layanan Sosial	the list's 'Kesejahteraan social'; DDC 23 'Social problems and services'
+section	362	daftar_disesuaikan	Masalah Sosial dan Layanan Sosial bagi Kelompok	the list's caption carries an older instruction ('masukan kepolisian negara disini'); DDC 23 'Social problems and services to groups'
+section	363	daftar_disesuaikan	Masalah Sosial dan Layanan Sosial Lain	the list's 'Lain-lain masalah social'; DDC 23 adds services
+section	364	daftar	Kriminologi	
+section	365	daftar	Penjara (Lembaga Pemasyarakatan)	
+section	366	daftar_disesuaikan	Perkumpulan dan Perhimpunan Rahasia	the list's 'Asosiasi (perkumpulan)'; DDC 23 'Secret associations and societies'
+section	367	daftar	Klub-Klub Umum	
+section	368	daftar	Asuransi	
+section	369	daftar	Aneka Ragam Asosiasi	
+section	370	terjemahan	Pendidikan	not in the list; wording of the list's division 370
+section	371	daftar_disesuaikan	Sekolah dan Kegiatannya; Pendidikan Khusus	the list's 'Manajemen sekolah, pendidikan khusus'; DDC 23 'Schools and their activities; special education'
+section	372	daftar	Pendidikan Dasar	
+section	373	daftar_disesuaikan	Pendidikan Menengah	the list's 'Pendidikan lanjutan' is the older Indonesian term; 'pendidikan menengah' is the current one (UU 20/2003)
+section	374	daftar	Pendidikan Orang Dewasa	
+section	375	daftar	Kurikulum	
+section	376	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Pendidikan kaum wanita'
+section	377	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Sekolah dan agama'
+section	378	daftar	Pendidikan Tinggi	
+section	379	daftar_disesuaikan	Kebijakan Publik dalam Pendidikan	the list's 'Pendidikan dan Negara'; DDC 23 'Public policy issues in education'
+section	380	terjemahan	Perdagangan, Komunikasi, Pengangkutan	not in the list; wording of the list's division 380
+section	381	daftar_disesuaikan	Perdagangan	the list's 'Perdagangan dalam negeri'; DDC 23 'Commerce (Trade)'
+section	382	daftar	Perdagangan Luar Negeri	
+section	383	daftar	Komunikasi Pos	
+section	384	daftar_disesuaikan	Komunikasi	the list's 'Lain-lain system komunikasi, telekomunikasi'; DDC 23 'Communications'
+section	385	daftar	Pengangkutan dengan Kereta Api	
+section	386	daftar	Pelayaran Pedalaman dan Feri	
+section	387	daftar	Pengangkutan Laut, Udara, Ruang Angkasa	
+section	388	daftar_disesuaikan	Pengangkutan	the list's 'Pengangkutan jalan raya'; DDC 23 'Transportation' (ground transportation)
+section	389	daftar	Metrologi dan Standardisasi	
+section	390	terjemahan	Adat Istiadat, Etiket, dan Folklor	not in the list
+section	391	daftar	Pakaian (Kostum), Perhiasan Diri	
+section	392	daftar_disesuaikan	Kebiasaan yang Berhubungan dengan Siklus Hidup dan Kehidupan Rumah Tangga	DDC 23 'Customs of life cycle and domestic life'
+section	393	daftar	Kebiasaan yang Berhubungan dengan Kematian	
+section	394	daftar	Kebiasaan-Kebiasaan Umum	
+section	395	daftar	Etiket (Sopan Santun)	
+section	396	daftar	(Belum digunakan)	
+section	397	daftar	(Belum digunakan)	
+section	398	daftar	Folklor	
+section	399	daftar	Kebiasaan dalam Perang dan Diplomasi	
+section	400	terjemahan	Bahasa	not in the list
+section	401	terjemahan	Filsafat dan Teori; Bahasa Internasional	the list's 401-409 follow an older edition
+section	402	terjemahan	Aneka Ragam	the list's 401-409 follow an older edition
+section	403	daftar_disesuaikan	Kamus dan Ensiklopedia	the list's 'Kamus'; DDC 23 'Dictionaries & encyclopedias'
+section	404	terjemahan	Topik Khusus Bahasa	the list's 401-409 follow an older edition
+section	405	terjemahan	Terbitan Berseri	the list's 401-409 follow an older edition
+section	406	terjemahan	Organisasi dan Manajemen	the list leaves 406 unused (older edition)
+section	407	terjemahan	Pendidikan, Penelitian, dan Topik yang Berkaitan	the list's 401-409 follow an older edition
+section	408	terjemahan	Kelompok Orang	the list's 401-409 follow an older edition
+section	409	terjemahan	Kajian Geografis dan Biografi	the list's 401-409 follow an older edition
+section	410	terjemahan	Linguistik	not in the list
+section	411	terjemahan	Sistem Tulisan	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	412	terjemahan	Etimologi	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	413	terjemahan	Kamus	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	414	terjemahan	Fonologi dan Fonetik	the list leaves 414 unused (Indonesian at 410)
+section	415	terjemahan	Tata Bahasa	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	416	daftar	(Belum digunakan)	
+section	417	terjemahan	Dialektologi dan Linguistik Historis	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	418	terjemahan	Linguistik Terapan	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	419	terjemahan	Bahasa Isyarat	the list's 411-419 are Bahasa Indonesia, a local practice outside DDC 23
+section	420	terjemahan	Bahasa Inggris dan Inggris Kuno (Anglo-Saxon)	not in the list
+section	421	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	422	daftar	Etimologi Bahasa Inggris	
+section	423	daftar	Kamus Bahasa Inggris	
+section	424	daftar	(Belum digunakan)	
+section	425	daftar	Tata Bahasa Inggris	
+section	426	daftar	(Belum digunakan)	
+section	427	daftar	Bahasa Inggris Bukan Standar	
+section	428	daftar	Pemakaian Bahasa Inggris Baku	
+section	429	daftar	Bahasa Inggris Kuno (Anglo-Saxon)	
+section	430	terjemahan	Bahasa Jerman dan Bahasa Serumpun	not in the list
+section	431	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	432	daftar	Etimologi Bahasa Jerman	
+section	433	daftar	Kamus Bahasa Jerman	
+section	434	daftar	(Belum digunakan)	
+section	435	daftar	Tata Bahasa Jerman	
+section	436	daftar	(Belum digunakan)	
+section	437	daftar	Bahasa Jerman Bukan Standar	
+section	438	daftar	Pemakaian Bahasa Jerman Baku	
+section	439	daftar_disesuaikan	Bahasa Jermanik Lain	the list's 'Lain-lain bahasa Teutonik'; 'Jermanik' is the current term
+section	440	terjemahan	Bahasa Prancis dan Bahasa Roman Serumpun	not in the list
+section	441	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	442	daftar	Etimologi Bahasa Prancis	
+section	443	daftar	Kamus Bahasa Prancis	
+section	444	daftar	(Belum digunakan)	
+section	445	daftar	Tata Bahasa Prancis	
+section	446	daftar	(Belum digunakan)	
+section	447	daftar	Bahasa Prancis Bukan Standar	
+section	448	daftar_disesuaikan	Pemakaian Bahasa Prancis Baku	the list omits 'baku' (standard), which DDC 23 and the list's other x8 numbers have
+section	449	daftar_disesuaikan	Bahasa Oksitan, Katalan, dan Franko-Provensal	the list's 'Bahasa Provensal dan Catalan'; DDC 23 'Occitan, Catalan, Franco-Provençal'
+section	450	terjemahan	Bahasa Italia, Rumania, dan Bahasa Serumpun	not in the list
+section	451	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	452	daftar	Etimologi Bahasa Italia	
+section	453	daftar	Kamus Bahasa Italia	
+section	454	daftar	(Belum digunakan)	
+section	455	daftar	Tata Bahasa Italia	
+section	456	daftar	(Belum digunakan)	
+section	457	daftar	Bahasa Italia Bukan Standar	
+section	458	daftar	Pemakaian Bahasa Italia Baku	
+section	459	terjemahan	Bahasa Rumania, Retoroman, Sardinia, dan Korsika	the list's 'Bahasa Romawi' does not name these languages
+section	460	terjemahan	Bahasa Spanyol, Portugis, dan Galisia	not in the list
+section	461	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	462	daftar	Etimologi Bahasa Spanyol	
+section	463	daftar	Kamus Bahasa Spanyol	
+section	464	daftar	(Belum digunakan)	
+section	465	daftar	Tata Bahasa Spanyol	
+section	466	daftar	(Belum digunakan)	
+section	467	daftar	Bahasa Spanyol Bukan Standar	
+section	468	daftar	Pemakaian Bahasa Spanyol Baku	
+section	469	daftar	Bahasa Portugis	
+section	470	terjemahan	Bahasa Latin dan Bahasa Italik Serumpun	not in the list
+section	471	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	472	daftar	Etimologi Bahasa Latin Klasik	
+section	473	daftar	Kamus Bahasa Latin Klasik	
+section	474	daftar	(Belum digunakan)	
+section	475	daftar	Tata Bahasa Latin Klasik	
+section	476	daftar	(Belum digunakan)	
+section	477	daftar_disesuaikan	Bahasa Latin Lama, Pascaklasik, dan Vulgar	the list's 'Bahasa Latin Lama'; DDC 23 adds postclassical and Vulgar Latin
+section	478	daftar	Pemakaian Bahasa Latin Klasik	
+section	479	daftar_disesuaikan	Bahasa Italik Lain	the list's 'Lain-lain bahasa Italia' (Italia for Italic); DDC 23 'Other Italic languages'
+section	480	terjemahan	Bahasa Yunani Klasik; Bahasa Helenik	not in the list
+section	481	daftar_disesuaikan	Sistem Tulisan, Fonologi, dan Fonetik	DDC 23 adds phonetics
+section	482	daftar_disesuaikan	Etimologi Bahasa Yunani Klasik	DDC 23 'Etymology of classical Greek'
+section	483	daftar	Kamus Bahasa Yunani Klasik	
+section	484	daftar	(Belum digunakan)	
+section	485	daftar	Tata Bahasa Yunani Klasik	
+section	486	daftar	(Belum digunakan)	
+section	487	daftar	Bahasa Yunani sebelum dan sesudah Klasik	
+section	488	daftar	Pemakaian Bahasa Yunani Klasik	
+section	489	daftar	Lain-Lain Bahasa Helenik	
+section	490	terjemahan	Bahasa-Bahasa Lain	not in the list; wording of the list's division 490
+section	491	daftar_disesuaikan	Bahasa Indo-Eropa Timur dan Bahasa Kelt	DDC 23 adds the Celtic languages
+section	492	daftar	Bahasa-Bahasa Afro-Asia	
+section	493	terjemahan	Bahasa Afro-Asia Non-Semit	the list's 'Bahasa Hamitis dan Chad' follows an older edition
+section	494	daftar_disesuaikan	Bahasa Altai, Ural, Hiperborea, dan Dravida	the list's 'Bahasa-bahasa Ural Altaik'; DDC 23 adds Hyperborean and Dravidian
+section	495	daftar	Bahasa-Bahasa Asia Timur dan Asia Tenggara	
+section	496	daftar	Bahasa-Bahasa Afrika	
+section	497	daftar	Bahasa-Bahasa Pribumi Amerika Utara	
+section	498	daftar	Bahasa-Bahasa Pribumi Amerika Selatan	
+section	499	daftar_disesuaikan	Bahasa Austronesia dan Bahasa Lain	DDC 23 names Austronesian (Indonesian is 499.221)
+section	500	terjemahan	Ilmu Pengetahuan Alam dan Matematika	not in the list
+section	501	daftar	Filsafat dan Teori	
+section	502	daftar	Aneka Ragam	
+section	503	daftar	Kamus dan Ensiklopedia	
+section	504	daftar	(Belum digunakan)	
+section	505	daftar	Terbitan Berseri	
+section	506	daftar	Organisasi dan Manajemen	
+section	507	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	508	daftar	Sejarah Alamiah	
+section	509	daftar_disesuaikan	Sejarah, Kajian Geografis, dan Biografi	the list's 'Pengolahan histories, wilayah, perorangan'; DDC 23 'History, geographic treatment, biography'
+section	510	terjemahan	Matematika	not in the list; wording of the list's division 510
+section	511	daftar_disesuaikan	Prinsip Umum Matematika	the list's 'Prinsip-prinsip umum'; 'matematika' added so the caption stands alone
+section	512	daftar	Aljabar	
+section	513	daftar	Ilmu Hitung	
+section	514	daftar	Topologi	
+section	515	daftar	Analisis	
+section	516	daftar	Ilmu Ukur	
+section	517	daftar	(Belum digunakan)	
+section	518	terjemahan	Analisis Numerik	the list leaves 518 unused (older edition)
+section	519	daftar	Probabilitas dan Matematika Terapan	
+section	520	terjemahan	Astronomi dan Ilmu yang Berkaitan	not in the list
+section	521	daftar	Mekanika Angkasa	
+section	522	daftar	Teknik, Perlengkapan, Bahan-Bahan	
+section	523	daftar	Benda-Benda Angkasa Khusus dan Fenomena	
+section	524	daftar	(Belum digunakan)	
+section	525	daftar	Bumi (Geografi Astronomi)	
+section	526	daftar	Geografi Matematis	
+section	527	daftar	Navigasi Angkasa	
+section	528	daftar	Almanak Nautika (Efemerida)	
+section	529	daftar	Kronologi (Waktu)	
+section	530	terjemahan	Fisika	not in the list; wording of the list's division 530
+section	531	daftar_disesuaikan	Mekanika Klasik	DDC 23 'Classical mechanics'
+section	532	daftar_disesuaikan	Mekanika Fluida	the list's 'Mekanika zat cair' (liquids only); DDC 23 'Fluid mechanics'
+section	533	daftar_disesuaikan	Pneumatika (Mekanika Gas)	DDC 23 'Pneumatics (Gas mechanics)'
+section	534	daftar_disesuaikan	Bunyi dan Getaran yang Berkaitan	DDC 23 adds related vibrations
+section	535	daftar_disesuaikan	Cahaya dan Radiasi yang Berkaitan	the list's 'Optika (Cahaya)'; DDC 23 'Light and related radiation'
+section	536	daftar	Panas	
+section	537	daftar	Kelistrikan dan Elektronika	
+section	538	daftar	Magnetisme	
+section	539	daftar	Fisika Modern	
+section	540	terjemahan	Kimia dan Ilmu yang Berkaitan	not in the list
+section	541	daftar_disesuaikan	Kimia Fisik	the list adds 'dan teoritis'; DDC 23 'Physical chemistry'
+section	542	daftar	Teknik, Perlengkapan, Bahan-Bahan	
+section	543	daftar	Kimia Analitis	
+section	544	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Analisis Kualitatif'
+section	545	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Analisis kuantitatif'
+section	546	daftar	Kimia Anorganik	
+section	547	daftar	Kimia Organik	
+section	548	daftar	Kristalografi	
+section	549	daftar	Mineralogi	
+section	550	terjemahan	Ilmu Kebumian	not in the list
+section	551	daftar	Geologi, Meteorologi, Hidrologi	
+section	552	daftar	Petrologi	
+section	553	daftar	Geologi Ekonomis	
+section	554	daftar_disesuaikan	Ilmu Kebumian Eropa	the list's 'Geologi Eropa'; DDC 23 'Earth sciences of Europe'
+section	555	daftar_disesuaikan	Ilmu Kebumian Asia	the list's 'Geologi Asia'; DDC 23 'Earth sciences of Asia'
+section	556	daftar_disesuaikan	Ilmu Kebumian Afrika	the list's 'Geologi Afrika'; DDC 23 'Earth sciences of Africa'
+section	557	daftar_disesuaikan	Ilmu Kebumian Amerika Utara	the list's 'Geologi Amerika Utara'; DDC 23 'Earth sciences of North America'
+section	558	daftar_disesuaikan	Ilmu Kebumian Amerika Selatan	the list's 'Geologi Amerika Selatan'; DDC 23 'Earth sciences of South America'
+section	559	daftar_disesuaikan	Ilmu Kebumian Wilayah Lain	the list's 'Geologi wilayah-wilayah lain'; DDC 23 'Earth sciences of other areas'
+section	560	terjemahan	Paleontologi	not in the list; wording of the list's division 560
+section	561	daftar_disesuaikan	Paleobotani; Mikroorganisme Fosil	DDC 23 adds fossil microorganisms
+section	562	daftar	Fosil Invertebrata	
+section	563	terjemahan	Fosil Invertebrata Laut dan Pantai	the list's 'Fosil Protozoa' follows an older edition
+section	564	daftar_disesuaikan	Fosil Moluska dan Moluskoidea	DDC 23 adds Molluscoidea
+section	565	terjemahan	Fosil Artropoda	the list's 'Lain-lain fosil invertebrate' follows an older edition
+section	566	daftar_disesuaikan	Fosil Chordata	the list's 'Fosil Vertebrata'; DDC 23 'Fossil Chordata'
+section	567	daftar	Fosil Vertebrata Berdarah Dingin	
+section	568	daftar	Fosil Burung	
+section	569	daftar	Fosil Mamalia	
+section	570	terjemahan	Biologi	not in the list
+section	571	terjemahan	Fisiologi dan Bidang yang Berkaitan	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	572	terjemahan	Biokimia	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	573	terjemahan	Sistem Fisiologis Tertentu pada Hewan	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	574	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Biologi'
+section	575	terjemahan	Bagian dan Sistem Tertentu pada Tumbuhan	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	576	terjemahan	Genetika dan Evolusi	the list's 571-579 follow an older edition (the list has 'Evolusi dan Genetika' at 575)
+section	577	terjemahan	Ekologi	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	578	terjemahan	Sejarah Alam Organisme	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	579	terjemahan	Mikroorganisme, Jamur, dan Alga	the list's 571-579 follow an older edition (life sciences before DDC 21)
+section	580	terjemahan	Tumbuhan	not in the list
+section	581	terjemahan	Topik Khusus Sejarah Alam Tumbuhan	the list's 581-589 follow an older edition
+section	582	terjemahan	Tumbuhan yang Dikenal karena Ciri dan Bunganya	the list's 'Spermatofia' follows an older edition
+section	583	daftar_disesuaikan	Eudikotil dan Ceratophyllales	the list's 'Dikotiledon'; DDC 23 'Eudicots and Ceratophyllales'
+section	584	daftar_disesuaikan	Monokotil, Chloranthales, dan Magnoliid	the list's 'Monokotiledon'; DDC 23 adds Chloranthales and magnoliids
+section	585	daftar	Tanaman Berbiji Telanjang	
+section	586	daftar	Tanaman Tak Berbiji	
+section	587	daftar	Pteridofita	
+section	588	daftar	Briofita	
+section	589	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Tallofita'
+section	590	terjemahan	Hewan	not in the list
+section	591	terjemahan	Topik Khusus Sejarah Alam Hewan	the list's 'Zoologi' follows an older edition
+section	592	daftar	Invertebrata	
+section	593	terjemahan	Invertebrata Laut dan Pantai	the list's 'Protozoa' follows an older edition
+section	594	daftar_disesuaikan	Moluska dan Moluskoidea	DDC 23 adds Molluscoidea
+section	595	terjemahan	Artropoda	the list's 'Lain-lain invertebrate' follows an older edition
+section	596	daftar_disesuaikan	Chordata	the list's 'Vertebrata'; DDC 23 'Chordata'
+section	597	daftar	Vertebrata Berdarah Dingin	
+section	598	daftar	Burung	
+section	599	daftar	Mamalia	
+section	600	terjemahan	Teknologi (Ilmu Terapan)	not in the list as a section; wording of the list's division 600
+section	601	daftar	Filsafat dan Teori	
+section	602	daftar	Aneka Ragam	
+section	603	daftar_disesuaikan	Kamus, Ensiklopedia, dan Konkordansi	DDC 23 adds concordances
+section	604	terjemahan	Gambar Teknik dan Bahan Berbahaya	the list's 'Topik-topik khusus' follows an older edition
+section	605	daftar	Terbitan Berseri	
+section	606	daftar_disesuaikan	Organisasi	the list adds 'dan manajemen'; DDC 23 'Organizations'
+section	607	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	608	daftar	Penemuan dan Paten	
+section	609	daftar_disesuaikan	Sejarah, Kajian Geografis, dan Biografi	the list's 'Pengolahan historis dan geografis'; DDC 23 'History, geographic treatment, biography'
+section	610	terjemahan	Kedokteran dan Kesehatan	not in the list
+section	611	daftar_disesuaikan	Anatomi, Sitologi, dan Histologi Manusia	DDC 23 'Human anatomy, cytology, histology'
+section	612	daftar_disesuaikan	Fisiologi Manusia	DDC 23 'Human physiology'
+section	613	daftar_disesuaikan	Kesehatan dan Keselamatan Pribadi	the list's 'Kesehatan umum dan perorangan'; DDC 23 'Personal health & safety'
+section	614	terjemahan	Kedokteran Forensik; Insidensi Penyakit	the list's 'Kesehatan masyarakat' follows an older edition
+section	615	daftar	Farmakologi dan Ilmu Terapi	
+section	616	daftar	Penyakit-Penyakit	
+section	617	daftar_disesuaikan	Pembedahan dan Spesialisasi Kedokteran yang Berkaitan	DDC 23 adds related medical specialties
+section	618	daftar_disesuaikan	Ginekologi, Obstetri, Pediatri, dan Geriatri	the list's 'Ginakologi dan lain-lain kedokteran khusus'; DDC 23 names the specialties
+section	619	terjemahan	(Belum digunakan)	unused in DDC 23; the list (older edition) prints 'Kedokteran eksperimental'
+section	620	terjemahan	Teknik dan Kegiatan yang Berkaitan	not in the list
+section	621	daftar	Fisika Terapan	
+section	622	daftar_disesuaikan	Pertambangan dan Kegiatan yang Berkaitan	the list's 'Teknik pertambangan'; DDC 23 'Mining and related operations'
+section	623	daftar	Teknik Militer dan Nautika	
+section	624	daftar	Teknik Sipil	
+section	625	daftar	Teknik Jalan Kereta Api, Jalan Raya	
+section	626	daftar	(Belum digunakan)	
+section	627	daftar	Teknik Hidraulis	
+section	628	daftar_disesuaikan	Teknik Lingkungan dan Sanitasi	the list's 'Teknik kesehatan (Saniter)'; DDC 23 'Environmental & sanitary engineering'
+section	629	daftar	Lain-Lain Cabang Teknik	
+section	630	terjemahan	Pertanian dan Teknologi yang Berkaitan	not in the list as a section; wording of the list's division 630
+section	631	daftar_disesuaikan	Teknik, Peralatan, dan Bahan	the list's 'Teknik, prosedur, alat-alat'; DDC 23 'Techniques, equipment & materials'
+section	632	daftar	Kerusakan, Penyakit dan Hama Pertanian	
+section	633	daftar_disesuaikan	Tanaman Ladang dan Perkebunan	DDC 23 adds plantation crops
+section	634	daftar	Tanaman Buah-Buahan, Kehutanan	
+section	635	daftar_disesuaikan	Tanaman Kebun (Hortikultura)	the list's 'Hostikultura, sayur-sayuran'; DDC 23 'Garden crops (Horticulture)'
+section	636	daftar	Peternakan	
+section	637	daftar_disesuaikan	Pengolahan Susu dan Produk yang Berkaitan	the list's 'Industri pengolahan susu'; DDC 23 adds related products
+section	638	daftar	Pemeliharaan Serangga	
+section	639	daftar	Perburuan, Perikanan, Konservasi	
+section	640	terjemahan	Pengelolaan Rumah Tangga dan Keluarga	not in the list
+section	641	daftar	Makanan dan Minuman	
+section	642	daftar_disesuaikan	Hidangan dan Penyajian Makanan	the list's 'Penghidupan makanan' (probably 'Penghidangan'); DDC 23 'Meals and table service'
+section	643	daftar	Rumah dan Perlengkapannya	
+section	644	daftar_disesuaikan	Utilitas Rumah Tangga	the list's 'Keperluan rumah tangga'; DDC 23 'Household utilities' (water, power, heating)
+section	645	daftar_disesuaikan	Perabotan Rumah Tangga	the list's 'Perabotan dan perhiasan'; DDC 23 'Household furnishings'
+section	646	daftar_disesuaikan	Menjahit, Pakaian, dan Kehidupan Pribadi	the list's 'Jahitan, pakaian'; DDC 23 adds personal living
+section	647	daftar	Manajemen Rumah Tangga Umum	
+section	648	daftar	Pengaturan Rumah	
+section	649	daftar_disesuaikan	Pengasuhan Anak dan Perawatan Orang di Rumah	the list's 'Mengasuh anak dan merawat yang sakit'; DDC 23 'Child rearing & home care of people'
+section	650	terjemahan	Manajemen dan Layanan Penunjang	not in the list
+section	651	daftar	Pelayanan-Pelayanan Kantor	
+section	652	daftar	Proses-Proses Komunikasi Tertulis	
+section	653	daftar	Stenografi	
+section	654	daftar	(Belum digunakan)	
+section	655	daftar	(Belum digunakan)	
+section	656	daftar	(Belum digunakan)	
+section	657	daftar	Akuntansi	
+section	658	daftar	Manajemen Umum	
+section	659	daftar	Periklanan dan Hubungan Masyarakat	
+section	660	terjemahan	Teknologi Kimia	not in the list; wording of the list's division 660
+section	661	daftar	Teknologi Bahan-Bahan Kimia Industri	
+section	662	daftar_disesuaikan	Bahan Peledak, Bahan Bakar, dan Produk yang Berkaitan	DDC 23 adds related products
+section	663	daftar	Teknologi Minuman	
+section	664	daftar	Teknologi Makanan	
+section	665	daftar_disesuaikan	Minyak, Lemak, Lilin, dan Gas Industri	the list's 'Teknologi Minyak, lemak, dan sebagainya'; DDC 23 'Industrial oils, fats, waxes & gases'
+section	666	daftar	Keramik dan Teknologi yang Berkaitan	
+section	667	daftar_disesuaikan	Teknologi Pembersihan, Pewarnaan, dan Pelapisan	DDC 23 adds coating
+section	668	daftar	Teknologi Produk-Produk Organik Lain	
+section	669	daftar	Metalurgi	
+section	670	terjemahan	Manufaktur	not in the list
+section	671	daftar_disesuaikan	Pengerjaan Logam dan Produk Logam Dasar	the list's 'Pabrik-pabrik logam'; DDC 23 'Metalworking & primary metal products'
+section	672	daftar_disesuaikan	Besi, Baja, dan Paduan Besi Lain	the list's 'Pabrik logam besi'; DDC 23 'Iron, steel, other iron alloys'
+section	673	daftar_disesuaikan	Logam Bukan Besi	the list's 'Pabrik logam bukan besi'; DDC 23 'Nonferrous metals'
+section	674	daftar_disesuaikan	Pengolahan Kayu, Produk Kayu, dan Gabus	the list's 'Kayu, gabus dan teknologi'; DDC 23 'Lumber processing, wood products, cork'
+section	675	terjemahan	Pengolahan Kulit dan Kulit Berbulu	the list's 'Kegunaan umum dengan menggunakan kayu' follows an older edition
+section	676	daftar	Teknologi Bubur Kayu dan Kertas	
+section	677	daftar	Tekstil	
+section	678	daftar	Elastomer dan Produk Elastomer	
+section	679	daftar	Lain-Lain Produk Bahan Khusus	
+section	680	terjemahan	Pembuatan Produk untuk Penggunaan Khusus	not in the list as a section; wording of the list's division 680
+section	681	daftar_disesuaikan	Instrumen Presisi dan Perangkat Lain	the list's 'Instrumen-instrumen yang diteliti'; DDC 23 'Precision instruments and other devices'
+section	682	daftar	Barang-Barang Pandai Besi	
+section	683	daftar_disesuaikan	Perkakas Logam, Senjata, dan Peralatan Rumah Tangga	the list's 'Alat-alat logam/besi dan alat-alat rumah tangga'; DDC 23 adds weapons
+section	684	daftar_disesuaikan	Perabotan dan Bengkel Rumah	DDC 23 adds home workshops
+section	685	daftar	Barang-Barang dari Kulit dan Kulit Berbulu	
+section	686	daftar_disesuaikan	Percetakan dan Kegiatan yang Berkaitan	DDC 23 adds related activities
+section	687	daftar_disesuaikan	Pakaian dan Aksesori	the list's 'Pembuatan pakaian'; DDC 23 adds accessories
+section	688	daftar	Barang-Barang Jadi Lainnya dan Teknologi Mengepak	
+section	689	daftar	(Belum digunakan)	
+section	690	terjemahan	Konstruksi Bangunan	not in the list
+section	691	daftar	Bahan-Bahan Bangunan	
+section	692	daftar	Pekerjaan-Pekerjaan Tambahan pada Konstruksi	
+section	693	daftar	Konstruksi dalam Bahan-Bahan Khusus untuk Maksud Tertentu	
+section	694	daftar	Konstruksi Kayu, Pertukangan Kayu	
+section	695	daftar_disesuaikan	Penutup Atap	the list's 'Konstruksi atap'; DDC 23 'Roof covering'
+section	696	terjemahan	Utilitas Bangunan	the list leaves 696 unused (older edition)
+section	697	daftar	Pemanasan, Ventilasi, Teknik Pengatur Udara	
+section	698	daftar	Penyelesaian Detail	
+section	699	daftar	(Belum digunakan)	
+section	700	terjemahan	Kesenian	not in the list
+section	701	daftar_disesuaikan	Filsafat Seni Rupa dan Seni Dekoratif	the list's 'Filsafat dan teori'; DDC 23 'Philosophy of fine & decorative arts'
+section	702	daftar_disesuaikan	Aneka Ragam Seni Rupa dan Seni Dekoratif	the list's 'Aneka ragam kesenian'; DDC 23 'Miscellany of fine and decorative arts'
+section	703	daftar_disesuaikan	Kamus Seni Rupa dan Seni Dekoratif	the list's 'Kamus, ensiklopedi'; DDC 23 'Dictionaries of fine & decorative arts'
+section	704	daftar_disesuaikan	Topik Khusus Seni Rupa dan Seni Dekoratif	the list's 'Topik-topik khusus'; DDC 23 'Special topics in fine and decorative arts'
+section	705	daftar_disesuaikan	Terbitan Berseri Seni Rupa dan Seni Dekoratif	the list's 'Terbitan berseri'; DDC 23 'Serial publications of fine & decorative arts'
+section	706	daftar	Organisasi dan Manajemen Kesenian	
+section	707	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	708	daftar_disesuaikan	Galeri, Museum, dan Koleksi Pribadi	the list's 'Gedung kesenian, museum, koleksi privat'; DDC 23 'Galleries, museums & private collections'
+section	709	daftar_disesuaikan	Sejarah, Kajian Geografis, dan Biografi	the list's 'Pengolahan histori dan geografis'; DDC 23 'History, geographic treatment, biography'
+section	710	terjemahan	Perencanaan Wilayah dan Arsitektur Lanskap	not in the list
+section	711	daftar	Perencanaan Wilayah	
+section	712	daftar	Arsitektur Pertamanan	
+section	713	daftar	Rencana Pertamanan untuk Jalan Lalu Lintas	
+section	714	daftar	Ciri-Ciri Air dalam Rencana Pertamanan	
+section	715	daftar	Tanaman Berkayu dalam Rencana Pertamanan	
+section	716	daftar_disesuaikan	Tumbuhan Herba dalam Rencana Pertamanan	the list's 'Tanaman berdaun hijau dan rencana pertamanan'; DDC 23 'Herbaceous plants in landscape architecture'
+section	717	daftar	Bangunan dalam Rencana Pertamanan	
+section	718	daftar	Rencana Pertamanan untuk Kuburan	
+section	719	daftar	Pertamanan Alam	
+section	720	terjemahan	Arsitektur	not in the list; wording of the list's division 720
+section	721	daftar_disesuaikan	Bahan dan Struktur Arsitektur	the list's 'Konstruksi arsitektur'; DDC 23 'Architectural materials and structure'
+section	722	terjemahan	Arsitektur dari Zaman Awal sampai sekitar Tahun 300	the list's 'Arsitektur kuno dan timur' follows an older edition
+section	723	daftar_disesuaikan	Arsitektur dari sekitar Tahun 300 sampai 1399	the list's 'Arsitektur abad pertengahan'; DDC 23 gives the period
+section	724	daftar_disesuaikan	Arsitektur sejak Tahun 1400	the list's 'Arsitektur modern'; DDC 23 'Architecture from 1400'
+section	725	daftar_disesuaikan	Bangunan Umum	the list's 'Struktur umum'; DDC 23 'Public structures'
+section	726	daftar	Bangunan Keagamaan	
+section	727	daftar	Gedung Sekolah dan Lain-Lain Gedung untuk Pendidikan dan Penelitian	
+section	728	daftar	Bangunan Tempat Tinggal	
+section	729	daftar	Pola dan Dekorasi Bangunan	
+section	730	terjemahan	Seni Pahat dan Seni yang Berkaitan	not in the list
+section	731	daftar_disesuaikan	Proses, Bentuk, dan Subjek Seni Pahat	the list's 'Proses penyajian seni pahat'; DDC 23 adds forms and subjects
+section	732	daftar_disesuaikan	Seni Pahat sampai sekitar Tahun 500	the list's 'Seni pahat primitif, kuno dan timur'; DDC 23 'Sculpture to ca. 500'
+section	733	daftar	Seni Pahat Yunani, Etruskan, Romawi	
+section	734	daftar_disesuaikan	Seni Pahat dari sekitar Tahun 500 sampai 1399	the list's 'Seni pahat abad pertengahan'; DDC 23 gives the period
+section	735	daftar_disesuaikan	Seni Pahat sejak Tahun 1400	the list's 'Seni pahat modern'; DDC 23 'Sculpture from 1400'
+section	736	daftar	Mengukir dan Ukiran	
+section	737	daftar	Numismatik dan Sigilografi	
+section	738	daftar	Seni Keramik	
+section	739	daftar	Karya Seni Logam	
+section	740	terjemahan	Desain dan Seni yang Berkaitan	not in the list
+section	741	daftar	Gambar dan Menggambar	
+section	742	daftar	Perspektif	
+section	743	daftar	Gambar dan Menggambar menurut Subjek	
+section	744	terjemahan	Desain Komunikasi, Desain Visual, Desain Grafis	the list leaves 744 unused (older edition)
+section	745	daftar_disesuaikan	Seni Dekoratif	the list adds 'dan seni sederhana'; DDC 23 'Decorative arts'
+section	746	daftar	Seni dan Kerajinan Tangan Tekstil	
+section	747	daftar	Dekorasi Ruangan	
+section	748	daftar	Kaca	
+section	749	daftar_disesuaikan	Perabotan dan Aksesori	DDC 23 adds accessories
+section	750	terjemahan	Seni Lukis dan Lukisan	not in the list; wording of the list's division 750
+section	751	daftar_disesuaikan	Teknik, Peralatan, Bahan, dan Bentuk	the list's 'Proses dan bentuk'; DDC 23 'Techniques, equipment, materials & forms'
+section	752	daftar	Warna	
+section	753	daftar_disesuaikan	Simbolisme, Alegori, Mitologi, dan Legenda	the list's 'Abstraksi, Simbolisme, dongeng'; DDC 23 'Symbolism, allegory, mythology, legend'
+section	754	daftar	Subjek dari Kehidupan Sehari-Hari	
+section	755	daftar	Agama dan Simbolisme Keagamaan	
+section	756	daftar	(Belum digunakan)	
+section	757	daftar	Tubuh Manusia dan Bagian-Bagiannya	
+section	758	daftar_disesuaikan	Alam, Pemandangan Kota, dan Subjek Lain	the list's 'Melukis dan lukisan lain subyek'; DDC 23 'Nature, cityscapes & other subjects'
+section	759	daftar_disesuaikan	Sejarah, Kajian Geografis, dan Biografi	the list's 'Pengolahan historis dan geografis'; DDC 23 adds biography
+section	760	terjemahan	Seni Grafis dan Cetakan	not in the list
+section	761	daftar_disesuaikan	Proses Cetak Timbul (Cetak Balok)	DDC 23 'Relief processes (Block printing)'
+section	762	daftar	(Belum digunakan)	
+section	763	daftar	Proses Litografis	
+section	764	daftar	Kromolitografi dan Serigrafi	
+section	765	daftar	Seni Ukir Logam	
+section	766	daftar_disesuaikan	Mezzotint, Akuatint, dan Proses yang Berkaitan	DDC 23 adds related processes
+section	767	daftar_disesuaikan	Etsa dan Drypoint	the list's 'Mengetsa'; DDC 23 adds drypoint
+section	768	daftar	(Belum digunakan)	
+section	769	daftar	Cetakan	
+section	770	terjemahan	Fotografi, Seni Komputer, dan Sinematografi	not in the list
+section	771	daftar_disesuaikan	Teknik, Peralatan, dan Bahan	the list's 'Alat-alat dan perlengkapan'; DDC 23 'Techniques, equipment & materials'
+section	772	daftar	Proses dengan Garam Logam	
+section	773	daftar	Proses Pigmen dari Pencetakan	
+section	774	terjemahan	Holografi	the list leaves 774 unused (older edition)
+section	775	daftar	(Belum digunakan)	
+section	776	terjemahan	Seni Komputer (Seni Digital)	the list leaves 776 unused (older edition)
+section	777	terjemahan	Sinematografi dan Videografi	the list leaves 777 unused (older edition)
+section	778	daftar	Bidang-Bidang Khusus dan Jenis-Jenis Khusus dari Fotografi	
+section	779	daftar	Hasil-Hasil Fotografi	
+section	780	terjemahan	Musik	not in the list; wording of the list's division 780
+section	781	daftar_disesuaikan	Prinsip Umum dan Bentuk Musik	DDC 23 adds musical forms
+section	782	daftar	Musik Vokal	
+section	783	daftar	Musik Suara Tunggal	
+section	784	daftar	Instrumen dan Ensambel Instrumental	
+section	785	daftar	Musik Ruangan	
+section	786	daftar_disesuaikan	Instrumen Papan Nada dan Instrumen Lain	the list's 'Instrumen papan tulis' ('papan tulis' is a blackboard); DDC 23 'Keyboard & other instruments'
+section	787	daftar_disesuaikan	Instrumen Dawai (Kordofon)	the list's 'Instrumen gesek' (bowed only); DDC 23 'Stringed instruments (Chordophones)'
+section	788	daftar_disesuaikan	Instrumen Tiup (Aerofon)	the list's 'Instrumen angin' (a literal rendering); DDC 23 'Wind instruments (Aerophones)'
+section	789	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints '(Belum digunakan)'
+section	790	terjemahan	Seni Rekreasi dan Pertunjukan	not in the list as a section; wording of the list's division 790
+section	791	daftar	Pertunjukan Umum	
+section	792	daftar	Teater	
+section	793	daftar	Permainan dan Hiburan dalam Ruangan	
+section	794	daftar_disesuaikan	Permainan Ketangkasan dalam Ruangan	DDC 23 'Indoor games of skill'
+section	795	daftar	Permainan Untung-Untungan	
+section	796	daftar_disesuaikan	Atletik serta Olahraga dan Permainan Luar Ruangan	the list's 'Atletik dan olahraga luar'; DDC 23 adds games
+section	797	daftar	Olahraga Air dan Udara	
+section	798	daftar	Olahraga Berkuda dan Balapan Hewan	
+section	799	daftar	Olahraga Menangkap Ikan, Memburu, Menembak	
+section	800	terjemahan	Kesusastraan (Belles-Lettres) dan Retorika	not in the list
+section	801	daftar	Filsafat dan Teori	
+section	802	daftar	Aneka Ragam	
+section	803	daftar_disesuaikan	Kamus dan Ensiklopedia	the list's 'Kamus, ensiklopedi'; 'ensiklopedia' (KBBI)
+section	804	daftar	(Belum digunakan)	
+section	805	daftar	Terbitan Berseri	
+section	806	daftar_disesuaikan	Organisasi dan Manajemen	DDC 23 adds management
+section	807	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	808	daftar_disesuaikan	Retorika dan Kumpulan Karya Sastra	the list's 'Retorik dan kumpulan'; DDC 23 'Rhetoric & collections of literature'
+section	809	daftar_disesuaikan	Sejarah, Deskripsi, dan Kritik Sastra	DDC 23 adds description
+section	810	terjemahan	Kesusastraan Amerika dalam Bahasa Inggris	not in the list
+section	811	terjemahan	Puisi Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	812	terjemahan	Drama Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	813	terjemahan	Fiksi Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	814	terjemahan	Esai Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	815	terjemahan	Pidato Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	816	terjemahan	Surat-Surat Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	817	terjemahan	Satir dan Humor Amerika dalam Bahasa Inggris	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	818	terjemahan	Aneka Ragam Tulisan Amerika	the list's 811-818 are Indonesian literature, a local practice outside DDC 23 (Perpusnas: 899.221)
+section	819	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Kesesusastraan bahasa daerah'
+section	820	terjemahan	Kesusastraan Inggris dan Anglo-Saxon	not in the list
+section	821	daftar	Puisi Inggris	
+section	822	daftar	Drama Inggris	
+section	823	daftar	Fiksi Inggris	
+section	824	daftar	Esai Inggris	
+section	825	daftar	Pidato Inggris	
+section	826	daftar	Surat-Surat Inggris	
+section	827	daftar	Satir dan Humor Inggris	
+section	828	daftar	Aneka Ragam Penulisan Inggris	
+section	829	daftar	Kesusastraan Anglo-Saxon	
+section	830	terjemahan	Kesusastraan Jerman dan Kesusastraan Serumpun	not in the list
+section	831	daftar	Puisi Jerman	
+section	832	daftar	Drama Jerman	
+section	833	daftar	Fiksi Jerman	
+section	834	daftar	Esai Jerman	
+section	835	daftar	Pidato Jerman	
+section	836	daftar	Surat-Surat Jerman	
+section	837	daftar	Satir dan Humor Jerman	
+section	838	daftar	Aneka Ragam Penulisan Jerman	
+section	839	terjemahan	Kesusastraan Jermanik Lain	the list's 'Kesesusastraan bahasa daerah' (repeated from 819) does not match
+section	840	terjemahan	Kesusastraan Prancis dan Kesusastraan Serumpun	not in the list
+section	841	daftar	Puisi Prancis	
+section	842	daftar	Drama Prancis	
+section	843	daftar	Fiksi Prancis	
+section	844	daftar	Esai Prancis	
+section	845	daftar	Pidato Prancis	
+section	846	daftar	Surat-Surat Prancis	
+section	847	daftar	Satir dan Humor Prancis	
+section	848	daftar	Aneka Ragam Penulisan Prancis	
+section	849	terjemahan	Kesusastraan Oksitan dan Katalan	the list leaves 849 unused (older edition)
+section	850	terjemahan	Kesusastraan Italia, Rumania, dan Kesusastraan Serumpun	not in the list
+section	851	daftar	Puisi Italia	
+section	852	daftar	Drama Italia	
+section	853	daftar	Fiksi Italia	
+section	854	daftar	Esai Italia	
+section	855	daftar	Pidato Italia	
+section	856	daftar	Surat-Surat Italia	
+section	857	daftar	Satir dan Humor Italia	
+section	858	daftar	Aneka Ragam Penulisan Italia	
+section	859	terjemahan	Kesusastraan Rumania dan Kesusastraan Serumpun	the list leaves 859 unused (older edition)
+section	860	terjemahan	Kesusastraan Spanyol dan Portugis	not in the list as a section; wording of the list's division 860
+section	861	daftar	Puisi Spanyol	
+section	862	daftar	Drama Spanyol	
+section	863	daftar	Fiksi Spanyol	
+section	864	daftar	Esai Spanyol	
+section	865	daftar	Pidato Spanyol	
+section	866	daftar	Surat-Surat Spanyol	
+section	867	daftar	Satir dan Humor Spanyol	
+section	868	daftar	Aneka Ragam Penulisan Spanyol	
+section	869	daftar_disesuaikan	Kesusastraan Portugis dan Galisia	DDC 23 adds Galician
+section	870	terjemahan	Kesusastraan Latin dan Kesusastraan Italik Serumpun	not in the list
+section	871	daftar	Puisi Latin	
+section	872	daftar	Puisi Dramatis dan Drama Latin	
+section	873	daftar_disesuaikan	Puisi Epik dan Fiksi Latin	the list's 'Fiksi Latin'; DDC 23 adds epic poetry
+section	874	terjemahan	Puisi Lirik Latin	the list's 'Esai Latin' follows an older edition
+section	875	daftar	Pidato Latin	
+section	876	daftar	Surat-Surat Latin	
+section	877	daftar	Satir dan Humor Latin	
+section	878	daftar	Aneka Ragam Penulisan Latin	
+section	879	terjemahan	Kesusastraan Bahasa Italik Lain	the list leaves 879 unused (older edition)
+section	880	terjemahan	Kesusastraan Yunani Klasik dan Helenik	not in the list
+section	881	daftar	Puisi Yunani Klasik	
+section	882	daftar_disesuaikan	Puisi Dramatis dan Drama Yunani Klasik	the list's 'Puisi Dramatis dan Drama' lacks the language
+section	883	daftar_disesuaikan	Puisi Epik dan Fiksi Yunani Klasik	the list's 'Puisi epis dan fiksi Yunani'; DDC 23 'Classical Greek epic poetry and fiction'
+section	884	daftar	Puisi Liris Yunani Klasik	
+section	885	daftar	Pidato Yunani Klasik	
+section	886	daftar	Surat-Surat Yunani Klasik	
+section	887	daftar	Satir dan Humor Yunani Klasik	
+section	888	daftar	Aneka Ragam Penulisan Yunani Klasik	
+section	889	daftar	Kesusastraan Yunani Modern	
+section	890	terjemahan	Kesusastraan Bahasa-Bahasa Lain	not in the list; wording of the list's division 890
+section	891	daftar_disesuaikan	Kesusastraan Indo-Eropa Timur dan Kelt	DDC 23 adds Celtic literatures
+section	892	daftar	Kesusastraan Afro-Asiatik	
+section	893	terjemahan	Kesusastraan Afro-Asia Non-Semit	the list's 'Kesusastraan Hamid dan Chad' follows an older edition
+section	894	daftar_disesuaikan	Kesusastraan Altai, Ural, Hiperborea, dan Dravida	the list's 'Kesusastraan Ural Altaik dan sebagainya'; DDC 23 names the groups
+section	895	terjemahan	Kesusastraan Asia Timur dan Asia Tenggara	the list's 'Kesusastraan Sino-Tibetan' follows an older edition
+section	896	daftar	Kesusastraan Afrika	
+section	897	daftar	Kesusastraan Pribumi Amerika Utara	
+section	898	daftar	Kesusastraan Pribumi Amerika Selatan	
+section	899	daftar_disesuaikan	Kesusastraan Austronesia dan Kesusastraan Lain	the list's 'Lain-lain kesusastraan'; DDC 23 names Austronesian (Indonesian literature is 899.221)
+section	900	terjemahan	Geografi dan Sejarah	not in the list; wording of the list's class 900
+section	901	daftar_disesuaikan	Filsafat dan Teori Sejarah	DDC 23 'Philosophy and theory of history'
+section	902	daftar_disesuaikan	Aneka Ragam Sejarah	DDC 23 'Miscellany of history'
+section	903	daftar_disesuaikan	Kamus dan Ensiklopedia	the list's 'Kamus, Ensiklopedi'; 'ensiklopedia' (KBBI)
+section	904	daftar	Kumpulan Peristiwa-Peristiwa Tertentu	
+section	905	daftar_disesuaikan	Terbitan Berseri Sejarah	the list's 'Publikasi berseri'; DDC 23 'Serial publications of history'
+section	906	daftar	Organisasi dan Manajemen	
+section	907	daftar_disesuaikan	Pendidikan, Penelitian, dan Topik yang Berkaitan	DDC 23 adds related topics
+section	908	terjemahan	Kelompok Orang	the list's 'Berkenaan dengan perorangan' follows an older edition
+section	909	daftar	Sejarah Dunia	
+section	910	terjemahan	Geografi dan Perjalanan	not in the list
+section	911	daftar	Geografi Historis	
+section	912	daftar_disesuaikan	Peta dan Denah Permukaan Bumi	the list's 'Penyajian grafis permukaan bumi' follows the older caption 'Graphic representations'; DDC 23 'Maps and plans of surface of earth'
+section	913	daftar_disesuaikan	Geografi dan Perjalanan di Dunia Kuno	DDC 23 adds travel
+section	914	daftar_disesuaikan	Geografi dan Perjalanan di Eropa	DDC 23 adds travel
+section	915	daftar_disesuaikan	Geografi dan Perjalanan di Asia	DDC 23 adds travel
+section	916	daftar_disesuaikan	Geografi dan Perjalanan di Afrika	DDC 23 adds travel
+section	917	daftar_disesuaikan	Geografi dan Perjalanan di Amerika Utara	DDC 23 adds travel
+section	918	daftar_disesuaikan	Geografi dan Perjalanan di Amerika Selatan	DDC 23 adds travel
+section	919	daftar_disesuaikan	Geografi dan Perjalanan di Wilayah Lain	DDC 23 adds travel
+section	920	terjemahan	Biografi, Silsilah, dan Lencana	not in the list
+section	921	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi ahli filsafat'
+section	922	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi alim ulama'
+section	923	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi ahli ilmu-ilmu sosial'
+section	924	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi ahli bahasa'
+section	925	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi ahli bidang sain'
+section	926	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi ahli teknologi'
+section	927	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi seniman'
+section	928	terjemahan	(Nomor opsional)	DDC 23 optional number; the list prints 'Biografi sejarawan, sastrawan'
+section	929	daftar	Silsilah, Nama-Nama, Lencana	
+section	930	terjemahan	Sejarah Dunia Purba sampai sekitar Tahun 499	not in the list
+section	931	daftar_disesuaikan	Tiongkok sampai Tahun 420	the list's 'Cina'; 'Tiongkok' per Keppres 12/2014; DDC 23 adds the end date
+section	932	daftar_disesuaikan	Mesir sampai Tahun 640	DDC 23 adds the end date
+section	933	daftar_disesuaikan	Palestina sampai Tahun 70	DDC 23 adds the end date
+section	934	daftar_disesuaikan	India sampai Tahun 647	DDC 23 adds the end date
+section	935	daftar_disesuaikan	Mesopotamia dan Dataran Tinggi Iran sampai Tahun 637	DDC 23 'Mesopotamia & Iranian Plateau to 637'
+section	936	daftar_disesuaikan	Eropa Sebelah Utara dan Barat Italia sampai sekitar Tahun 499	DDC 23 'Europe north & west of Italy to ca. 499'
+section	937	daftar_disesuaikan	Italia dan Wilayah Sekitarnya sampai Tahun 476	the list's 'Jazirah Italia dan yang berbatasan'; DDC 23 adds the end date
+section	938	daftar_disesuaikan	Yunani sampai Tahun 323	DDC 23 adds the end date
+section	939	daftar_disesuaikan	Bagian Lain Dunia Kuno	the list's 'Lain-lain bagian dunia'; DDC 23 'Other parts of ancient world'
+section	940	terjemahan	Sejarah Umum Eropa	not in the list; wording of the list's division 940
+section	941	daftar_disesuaikan	Kepulauan Britania	the list's 'Inggris (Britania Raya)'; DDC 23 'British Isles' (includes Ireland)
+section	942	daftar	Inggris dan Wales	
+section	943	daftar	Eropa Tengah, Jerman	
+section	944	daftar	Prancis dan Monako	
+section	945	daftar_disesuaikan	Italia, San Marino, Vatikan, dan Malta	DDC 23 adds San Marino, Vatican City and Malta
+section	946	daftar_disesuaikan	Spanyol, Andorra, Gibraltar, dan Portugal	the list's 'Jazirah Iberia, Spanyol'; DDC 23 names the countries
+section	947	daftar	Eropa Timur, Rusia	
+section	948	daftar_disesuaikan	Skandinavia dan Finlandia	the list's 'Eropa Utara, Skandinavia'; DDC 23 'Scandinavia and Finland'
+section	949	daftar	Lain-Lain Bagian Eropa	
+section	950	terjemahan	Sejarah Umum Asia	not in the list; wording of the list's division 950
+section	951	daftar_disesuaikan	Tiongkok dan Wilayah Sekitarnya	the list's 'Cina'; 'Tiongkok' per Keppres 12/2014; DDC 23 adds adjacent areas
+section	952	daftar	Jepang	
+section	953	daftar_disesuaikan	Jazirah Arab dan Wilayah Sekitarnya	DDC 23 adds adjacent areas
+section	954	daftar	Asia Selatan, India	
+section	955	daftar	Iran	
+section	956	daftar	Timur Tengah (Timur Dekat)	
+section	957	daftar_disesuaikan	Siberia (Rusia Asia)	DDC 23 'Siberia (Asiatic Russia)'
+section	958	daftar	Asia Tengah	
+section	959	daftar	Asia Tenggara	
+section	960	terjemahan	Sejarah Umum Afrika	not in the list; wording of the list's division 960
+section	961	terjemahan	Tunisia dan Libya	the list's 'Afrika utara' follows an older edition
+section	962	daftar_disesuaikan	Mesir, Sudan, dan Sudan Selatan	DDC 23 adds South Sudan
+section	963	daftar_disesuaikan	Etiopia dan Eritrea	DDC 23 adds Eritrea
+section	964	daftar_disesuaikan	Maroko, Ceuta, Melilla, dan Sahara Barat	DDC 23 adds Ceuta, Melilla and Western Sahara
+section	965	daftar	Aljazair	
+section	966	daftar_disesuaikan	Afrika Barat dan Pulau-Pulau Lepas Pantainya	DDC 23 adds offshore islands
+section	967	daftar_disesuaikan	Afrika Tengah dan Pulau-Pulau Lepas Pantainya	DDC 23 adds offshore islands
+section	968	daftar_disesuaikan	Afrika Selatan dan Afrika Bagian Selatan	DDC 23 'South Africa & southern Africa'
+section	969	daftar	Kepulauan Samudra Hindia Selatan	
+section	970	terjemahan	Sejarah Umum Amerika Utara	not in the list; wording of the list's division 970
+section	971	daftar	Kanada	
+section	972	daftar_disesuaikan	Meksiko, Amerika Tengah, dan Hindia Barat	DDC 23 adds the West Indies
+section	973	daftar	Amerika Serikat	
+section	974	daftar	Amerika Serikat Timur Laut	
+section	975	daftar	Amerika Serikat Tenggara	
+section	976	daftar	Amerika Serikat Selatan Tengah	
+section	977	daftar	Amerika Serikat Utara Tengah	
+section	978	daftar	Amerika Serikat Barat	
+section	979	daftar_disesuaikan	Wilayah Great Basin dan Lereng Pasifik	the list's 'Negara-negara bagian di pantai Pasifik'; DDC 23 'Great Basin & Pacific Slope region'
+section	980	terjemahan	Sejarah Umum Amerika Selatan	not in the list; wording of the list's division 980
+section	981	daftar	Brasil	
+section	982	daftar	Argentina	
+section	983	daftar	Cili	
+section	984	daftar	Bolivia	
+section	985	daftar	Peru	
+section	986	daftar_disesuaikan	Kolombia dan Ekuador	DDC 23 adds Ecuador
+section	987	daftar	Venezuela	
+section	988	daftar	Guiana	
+section	989	daftar_disesuaikan	Paraguay dan Uruguay	the list's 'Paraguay – Uruguay' (dash); DDC 23 'Paraguay and Uruguay'
+section	990	terjemahan	Sejarah Umum Bagian Lain dari Bumi	not in the list; wording of the list's division 990
+section	991	daftar	(Belum digunakan)	
+section	992	daftar	(Belum digunakan)	
+section	993	daftar	Selandia Baru	
+section	994	daftar	Australia	
+section	995	daftar_disesuaikan	Nugini dan Melanesia	the list's 'Melanesia Niu Guinea'; 'Nugini' (KBBI); DDC 23 'New Guinea & Melanesia'
+section	996	daftar_disesuaikan	Polinesia dan Pulau-Pulau Samudra Pasifik	DDC 23 adds Pacific Ocean islands
+section	997	daftar	Kepulauan Samudra Atlantik	
+section	998	daftar_disesuaikan	Pulau-Pulau Arktika dan Antarktika	the list's 'Artika dan Antartika'; DDC 23 'Arctic islands and Antarctica'
+section	999	terjemahan	Dunia Luar Bumi	the list's 'Lain-lain dunia sikologi dan fisiologis' does not match DDC 23 'Extraterrestrial worlds'

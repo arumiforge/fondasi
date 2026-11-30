@@ -1,0 +1,131 @@
+# Printing errors in the uploaded Indonesian list (daftar-ddc.pdf), F-031 style. Read by tools/converters/klasifikasi-ddc.py.
+# level: class | division | section | islam. number: the DDC 23 number the line belongs to (islam: notation as printed).
+# kind: number (line printed under a wrong number; printed = "<printed number> <caption>", meant = right number),
+#       typo (misprint), spelling (non-standard spelling replaced by the KBBI form in label_id).
+# printed must occur exactly once in that line's caption; the converter applies meant to build the corrected caption,
+# which a `daftar` label_id must equal (in title case). status: resolved (meaning certain) | unresolved (probable).
+level	number	kind	printed	meant	status	note
+section	352	number	351 Pemerintah local	352	resolved	nine lines under division 350 are all printed 351; by their order and the older-edition captions they are 351-359
+section	353	number	351 Pemerintah pusat Indonesia	353	resolved	printed 351 (see 352)
+section	354	number	351 Organisasi internasional	354	resolved	printed 351 (see 352)
+section	355	number	351 Ilmu Kemiliteran	355	resolved	printed 351 (see 352)
+section	356	number	351 Infanteri	356	resolved	printed 351 (see 352)
+section	357	number	351 Kavaleri	357	resolved	printed 351 (see 352)
+section	358	number	351 Pasukan berlapis baja, Zeni angkatan darat, pasukan udara	358	resolved	printed 351 (see 352)
+section	359	number	351 Angkatan laut	359	resolved	printed 351 (see 352)
+division	390	typo	ETIKET FOLKLOR	ETIKET, FOLKLOR	resolved	comma missing
+division	810	typo	KESUSTRAAN	KESUSASTRAAN	resolved	letters missing
+division	820	spelling	ANGLO SAXON	ANGLO-SAXON	resolved	hyphenated name
+division	890	typo	KESUSATRAAN	KESUSASTRAAN	resolved	letter missing
+division	910	typo	UMUM PERJALANAN	UMUM, PERJALANAN	resolved	comma missing
+section	014	spelling	karya anonym	karya anonim	resolved	KBBI anonim
+section	014	spelling	pseudonym	pseudonim	resolved	KBBI pseudonim
+section	016	spelling	subyek	subjek	resolved	KBBI subjek
+section	017	typo	UMum	Umum	resolved	capital M
+section	017	spelling	Subyek	Subjek	resolved	KBBI subjek
+section	032	spelling	Ensiklopedi	Ensiklopedia	resolved	KBBI ensiklopedia
+section	035	typo	bahasa Itali	bahasa Italia	resolved	letter missing
+section	037	spelling	Ensiklopedi	Ensiklopedia	resolved	KBBI ensiklopedia
+section	038	spelling	Ensiklopedi	Ensiklopedia	resolved	KBBI ensiklopedia
+section	039	spelling	Ensiklopedi	Ensiklopedia	resolved	KBBI ensiklopedia
+section	051	typo	bahsa	bahasa	resolved	letter missing
+section	088	typo	Skandinabvia	Skandinavia	resolved	stray letter
+section	089	typo	lainnnya	lainnya	resolved	extra letter
+section	096	spelling	illustrasi	ilustrasi	resolved	KBBI ilustrasi
+section	133	spelling	Para psikologi	Parapsikologi	resolved	one word
+section	147	typo	system-sistem	sistem-sistem	resolved	English spelling
+section	148	typo	ekletisisme	eklektisisme	resolved	letter missing
+section	149	typo	system	sistem	resolved	English spelling
+section	154	typo	Bawa sadar	Bawah sadar	resolved	letter missing
+section	167	spelling	Hipotesa	Hipotesis	resolved	KBBI hipotesis
+section	174	typo	professional	profesional	resolved	English spelling
+section	177	typo	social	sosial	resolved	English spelling
+section	208	typo	diantara	di antara	resolved	preposition written apart
+section	235	spelling	Mahluk-mahluk	Makhluk-makhluk	resolved	KBBI makhluk
+section	239	typo	polemic	polemik	resolved	English spelling
+section	245	typo	Himme	Himne	unresolved	probably 'himne' (hymns); number unused in DDC 23
+section	248	spelling	praktek	praktik	resolved	KBBI praktik
+section	254	typo	Jemaah	Jemaat	resolved	'jemaat' is the Christian congregation
+section	255	typo	orde keagamaan	ordo keagamaan	resolved	'ordo' is a religious order (KBBI)
+section	271	typo	orde keagamaan	ordo keagamaan	resolved	'ordo' is a religious order (KBBI)
+section	282	spelling	Katholik	Katolik	resolved	KBBI Katolik
+section	284	typo	continental	kontinental	resolved	English spelling
+section	285	typo	Prebiterian	Presbiterian	resolved	letter missing
+section	289	typo	deniminasi	denominasi	resolved	wrong letter
+section	293	spelling	Jermania	Jermanik	resolved	'Jermanik' for Germanic
+section	302	typo	social	sosial	resolved	English spelling
+section	303	typo	social	sosial	resolved	English spelling
+section	304	typo	social	sosial	resolved	English spelling
+section	304	spelling	mempengaruhi	memengaruhi	resolved	KBBI memengaruhi
+section	305	typo	social	sosial	resolved	English spelling
+section	318	typo	Statustik	Statistik	resolved	wrong letter
+section	322	spelling	terorganisir	terorganisasi	resolved	KBBI terorganisasi
+section	328	typo	legislative	legislatif	resolved	English spelling
+section	339	typo	Makro ekonomi	Makroekonomi	resolved	one word
+section	343	typo	hokum public	hukum publik	resolved	misprint and English spelling
+section	344	typo	social	sosial	resolved	English spelling
+section	352	typo	local	lokal	resolved	English spelling
+section	361	typo	social	sosial	resolved	English spelling
+section	362	typo	social	sosial	resolved	English spelling
+section	362	typo	masukan	masukkan	resolved	letter missing (imperative)
+section	362	typo	disini	di sini	resolved	preposition written apart
+section	363	typo	social	sosial	resolved	English spelling
+section	374	typo	0rang	orang	resolved	digit zero for the letter O
+section	384	typo	system	sistem	resolved	English spelling
+section	386	spelling	Fery	feri	resolved	KBBI feri
+section	389	spelling	standarisasi	standardisasi	resolved	KBBI standardisasi
+section	399	typo	Kebiasan	Kebiasaan	resolved	letter missing
+section	442	spelling	Perancis	Prancis	resolved	KBBI Prancis
+section	443	spelling	Perancis	Prancis	resolved	KBBI Prancis
+section	445	spelling	Perancis	Prancis	resolved	KBBI Prancis
+section	447	spelling	Perancis	Prancis	resolved	KBBI Prancis
+section	492	spelling	Afro Asia	Afro-Asia	resolved	hyphenated name
+section	497	typo	pribumu	pribumi	resolved	wrong letter
+section	498	typo	pribumu	pribumi	resolved	wrong letter
+section	503	spelling	Ensiklopedi	Ensiklopedia	resolved	KBBI ensiklopedia
+section	509	typo	histories	historis	resolved	English spelling
+section	519	spelling	Probabilita	Probabilitas	resolved	KBBI probabilitas
+section	528	typo	autika	nautika	resolved	letter missing
+section	546	typo	anorganic	anorganik	resolved	English spelling
+section	547	typo	organic	organik	resolved	English spelling
+section	551	typo	meteorology	meteorologi	resolved	English spelling
+section	562	typo	invertebrate	invertebrata	resolved	English spelling
+section	565	typo	invertebrate	invertebrata	resolved	English spelling
+section	567	typo	invertebrate	vertebrata	resolved	cold-blooded vertebrates (cf. the list's 597 'Vertebrata berdarah dingin')
+section	582	typo	Spermatofia	Spermatofita	resolved	letter missing
+section	587	typo	Pterifodita	Pteridofita	resolved	letters swapped
+section	589	typo	Tallofita	Talofita	resolved	double letter
+section	595	typo	invertebrate	invertebrata	resolved	English spelling
+section	618	typo	Ginakologi	Ginekologi	resolved	wrong letter
+section	635	typo	Hostikultura	Hortikultura	resolved	wrong letter
+section	639	typo	Perburuan perikanan	Perburuan, perikanan	resolved	comma missing
+section	642	typo	Penghidupan	Penghidangan	unresolved	probably 'penghidangan' (serving); DDC 23 'Meals and table service'
+section	668	spelling	organis	organik	resolved	'organik' for organic chemistry products
+section	692	typo	paa	pada	resolved	letter missing
+section	709	typo	histori	historis	resolved	letter missing
+section	743	spelling	subyek	subjek	resolved	KBBI subjek
+section	754	spelling	Subyek	Subjek	resolved	KBBI subjek
+section	764	typo	seri	serigrafi	resolved	word cut short (serigraphy)
+section	782	typo	lokal	vokal	resolved	vocal music (DDC 782)
+section	786	typo	papan tulis	papan nada	unresolved	'papan tulis' is a blackboard; keyboard instruments
+section	819	typo	Kesesusastraan	Kesusastraan	resolved	extra syllable
+section	829	typo	Kesesusastraan	Kesusastraan	resolved	extra syllable
+section	829	spelling	Anglo Saxon	Anglo-Saxon	resolved	hyphenated name
+section	839	typo	Kesesusastraan	Kesusastraan	resolved	extra syllable
+section	869	typo	Kesesusastraan	Kesusastraan	resolved	extra syllable
+section	893	typo	Hamid	Hamit	resolved	Hamitic (cf. the list's 493 'Hamitis')
+section	911	typo	histories	historis	resolved	English spelling
+section	925	typo	sain	sains	resolved	letter missing
+section	929	typo	nama-nama lencana	nama-nama, lencana	resolved	comma missing
+section	944	spelling	Perancis	Prancis	resolved	KBBI Prancis
+section	944	spelling	Monaco	Monako	resolved	Indonesian spelling
+section	969	spelling	Samudera	Samudra	resolved	KBBI samudra
+section	977	typo	Amerika Utara Tengah	Amerika Serikat Utara Tengah	resolved	'Serikat' missing (the list's 974-978 are United States regions)
+section	981	typo	Brasilia	Brasil	resolved	Brasilia is the capital; the country is Brasil
+section	986	spelling	Kolumbia	Kolombia	resolved	Indonesian spelling
+section	997	spelling	Samudera	Samudra	resolved	KBBI samudra
+islam	2x0.5	spelling	Tehnologi	Teknologi	resolved	KBBI teknologi; caption kept as printed
+islam	2x1.5	typo	menenai	mengenai	resolved	letter missing; caption kept as printed
+islam	2x2.4	typo	Hadis]	Hadis	resolved	stray bracket; caption kept as printed
+islam	2x5.1	spelling	Ahlak	Akhlak	resolved	KBBI akhlak; caption kept as printed
+islam	2x8.3	typo	Mu'tasilah	Mu'tazilah	resolved	Mu'tazilah; caption kept as printed

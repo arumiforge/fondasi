@@ -49,8 +49,10 @@ the printed rule and its Lampiran reference, and the school's gap:
    the class number, the first three letters of the main entry (author, or title when there is no author) in
    capitals, and the first letter of the title in lower case when the main entry is a person; volume number last.
    Example: `R / 920 / SOE / s`.
-5. **Class number**: the teacher picks the Dewey class from a list with numbers and names (`klasifikasi-ddc`: 10
-   classes, 100 divisions, 1,000 sections) or types a longer number. Arumi Studios uses the captions under a
+5. **Class number**: the teacher picks the Dewey class from a list with numbers and Indonesian names
+   (`klasifikasi-ddc`: 10 classes, 100 divisions, 1,000 sections; English names beside them) or types a longer
+   number. Schools that keep the Indonesian local options (Bahasa Indonesia at 410, Indonesian literature at 810,
+   the Islam expansion 2X0–2X9) can switch them on as local captions. Arumi Studios uses the captions under a
    permission from OCLC for education and community service, kept outside the repository (F-050); every screen,
    label sheet and export that shows captions carries OCLC's notice from the set's manifest. Captions never leave
    Arumi Studios apps as a list of their own.

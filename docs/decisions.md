@@ -383,3 +383,16 @@ with the year updated each January. The OCLC PDF is not kept in the repository (
 Exports for other systems (MARC 082, INLISLite) carry numbers only. `label_id` stays null until a Perpusnas caption
 list is transcribed (R-26); whether the permission covers Perpusnas's Indonesian translation (also © OCLC) is to be
 confirmed by the user before it is used.
+Update 2026-11-30 (user: "buatkan nama indonesia dari nama english, karena izin termasuk terjemahan indo dari
+perpusnas"): the permission covers Perpusnas's Indonesian translation, so every entry gets a plain Indonesian caption
+`label_id` with the DDC 23 meaning, in EYD title case and KBBI spelling, and its origin: `daftar` (the caption of
+the Indonesian list the user supplied, same meaning; only misprints, spelling and capitals corrected, listed as
+errata), `daftar_disesuaikan` (that caption adjusted to DDC 23, with the reason) or `terjemahan` (translated from
+OCLC's English caption by Arumi Studios). The list's printed caption is kept beside it; its origin is not stated, so
+`daftar` means "from the user's list", not "from Perpusnas". Where the list follows an older edition or local
+practice (Bahasa Indonesia at 410, Indonesian literature at 810, Indonesia at 031…081), `label_id` follows DDC 23 and
+schools that shelve that way follow their own local practice. The list's Islam expansion 2X0–2X9 is kept as
+printed, separately, as a local option. Translations live in a reviewable file (`sources/klasifikasi-ddc/
+label-id.tsv`), not in code. The list is kept with its author metadata removed (no names in the repository); both
+SHA-256 values are in `SOURCE.txt`. The version stays the OCLC PDF's date (2024-08-01); the first build was never
+merged. R-26 is closed.
