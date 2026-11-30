@@ -1,0 +1,167 @@
+{
+ "version": "2026-11-29",
+ "documents": {
+  "p111": {
+   "title": "Peraturan Menteri Pendidikan dan Kebudayaan Nomor 111 Tahun 2014 tentang Bimbingan dan Konseling pada Pendidikan Dasar dan Pendidikan Menengah",
+   "date": "2014-10-08",
+   "promulgated": "2014-10-14",
+   "status": "berlaku (being reconceptualised, 2026)",
+   "file": "Permendikbud_111_2014_Bimbingan_dan_Konseling.pdf",
+   "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf",
+   "official": "https://peraturan.go.id/files/bn1544-2014.pdf (BN 2014/1544; unreachable from the cloud on 2026-11-29)",
+   "sha256": "5cea636ffc62f6787e8eed9235377e5894d71413fab49eaf9876f645fe21a5f4",
+   "bytes": 64594,
+   "pages": 7,
+   "kept": true,
+   "copy": "SALINAN (Biro Hukum dan Organisasi Kemendikbud), mirror"
+  },
+  "p111l": {
+   "title": "Lampiran Permendikbud 111/2014: Pedoman Bimbingan dan Konseling",
+   "date": "2014-10-08",
+   "status": "berlaku",
+   "file": "Lampiran_Permendikbud_111_2014_Pedoman_BK.pdf",
+   "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/lampiran-permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf",
+   "sha256": "9bb055ac316a9d8097842e4568381dce29603bfbc4fbf94ce37bec136933dae9",
+   "bytes": 467378,
+   "pages": 38,
+   "kept": true,
+   "copy": "SALINAN, mirror"
+  },
+  "p11": {
+   "title": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 11 Tahun 2025 tentang Pemenuhan Beban Kerja Guru",
+   "date": "2025-06-26",
+   "promulgated": "2025-07-01",
+   "status": "berlaku (tahun ajaran 2025/2026)",
+   "file": "Permendikdasmen_11_2025_Pemenuhan_Beban_Kerja_Guru.pdf",
+   "url": "https://bgtkaceh.kemendikdasmen.go.id/wp-content/uploads/2025/07/Permendikdasmen_No_11_Tahun_2025_tentang_Pemenuhan_Beban_Kerja_Guru.pdf",
+   "sha256": "616ad0175ed4e0ed3e457cebd953b0fc978178353e6cbcd65fa7a96a2cc3ae2a",
+   "bytes": 110124,
+   "pages": 16,
+   "kept": true,
+   "copy": "SALINAN (Biro Hukum Kemendikdasmen), published by BGTK Aceh"
+  },
+  "kd17": {
+   "title": "Keputusan Direktur Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru Nomor 17/B/HK.03.01/2025 tentang Petunjuk Teknis Pengembangan Kompetensi Guru dalam Memberikan Layanan Bimbingan dan/atau Konseling pada Satuan Pendidikan Jenjang Pendidikan Dasar dan Pendidikan Menengah",
+   "date": "2025-06-26",
+   "status": "berlaku",
+   "file": "Kepdirjen_GTKPG_17_B_HK.03.01_2025_Juknis_Bangkom_Layanan_BK.pdf",
+   "url": "https://drive.usercontent.google.com/download?id=1VYuh31cyL5EmdYrSv4Xu6P7NjQ0ETfgU&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/ (Kepdirjen BK)",
+   "sha256": "9bc74d20dfce79016efde1c842e2ef9492aa6384b8794db539002e629b0e636f",
+   "bytes": 840278,
+   "pages": 43,
+   "kept": true,
+   "copy": "SALINAN (Sekretariat Ditjen GTKPG)"
+  },
+  "m1": {
+   "title": "7 Jurus BK Hebat, Jurus ke-1: Kenali Potensi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1iXmVW67BbvuwpV4SV1XxaNIMO4c8p7Ea&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "cf9a398d9fc064fc6967859205fd7f2ceff8525e605627ac10b670338846b36b",
+   "bytes": 5166753,
+   "pages": 24,
+   "kept": false
+  },
+  "m2": {
+   "title": "7 Jurus BK Hebat, Jurus ke-2: Kelola Emosi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1TsxA8Z12ob9BD7IzrHPCFltQDra4fi5Z&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "767776c59e92415d08af1b91c62414512b81d0518fc5619ff6c14d3accdd16c0",
+   "bytes": 7896420,
+   "pages": 31,
+   "kept": false
+  },
+  "m3": {
+   "title": "7 Jurus BK Hebat, Jurus ke-3: Tumbuhkan Resiliensi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1BFrIo9c0SMA4vFaT0mRJaPkTDeewqrsb&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "3976c4763881567a34f90763690271b9b62760996e7c7b4e131f5eddeeaad3b3",
+   "bytes": 3812700,
+   "pages": 21,
+   "kept": false
+  },
+  "m4": {
+   "title": "7 Jurus BK Hebat, Jurus ke-4: Jaga Konsistensi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1p5sYh0UVKojXDNaE93v_wWQgvhlCX9X5&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "f5c61f1e08e9c815c9c27513069bc8ef9606c7f2ea40eba6cbe8476ffd1b48ee",
+   "bytes": 5126622,
+   "pages": 20,
+   "kept": false
+  },
+  "m5": {
+   "title": "7 Jurus BK Hebat, Jurus ke-5: Jalin Koneksi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=18d45sH_xGLHywVpIDKBaP6qPG74RQ40_&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "e0fde9a3cd8d799678147f6aac0361982f71704b4a7b7eca0f06549720f462f7",
+   "bytes": 8232807,
+   "pages": 40,
+   "kept": false
+  },
+  "m6": {
+   "title": "7 Jurus BK Hebat, Jurus ke-6: Bangun Kolaborasi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1IT1Ep-MPw3azUOWctSTuUaGNuMyMIptH&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "a5df4697e56c8818d5bdcea2a7eec605a83b3f7b870fd5b74d01e54c63918422",
+   "bytes": 9013373,
+   "pages": 26,
+   "kept": false
+  },
+  "m7": {
+   "title": "7 Jurus BK Hebat, Jurus ke-7: Menata Situasi (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1dUQOikQNX0n5dmoi4M0fUvZQGtXrdDul&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "d01eec6ee3a638aef1e988b07e5bbd0d9d6e09ece5e3db40a3f56961bcdc1f59",
+   "bytes": 4478861,
+   "pages": 17,
+   "kept": false
+  },
+  "pu": {
+   "title": "7 Jurus BK Hebat, Panduan Umum Bimtek BK (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1cWjlQtF--oIMc-A060nZ5gSky6WJzuig&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "2979e2edde106fa101ea58329fc0b0e150ba6b6531a432cf21ee225e63e1cd71",
+   "bytes": 19586093,
+   "pages": 42,
+   "kept": false
+  },
+  "lk": {
+   "title": "7 Jurus BK Hebat, Lembar Kerja 7 Jurus BK Hebat (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1GfLG8TYW1DUetRCwfbgdFunu-trNVZql&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+   "bytes": 1959786,
+   "pages": 57,
+   "kept": false
+  },
+  "kk": {
+   "title": "7 Jurus BK Hebat, Kartu Peran dan Kasus (Kemendikdasmen, Ditjen GTKPG, Juni 2025)",
+   "date": "2025-06",
+   "status": "materi resmi program pengembangan kompetensi",
+   "url": "https://drive.usercontent.google.com/download?id=1nBd9yjsB-VkM8Wr24iohnb8URgzOx-DO&export=download&confirm=t",
+   "published_on": "https://gtkdikmendiksus.kemendikdasmen.go.id/bk/",
+   "sha256": "77aad900ab73df13c9dca4653da8b111a84e6726bf33c20384c4095b8249eddd",
+   "bytes": 10927006,
+   "pages": 38,
+   "kept": false
+  }
+ }
+}

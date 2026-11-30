@@ -1,0 +1,107 @@
+# Guidance and counselling (BK) for SD/MI and SMP/MTs: research map (F-047)
+
+A map of what governs, studies, sells and teaches guidance and counselling (*bimbingan dan konseling*, BK) in
+Indonesian primary and lower-secondary schools, 2024–2026, collected so that school apps can adapt it. It is **draft
+material for a review**: the user decides later which parts become Fondasi rules or reference data and which stay
+notes (F-047). Until then no app relies on it as a rule; ADM-21 in `school-admin.md` stays the catalog entry.
+
+Data: `data/bimbingan-konseling/` (rebuild: `python3 -I tools/converters/bimbingan-konseling.py
+sources/bimbingan-konseling data CACHE_DIR`). Read on 2026-11-29/30.
+
+## What the set holds
+
+| File | Content | Items |
+| --- | --- | --- |
+| `struktur-layanan.json` | The official structure of BK services, transcribed and checked against the documents: definitions, aim, 10 functions, 11 asas, 11 principles, 4 components, 4 fields, strategies, management and problem-solving steps, programme systematics, time split per level, 22 activities with their evidence and hour equivalents, who delivers BK per level, rooms, the 2025 workload and guru wali rules, the 7 Jurus BK Hebat competences, the tiered support model (MTSS) with referral flow and a 6-step collaboration procedure | — |
+| `regulasi.json` | Regulations, official guidelines, programmes and services (`RE-`, `PG-`) | 17 |
+| `penelitian.json` | Studies and reports 2024–2026 (`PN-`), most read in full | 19 |
+| `praktik-baik.json` | Documented good practices (`PB-`) | 10 |
+| `aplikasi.json` | School BK apps, online counselling, official complaint channels, interest and career tests (`PR-`); public pages only | 35 |
+| `webinar.json` | Webinars and training events with summaries (`WB-`) | 16 |
+| `instrumen.json` | Assessment instruments (`IN-`): items only when the owner publishes them openly (government modules); references only for copyrighted ones | 36 |
+| `fitur-sistem.json` | Candidate features of a counselling module (`FS-`), each with the ids that support it | 27 |
+| `dokumen.json` | The pinned documents (title, date, URL, SHA-256) | — |
+
+Every research item has `sources` (with how far each was read), `summary`, `key_points`, `system_implications` and
+`confidence`; `not_found` lists the searches that gave nothing, so later sessions do not repeat them.
+
+## The legal frame on 2026-11-30
+
+| Document | What it settles for an app | Ids |
+| --- | --- | --- |
+| Permendikbud 111/2014 (still in force; the ministry said in September 2026 it is being reconceptualised) | BK structure: 4 components, 4 fields, strategies, programme systematics, time split per level; SD/MI by a konselor or guru BK for one SD or a gugus, working with the guru kelas; SMP/MTs ratio 1:150 (Lampiran 1:150–160) and a BK coordinator | `struktur:*` |
+| Permendikdasmen 11/2025 (from 2025/2026) and Kepmendikdasmen 221/P/2025 | Guru BK: at least 5 rombongan belajar per year (fewer than 5 in the school: exempt). Guru wali: every subject teacher accompanies a group of pupils from enrolment to completion, 2 JP per week, collaborates with guru BK and wali kelas; **SMP and up only, not SD** | `struktur:beban_kerja_2025`, `struktur:guru_wali`, `RE-BEBANKERJA-KM221-2025` |
+| Kepdirjen GTKPG 17/B/HK.03.01/2025 and the 7 modules | 7 Jurus BK Hebat for guru BK (SMP and up) and for guru kelas and subject teachers (SD and up): Kenali Potensi, Kelola Emosi, Tumbuhkan Resiliensi, Jaga Konsistensi, Jalin Koneksi, Bangun Kolaborasi, Menata Situasi; MTSS tiers and referral | `struktur:kompetensi_2025`, `struktur:dukungan_bertingkat` |
+| Permendikdasmen 6/2026 Budaya Sekolah Aman dan Nyaman, Kepmendikdasmen 17/2026, SE Sesjen 3/2026 | **TPPK and Satgas ended on 9 January 2026.** The kepala sekolah owns safety; roles differ by level (SD: guru kelas; SMP: wakasek kesiswaan coordinates, guru BK is *koordinator layanan psikososial*); two tracks: *Penanganan Pelanggaran Kolaboratif* in the school, referral to the regional Pokja for breaches of law (six key questions, report without pupils' names); first response within 24 hours recommended | `RE-BSAN-*`, `PG-BSAN-SOSIALISASI-2026` |
+| Permendikdasmen 25/2025 Manajemen Talenta Murid | Talent and interest identification uses the Ministry's own instrument and system (SIMT); school career tests stay counselling tools | `RE-MTM-P25-2025`, `PR-simt-talenta` |
+| SE Mendikdasmen 18/2026 | Limiting personal devices: a rules matter, with per-pupil exceptions | `RE-GAWAI-SE18-2026` |
+| PP 17/2025 (PP Tunas) | Child protection in electronic systems: age bands, parental consent; pupil-to-pupil messaging raises a service's risk; providers comply by 27 March 2027 | `RE-PPTUNAS-PP17-2025` |
+| Deteksi Dini MPLS Ramah 2026 | Official start-of-year pupil data and character surveys (parents fill SD, pupils fill SMP); access limited to wali kelas, guru BK, wakasek kesiswaan | `PG-MPLS-DETEKSIDINI-2026` |
+
+Madrasah (MI/MTs) are under Kemenag. No Kemenag BK guideline for 2024–2026 was found from the cloud (Kemenag hosts do
+not connect); news gives PMA 73/2022 on sexual violence as the base and 2,665 Madrasah Ramah Anak
+(`RE-KEMENAG-PERLINDUNGAN-MADRASAH`, low confidence), and Kemenag's complaint channel AMAN (July 2026) is in
+`aplikasi.json`. Whether Kemenag adopts the Permendikdasmen 6/2026 workflow
+must be checked before an app applies it to madrasah.
+
+## Main findings
+
+- **SD/MI have, in practice, no guru BK.** The class teacher does BK, mostly reactively and without a plan or tools;
+  time and training are the first barriers (`PN-01`, `PN-02`). Apps need a light SD mode run by the guru kelas,
+  with a way to ask for help, not a copy of the SMP module.
+- **National scale.** 71,756 guru BK; 18,166 trained in the 2025 programme by October 2025; target 270,000 teachers
+  (guru BK and others). ABKIN puts the need at 157,802 for SMP, SMA and SMK alone and the gap at about 90,700, with SD
+  and madrasah not counted (`PG-GURU-BK-JUMLAH-2025`). The training was often treated as box-ticking, and heavy platforms on weak networks were a
+  barrier (`PN-14`): tools must be light.
+- **Mental health rises sharply in SMP.** The free school health check (CKG) found anxiety/depression symptoms in
+  about 1% of SD grades 4–6 and 7–11% per SMP grade (`PN-08`, `PB-08`); 20.3% of Jakarta secondary students reported
+  self-harm, and only a third had told anyone (`PN-09`). A risk protocol and a private way to ask for help are core.
+- **Violence and bullying are frequent, and adults are often the perpetrators.** About 24% of 15-year-olds bullied
+  several times a month (PISA 2025, secondary); JPPI counted 614–641 cases in 2025 with teachers and staff as 57% of
+  perpetrators (`PN-05`, `PN-06`). Case workflows must handle a staff member or the head as the reported person.
+- **Every school BK product sells points.** All 9 school BK apps read are built around violation and achievement
+  points with escalating sanctions; few have need assessment, home visits or confidentiality levels (`aplikasi.json`).
+  Privacy is weak in several (ads next to counselling notes, NISN as password). This is the gap a Fondasi-based module
+  fills (`FS-26`).
+- **No commercial online counselling is designed for children alone**: age limits 15+, 17+ or 18+, or parental
+  consent. Pupils should be pointed to the free government services: SAPA 129 (call 129, WhatsApp 08111-129-129),
+  Healing119 (119 ext 8), and 112/110 in emergencies (`PR-sapa129`, `PR-healing119`).
+- **Evidence of what works is thin.** Only Roots (UNICEF evaluation: perpetration −29%, victimisation −20% in Sulawesi
+  Selatan) and the Surabaya peer counsellors show outcome data (`PB-01`, `PB-02`).
+
+## Level differences an app must respect
+
+| Topic | SD/MI | SMP/MTs |
+| --- | --- | --- |
+| Who does BK | guru kelas; a guru BK for one SD or a gugus is allowed but rare | guru BK, ratio about 1:150, coordinator if several |
+| Guru wali | none (guru kelas accompanies) | every subject teacher, persistent per pupil |
+| Safety cases (BSAN) | guru kelas is the main responder; head owns the case | wakasek kesiswaan coordinates; guru BK psychosocial services |
+| Time split (layanan dasar / peminatan / responsif / dukungan sistem) | 45–55 / 5–10 / 20–30 / 10–15 % | 35–45 / 15–25 / 25–35 / 10–15 % |
+| Typical needs | learning difficulties, emotions, social skills, transition to SMP | learning strategies, career and further school, peers, anxiety, self-harm, online risks |
+| Instruments | short observation checklists, emotion check-ins | need assessment (AKPD/DCM-style), interest profiles (RIASEC), class climate surveys |
+
+## Candidate features (for the review)
+
+The 27 candidates are in `fitur-sistem.json` with their basis. **Inti** (core) candidates: FS-01 roles per level,
+FS-02 need assessment, FS-03 annual and semester programme, FS-04 session plans and records, FS-05 counselling notes,
+FS-06 internal referral ("ajukan pendampingan"), FS-10 parent and teacher consultation log, FS-12 collaborative
+handling and referral to Pokja (replacing TPPK), FS-13 complaint and help channel, FS-14 high-risk protocol, FS-15
+guru wali mentoring (SMP/MTs). The others are Lanjutan or Tambahan. All handle specific personal data
+(`school-data.md` in full) except the programme, rules and roles.
+
+## Questions for the review
+
+1. Which parts become Fondasi? Candidates: `struktur-layanan` as reference data (official, stable); the BSAN case
+   workflow (FS-12) as a shared rule, since every school app needs it now that TPPK has ended; roles per level (FS-01).
+2. Should ADM-21 split into several catalog entries (BK programme, counselling records, safety cases, guru wali)?
+3. Madrasah: wait for a Kemenag document, or apply the Kemendikdasmen workflow to MI/MTs with a note?
+4. Instruments: which licensed instruments (if any) will apps offer, or only the openly published government ones?
+
+## Gaps and blocked sources
+
+Not reachable from the cloud on 2026-11-29/30: `peraturan.go.id` (resets), `peraturan.bpk.go.id` (403),
+`jdih.kemenag.go.id` and `kemenag.go.id`, `laporsapa129.kemenpppa.go.id` and `kemenpppa.go.id` (403),
+`aduankonten.id`, `pusmendik.kemdikbud.go.id`, `healing119.id` (browser only), `bbgtkjabar.kemendikdasmen.go.id`
+(503 on the second day), InfoPublik (503). Missing: a Kemenag BK guideline for madrasah, ABKIN position papers, SD
+career-awareness studies, evaluated anti-bullying programmes for SD, studies of referral to puskesmas, the PSKP report
+on 7 Jurus BK Hebat. Each file's `not_found` has the exact searches.

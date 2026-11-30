@@ -30,6 +30,7 @@ browser session only **collects raw files**; a cloud session converts and checks
 | R-20 | `klasifikasi-arsip` | Any Keputusan/Peraturan Menteri Agama on archive classification newer than KMA 44/2010 (search "klasifikasi arsip" on JDIH Kemenag); PDF and page URL | `jdih.kemenag.go.id` (no answer from the cloud) | open — browser, optional (not blocking: KMA 44/2010 is in) |
 | R-21 | `kebiasaan-anak-hebat` | SE Sekretaris Jenderal Kemendikdasmen Nomor 14 Tahun 2025 tentang Optimalisasi Pelaksanaan Gerakan Tujuh Kebiasaan Anak Indonesia Hebat di Satuan Pendidikan: open `https://s.id/se_optimalisasi7kaih` (redirects to the JDIH salinan PDF) and save it unchanged. Only the JDIH copy; no news, BPMP/BGP reposts, blogs or school sites | `jdih.kemendikdasmen.go.id` (no answer from the cloud) | open — browser, optional |
 | R-22 | `asesmen-rapor` | (1) Kemenag Ditjen Pendis "Panduan Pembelajaran dan Asesmen" for madrasah (implements KMA 1503/2025) with its cover letter B-572/Dt.I.I/PP.00/11/2025; (2) any Dirjen Pendis juknis on madrasah rapor or e-RKM; (3) BSKAP "Panduan Kokurikuler 2025"; (4) optional: the e-Rapor user manual showing the report structure. Unchanged files with `SOURCE.txt`; no blog or shop copies (bukuyunandra, kurikulummerdeka.com, bloggeografi, komunitasbelajar) | `pendis.kemenag.go.id`, `kemenag.go.id`, official Kanwil Kemenag Drive links; `kurikulum.kemendikdasmen.go.id`, `guru.kemendikdasmen.go.id` (all but the last unreachable from the cloud) | open — browser |
+| R-23 | `bimbingan-konseling` | (1) Kemenag guideline on BK in madrasah 2024–2026 (KMA, Kepdirjen Pendis or juknis) and any Kemenag rule adopting a safety-culture workflow like Permendikdasmen 6/2026; (2) Juknis CKG Sekolah 2025 and the mental-health screening instrument it uses (Mini MindHEAR Youth Scale?) with its cut-offs; (3) the official copy of Permendikbud 111/2014 (BN 2014/1544); (4) the PSKP report on the 7 Jurus BK Hebat OJL phase | `jdih.kemenag.go.id`, `pendis.kemenag.go.id`, `kemkes.go.id`/`sehatnegeriku.kemkes.go.id`, `peraturan.go.id`, `pskp.kemendikdasmen.go.id` (blocked or reset from the cloud) | open — browser, optional (the set is a draft; F-047) |
 | R-14 | `wilayah`, `kodepos` | Kepmendagri No 300.2.2-2430 Tahun 2025 on region codes and data (the decree and every attachment: regions per province, islands) | `jdih.kemendagri.go.id` (no answer from the cloud), `kemendagri.go.id`, Ditjen Bina Administrasi Kewilayahan | **done 2026-11-26**: the user uploaded the decree; it changes only island data of Aceh and Sumatera Utara, `data/wilayah` already matches (`sources/wilayah/SOURCE.txt`) |
 
 When a brief is delivered, the converting session updates its status here and the set in `data/README.md`.
@@ -159,3 +160,22 @@ The cloud session then:
 The cloud session then compares the regulation with the kept copy (SHA-256
 `f0dd259ed0090223ae489016de9c55c7fa4991de63ad8b4c9c8e1fb22146bc5c`, 46 pages; if the bytes differ, compares the
 text) and builds the account codes as a separate field or set (F-042).
+
+## Brief R-23
+
+> 1. Search `jdih.kemenag.go.id` and `pendis.kemenag.go.id` for "bimbingan dan konseling", "guru BK madrasah",
+>    "kekerasan madrasah", "ramah anak": keep any KMA, Keputusan Dirjen Pendis, juknis or panduan dated 2024–2026 that
+>    governs BK in MI/MTs or the handling of violence in madrasah. Download unchanged.
+> 2. On `kemkes.go.id` (or `sehatnegeriku.kemkes.go.id`, `ayosehat.kemkes.go.id`), find the Petunjuk Teknis Cek
+>    Kesehatan Gratis (CKG) Sekolah 2025 or 2026 and the document that sets the mental-health screening questionnaire
+>    for school pupils (a Kemenkes letter of 10 July 2025 is cited as setting the Mini MindHEAR Youth Scale). Download
+>    unchanged; no Scribd copies.
+> 3. Download Permendikbud 111/2014 from `peraturan.go.id/files/bn1544-2014.pdf` (or JDIH Kemendikdasmen) unchanged.
+> 4. Optional: the PSKP (Pusat Standar dan Kebijakan Pendidikan) report on the on-the-job learning phase of 7 Jurus BK
+>    Hebat, from `pskp.kemendikdasmen.go.id`.
+> 5. Write `SOURCE.txt` (page URL, file URL, title and date as printed, download time UTC, size, SHA-256, pages) and zip
+>    `R-23-bimbingan-konseling/` for the user.
+
+The cloud session then adds the documents to `regulasi.json` and `instrumen.json` (items only if the owner publishes
+the instrument openly) and compares the official 111/2014 copy with the mirror kept in `sources/bimbingan-konseling/`.
+

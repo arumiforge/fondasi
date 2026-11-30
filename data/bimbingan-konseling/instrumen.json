@@ -1,0 +1,3351 @@
+{
+ "read_on": "2026-11-29",
+ "agent": "instrumen",
+ "items": [
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-001",
+   "title": "Standar Kompetensi Kemandirian Peserta Didik (SKKPD) — aspek perkembangan dan rincian tugas perkembangan SD (Tabel 2 dan Tabel 3)",
+   "levels": [
+    "SD",
+    "MI"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    }
+   ],
+   "purpose": "Developmental-competence framework that BK programmes, need assessment (via ITP) and the aims of each RPL are written against.",
+   "form": "Framework table: 10 aspects x 3 internalisation levels (pengenalan, akomodasi, tindakan); not a questionnaire.",
+   "scoring": "None. Used to formulate aims; measured with ITP (Inventori Tugas Perkembangan) or school-made instruments.",
+   "summary": "The SD guide links ten developmental tasks of primary pupils to the ten SKKPD aspects (Tabel 2, printed p. 16) and spells out, for each aspect, what the pupil should reach at three internalisation levels: pengenalan, akomodasi and tindakan (Tabel 3, pp. 17-18). The table is quoted from 'Rambu-rambu Penyelenggaraan Bimbingan dan Konseling dalam Jalur Pendidikan Formal, 2007'. The guide says the aspect becomes the competence, the internalisation level the general aim, and the task detail the topic of a classical guidance RPL.",
+   "key_points": [
+    "10 aspects; 3 internalisation levels ('tataran internalisasi tujuan')",
+    {
+     "quote": "pengenalan, untuk membangun pengetahuan dan pemahaman peserta didik/konseli terhadap perilaku atau standar kompetensi yang harus dipelajari dan dikuasai",
+     "ref": "SD p. 17"
+    },
+    "Source of Tabel 3 printed as Rambu-rambu Penyelenggaraan BK dalam Jalur Pendidikan Formal (2007)"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "tugas_perkembangan": "Memiliki kebiasaan dan sikap dalam beriman dan bertaqwa kepada Tuhan Yang Maha Esa;",
+     "aspek": "Landasan Hidup Religius",
+     "pengenalan": "Mempelajari hal ihwal ibadah",
+     "akomodasi": "Mengembangkan pemikiran tentang kehidupan beragama.",
+     "tindakan": "Melaksanakan ibadah atas keyakinan sendiri disertai sikap toleransi.",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 2,
+     "tugas_perkembangan": "Mengembangkan kata hati, moral, dan dan nilai-nilai sebagai pedoman perilaku",
+     "aspek": "Landasan Perilaku Etis",
+     "pengenalan": "Mengenal keragaman sumber norma yang berlaku di masyarakat.",
+     "akomodasi": "Menghargai keragaman sumber norma sebagai rujukan pengambilan keputusan.",
+     "tindakan": "Berperilaku atas dasar keputusan yangmempertimbangkan aspek-aspek etis.",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 3,
+     "tugas_perkembangan": "Membangun hidup yang sehat mengenai diri sendiri dan lingkungan",
+     "aspek": "Kematangan Emosi",
+     "pengenalan": "Mempelajari cara-cara menghindari konflik dengan orang lain.",
+     "akomodasi": "Bersikap toleran terhadap ragam ekspresi perasaan diri sendiri dan orang lain.",
+     "tindakan": "Mengekpresikan perasaan dalam cara-cara yang bebas, terbuka dan tidak menimbulkan konflik.",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 4,
+     "tugas_perkembangan": "Mengembangkan ketrampilan dasar dalam membaca, menulis, dan berhitung",
+     "aspek": "Kematangan Intelektual",
+     "pengenalan": "Mempelajaricara-cara Pengambilankeputusan dan pemecahanmasalahsecara objektif.",
+     "akomodasi": "Menyadariakankeragamanalternatif keputusan dan konsekuensiyang dihadapinya.",
+     "tindakan": "Mengambil keputusan dan pemecahan masalah atas dasar informasi/data secara objektif",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 5,
+     "tugas_perkembangan": "Memilih sikap hidup terhadap kelompok dan lembaga-lembaga sosial",
+     "aspek": "Kesadaran Tanggung Jawab Sosial",
+     "pengenalan": "Mempelajari keragaman interaksi sosial.",
+     "akomodasi": "Menyadari nilai-nilai persahabatan dan keharmonisan dalam konteks keragaman interaksi sosial.",
+     "tindakan": "Berinteraksi dengan orang lain atas dasar kesamaan (equality).",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 6,
+     "tugas_perkembangan": "Belajar menjalani peran sosial sesuai dengan jenis kelamin",
+     "aspek": "Kesadaran Gender",
+     "pengenalan": "Mempelajari perilaku kolaborasi antar jenis dalam ragam kehidupan.",
+     "akomodasi": "Menghargai keragaman peran laki-laki atau perempuan sebagai aset kolaborasi dan keharmonisan hidup.",
+     "tindakan": "Berkolaborasi secara harmonis dengan lain jenis dalam keragaman peran.",
+     "page": "SD pp. 16-17"
+    },
+    {
+     "no": 7,
+     "tugas_perkembangan": "Mempelajari keterampilan fisik sederhana",
+     "aspek": "Pengembangan Pribadi",
+     "pengenalan": "Mempelajari keunikan diri dalam konteks kehidupan sosial.",
+     "akomodasi": "Menerima keunikan diri dengan segala kelebihan dan kekurangannya.",
+     "tindakan": "Menampilkan keunikan diri secara harmonis dalam keragaman.",
+     "page": "SD pp. 16-18"
+    },
+    {
+     "no": 8,
+     "tugas_perkembangan": "Belajar menjadi Pribadi yang mandiri",
+     "aspek": "Perilaku Kewirausahaan/ Kemandirian Perilaku Ekonomis",
+     "pengenalan": "Mempelajari strategi dan peluang untuk berperilaku hemat, ulet, sungguh-sungguh, dan kompetitif dalam keragaman kehidupan.",
+     "akomodasi": "Menerima nilai-nilai hidup hemat, ulet, sungguh-sungguh, dan kompetettif sebagai aset untuk mencapai hidup mandiri.",
+     "tindakan": "Menampilkan hidup hemat, ulet, sungguh-sungguh, dan kompetitif atas dasar kesadaran sendiri.",
+     "page": "SD pp. 16, 18"
+    },
+    {
+     "no": 9,
+     "tugas_perkembangan": "Mengembangkan konsep-konsep hidup yang perlu dalam kehidupan",
+     "aspek": "Wawasan dan Kesiapan Karir",
+     "pengenalan": "Mempelajari kemampuan diri, peluang dan ragam pekerjaan , pendidikan dan aktifitas yang terfokus pada pengembangan alternatif karir yang lebih terarah.",
+     "akomodasi": "Internalisasi nilai-nilai yang melandasi pertimbangan pemilihan alternatif karir.",
+     "tindakan": "Mengembangkan alternatif perencanaan karir dengan mempertimbangkan kemampuan peluang dan ragam karir.",
+     "page": "SD pp. 16, 18"
+    },
+    {
+     "no": 10,
+     "tugas_perkembangan": "belajar bergaul dan bekerja dalam kelompok sebaya",
+     "aspek": "Kematangan Hubungan dengan Teman Sebaya",
+     "pengenalan": "Mempelajari cara-cara membina kerjasama dan toleransi dalam pergaulan dengan teman sebaya.",
+     "akomodasi": "Menghargai nilai-nilai kerjasama dan toleransi sebagai dasar untuk menjalin persahabatan dengan teman sebaya.",
+     "tindakan": "Mempererat jalinan persahabatan yang lebih akrab dengan memperhatikan norma yang berlaku.",
+     "page": "SD pp. 16, 18"
+    }
+   ],
+   "system_implications": [
+    "Ship SKKPD as reference data (10 aspects x 3 levels, separate SD and SMP sets) so RPL forms can pick 'aspek' and 'tataran' from a list instead of free text.",
+    "Tag every classical/group guidance RPL and every ITP-based result with aspect code + level, so the programme report can show coverage per aspect per semester.",
+    "Store aspect names exactly as printed (including 'Perilaku Kewirausahaan/ Kemandirian Perilaku Ekonomis'); keep the 2007 source note in the data set manifest.",
+    "Framework is reference data, not personal data; a pupil's SKKPD/ITP profile is personal data visible only to guru BK (and wali kelas summary if the school decides)."
+   ],
+   "notes": [
+    "Transcribed from pdftotext -layout; missing spaces in the source ('Mempelajaricara-cara', 'yangmempertimbangkan') kept as printed."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-002",
+   "title": "Standar Kompetensi Kemandirian Peserta Didik (SKKPD) — aspek perkembangan, tahap internalisasi dan rincian tugas perkembangan SMP (Tabel 2 dan Tabel 3)",
+   "levels": [
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Same framework as IN-001 for SMP; basis for need assessment with ITP and for the aims of RPL.",
+   "form": "Framework table: 10 aspects x 3 stages (Tahap Pengenalan, Tahap Akomodasi, Tahap Tindakan).",
+   "scoring": "None (framework).",
+   "summary": "The SMP guide maps ten developmental tasks of early adolescents to the same ten SKKPD aspects (Tabel 2, printed p. 13) and gives SMP-specific task details for the three stages (Tabel 3, pp. 14-15). It cites Depdikbud 2007 for the ten aspects (p. 2). Wording differs from the SD table for every aspect, so the two levels need separate reference lists. The guide repeats that aspect = competence, stage = general aim, task detail = topic of classical guidance.",
+   "key_points": [
+    {
+     "quote": "SKKPD pada satuan SMP mencakup 10 aspek perkembangan",
+     "ref": "SMP p. 2"
+    },
+    "Tabel 2 row 2 prints 'anggota masyarakat, dan minat manusia' (typo of 'umat manusia' used in the narrative on p. 12)"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "tugas_perkembangan": "Mencapai perkembangan diri sebagai remaja yang beriman dan bertakwa kepada Tuhan Yang Maha Esa",
+     "aspek": "Landasan Hidup Religius",
+     "pengenalan": "Mengenal arti dan tujuan ibadah.",
+     "akomodasi": "Berminat mempelajari arti dan tujuan setiap bentuk ibadah.",
+     "tindakan": "Melakukan berbagai kegiatan ibadah dengan kemauan sendiri.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 2,
+     "tugas_perkembangan": "Mengenal sistem etika dan nilai-nilai bagi pedoman hidup sebagai pribadi, anggota masyarakat, dan minat manusia",
+     "aspek": "Landasan Perilaku Etis",
+     "pengenalan": "Mengenal alasan perlunya mentaati aturan/norma berperilaku.",
+     "akomodasi": "Memahami keragaman aturan/patokan dalam berperilaku alam konteks budaya.",
+     "tindakan": "Bertindak atas pertimbangan diri terhadap norma yang berlaku.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 3,
+     "tugas_perkembangan": "Mengenal gambaran dan mengembangkan sikap tentang kehidupan mandiri secara emosional, sosial, dan ekonomi",
+     "aspek": "Kematangan Emosi",
+     "pengenalan": "Mengenal cara-cara mengekspresikan perasaan secara wajar.",
+     "akomodasi": "Memahami keragaman ekspresi perasaan diri dan orang lain.",
+     "tindakan": "Mengekspresikan perasaan atas dasar pertimbangan kontekstual.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 4,
+     "tugas_perkembangan": "Mengembangkan pengetahuan dan keterampilan sesuai dengan kebutuhannya untuk mengikuti dan melanjutkan pelajaran dan/atau mempersiapkan karier serta berperan dalam kehidupan masyarakat",
+     "aspek": "Kematangan Intelektual",
+     "pengenalan": "Mempelajari cara-cara pengambilan keputusan dan pemecahan masalah.",
+     "akomodasi": "Menyadari adanya resiko dari pengambilan keputusan",
+     "tindakan": "Mengambil keputusan berdasarkan pertimbangan resiko yang mungkin terjadi.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 5,
+     "tugas_perkembangan": "Memantapkan nilai dan cara bertingkah laku yang dapat diterima dalam kehidupan sosial yang lebih luas",
+     "aspek": "Kesadaran Tanggung Jawab Sosial",
+     "pengenalan": "Mempelajari cara-cara memperoleh hak dan memenuhi kewajiban dalam lingkungan kehidupan sehari-hari.",
+     "akomodasi": "Menghargai nilai-nilai persahabatan dan keharmonisan dalam kehidupan sehari-hari.",
+     "tindakan": "Berinteraksi dengan orang lain atas dasar nilai-nilai persahabatan dan keharmonisan hidup.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 6,
+     "tugas_perkembangan": "Mencapai pola hubungan yang baik dengan teman sebaya dalam peranannya sebagai pria atau wanita",
+     "aspek": "Kesadaran Gender",
+     "pengenalan": "Mengenal peran-peran sosial sebagai laki-laki atau perempuan.",
+     "akomodasi": "Menghargai peranan diri dan orang lain sebagai laki-laki atau perempuan dalam kehidupan sehari-hari.",
+     "tindakan": "Berinteraksi dengan lain jenis secara kolaboratif dalam memerankan peran jenis.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 7,
+     "tugas_perkembangan": "Mempersiapkan diri, menerima dan bersikap positif serta dinamis terhadap perubahan fisik dan psikis yang terjadi pada diri sendiri untuk kehidupan yang sehat",
+     "aspek": "Pengembangan Pribadi",
+     "pengenalan": "Mengenal kemampuan dan keinginan diri.",
+     "akomodasi": "Menerima keadaan diri secara positif.",
+     "tindakan": "Menampilkam perilaku yang merefleksikan keragaman diri dalam lingkungannya.",
+     "page": "SMP pp. 13-14"
+    },
+    {
+     "no": 8,
+     "tugas_perkembangan": "Memiliki kemandirian perilaku ekonomis",
+     "aspek": "Perilaku Kewirausahaan/ Kemandirian Perilaku Ekonomis",
+     "pengenalan": "Mengenal nilai-nilai perilaku hemat, ulet, sungguh-sungguh, dan kompetitif dalam kehidupan sehari-hari.",
+     "akomodasi": "Menyadari manfaat perilaku hemat, ulet , sungguh-sungguh, dan kompetitif dalam kehidupan sehari-hari.",
+     "tindakan": "Membiasakan diri hidup hemat, ulet , sungguh-sungguh, dan kompetitif dalam kehidupan sehari-hari.",
+     "page": "SMP pp. 13, 15"
+    },
+    {
+     "no": 9,
+     "tugas_perkembangan": "Mengenal kemampuan, bakat, minat, serta arah kecenderungan karier dan apresiasi seni",
+     "aspek": "Wawasan dan Kesiapan Karir",
+     "pengenalan": "Mengekspresikan ragam pekerjaan, pendidikan dan aktivitas dalam kaitan dengan kemampuan diri.",
+     "akomodasi": "Menyadari keragaman nilai dan persyaratan dan aktivitas yang menuntut pemenuhan kemampuan tertentu.",
+     "tindakan": "Mengidentifikasi ragam alternatif pekerjaan, pendidikan dan aktivitas yang mengandung relevansi dengan kemampuan diri.",
+     "page": "SMP pp. 13, 15"
+    },
+    {
+     "no": 10,
+     "tugas_perkembangan": "Mencapai kematangan hubungan dengan teman sebaya",
+     "aspek": "Kematangan Hubungan dengan Teman Sebaya",
+     "pengenalan": "Mempelajari norma-norma pergaulan dengan teman sebaya yang beragam latar belakangnya.",
+     "akomodasi": "Menyadari keragaman latar belakang teman sebaya yang mendasari pergaulan.",
+     "tindakan": "Bekerjasama dengan teman sebaya yang beragam latar belakangnya.",
+     "page": "SMP pp. 13, 15"
+    }
+   ],
+   "system_implications": [
+    "Keep SD and SMP SKKPD as two versioned reference lists (same 10 aspect codes, different task texts); select by school level, MI uses SD and MTs uses SMP.",
+    "RPL aim fields: aspect (code) + stage (pengenalan/akomodasi/tindakan) + free-text operational aim.",
+    "Do not label a pupil 'belum mandiri' in any pupil- or parent-facing view; SKKPD attainment is a counsellor planning tool."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-003",
+   "title": "Asesmen kebutuhan peserta didik — pilihan instrumen dan alternatif contoh tabulasi angket permasalahan (YA/TIDAK)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Find pupils' real needs and problems as the empirical base of the annual BK programme.",
+   "form": "Procedure + example tabulation of a yes/no problem questionnaire grouped in four bidang (pribadi, sosial, belajar, karier).",
+   "scoring": "Example rule: 'Bila peserta didik menjawab YA, maka ia akan mendapat skor 1 (satu) dan bila menjawab TIDAK mendapat skor 0 (nol)'; totals per pupil, per item, per bidang; % butir and % bidang (SD p. 26-27).",
+   "summary": "Both guides describe three steps of need assessment: identify the data needed, choose instruments, and collect/process/interpret results according to the instrument manual, or a self-written manual when the instrument is not standardised (SD pp. 24-26; SMP pp. 20-21). Instrument families named: problem-based (AUM-U, AUM-PTSDL, DCM), SKKPD-based (ITP) and service-area-based (angket, pedoman observasi, pedoman wawancara, angket sosiometri). The SD guide prints an example tabulation of a YA/TIDAK problem questionnaire for one class (Tabel 5, p. 27) with 12 columns across the four bidang and a row per pupil; the SMP guide prints a similar tabulation with DCM items. No full need-assessment questionnaire is printed in either guide — only the tabulation layout.",
+   "key_points": [
+    {
+     "quote": "instrumen dengan pendekatan masalah, seperti Alat Ungkap Masalah Umum (AUM-U), Alat Ungkap Masalah Belajar (AUM-PTSDL), Daftar Cek Masalah (DCM)",
+     "ref": "SD p. 25"
+    },
+    {
+     "quote": "instrumen dengan pendekatan SKKPD yaitu Inventori Tugas Perkembangan (ITP)",
+     "ref": "SD p. 25; SMP p. 20"
+    },
+    "SMP guide adds 'Alat Ungkap Peminatan Peserta Didik/konseli SMP' to the list of non-test instruments (p. 16)",
+    "SD Tabel 5 column headings (example only): Belum memahami potensi diri; Tidak percaya diri; Mengenal kesukaan diri; Interaksi dengan teman sebaya; Konflik dengan teman; Keterampilan komunikasi; Sulit memahami mata pelajaran; malas belajar; lainnya; Bingung dengan ragam kegiatan dan pekerjaan di sekitar; Pemahaman keterkaitan belajar dan sukses masa depan; lainnya",
+    "Source inconsistency: the narrative under Tabel 5 cites 'bullying' (17 pupils) and different percentages (sosial 34.75%) than the table (sosial 34.19%) — the example was edited without updating the text (SD p. 28)",
+    "SMP guide: test instruments only by counsellors licensed through test-certification training (e.g. UM with ABKIN) or via a trusted psychological testing institution (p. 15)"
+   ],
+   "items": null,
+   "notes": [
+    "items null: the guides print no complete questionnaire, only the example tabulation (column headings listed in key_points). The example rows use invented first names; not copied."
+   ],
+   "system_implications": [
+    "Model need assessment as: instrument (versioned item bank) -> administration (class, date) -> raw answers per pupil -> tabulation per item, per bidang, per pupil, per class.",
+    "Implement the YA=1/TIDAK=0 rule and the three views of Tabel 5 (per pupil total, per item %, per bidang %) as the default report for school-made yes/no questionnaires.",
+    "Raw answers to problem checklists are sensitive personal data of a child: visible to guru BK only; class-level aggregates (no names) may go to kepala sekolah and wali kelas.",
+    "Never rank pupils by number of problems in any view other than the guru BK's own screen; do not export named tabulations by default.",
+    "Psychological tests require licensed administration (SMP p. 15): the system should store results from external test bureaus as uploaded reports with restricted access, not re-score them."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-004",
+   "title": "Format RPL dan laporan konseling individual dan konseling kelompok (Lampiran 1, 2, 4, 5)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Plan and report each individual or group counselling session.",
+   "form": "Form (fields).",
+   "scoring": "None.",
+   "summary": "The RPL for individual counselling has seven fields and the report adds the approach/technique used and the result; both mark the client's name as '(inisial/disamarkan)' and carry the note 'Dokumen ini bersifat rahasia'. The group counselling RPL lists the group members with names and class 'disamarkan', topic and media; its report adds approach/technique and result. Reports are signed by the guru BK and acknowledged ('Mengetahui') by the kepala sekolah. SD (pp. 121-125) and SMP (pp. 97-101) versions are near-identical.",
+   "key_points": [
+    {
+     "quote": "Nama Konseli : ……………………. (inisial/disamarkan)",
+     "ref": "SD p. 121; SMP p. 97"
+    },
+    {
+     "quote": "Dokumen ini bersifat rahasia",
+     "ref": "SD p. 121; SMP p. 97"
+    },
+    {
+     "quote": "Dokumen laporan bersifat rahasia",
+     "ref": "SD p. 122"
+    }
+   ],
+   "items": [
+    {
+     "form": "RPL Konseling Individual",
+     "page": "SD p. 121; SMP p. 97",
+     "fields": [
+      "Nama Konseli (inisial/disamarkan)",
+      "Kelas/Semester",
+      "Hari, Tanggal",
+      "Pertemuan ke-",
+      "Waktu (ditulis perkiraan menit yang diperkirakan)",
+      "Tempat (ditulis lokasi pelaksanaannya)",
+      "Gejala yang nampak/keluhan (ditulis gejala yang nampak atas dasar amatan, informasi, dan atau keluhan konseli atas dasar instrumen yang digunakan)"
+     ],
+     "signatures": [
+      "Guru BK/Konselor"
+     ]
+    },
+    {
+     "form": "Laporan Pelaksanaan Layanan Konseling Individual",
+     "page": "SD p. 122; SMP p. 98",
+     "fields": [
+      "Nama Konseli (inisial/disamarkan)",
+      "Kelas/Semester",
+      "Hari, Tanggal",
+      "Pertemuan ke-",
+      "Waktu (ditulis berapa menit waktu yang dipergunakan)",
+      "Tempat",
+      "Pendekatan dan teknik konseling yang digunakan",
+      "Hasil yang dicapai"
+     ],
+     "signatures": [
+      "Kepsek (Mengetahui)",
+      "Guru BK/Konselor"
+     ]
+    },
+    {
+     "form": "RPL Konseling Kelompok",
+     "page": "SD p. 124; SMP p. 100",
+     "fields": [
+      "Nama konseli (nama-nama anggota konseling kelompok dan kelas disamarkan)",
+      "Hari, tanggal",
+      "Pertemuan ke-",
+      "Waktu",
+      "Tempat",
+      "Topik permasalahan",
+      "Media yang diperlukan"
+     ],
+     "signatures": [
+      "Guru BK/Konselor"
+     ]
+    },
+    {
+     "form": "Laporan Pelaksanaan Layanan Konseling Kelompok",
+     "page": "SD p. 125; SMP p. 101",
+     "fields": [
+      "Nama konseli (nama-nama konseli dan kelas disamarkan)",
+      "Kelas/semester",
+      "Hari, tanggal",
+      "Pertemuan ke-",
+      "Waktu (ditulis lama waktu yang digunakan)",
+      "Tempat",
+      "Pendekatan dan teknik konseling",
+      "Hasil yang dicapai"
+     ],
+     "signatures": [
+      "Kepsek (Mengetahui)",
+      "Guru BK/Konselor"
+     ]
+    }
+   ],
+   "system_implications": [
+    "Counselling session records: fields as listed; mark the record type 'rahasia' and restrict to the guru BK who owns the case (plus koordinator BK if the school enables it).",
+    "Kepala sekolah 'Mengetahui' sign-off should apply to a report view with the client pseudonymised (initials or code), matching the '(inisial/disamarkan)' instruction — never the full case notes.",
+    "Group counselling: store member links in the database but print/export with pseudonyms; one member must never see another member's record.",
+    "Count sessions (Pertemuan ke-) automatically per case; duration in minutes feeds the workload equivalence report (IN-011)."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-005",
+   "title": "Format kepuasan konseli terhadap konseling individual dan konseling kelompok (Lampiran 3 dan 6)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Client satisfaction after individual or group counselling.",
+   "form": "Rating form, 3 options: Sangat Memuaskan / Memuaskan / Kurang Memuaskan; tick (√) or cross.",
+   "scoring": "No scoring rule printed.",
+   "summary": "Short satisfaction forms filled by the pupil after counselling: 4 aspects for individual counselling and 6 for group counselling, each rated on three levels. The forms ask for the client's and counsellor's names in the header (no anonymity), which conflicts with the confidentiality notes on the session records.",
+   "key_points": [
+    "Individual: 4 aspects (SD p. 123; SMP p. 99)",
+    "Group: 6 aspects (SD p. 126; SMP p. 102)",
+    "Header asks 'Nama Konseli' and 'Nama Konselor'"
+   ],
+   "items": [
+    {
+     "form": "Kepuasan konseli — konseling individual",
+     "page": "SD p. 123",
+     "no": 1,
+     "text": "Penerimaan guru bimbingan dan konseling atau konselor terhadap kehadiran anda"
+    },
+    {
+     "form": "Kepuasan konseli — konseling individual",
+     "page": "SD p. 123",
+     "no": 2,
+     "text": "Kemudahan bimbingan dan konseling atau konselor untuk diajak curhat",
+     "note": "SMP p. 99 prints 'Kemudahan guru bimbingan dan konseling atau konselor untuk diajak curhat'"
+    },
+    {
+     "form": "Kepuasan konseli — konseling individual",
+     "page": "SD p. 123",
+     "no": 3,
+     "text": "Kepercayaan Anda terhadap guru bimbingan dan konseling atau konselor dalam layanan konseling"
+    },
+    {
+     "form": "Kepuasan konseli — konseling individual",
+     "page": "SD p. 123",
+     "no": 4,
+     "text": "Pelayanan pemecahan masalah tercapai melalui konseling individual"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 1,
+     "text": "Penerimaan guru bimbingan dan konseling atau konselor terhadap kehadiran Anda"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 2,
+     "text": "Waktu yang disediakan untuk konseling kelompok"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 3,
+     "text": "Kesempatan yang diberikan guru bimbingan dan konseling atau konselor kepada peserta didik/konseli untuk menyampaikan pendapat/ide"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 4,
+     "text": "Kepercayaan Anda terhadap guru bimbingan dan konseling atau konselor dalam layanan konseling kelompok"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 5,
+     "text": "Hasil yang diperoleh dari konseling kelompok"
+    },
+    {
+     "form": "Kepuasan konseli — konseling kelompok",
+     "page": "SD p. 126",
+     "no": 6,
+     "text": "Kenyamanan dalam pelaksanaan konseling kelompok"
+    }
+   ],
+   "system_implications": [
+    "Offer the satisfaction form anonymously by default (no name field), linked only to the session type and counsellor, so pupils can rate honestly; report aggregates per counsellor per semester.",
+    "Use child-friendly wording and 3 large options for SD; keep the official item text in the data set and allow a plain-language display label."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-006",
+   "title": "Format RPL dan laporan bimbingan kelompok, bimbingan klasikal dan bimbingan kelas besar/lintas kelas (Lampiran 7-12 SD; 7-12 SMP)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Plan and report group, classroom and cross-class guidance sessions.",
+   "form": "Form (lettered components A-P) and report form.",
+   "scoring": "Evaluation items in the RPL use 3-level descriptors (e.g. 'menyenangkan/ kurang menyenangkan/tidak menyenangkan').",
+   "summary": "The classical guidance RPL has components A-P: komponen layanan, bidang layanan, topik, fungsi, tujuan umum (from SKKPD, bidang layanan or bidang masalah), tujuan khusus (pengenalan/akomodasi/tindakan), sasaran, materi, waktu, sumber, teknik, media, tanggal, pelaksanaan (awal, inti, penutup), evaluasi proses and hasil, and tindak lanjut. The group guidance RPL follows experiential stages (eksperientasi, identifikasi, analisis, generalisasi). Reports are one page: topic, aim, class, date, duration, speaker, result and follow-up. The SD class-large report template prints 'Topik Kegiatan — diisi nama peserta didik/ konseli' (a copy error).",
+   "key_points": [
+    "Classical guidance time example: '1 X 40 menit/2 X 45 menit/sesuai jumlah jam di kelas'",
+    "Evaluasi hasil (classical): suasana pertemuan; topik penting; cara guru menyampaikan; kegiatan menarik — 3-level descriptors (SD p. 133)",
+    "Group guidance techniques listed: diskusi kelompok, sosiodrama, psikodrama, games, mind mapping, expresive writing, art therapy, drawing therapy (SD p. 127)"
+   ],
+   "items": [
+    {
+     "form": "RPL Bimbingan Klasikal",
+     "page": "SD pp. 131-133",
+     "fields": [
+      "A Komponen Layanan (Layanan dasar/responsive)",
+      "B Bidang Layanan (Bidang Pribadi-sosial/belajar/ karir)",
+      "C Topik Bimbingan",
+      "D Fungsi Layanan",
+      "E Tujuan Umum (kompetensi)",
+      "F Tujuan Khusus (tujuan layanan)",
+      "G Sasaran layanan (Tingkat kelas siswa/semester)",
+      "H Materi",
+      "I Waktu",
+      "J Sumber",
+      "K Teknik",
+      "L Media/Alat",
+      "M Tanggal Pelaksanaan",
+      "N Pelaksanaan (Tahap Awal/Pendahuluan; Tahap Inti; Tahap Penutup)",
+      "O Evaluasi (Evaluasi Proses; Evaluasi Hasil)",
+      "P Tindak Lanjut"
+     ]
+    },
+    {
+     "form": "RPL Bimbingan Kelompok",
+     "page": "SD pp. 127-129",
+     "fields": [
+      "A Komponen Layanan",
+      "B Bidang Layanan",
+      "C Fungsi layanan",
+      "D Tujuan",
+      "E Topik",
+      "F Materi",
+      "G Sasaran layanan",
+      "H Metode dan Teknik",
+      "I Waktu",
+      "J Media/Alat",
+      "K Tanggal Pelaksanaan",
+      "Sumber bacaan",
+      "M Uraian Kegiatan (Tahap Awal; Tahap Peralihan; Tahap Inti/Kerja; Tahap Pengakhiran)",
+      "N Evaluasi (Evaluasi Proses; Evaluasi Hasil)"
+     ]
+    },
+    {
+     "form": "Laporan Pelaksanaan Bimbingan Kelompok",
+     "page": "SD p. 130",
+     "fields": [
+      "Komponen Layanan",
+      "Bidang layanan",
+      "Hari/ Tanggal Pelaksanaan",
+      "Waktu",
+      "Kelas",
+      "Tujuan",
+      "Uraikan kegiatan yang telah dilaksanakan (eksperientasi)",
+      "Hasil yang diperoleh (Identifikasi)",
+      "Kesimpulan yang didapat (Analisis)",
+      "Tindak lanjut dari kegiatan ini (Generalisasi)"
+     ]
+    },
+    {
+     "form": "Laporan Bimbingan Klasikal / Kelas Besar-Lintas Kelas",
+     "page": "SD pp. 134, 138",
+     "fields": [
+      "Topik Kegiatan",
+      "Tujuan Kegiatan",
+      "Kelas /Semester",
+      "Hari/Tanggal",
+      "Durasi pertemuan",
+      "Pemateri",
+      "Hasil dan Tindak Lanjut"
+     ]
+    }
+   ],
+   "system_implications": [
+    "Provide RPL templates with the lettered components; pre-fill komponen/bidang/fungsi from lists and tujuan from SKKPD reference data (IN-001/IN-002).",
+    "Classroom guidance records are not case records: no pupil names needed; link to class and date, so they can be shared with kepala sekolah and wali kelas.",
+    "Evaluation results (IN-007, IN-008) attach to the RPL and feed the semester summary (IN-011)."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-007",
+   "title": "Angket evaluasi hasil layanan bimbingan klasikal (Lampiran 24 SD / Lampiran 26 SMP)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Pupils' self-rating of what they gained from a classical guidance session.",
+   "form": "6 statements, scale 1-4.",
+   "scoring": "SD: 'Nilai Akhir = (Total Skor/Skor Maksimum) X 100 %'; categories Sangat baik (86 % s.d 100 %), Baik (71 % s.d. 85 %), Cukup (60 % s.d. 70 %), Kurang (kurang dari 60 %) (SD p. 150). SMP: total 6-24; Sangat baik = 21 - 24, Baik = 17 - 20, Cukup = 13 - 16, Kurang = ... - 12 (SMP p. 127).",
+   "summary": "Six statements covering understanding of the aim, knowledge gained, awareness, belief, behaviour development and behaviour change, each scored 1-4. The SD version converts the total to a percentage with four bands; the SMP version uses raw-score bands and adds signatures of guru BK and the pupil. Note the SD example: 20/24 = 83% = Baik. The 1-4 anchors are not labelled in either version.",
+   "key_points": [
+    "6 items; min 6, max 24",
+    "SD bands are percentage-based, SMP bands raw-score based; both printed"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "text": "Saya memahami dengan baik tujuan yang diharapkan dari materi bimbingan klasikal yang disampaikan",
+     "page": "SD p. 150",
+     "smp_text": "Saya memahami dengan baik tujuan yang diharapkan dari materi yang disampaikan"
+    },
+    {
+     "no": 2,
+     "text": "Saya memperoleh banyak pengetahuan dan informasi dari materi bimbingan klasikal yang disampaikan",
+     "page": "SD p. 150",
+     "smp_text": "Saya memperoleh banyak pengetahuan dan informasi dari materi yang disampaikan"
+    },
+    {
+     "no": 3,
+     "text": "Saya menyadari pentingnya bersikap sesuai dengan materi yang disampaikan.",
+     "page": "SD p. 150; SMP p. 127"
+    },
+    {
+     "no": 4,
+     "text": "Saya meyakini diri saya akan lebih baik, apabila bersikap sesuai dengan kateri yang disampaikan.",
+     "page": "SD p. 150",
+     "smp_text": "Saya meyakini diri akan lebih baik, apabila bersikap sesuai dengan kateri yang disampaikan."
+    },
+    {
+     "no": 5,
+     "text": "Saya dapat mengembangkan perilaku yang lebih positif setelah mendapatkan materi bimbingan klasikal yang disampaikan.",
+     "page": "SD p. 150",
+     "smp_text": "Saya dapat mengembangkan perilaku yang lebih positif setelah mendapatkan materi yang disampaikan."
+    },
+    {
+     "no": 6,
+     "text": "Saya dapat merubah perilaku sehingga kehidupan saya menjadi lebih teratur dan bermakna",
+     "page": "SD p. 150",
+     "smp_text": "Saya dapat mengubah perilaku sehingga kehidupan saya menjadi lebih teratur dan bermakna"
+    }
+   ],
+   "system_implications": [
+    "Implement both scoring rules and store which rule was used; never mix SD % bands and SMP raw bands in one report.",
+    "Collect anonymously per session and report the class average and band distribution; an individual pupil's band need not be shown to anyone.",
+    "Typo 'kateri' (for 'materi') is in the source: keep the official text in the data set, show a corrected display label."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-008",
+   "title": "Pedoman observasi proses layanan bimbingan klasikal (Lampiran 25 SD / Lampiran 27 SMP)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Observer's rating of how a classical guidance session ran.",
+   "form": "8 statements; SD scale 2/1/0, SMP scale 4/3/2/1.",
+   "scoring": "SD: 'Skor 2 : semua terpenuhi; Skor 1 : sebagian terpenuhi; Skor 0 : tidak terpenuhi'; NILAI AKHIR = (Total Skor / Nilai Maksimal) x 100% with max 8 x 2 = 16; same four % bands as IN-007 (SD p. 151). SMP: 4 sangat baik ... 1 kurang baik; total 8-32; 'Sangat baik = 28 – 32; Baik = 23 – 27; Cukup = 22 – 26; Kurang = ....... 21' (SMP p. 128).",
+   "summary": "Eight observation statements about pupil engagement and session quality. The SD version is a 3-point checklist converted to percent; the SMP version is a 4-point scale with raw-score bands, adds pupil name and class to the header and is signed by the koordinator BK. The SMP bands overlap (Baik 23-27 and Cukup 22-26) and leave 'Kurang' open — a printing error that a system must not copy as-is.",
+   "key_points": [
+    "8 items",
+    "SMP band overlap error: Baik 23–27 vs Cukup 22–26 (SMP p. 128)"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "text": "Peserta didik terlibat aktif",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 2,
+     "text": "Peserta didik antusias dalam mengikuti kegiatan",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 3,
+     "text": "Peserta didik kreatif",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 4,
+     "text": "Peserta Didik saling menghargai",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 5,
+     "text": "Peserta didik saling mengeluarkan pendapat",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 6,
+     "text": "Peserta didik berargumentasi mempertahankan pendapat masing-masing",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 7,
+     "text": "Layanan terselenggara dengan menyenangkan",
+     "page": "SD p. 151; SMP p. 128"
+    },
+    {
+     "no": 8,
+     "text": "Layanan sesuai alokasi waktu",
+     "page": "SD p. 151; SMP p. 128"
+    }
+   ],
+   "system_implications": [
+    "Use the SD % rule for both levels, or ask the school to confirm SMP bands; flag the printed SMP bands as inconsistent in the help text.",
+    "Session-level observation: no pupil personal data needed (drop the SMP 'Nama Peserta Didik' header unless observing a single pupil)."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-009",
+   "title": "Skala asesmen layanan BK menurut peserta didik, skala kepuasan orang tua, skala kepuasan guru dan kepala sekolah (Lampiran 26-28 SD / 28-30 SMP)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Programme evaluation of the BK service by pupils, parents and teachers/heads.",
+   "form": "Likert scales. SD: 1-5 (sangat tidak setuju ... sangat setuju) for pupils and parents; SMP: 1-4 (sangat tidak sesuai ... sangat sesuai; teachers: sangat tidak baik ... sangat baik).",
+   "scoring": "No scoring rule printed; overall rating 'Sangat bagus / Bagus / Biasa saja / Jelek / Sangat Jelek' (SD parents and teachers).",
+   "summary": "Three evaluation scales: pupils (2 opening questions + 8 statements; SD adds a list of service needs per bidang), parents (9 statements), teachers and heads (10 statements). SMP versions mark respondent identity as 'anonim' and use a 4-point scale with no neutral option; SD versions use a 5-point scale and ask the parent to circle the child's class (1-6). The SMP pupil version gives four fixed answers to 'peranan guru BK' including 'mencari kesalahan peserta didik' and 'memanggil peserta didik yang bermasalah'.",
+   "key_points": [
+    {
+     "quote": "Nama peserta didik : anonim",
+     "ref": "SMP p. 129"
+    },
+    "Pupil scale: 8 items; parent scale: 9 items; teacher/head scale: 10 items"
+   ],
+   "items": [
+    {
+     "scale": "pupil",
+     "no": "pre-1",
+     "text": "Seberapa sering kalian melihat atau ketemu dengan guru bimbingan dan konseling atau konselor di sekolah ini? A. Setiap hari B. Seminggu sekali C. Sebulan sekali D. Sangat jarang",
+     "page": "SD p. 152",
+     "smp_text": "Seberapa sering kalian bertemu dengan guru bimbingan dan konseling atau konselor di sekolah ini? (a. setiap hari, b. 2-6 hari sekali, c. 7-30 hari sekali, d. sangat jarang sekali)"
+    },
+    {
+     "scale": "pupil",
+     "no": "pre-2",
+     "text": "Berdasar pengalaman saya, peranan guru bimbingan dan konseling atau konselor di sekolah adalah untuk: ____",
+     "page": "SD p. 152",
+     "smp_text": "Berdasarkan pengalaman kalian, peranan guru bimbingan dan konseling atau konselor di sekolah adalah untuk: (a. mencari kesalahan peserta didik, b. memanggil peserta didik yang bermasalah, c. menyelesaikan masalah peserta didik, d. memfasilitasi tercapainya perkembangan peserta didik)"
+    },
+    {
+     "scale": "pupil",
+     "no": 1,
+     "text": "Saya merasa senang ke ruang konselor atau guru BK-ku",
+     "page": "SD p. 152",
+     "smp_text": "Saya merasa senang ke ruang kerja guru BK"
+    },
+    {
+     "scale": "pupil",
+     "no": 2,
+     "text": "Jika saya menemui guru BK, artinya saya yakin akan memperoleh bantuan",
+     "page": "SD p. 152",
+     "smp_text": "Saya yakin guru BK dapat memberikan bantuan"
+    },
+    {
+     "scale": "pupil",
+     "no": 3,
+     "text": "jika saya membutuhkan Guru BK di sekolah, biasanya siap setiap saat,",
+     "page": "SD p. 152",
+     "smp_text": "Guru BK di sekolah, biasanya siap setiap saat dapat membantu"
+    },
+    {
+     "scale": "pupil",
+     "no": 4,
+     "text": "Ketika saya menemui Guru BK selalu ditanggapi dengan baik.",
+     "page": "SD p. 152",
+     "smp_text": "Guru BK selalu melayani secara baik"
+    },
+    {
+     "scale": "pupil",
+     "no": 5,
+     "text": "Saya mempelajari keterampilan-keterampilan yang diajarkan guru BK",
+     "page": "SD p. 152; SMP p. 129"
+    },
+    {
+     "scale": "pupil",
+     "no": 6,
+     "text": "Saya yakin bahwa Guru BK mengharapkan siswa-siswanya akan berhasil",
+     "page": "SD p. 152",
+     "smp_text": "Saya yakin bahwa Guru BK mengharapkan pesesrta didiknya berhasil"
+    },
+    {
+     "scale": "pupil",
+     "no": 7,
+     "text": "Saya tertarik untuk mengikuti kegiatan dalam kelompok kecil yang diselenggarakan guru BK.",
+     "page": "SD p. 152",
+     "smp_text": "Saya tertarik untuk mengikuti kegiatan yang diselenggarakan guru BK."
+    },
+    {
+     "scale": "pupil",
+     "no": 8,
+     "text": "Saya tertarik untuk berpartisipasi dalam kegiatan di kelas yang diselenggarakan oleh guru BK",
+     "page": "SD p. 152",
+     "smp_text": "Saya tertarik untuk berpartisipasi dalam bimbingan klasikal yang diselenggarakan oleh guru BK"
+    },
+    {
+     "scale": "pupil",
+     "no": "needs",
+     "text": "Lingkarilah pilihan dibawah ini sesuai nomor yang anda perlukan dalam bidang layanan: Bidang akademik (1. pengembangan strategi dan cara belajar; 2. Motivasi dalam belajar); Bidang Pribadi (1. Memahami kelebihan diri; 2. Mengidentifikasi minat, kecakapan dan kekuatan pribadi); Bidang sosial (1. menjalin pertemanan; 2. membangun komunikasi antar teman); Bidang karir (1.memahami sekolah lanjutan; 2. Pemahaman tentang klasifikasi pekerjaan); 'Dan lain – lain' in each",
+     "page": "SD p. 152"
+    },
+    {
+     "scale": "parent",
+     "no": 1,
+     "text": "Saya tahu nama guru bimbingan dan konseling",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "parent",
+     "no": 2,
+     "text": "Saya tahu ruangan guru bimbingan dan konseling di sekolah",
+     "page": "SD p. 153",
+     "smp_text": "Saya tahu ruangan kerja guru bimbingan dan konseling di sekolah"
+    },
+    {
+     "scale": "parent",
+     "no": 3,
+     "text": "Saya faham bagaimana menghubungi guru bimbingan dan konseling",
+     "page": "SD p. 153",
+     "smp_text": "Saya faham cara menghubungi guru bimbingan dan konseling"
+    },
+    {
+     "scale": "parent",
+     "no": 4,
+     "text": "Saya melakukan komunikasi dengan guru bimbingan dan konseling",
+     "page": "SD p. 153",
+     "smp_text": "Saya sudah melakukan komunikasi dengan guru bimbingan dan konseling"
+    },
+    {
+     "scale": "parent",
+     "no": 5,
+     "text": "Guru bimbingan dan konseling menerima kehadiran dengan baik",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "parent",
+     "no": 6,
+     "text": "Guru bimbingan dan konseling memperhatikan permintaan saya dengan cepat",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "parent",
+     "no": 7,
+     "text": "Guru bimbingan dan konseling melakukan dialog dengan penuh penghargaan",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "parent",
+     "no": 8,
+     "text": "Layanan bimbingan dan konseling memberikan perubahan yang lebih baik untuk anak saya",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "parent",
+     "no": 9,
+     "text": "Guru bimbingan dan konseling membimbing perencanaan masa depan anak saya",
+     "page": "SD p. 153; SMP p. 130"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 1,
+     "text": "Saya mengetahui peran dan tugas guru bimbingan dan konseling di sekolah saya",
+     "page": "SD p. 154; SMP p. 131"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 2,
+     "text": "Saya tahu bagaimana menghubungi staf kantor bimbingan dan konseling",
+     "page": "SD p. 154; SMP p. 131"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 3,
+     "text": "Saya faham prosedur bagi siswa untuk mengakses layanan bimbingan dan konseling sekolah",
+     "page": "SD p. 154",
+     "smp_text": "Saya faham prosedur bagi peserta didik untuk mengakses layanan bimbingan dan konseling sekolah"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 4,
+     "text": "Guru bimbingan dan konseling bersedia untuk diajak mendiskusikan isu-isu yang relevan dengan siswa yang saya ajar",
+     "page": "SD p. 154",
+     "smp_text": "Guru bimbingan dan konseling bersedia untuk diajak mendiskusikan isu-isu yang relevan dengan peserta didik yang saya ajar"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 5,
+     "text": "Guru bimbingan dan konseling mengkomunikasikan secara teratur tentang layanan-layanan bimbingan dan konseling kepada guru dan orang tua.",
+     "page": "SD p. 154; SMP p. 131"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 6,
+     "text": "Guru bimbingan dan konseling menyumbang informasi secara konstruktif yang mendukung peran saya sebagai guru",
+     "page": "SD p. 154; SMP p. 131"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 7,
+     "text": "Guru bimbingan dan konseling berkolaborasi dengan guru lain dalam hal membimbing dan penempatan",
+     "page": "SD p. 154; SMP p. 131"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 8,
+     "text": "Progam bimbingan dn konseling memiliki dampak positif terhadap perilaku dan tampilan siswa",
+     "page": "SD p. 154",
+     "smp_text": "Progam bimbingan dn konseling memiliki dampak positif terhadap perilaku dan tampilan peserta didik"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 9,
+     "text": "Guru bimbingan dan konseling menanggapi kebutuhan siswa dan staf sekolah lainnya secara cepat",
+     "page": "SD p. 154",
+     "smp_text": "Guru bimbingan dan konseling menanggapi kebutuhan peserta didik dan staf sekolah lainnya secara cepat"
+    },
+    {
+     "scale": "teacher_head",
+     "no": 10,
+     "text": "Guru bimbingan dan konseling melakukan komunikasi yang baik dengan orang tua",
+     "page": "SD p. 154; SMP p. 131"
+    }
+   ],
+   "system_implications": [
+    "Run these as anonymous surveys (as the SMP version instructs); store no respondent identity, only role, class level and date; minimum group size (e.g. 5) before showing results.",
+    "Store the scale length per version (SD 1-5, SMP 1-4) and never average across versions.",
+    "The SD 'needs' block is a cheap needs-assessment signal: aggregate counts per bidang for programme planning.",
+    "Parent survey goes out through the parent portal/WhatsApp link without login, answers not linked to a child record."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-010",
+   "title": "Format referal/alih tangan kasus, kunjungan rumah, advokasi, konsultasi, kolaborasi dan konferensi kasus (Lampiran 13-19 SD / 13-20 SMP)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Case-work records: referral to other experts and its report, home visit, advocacy, consultation, collaboration and case conference.",
+   "form": "Forms (fields).",
+   "scoring": "None (collaboration report has 3-level evaluation descriptors).",
+   "summary": "The guides give one-page field lists for each case-work activity. Referral has a plan (pupil, class, case description, service needed) and a report (adds data/services/results from the other expert and the counsellor's follow-up). The home visit report has 14 fields including the address, the family members met and a special-notes field. The case conference plan lists parties involved and three steps (case description, opinions, decision); the SMP guide adds a case conference report with a 'Hasil' field. Unlike the counselling forms, these forms print the pupil's full name ('diisi nama peserta didik/ konseli'). A separate case book (buku kasus) format is not printed; Tabel 18 lists 'Buku konseling', 'Catatan harian konselor', 'Buku tamu' as data sources.",
+   "key_points": [
+    "Referral flow (SD p. 80 narrative): communicate with the pupil and parents to obtain consent for referral first",
+    "Advocacy example: inviting BNN experts for pupils 'yang terindikasi kearah penggunaan narkoba' (SD p. 144)",
+    "SMP Lampiran 20 'Laporan Konferensi Kasus' exists only in the SMP guide (p. 120)"
+   ],
+   "items": [
+    {
+     "form": "Laporan Konsultasi",
+     "page": "SD p. 139; SMP p. 113",
+     "fields": [
+      "Nama peserta didik/konseli",
+      "Kelas /Semester",
+      "Hari/Tanggal",
+      "Waktu",
+      "Topik pembahasan",
+      "Konsultan/Nara Sumber (guru mata pelajaran, wali kelas, tenaga ahli dan pihak lain yang berkepentingan)",
+      "Peran Guru Bimbingan dan Konseling/Konselor (sebagai konsultan atau sebagai konsulti)"
+     ]
+    },
+    {
+     "form": "Laporan Kolaborasi",
+     "page": "SD p. 140; SMP p. 114",
+     "fields": [
+      "Sasaran Kegiatan",
+      "Kelas",
+      "Kegiatan (bersama orang tua, guru mata pelajaran, ahli/lembaga lain)",
+      "Tujuan",
+      "Hasil Kolaborasi (dapat berupa naskah kerja sama)",
+      "Evaluasi (Proses; Hasil)",
+      "Tindak Lanjut"
+     ]
+    },
+    {
+     "form": "Referral/Alih Tangan Kasus (rencana)",
+     "page": "SD p. 141; SMP p. 115",
+     "fields": [
+      "Nama peserta didik/ konseli",
+      "Kelas (SMP: Kelas /peminatan)",
+      "Deskripsi kasus (indikator atau gejala yang Nampak, latar belakang, rangkuman hasil layanan)",
+      "Layanan yang dibutuhkan"
+     ]
+    },
+    {
+     "form": "Laporan Referral/Alih Tangan Kasus",
+     "page": "SD p. 142; SMP p. 116",
+     "fields": [
+      "Nama peserta didik/ konseli",
+      "Kelas",
+      "Deskripsi kasus",
+      "Data, layanan dan hasil yang diberikan oleh ahli lain",
+      "Layanan setelah memperoleh alih tangan kasus dari ahli lain"
+     ]
+    },
+    {
+     "form": "Laporan Kunjungan Rumah",
+     "page": "SD p. 143; SMP p. 117",
+     "fields": [
+      "Nama peserta didik/konseli",
+      "Kelas /Semester",
+      "Bidang Layanan (Pribadi/Sosial/Belajar/Karir)",
+      "Topik / Permasalahan",
+      "Fungsi layanan",
+      "Pihak yang Terlibat (wali kelas, guru mata pelajaran, dll)",
+      "Tujuan Kegiatan",
+      "Gambaran ringkas masalah",
+      "Alamat Kunjungan",
+      "Hari/Tanggal dan lama kunjungan",
+      "Anggota keluarga yang dikunjungi (dan keterangan yang akan diperoleh)",
+      "Rencana Evaluasi",
+      "Tindak lanjut",
+      "Catatan Khusus"
+     ]
+    },
+    {
+     "form": "Laporan Advokasi",
+     "page": "SD p. 144; SMP p. 118",
+     "fields": [
+      "Nama peserta didik/konseli",
+      "Kelas /Semester",
+      "Masalah",
+      "Tujuan advokasi",
+      "Pihak-pihak yang terlibat dan bantuan yang diberikan (Nama tenaga ahi; Asal institusi; Bantuan yang diberikan)",
+      "Kegiatan guru BK",
+      "Laporan akhir"
+     ]
+    },
+    {
+     "form": "Rencana Pelaksanaan Konferensi Kasus",
+     "page": "SD p. 145; SMP p. 119",
+     "fields": [
+      "Nama peserta didik/konseli",
+      "Kelas",
+      "Hari/Tanggal",
+      "Waktu",
+      "Deskripsi kasus",
+      "Pihak-pihak yang terlibat (SMP: Diisi nama atau unsur yang terlibat)",
+      "Langkah-langkah Pelaksanaan: a. Deskripsi Kasus; b. Urun pendapat/tanggapan; c. Pengambilan keputusan"
+     ]
+    },
+    {
+     "form": "Laporan Konferensi Kasus (SMP only)",
+     "page": "SMP p. 120",
+     "fields": [
+      "Nama peserta didik/konseli",
+      "Kelas",
+      "Hari/Tanggal",
+      "Waktu",
+      "Deskripsi kasus",
+      "Pihak-pihak yang terlibat",
+      "Hasil"
+     ]
+    }
+   ],
+   "system_implications": [
+    "One 'case' entity owning all these records (sessions, consultations, collaboration, referral, home visit, advocacy, conference) with a timeline; access limited to the case's guru BK and named collaborators for the specific record.",
+    "Referral: require a recorded parent/pupil consent step before the referral record can be marked sent; store the external party as institution + role, not a free-text person name.",
+    "Home-visit address comes from the pupil record, not retyped; 'Catatan Khusus' and family details are sensitive — never in parent portal or wali kelas view.",
+    "Case conference: list participants by role; outcome ('Pengambilan keputusan'/'Hasil') stored as follow-up tasks with owner and due date.",
+    "Print/PDF of any case form should default to initials, with full name only when the guru BK chooses, matching the confidentiality notes of IN-004."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-011",
+   "title": "Rekomendasi peminatan SMP (Lampiran 21 SMP)",
+   "levels": [
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Recommendation of the upper-secondary specialisation group (kelompok peminatan) for each SMP leaver.",
+   "form": "Form: academic results (best 3 subjects per grade VII-IX), non-academic achievements, aptitude, interest (with %), national exam, parents' hopes, pupil's ambition, recommendation (Sesuai / Kurang sesuai / Tidak sesuai).",
+   "scoring": "Qualifications Tinggi/Sedang/Rendah for interests; no algorithm printed.",
+   "summary": "A one-page recommendation that combines grades, achievements, aptitude and interest data, parents' hopes and the pupil's ambition into a fit rating per specialisation group. It asks for NIS and sex. Section E refers to the Ujian Nasional, which no longer exists, so the form is partly outdated even though the peminatan service remains in BK.",
+   "key_points": [
+    "Non-academic fields: Keolahragaan, Kesenian, Keorganisasian, Kesehatan, Keilmuan, Keagamaan",
+    "Section E 'Nilai Ujian Nasional (UN)' is obsolete"
+   ],
+   "items": [
+    {
+     "page": "SMP pp. 121-122",
+     "fields": [
+      "Nama Peserta didik",
+      "Jenis kelamin",
+      "NIS",
+      "A. Prestasi Akademik (Kelas VII/VIII/IX: Mata Pelajaran dengan Nilai Terbaik, Nilai — 3 per kelas)",
+      "B. Prestasi Non-Akademik (Bidang: Keolahragaan, Kesenian, Keorganisasian, Kesehatan, Keilmuan, Keagamaan; Kategori Prestasi/Jenis; Kualifikasi)",
+      "C. Bakat (Arah Kecenderungan Bakat; Kualifikasi)",
+      "D. Bidang yang Diminati Peserta Didik (Minat) (Bidang Peminatan; %; Kualifikasi Tinggi/Sedang/Rendah)",
+      "E. Nilai Ujian Nasional (UN)",
+      "F. Harapan Orangtua",
+      "G. Cita-cita peserta didik",
+      "G. Rekomendasi (Kelompok Peminatan; Sesuai / Kurang sesuai / Tidak sesuai)"
+     ]
+    }
+   ],
+   "system_implications": [
+    "Build the recommendation from existing records (grades from the report-card module, achievements, interest results) rather than retyping; replace 'Nilai UN' with current assessment data or drop it.",
+    "The recommendation is advice to pupil and parents: show it to them with the reasons; never as an automatic placement."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-012",
+   "title": "Program tahunan, program semester, rencana operasional, rangkuman evaluasi, sistematika laporan, jurnal harian dan ekuivalensi jam kerja BK",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Programme planning and reporting formats of the BK unit.",
+   "form": "Structures and table layouts.",
+   "scoring": "Workload equivalence: example total '24,584 jp' per week (SD p. 158).",
+   "summary": "The annual programme has 12 parts: rasional, dasar hukum, visi dan misi, deskripsi kebutuhan, tujuan, komponen program, bidang layanan, rencana operasional, pengembangan tema/topik, rencana evaluasi-pelaporan-tindak lanjut, sarana prasarana, anggaran biaya (SD p. 30; SMP p. 19). The operational plan table has columns bidang, tujuan, komponen, strategi, kelas, materi, metode, media, evaluasi, ekuivalensi (SD p. 42). The semester programme is a matrix of activities by bidang, function, aim, class and date (SD p. 48). The semester evaluation summary has 8 columns (Lampiran 29 SD / 31 SMP); the report outline has 3 chapters (Lampiran 30/32); the daily journal lists date, target, activity and result (Lampiran 31/33); the equivalence table converts 22 activity types into lesson hours per week (Lampiran 32/34).",
+   "key_points": [
+    "Annual programme: 12 components",
+    "Daily journal columns: No., Tanggal Kegiatan, Sasaran Kegiatan, Kegiatan Layanan, Hasil yang Dicapai",
+    "Equivalence example: Konseling Individual 4 konseli x 30 menit = 4 JP; Kunjungan rumah 1 indv / 2 minggu = 0,5 jp; Pertemuan kasus 1 / 1 bulan = 0,5 jp",
+    {
+     "quote": "angka pada kolom jumlah, perkiraan waktu, dan equivalen jam/minggu dapat dirubah disesuaikan dengan kondisi peserta didik, sekolah, dan guru bimbingan dan konseling",
+     "ref": "SD p. 158"
+    },
+    "SD guide's rasional section mentions 'Sekolah Menengah Atas' (copy error from the SMA volume), SD p. 30"
+   ],
+   "items": [
+    {
+     "form": "Rangkuman Evaluasi Pelaksanaan Program",
+     "page": "SD p. 155; SMP p. 132",
+     "fields": [
+      "Kelas",
+      "Tahun",
+      "Komponen Program",
+      "Jangka Waktu Evaluasi: 1 (satu) semester",
+      "(1) Layanan yang Dilaksanakan",
+      "(2) Materi/Topik Permasalahan",
+      "(3) Peserta Didik yang Mengikuti Layanan",
+      "(4) Deskripsi Pelaksanaan Layanan",
+      "(5) Analisis Hasil Evaluasi (Proses; Hasil)",
+      "(6) Hambatan",
+      "(7) Alternatif Solusi",
+      "(8) Rencana Tindak Lanjut"
+     ]
+    },
+    {
+     "form": "Sistematika Laporan Pelaksanaan Program",
+     "page": "SD p. 156",
+     "fields": [
+      "Halaman Judul",
+      "Kata Pengantar",
+      "Halaman Pengesahan",
+      "Daftar Isi",
+      "Daftar Lampiran",
+      "BAB I PENDAHULUAN (A. Latar Belakang; B. Tujuan Pelaporan)",
+      "BAB II PELAKSANAAN (A. Kegiatan Layanan yang Dilakukan; B. Hasil Analisis Pencapaian Keberhasilan dalam Kegiatan Evaluasi; C. Hambatan dan Strategi Penyelesaiannya)",
+      "BAB III SIMPULAN DAN SARAN (A. Simpulan; B. Saran: 1. Sekolah 2. Orangtua 3. Dinas Pendidikan)",
+      "LAMPIRAN-LAMPIRAN"
+     ]
+    },
+    {
+     "form": "Jurnal Harian Kegiatan BK",
+     "page": "SD p. 157",
+     "fields": [
+      "Sekolah",
+      "Bulan",
+      "Kelas",
+      "Minggu",
+      "Guru BK/Konselor",
+      "No.",
+      "Tanggal Kegiatan",
+      "Sasaran Kegiatan",
+      "Kegiatan Layanan",
+      "Hasil yang Dicapai"
+     ]
+    },
+    {
+     "form": "Ekuivalensi Kegiatan BK dengan Jam Kerja",
+     "page": "SD p. 158",
+     "fields": [
+      "No.",
+      "Kegiatan",
+      "Jumlah",
+      "Perkiraan Waktu",
+      "Equivalen jam/minggu"
+     ]
+    }
+   ],
+   "system_implications": [
+    "Generate the daily journal, semester summary and annual report skeleton from activity records (sessions, classical guidance, visits) instead of manual entry.",
+    "Keep the equivalence factors as school-editable settings (the guide says they may be changed); compute weekly JP per guru BK.",
+    "Reports for kepala sekolah/dinas contain counts and topics, never pupil names."
+   ]
+  },
+  {
+   "year": 2016,
+   "in_force_base": true,
+   "owner": "Direktorat Jenderal Guru dan Tenaga Kependidikan, Kementerian Pendidikan dan Kebudayaan (2016)",
+   "licence_or_copyright": "Government publication, published openly in full; no licence statement printed. Formats are labelled 'Alternatif Contoh' (examples schools may adapt).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-013",
+   "title": "Tata laksana administrasi BK: data, instrumen/sumber data, langkah pencatatan dan bentuk laporan (Tabel 18)",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016-12-21",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 1-30, 41-48, 94-96, 121-158 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud, 'revisi final 21 Des 2016'); copy hosted on the UNY eprints repository. No copy on a Kemendikdasmen host was found."
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2016",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. i-ix, 1-21, 80-81, 97-135 (PDF page = printed page + 9)",
+     "note": "Government document (Ditjen GTK Kemendikbud 2016, 'revisi final'); only copy found is on a personal WordPress blog. Content is consistent with the SD volume of the same series."
+    }
+   ],
+   "purpose": "Defines which pupil data BK keeps, from which instrument, and which report each produces.",
+   "form": "Table.",
+   "scoring": "None.",
+   "summary": "Tabel 18 (SD pp. 95-96; SMP p. 80) lists the BK data types and their sources: personal data (Buku Catatan Kumulatif or digital profile), social interaction (sosiometri -> sosiogram, peta relasi sosial), problems (AUM, DCM -> peta masalah, peta kerawanan kelas), development (ITP -> profil perkembangan/pencapaian kemandirian), academic progress (leger -> profil akademik, diagnosis kesulitan belajar), psychological profile (test and non-test results from an authorised institution), and records of classical guidance, counselling, consultation/advocacy/mediation/case conference and collaboration. Each follows the steps fill -> process/analyse -> display -> archive -> use.",
+   "key_points": [
+    "Reports named: Profil individual, Profil kelompok, Sosiogram, Peta relasi sosial, Peta Masalah, Peta Kerawanan kelas, Profil Perkembangan, Profil akademik, Diagnosis Kesulitan Belajar (DKB), Profil psikologis",
+    "Psychological profile: 'Perolehan data dari lembaga berwenang'"
+   ],
+   "items": null,
+   "notes": [
+    "items null: this is a data-management table, summarised in key_points; it contains no questionnaire items."
+   ],
+   "system_implications": [
+    "Data model of a BK module can follow Tabel 18 one-to-one: personal profile, sociometry, problem inventory, development inventory, academic link, external psychological reports, service records.",
+    "Every data type needs archive and retention rules (the table's 'Pengarsipan data' step): define retention after the pupil leaves and deletion/anonymisation jobs.",
+    "'Peta kerawanan kelas' is a class-level risk map: guru BK only; do not expose a 'rawan' label for individual pupils to teachers or pupils."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-020",
+   "title": "Mengenali Gaya Belajar — daftar ciri gaya belajar (10 butir, K/V/A)",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-1.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "cf9a398d9fc064fc6967859205fd7f2ceff8525e605627ac10b670338846b36b",
+     "pages_read": "1-24",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Simple self-check of learning-style preference (visual, auditori, kinestetik) for differentiated learning.",
+   "form": "Checklist of 10 statements; each statement belongs to one style (column K, V or A). Printed as a self-check for the teacher ('kenali gaya belajar Anda sendiri'), then applied to pupils as an 'asesmen sederhana'.",
+   "scoring": "Count circled statements per style; the style with the most is the preference. Key (from the check-mark column positions on p. 4): V = 1, 2, 9; A = 4, 5, 6, 8; K = 3, 7, 10.",
+   "summary": "Jurus 1 (Kenali Potensi) opens with a 10-statement learning-style checklist where the reader circles the statements that fit; each statement is pre-marked in one of three columns K, V, A (p. 4). Pages 15-16 repeat the same statements as descriptions of each style with teaching strategies. The module stresses that learning style is dynamic and a person can have several styles (p. 13). The gaya-belajar inventory is listed with RIASEC and multiple intelligences as the module's assessment tools (p. 8).",
+   "key_points": [
+    {
+     "quote": "Tapi perlu diingat bahwa gaya belajar ini bersifat dinamis dan dapat berubah. Setiap orang dapat memiliki beberapa gaya belajar.",
+     "ref": "Jurus 1 p. 13"
+    },
+    "Column key verified with pdftotext -bbox x-positions (K x≈318, V x≈341, A x≈365)"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "text": "Lebih mudah mengingat informasi dalam bentuk gambar, grafik, warna, atau tulisan.",
+     "style": "V",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 2,
+     "text": "Senang membaca dan mencatat.",
+     "style": "V",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 3,
+     "text": "Cenderung mudah mengingat informasi jika dengan cara memperagakannya.",
+     "style": "K",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 4,
+     "text": "Mudah mengingat informasi yang didengar seperti lagu, cerita, atau percakapan.",
+     "style": "A",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 5,
+     "text": "Lebih cepat paham jika informasi disampaikan secara lisan.",
+     "style": "A",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 6,
+     "text": "Senang berdiskusi, mendengarkan penjelasan, atau mendengar suara guru.",
+     "style": "A",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 7,
+     "text": "Belajar lebih efektif dengan menyentuh, bergerak, atau melakukan langsung.",
+     "style": "K",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 8,
+     "text": "Cenderung mengulang informasi dengan cara mengucapkannya.",
+     "style": "A",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 9,
+     "text": "Tertarik pada tampilan visual seperti diagram, mind map, video, ilustrasi, atau slide presentasi.",
+     "style": "V",
+     "page": "Jurus 1 p. 4"
+    },
+    {
+     "no": 10,
+     "text": "Sering menggunakan gerakan tangan saat berbicara atau belajar",
+     "style": "K",
+     "page": "Jurus 1 p. 4"
+    }
+   ],
+   "system_implications": [
+    "Can be offered as a pupil self-check (SD upper grades, SMP) with the K/V/A key; show the pupil all three counts, not one fixed label ('kamu paling banyak memilih ...'), because the module says styles change and combine.",
+    "Store results with a date and allow repeats; never use the result to restrict what a pupil may learn or to group pupils permanently.",
+    "Low-sensitivity data, but still pupil personal data: visible to the pupil, guru BK, wali kelas and subject teachers of that class.",
+    "Uneven keys (V 3, A 4, K 3 items): report counts, not percentages compared across styles.",
+    "Lead's note: matching teaching to a pupil's 'learning style' is not supported by experimental evidence (Pashler, McDaniel, Rohrer and Bjork 2008, Psychological Science in the Public Interest 9(3)); the module itself says styles are dynamic and mixed. Offer the checklist as self-reflection only; never group, place or grade pupils by a style."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-021",
+   "title": "Mengenali Profesi / Potensi Karir Masa Depan — ciri tipe RIASEC (Holland) dan contoh profesi",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-1.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "cf9a398d9fc064fc6967859205fd7f2ceff8525e605627ac10b670338846b36b",
+     "pages_read": "1-24",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Help pupils (and the teacher first) recognise their Holland interest type and matching professions; marked 'KHUSUS GURU BK/KONSELOR'.",
+   "form": "Description table of 6 types (ciri-ciri + profesi); the reader chooses the closest type. Not a scored inventory.",
+   "scoring": "None in the module; the module points to an online test (karirinklusi.com) for scoring (see IN-029).",
+   "summary": "Jurus 1 prints two RIASEC description tables: a teacher self-check (pp. 5-6) with characteristics and professions for R, I, A, S, E, C, and a pupil-oriented version under 'Tes karir inklusi diadaptasi dari tes minat karir dari John L. Holland' (pp. 17-18). The module itself contains no RIASEC item list; scoring is left to the external 'karir inklusi' web app. After the test pupils answer four reflection questions about their dream career (p. 23).",
+   "key_points": [
+    "Holland RIASEC theory is public; scored Holland inventories (e.g. Self-Directed Search) are commercial and not reproduced here",
+    "Reflection questions (p. 23): '1.Karir impian saya saat ini? 2.Mengapa saya tertarik pada karir ini? 3.Langkah yang akan saya ambil untuk mewujudkan karir impian ini? 4.Keterampilan apa yang saya harus kuasai dalam meraih karir Impian saya?'"
+   ],
+   "items": [
+    {
+     "type": "R - Realistic (Realistis)",
+     "ciri": "Suka bekerja dengan tangan, alat, mesin, atau hewan. Praktis, konkrit, suka aktivitas fisik, dan memecahkan masalah nyata. Cenderung menghindari pekerjaan yang membutuhkan banyak interaksi sosial atau pemikiran abstrak.",
+     "profesi": "Tukang, insinyur, petani, mekanik, polisi, ahli IT",
+     "page": "Jurus 1 p. 5"
+    },
+    {
+     "type": "I - Investigative (Investigatif)",
+     "ciri": "Suka menyelidiki, meneliti, menganalisis, dan memecahkan masalah kompleks. Penasaran, analitis, mandiri, dan suka belajar hal-hal baru. Cenderung menghindari pekerjaan yang terlalu repetitif atau berorientasi pada penjualan.",
+     "profesi": "Ilmuwan, peneliti, dokter, programmer, analis data, psikolog.",
+     "page": "Jurus 1 p. 5"
+    },
+    {
+     "type": "A - Artistic (Artististik)",
+     "ciri": "Kreatif, ekspresif, inovatif, dan suka bekerja di lingkungan yang tidak terstruktur. Menikmati ekspresi diri melalui seni, musik, tulisan, atau drama. Cenderung menghindari pekerjaan yang sangat terstruktur atau monoton.",
+     "profesi": "Seniman, desainer grafis, musisi, penulis, aktor, arsitek.",
+     "page": "Jurus 1 p. 5"
+    },
+    {
+     "type": "S - Social (Sosial)",
+     "ciri": "Suka membantu, mengajar, menyembuhkan, atau melayani orang lain. Empati, kooperatif, ramah, dan komunikatif. Cenderung menghindari pekerjaan yang melibatkan mesin atau data murni.",
+     "profesi": "Guru, konselor, perawat, pekerja sosial, psikolog, pelatih.",
+     "page": "Jurus 1 p. 5"
+    },
+    {
+     "type": "E - Enterprising (Berwirausaha/ Pengusaha)",
+     "ciri": "Suka memimpin, memengaruhi, meyakinkan, atau mengelola orang lain untuk mencapai tujuan. Ambisius, energik, suka mengambil risiko, dan berorientasi pada hasil. Cenderung menghindari pekerjaan yang memerlukan detail yang sangat teliti atau aktivitas ilmiah.",
+     "profesi": "Pengusaha, manajer, sales, politikus, pengacara.",
+     "page": "Jurus 1 p. 6"
+    },
+    {
+     "type": "C- Conventional (Konvensional)",
+     "ciri": "Suka bekerja dengan data, angka, atau detail. Teratur, rapi, teliti, efisien, dan suka mengikuti prosedur atau sistem yang jelas. Cenderung menghindari pekerjaan yang ambigu atau terlalu kreatif.",
+     "profesi": "Akuntan, administrator, pustakawan, analis keuangan, sekretaris.",
+     "page": "Jurus 1 p. 6"
+    }
+   ],
+   "system_implications": [
+    "Use the six descriptions as reference content (career info pages, type explanations) — not as a scored test.",
+    "If the school wants a scored interest inventory, store the external result as an uploaded report with source and date; do not reproduce commercial item banks.",
+    "Store the four reflection answers as the pupil's career-plan note, editable by the pupil, visible to guru BK and parents."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-022",
+   "title": "Kecerdasan Majemuk — indikator per jenis kecerdasan dan lembar 'Rencana Karierku'",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-1.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "cf9a398d9fc064fc6967859205fd7f2ceff8525e605627ac10b670338846b36b",
+     "pages_read": "1-24",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Recognise a pupil's dominant intelligences (Gardner) and link them to ambitions and extracurricular choices.",
+   "form": "Indicator lists per intelligence (no rating scale) + worksheets where the teacher marks the dominant intelligence and writes ambitions/extracurriculars per pupil.",
+   "scoring": "None in the module (dominant type chosen by judgement or via the external MI-Web / akupintar apps, see IN-029).",
+   "summary": "Jurus 1 says Gardner's theory has '9 jenis kecerdasan' (p. 10) but prints indicator boxes for eight (visual-spatial, linguistic-verbal, interpersonal, intrapersonal, kinestetik, naturalistic, logical-mathematical, moral/existentialist; musical is missing), while p. 8 speaks of '8 kategori Gardner' and the workbook page lists eight including musikal and without existential (Lembar Kerja p. 9). On pp. 11-12 the indicator lists of 'intrapersonal' and 'logical-mathematical' are swapped: the boxes under INTRAPRESSONAL describe problem solving and calculation, those under LOGICAL-MATEMATICAL describe self-awareness (verified with -bbox positions). Worksheets pp. 19-21 ask for the dominant intelligence, a career plan, ambitions and extracurriculars per named pupil.",
+   "key_points": [
+    "Source errors: count of intelligences inconsistent (8 vs 9); intrapersonal and logical-mathematical indicator lists swapped (Jurus 1 pp. 11-12)",
+    "Worksheet p. 20 header 'NAMA MURID:' with 'Cita-cita yang relevan dengan kecenderungan kecerdasan majemuknya'"
+   ],
+   "items": [
+    {
+     "type": "CERDAS VISUAL-SPATIAL",
+     "indicators": [
+      "Membaca dan menulis untuk kesenangan",
+      "Pandai menyusun teka-teki",
+      "Menafsirkan gambar, grafik, dan bagan dengan baik",
+      "Nikmati menggambar, melukis, dan seni visual",
+      "Mengenali pola dengan mudah"
+     ],
+     "page": "Jurus 1 p. 10"
+    },
+    {
+     "type": "CERDAS LINGUISTIC-VERBAL",
+     "indicators": [
+      "Mudah mengingat informasi tertulis dan lisan",
+      "Enjoy membaca dan menulis",
+      "Berdebat atau memberikan pidato persuasif",
+      "Mampu menjelaskan sesuatu dengan baik",
+      "Menggunakan humor saat bercerita"
+     ],
+     "page": "Jurus 1 p. 10"
+    },
+    {
+     "type": "CERDAS INTERPERSONAL",
+     "indicators": [
+      "Berkomunikasi secara verbal dengan baik",
+      "Terampil dalam komunikasi nonverbal",
+      "Melihat situasi dari perspektif yang berbeda",
+      "Menciptakan hubungan positif dengan orang lain",
+      "Selesaikan konflik dalam pengaturan grup"
+     ],
+     "page": "Jurus 1 p. 11"
+    },
+    {
+     "type": "CERDAS INTRAPRESSONAL (as printed; content belongs to logical-mathematical)",
+     "indicators": [
+      "Memiliki keterampilan memecahkan masalah yang sangat baik",
+      "Senang memikirkan ide-ide abstrak",
+      "Seperti melakukan eksperimen ilmiah",
+      "Dapat memecahkan perhitungan yang rumit"
+     ],
+     "page": "Jurus 1 p. 11"
+    },
+    {
+     "type": "CERDAS KINESTETIK",
+     "indicators": [
+      "Terampil dalam menari dan olahraga",
+      "Menikmati membuat sesuatu dengan tangannya",
+      "Memiliki koordinasi fisik yang sangat baik",
+      "Ingat dengan melakukan, daripada mendengar atau melihat"
+     ],
+     "page": "Jurus 1 p. 11"
+    },
+    {
+     "type": "CERDAS NATURALISTIC",
+     "indicators": [
+      "Tertarik pada mata pelajaran seperti botani, biologi, dan zoologi",
+      "Mengkategorikan dan membuat katalog informasi dengan mudah",
+      "Nikmati berkemah, berkebun, hiking, dan menjelajahi alam bebas",
+      "Tidak suka mempelajari topik asing yang tidak ada hubungannya dengan alam"
+     ],
+     "page": "Jurus 1 p. 12"
+    },
+    {
+     "type": "CERDAS LOGICAL-MATEMATICAL (as printed; content belongs to intrapersonal)",
+     "indicators": [
+      "Menganalisis kekuatan dan kelemahan sendiri dengan baik",
+      "Menikmati ketika menganalisis teori dan ide",
+      "Memiliki kesadaran diri yang sangat baik",
+      "Pahami dasar motivasi dan perasaannya sendiri"
+     ],
+     "page": "Jurus 1 p. 12"
+    },
+    {
+     "type": "CERDAS MORAL/ EXISTENTIALIST",
+     "indicators": [
+      "Memiliki pandangan jangka panjang",
+      "Pertimbangkan bagaimana tindakan saat ini memengaruhi hasil di masa mendatang",
+      "Minat pada pertanyaan tentang makna hidup dan mati",
+      "Minat dan kepedulian yang kuat terhadap orang lain",
+      "Kemampuan untuk melihat situasi dari perspektif luar"
+     ],
+     "page": "Jurus 1 p. 12"
+    }
+   ],
+   "system_implications": [
+    "If indicators are reused, correct the swap (intrapersonal <-> logical-mathematical) and add musical, with a note citing the source error; keep the as-printed text in the data set for traceability.",
+    "Record 'dominant intelligences' as a multi-select with date and source (observation, self-check, external app), never a single permanent label.",
+    "Ambition/extracurricular worksheet per pupil = career-planning note: pupil and parents can see it; guru BK and wali kelas edit."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-023",
+   "title": "Jurnal Emosi 24 Jam dan refleksi pengelolaan emosi",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-2.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "767776c59e92415d08af1b91c62414512b81d0518fc5619ff6c14d3accdd16c0",
+     "pages_read": "1-31",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Notice strong emotions over one day and reflect on how they were handled (teacher first, then adapted for pupils).",
+   "form": "Log table (Waktu, Peristiwa, Respons emosi) for 3 moments + one narrative paragraph + 4 reflection questions.",
+   "scoring": "None (qualitative).",
+   "summary": "Jurus 2 (Kelola Emosi) asks the reader to log three strong emotional moments in 24 hours with time, event and emotional response, then write one paragraph about the most intense moment and answer reflection questions, ending with how the experience can help pupils recognise and manage their own emotions (pp. 4-5).",
+   "key_points": [
+    "3 moments in 24 hours",
+    "Columns: Waktu, Peristiwa, Respons emosi"
+   ],
+   "items": [
+    {
+     "part": "instruction",
+     "text": "Selama 24 jam (misalnya mulai pagi hingga pagi berikutnya), catat 3 momen utama di mana Anda mengalami emosi yang kuat, baik positif maupun negatif.",
+     "page": "Jurus 2 p. 4"
+    },
+    {
+     "part": "table",
+     "columns": [
+      "Waktu",
+      "Peristiwa",
+      "Respons emosi"
+     ],
+     "page": "Jurus 2 p. 4"
+    },
+    {
+     "part": "narrative",
+     "text": "Apa yang membuat emosi itu muncul? • Apa yang Anda lakukan saat itu? • Apa yang Anda rasakan setelahnya?",
+     "page": "Jurus 2 p. 4"
+    },
+    {
+     "part": "reflection",
+     "no": 1,
+     "text": "Apa pola emosi yang saya amati dari pengalaman saya hari ini? (Apakah saya mudah tersulut? Apakah saya menahan emosi? Apakah saya sadar akan emosi saya sebelum bertindak?)",
+     "page": "Jurus 2 p. 5"
+    },
+    {
+     "part": "reflection",
+     "no": 2,
+     "text": "Apa yang saya pelajari tentang cara saya mengelola emosi? (Apakah cara saya efektif atau justru membuat keadaan lebih buruk?)",
+     "page": "Jurus 2 p. 5"
+    },
+    {
+     "part": "reflection",
+     "no": 3,
+     "text": "Apa yang saya butuhkan untuk mengelola emosi dengan lebih sehat? (Misalnya: jeda, teknik napas, journaling, berbicara dengan orang lain, dst.)",
+     "page": "Jurus 2 p. 5"
+    },
+    {
+     "part": "reflection",
+     "no": 4,
+     "text": "Bagaimana pengalaman ini bisa saya gunakan untuk membantu murid saya mengenali dan mengelola emosi mereka sendiri?",
+     "page": "Jurus 2 p. 5"
+    }
+   ],
+   "system_implications": [
+    "A pupil emotion journal is private by default: only the pupil sees entries unless the pupil chooses to share one with the guru BK.",
+    "No scoring, no alerts from free text by default; if the school adds keyword alerts (self-harm words), that is a safeguarding feature needing a documented protocol and consent.",
+    "Emotion logs are sensitive data (mental state of a child): encrypt at rest and exclude from exports and parent views."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Module text: government publication. The two illustrations are third-party works reproduced without credit: the Peta Emosi wheel (six emotions in English with sub-words) and the hand-drawn 'Wheel of Choice' (English labels, the style of the Positive Discipline wheel of choice). Their contents are not copied here.",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-024",
+   "title": "Peta Emosi (Self Awareness) dan Roda Pilihan (wheel of choice) dengan rumus TANYA, I-Message dan PRO",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-2.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "767776c59e92415d08af1b91c62414512b81d0518fc5619ff6c14d3accdd16c0",
+     "pages_read": "1-31",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Classroom self-regulation tools: name the emotion (peta emosi), pause, pick a safe action from a class-made wheel, then speak with an I-message.",
+   "form": "Poster/wheel tools + short formulas; no questionnaire.",
+   "scoring": "None. PRO formula illustrated with numbers: P + R = O, e.g. -3 + -3 = -6 and -3 + 5 = 2 (Jurus 2 p. 25).",
+   "summary": "Jurus 2 shows an emotion wheel with six core emotions (Happy, Excited, Tender, Scared, Angry, Sad; sub-words unreadable in the 324x378 px image) as a 'peta emosi' (p. 16), the 'Name it, tame it' idea and Siegel's 'brain in the palm' (pp. 17-20, 30), the TANYA formula (p. 21), a pause between emotion and action, and a hand-drawn wheel of choice (p. 23). The task for teachers is to build the class's own wheel with pupils: '6-8 tindakan' to use when angry or sad, posted in class (p. 28), and to make a peta emosi poster for the classroom (p. 26). The I-message formula and PRO formula follow (pp. 24-25; Lembar Kerja p. 15).",
+   "key_points": [
+    {
+     "quote": "Buatlah roda pilihan bersama murid. Buatlah 6-8 tindakan yang bisa dipilih saat murid mengalami sebuah peristiwa.",
+     "ref": "Jurus 2 p. 28"
+    },
+    {
+     "quote": "Saya merasa ... (namai emosinya) saat kamu ... (jelaskan perilakunya secara detail) saya berharap ... (deskripsikan perilaku yang diharapkan dalam kalimat positif).",
+     "ref": "Jurus 2 p. 24"
+    }
+   ],
+   "items": [
+    {
+     "tool": "TANYA",
+     "text": "Terima: Tarik napas dalam-dalam. Terima, jangan tolak emosi yang sedang kamu rasakan. Semakin menolak, semakin tersiksa. | Amati: Amati bagaimana reaksi yang terjadi di dalam kepalamu. Apakah dia marah, sedih, atau takut? (Lihat peta emosi.) | Nikmati: Nikmati dengan duduk, diam, dan tetap tenang dalam kendali. | Yakini: Yakini bahwa kamu lebih hebat dan kuat daripada emosimu. Yakini kamu yang pegang kendali. | Aksi: Setelah semua terkendali, lakukan tindakan atau respons positif. (Lihat rumus I Message.)",
+     "page": "Jurus 2 p. 21"
+    },
+    {
+     "tool": "Peta Emosi (core labels only, as printed in the image)",
+     "text": "Happy; Excited; Tender; Scared; Angry; Sad",
+     "page": "Jurus 2 p. 16"
+    },
+    {
+     "tool": "Roda Pilihan (instruction)",
+     "text": "Buatlah roda pilihan bersama murid. Buatlah 6-8 tindakan yang bisa dipilih saat murid mengalami sebuah peristiwa. Buatlah simulasi yang menggambarkan situasi marah dan sedih, lalu murid menggunakan roda pilihan ini untuk mengambil tindakan. Tempal roda pilihan ini di kelas, sebagai sebuah pengingat dan panduan.",
+     "page": "Jurus 2 p. 28"
+    },
+    {
+     "tool": "I-Message",
+     "text": "Saya merasa ... saat kamu ... saya berharap ...",
+     "page": "Lembar Kerja p. 15; Jurus 2 p. 24"
+    },
+    {
+     "tool": "PRO",
+     "text": "P + R = O",
+     "page": "Lembar Kerja p. 15; Jurus 2 p. 25"
+    }
+   ],
+   "notes": [
+    "The eight hand-drawn wheel-of-choice options (English) and the emotion wheel sub-words are not transcribed: third-party images, and the sub-words are illegible at the embedded resolution."
+   ],
+   "system_implications": [
+    "Let each class build and store its own wheel (6-8 actions, Indonesian, with icons) instead of shipping the third-party wheel; print it as a poster.",
+    "An optional pupil 'check-in emosi' (pick one of the class's emotion words) must be anonymous or private; never show a class list of pupils' emotions on a projector.",
+    "Provide I-message and TANYA as static help cards in pupil-facing pages (plain Indonesian)."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-025",
+   "title": "Apakah saya fixed mindset atau growth mindset? (7 pernyataan) dan 'Ubah Kata, Ubah Paradigma'",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-3.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "3976c4763881567a34f90763690271b9b62760996e7c7b4e131f5eddeeaad3b3",
+     "pages_read": "1-21",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Reflect on fixed vs growth mindset beliefs; reframe self-talk.",
+   "form": "7 statements (no answer scale printed) + table of fixed vs growth phrases in five situations.",
+   "scoring": "None printed. By content, statements 1, 2, 4 and 7 express a fixed mindset and 3, 5, 6 a growth mindset (inferred, not printed).",
+   "summary": "Jurus 3 (Tumbuhkan Resiliensi) prints seven belief statements about intelligence, effort and failure (p. 8; repeated in Lembar Kerja p. 22 under the heading 'APAKAH SAYA FIXED MINDSET ATAU GROWTH MINDSET?') and a table contrasting fixed and growth phrases for success, failure, difficulty, problem and criticism (p. 9). The module also teaches the 'burger' feedback model, encouragement vs praise, and a five-part sentence to help a pupil after failure (pp. 10-15, 20).",
+   "key_points": [
+    "No answer format or key printed; the fixed/growth split of the statements is an inference"
+   ],
+   "items": [
+    {
+     "no": 1,
+     "text": "Saya percaya bahwa kecerdasan dasar saya adalah sesuatu yang tidak dapat saya ubah terlalu banyak.",
+     "page": "Jurus 3 p. 8; Lembar Kerja p. 22"
+    },
+    {
+     "no": 2,
+     "text": "Ketika saya menghadapi tantangan, saya biasanya menyerah karena saya merasa tidak cukup mampu.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "no": 3,
+     "text": "Saya percaya bahwa saya dapat meningkatkan kemampuan dan bakat saya jika saya berusaha dan bekerja keras.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "no": 4,
+     "text": "Saya cenderung menghindari tantangan karena saya takut terlihat bodoh atau gagal.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "no": 5,
+     "text": "Saya melihat kegagalan sebagai kesempatan untuk belajar dan tumbuh, bukan sebagai bukti ketidakmampuan saya.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "no": 6,
+     "text": "Usaha dan kerja keras adalah kunci untuk mencapai kesuksesan dan mengembangkan kemampuan saya.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "no": 7,
+     "text": "Bakat alami adalah faktor terpenting dalam mencapai kesuksesan; usaha saja tidak cukup jika Anda tidak berbakat.",
+     "page": "Jurus 3 p. 8"
+    },
+    {
+     "table": "Ubah Kata, Ubah Paradigma",
+     "rows": [
+      {
+       "situasi": "KESUKSESAN",
+       "fixed": "“Saya bisa sukses jika punya bakat”",
+       "growth": "“Saya bisa sukses dengan berusaha”"
+      },
+      {
+       "situasi": "KEGAGALAN",
+       "fixed": "“Saya menyerah”",
+       "growth": "“Saya akan coba lagi”"
+      },
+      {
+       "situasi": "KESULITAN",
+       "fixed": "“Saya tidak bisa”",
+       "growth": "“Saya belum bisa”"
+      },
+      {
+       "situasi": "MASALAH",
+       "fixed": "“Mengapa masalah ini terjadi pada saya?”",
+       "growth": "“Solusi apa yang bisa saya upayakan?”"
+      },
+      {
+       "situasi": "KRITIK",
+       "fixed": "“Saya sakit hati”",
+       "growth": "“Terimakasih, saya akan memperbaikinya”"
+      }
+     ],
+     "page": "Jurus 3 p. 9"
+    },
+    {
+     "tool": "Kalimat penguat setelah gagal",
+     "text": "(1) EMPATI/VALIDASI PERASAAN + (2) PENGAKUAN USAHA/POTENSI + (3) REFRAMING/PERSPEKTIF POSITIF + (4) PENEGASAN NILAI DIRI (DI LUAR HASIL) + (5) TAWARAN DUKUNGAN/HARAPAN KE DEPAN",
+     "page": "Jurus 3 pp. 15, 20"
+    }
+   ],
+   "system_implications": [
+    "Use as a reflection activity, not a test: no score, no 'fixed mindset' label stored on a pupil.",
+    "Feedback templates (burger model, five-part sentence) can be offered as comment helpers when teachers write notes to pupils."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-026",
+   "title": "Habit tracker, pertanyaan '5 Tombol Ajaib' dan catatan kebiasaan tidur 7 hari",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-4.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "f5c61f1e08e9c815c9c27513069bc8ef9606c7f2ea40eba6cbe8476ffd1b48ee",
+     "pages_read": "1-20",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Build positive habits from internal motivation; track sleep habits (link to 'Gerakan 7 Kebiasaan Anak Indonesia Hebat').",
+   "form": "Habit tracker grid (habit rows x day circles, image), 5 guiding questions, 7-day sleep log (Pergi tidur / Bangun tidur) with cause/impact/benefit lists.",
+   "scoring": "None.",
+   "summary": "Jurus 4 (Jaga Konsistensi) starts with a 3-day habit tracker exercise comparing a habit one must do with one one wants to do (p. 4, tracker shown as an illustration with five rows and eight day circles), explains five internal motivation 'buttons' (joy, pride, curiosity, benefit, challenge) with five questions to find them (pp. 10, 17), the habit loop (cue, craving, response, reward) and atomic habits (pp. 13-16). A sleep log of the past 7 days and a plan for the next 7 days, with questions on causes, impacts, benefits and actions, is in the module (p. 18) and workbook (pp. 30-31). The module links to an e-book with a voucher code.",
+   "key_points": [
+    "5 Tombol: KESENANGAN (JOY), KEBANGGAAN (PRIDE), KEINGINTAHUAN (CURIOSITY), MANFAAT (BENEFIT), TANTANGAN (CHALLENGE) (Jurus 4 p. 10)",
+    "Workbook p. 29 heading says '10 TOMBOL AJAIB' while the module has 5 — inconsistency",
+    "Workbook p. 31 'Rencana ... 7 Hari ke Depan' reuses the row labels 'Sehari yang lalu ... 7 hari yang lalu' (copy error)"
+   ],
+   "items": [
+    {
+     "tool": "Pertanyaan untuk Mengaktifkan 5 Tombol",
+     "no": 1,
+     "text": "Apa yang membuat murid senang dan asyik dalam melakukan suatu aktivitas?",
+     "page": "Jurus 4 p. 17"
+    },
+    {
+     "tool": "Pertanyaan untuk Mengaktifkan 5 Tombol",
+     "no": 2,
+     "text": "Apa yang membuat murid merasa bangga dan keren?",
+     "page": "Jurus 4 p. 17"
+    },
+    {
+     "tool": "Pertanyaan untuk Mengaktifkan 5 Tombol",
+     "no": 3,
+     "text": "Rasa ingin tahu apa yang bisa menggerakkannya?",
+     "page": "Jurus 4 p. 17"
+    },
+    {
+     "tool": "Pertanyaan untuk Mengaktifkan 5 Tombol",
+     "no": 4,
+     "text": "Apa hal yang dia anggap bermanfaat buat dirinya? Pengalaman apa yang bisa kita berikan agar dia memahami manfaat dari sesuatu yang harus dia lakukan?",
+     "page": "Jurus 4 p. 17"
+    },
+    {
+     "tool": "Pertanyaan untuk Mengaktifkan 5 Tombol",
+     "no": 5,
+     "text": "Apa tantangan yang membuat dia terpacu untuk menjalani tantangan itu?",
+     "page": "Jurus 4 p. 17"
+    },
+    {
+     "tool": "Riwayat Kebiasaan Tidur 7 Hari ke Belakang",
+     "fields": [
+      "PERGI TIDUR",
+      "BANGUN TIDUR",
+      "rows: Sehari yang lalu … 7 hari yang lalu",
+      "Apa yang menyebabkan tidur telat? 1. 2. 3.",
+      "Apa dampak dari tidur telat dan begadang 1. 2. 3."
+     ],
+     "page": "Lembar Kerja p. 30; Jurus 4 p. 18"
+    },
+    {
+     "tool": "Rencana Kebiasaan Tidur 7 Hari ke Depan",
+     "fields": [
+      "PERGI TIDUR",
+      "BANGUN TIDUR",
+      "Apa manfaat tidur cepat? 1. 2. 3.",
+      "Apa yang harus dilakukan agar tidur cepat? 1-5"
+     ],
+     "page": "Lembar Kerja p. 31"
+    },
+    {
+     "tool": "Habit tracker (illustration)",
+     "text": "Grid: habit name rows, one circle per day ticked when done",
+     "page": "Jurus 4 p. 4"
+    }
+   ],
+   "system_implications": [
+    "A pupil habit tracker is low-risk if owned by the pupil: pupil ticks days; teacher sees streak summaries only if the pupil joins a class challenge.",
+    "Sleep times of a child are health-related data: keep them pupil/parent-owned; class reports show only aggregate (e.g. share of pupils sleeping before 21.00), never a ranking.",
+    "Do not reproduce the external e-book or voucher code inside the app."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-027",
+   "title": "Keterampilan komunikasi empatik: SOLER, pertanyaan terbuka/tertutup, segitiga restitusi dan model mengelola masalah (dengan format observasi)",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-5.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "e0fde9a3cd8d799678147f6aac0361982f71704b4a7b7eca0f06549720f462f7",
+     "pages_read": "1-40",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Skills for teachers and guru BK to open a helping conversation, respond, reflect and solve problems with a pupil; peer-practice observation forms.",
+   "form": "Skill descriptions + observation forms rated 1/2/3 (non-BK) or 1/3/5 (guru BK).",
+   "scoring": "Format Observasi Mengelola Masalah: '1 = Dilakukan tetapi tidak sesuai dengan komponen dalam pendekatan yang dipelajari; 2= Dilaksanakan tetapi masih mengalami kekurangan/kekeliruan; 3= Dilaksanakan secara tepat' (p. 38). Format Observasi Konseling Realita uses 1 / 3 / 5 with the same anchors (p. 39).",
+   "summary": "Jurus 5 (Jalin Koneksi) defines SOLER for opening a conversation (Squarely, Open posture, Lean, Eye contact, Relaxed; pp. 10-11), compares open and closed questions (p. 12), response, reflection and summary skills (pp. 13-16), 'koneksi sebelum koreksi' with the iceberg of want/need (pp. 17-19), the restitution triangle (menstabilkan identitas, validasi tindakan yang salah, menanyakan keyakinan; pp. 20-23) and a three-stage problem-management model after Egan & Reese 2019 (pp. 24-25). Two observation forms for practice sessions are printed as images (pp. 38-39); they ask for teacher, pupil/client and observer names.",
+   "key_points": [
+    "SOLER = Squarely, Open Posture, Lean, Eye Contact, Relaxed (Jurus 5 pp. 10-11)",
+    "Segitiga restitusi: 1. Menstabilkan Identitas 2. Validasi Tindakan Salah 3. Menanyakan Keyakinan (p. 21)",
+    "Model 3 tahap: Mengeksplorasi Masalah (What's Going On?); Membayangkan Masa Depan yang Diinginkan (What Do I Want Instead?); Merancang Langkah Menuju Tujuan (How Do I Get There?) (p. 24)"
+   ],
+   "items": [
+    {
+     "form": "FORMAT OBSERVASI MENGELOLA MASALAH DAN MENGEMBANGKAN PELUANG POSITIF (Praktik Berkelompok)",
+     "page": "Jurus 5 p. 38 (read from rendered image)",
+     "header_fields": [
+      "Nama Guru",
+      "Nama Murid",
+      "Tanggal Praktik",
+      "Nama Observer"
+     ],
+     "rows": [
+      {
+       "no": 1,
+       "text": "Tahap 1: Mengeksplorasi Masalah Sekarang — 1. Guru membangun rapport 2. Menciptakan hubungan empatik 3. Membuka pertanyaan terbuka"
+      },
+      {
+       "no": 2,
+       "text": "Tahap 2: Membayangkan Masa Depan yang Diinginkan — 1. membimbing murid memvisualisasikan situasi ideal (SMART GOAL) 2. menggunakan media kreatif untuk memfasilitasi keinginan yang diharapkan"
+      },
+      {
+       "no": 3,
+       "text": "Tahap 3: Merancang Jalan Menuju Tujuan — 1. Identifikasi hambatan serta strategi menghadapinya 2. Mengajak murid menyusun Langkah kecil perubahan"
+      }
+     ]
+    },
+    {
+     "skill": "SOLER",
+     "text": "S Squarely: Menghadap murid secara langsung. | O Open Posture: Mempertahankan posisi tubuh yang terbuka. Hindari menyilangkan tangan atau kaki | L Lean: Sedikit condong ke arah murid. | E Eye Contact: Mempertahankan kontak mata yang sesuai. | R Relaxed: Tampil rileks dan alami.",
+     "page": "Jurus 5 pp. 10-11"
+    }
+   ],
+   "notes": [
+    "Observation form p. 38 transcribed visually from an 80-dpi render (text is an image); minor spelling differences possible."
+   ],
+   "system_implications": [
+    "These are staff training tools: if the system supports peer observation, store observation forms under staff development, not in pupil records, and use a role-play pseudonym for 'Nama Murid'.",
+    "Restitution-triangle steps can structure the 'pembinaan' note template for discipline incidents (identitas -> validasi -> keyakinan -> rencana), replacing punishment-only records."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "MTs",
+    "SD",
+    "MI"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-028",
+   "title": "Konseling Realita: WDEP, rumus 3R identitas sukses dan format observasi konseling realita (khusus guru BK)",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-5.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "e0fde9a3cd8d799678147f6aac0361982f71704b4a7b7eca0f06549720f462f7",
+     "pages_read": "1-40",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Reality-therapy procedure for guru BK (Glasser/Wubbolding as cited via Corey 2024 and Mulawarman dkk. 2020).",
+   "form": "Procedure (WDEP stages with example questions), 3R checklist (Responsibility, Reality, Right), peer-counselling observation form rated 1/3/5.",
+   "scoring": "Observation: 1 / 3 / 5 (see IN-027).",
+   "summary": "Pages 26-35 of Jurus 5 (marked 'KHUSUS GURU BK/KONSELOR') present five basic needs, the car analogy, a comparison of general and reality counselling, the 3R test of a 'successful identity' (responsible/realistic/right vs irresponsible/unrealistic/wrong), the WDEP stages with example questions, SAMIC planning (simple, attainable, measurable, immediate, consistent) and techniques (metaphor, reframing, confrontation, skill development). The observation form (p. 39) has four stages with sub-steps.",
+   "key_points": [
+    "Five needs: survival, love and belonging, power, freedom/independence, fun (p. 26)",
+    {
+     "quote": "“Apakah yang kamu lakukan akhir-akhir ini dapat membantumu mendukung tercapainya keinginan/kebutuhan yang kamu inginkan?",
+     "ref": "Jurus 5 p. 32"
+    }
+   ],
+   "items": [
+    {
+     "stage": "W",
+     "text": "Wants: Identifikasi keinginan/kebutuhan individu saat ini. … “Apa yang kamu inginkan?”, “Apa yang sebenarnya kamu harapkan?”",
+     "page": "Jurus 5 p. 31"
+    },
+    {
+     "stage": "D",
+     "text": "Doing & Direction: Identifikasi tindakan dan arah individu saat ini … “Apa yang kamu telah lakukan selama ini? (Doing) … “Jika kamu terus menerus melakukan apa yang kamu lakukan sekarang, kira-kira akan mengarah seperti apa dirimu saat ini?”. (Direction)",
+     "page": "Jurus 5 p. 32",
+     "note": "text overlaps in the PDF layer; reconstructed reading"
+    },
+    {
+     "stage": "E",
+     "text": "Evaluation: Mengevaluasi perilaku … “Apakah yang kamu lakukan akhir-akhir ini dapat membantumu mendukung tercapainya keinginan/kebutuhan yang kamu inginkan? “Apakah yang kamu lakukan akhir-akhir ini sejalan dengan nilai-nilai sosial/masyarakat yang kamu anut?”",
+     "page": "Jurus 5 p. 32"
+    },
+    {
+     "stage": "P",
+     "text": "Planning: Perencanaan perilaku baru yang bertanggung jawab. … SAMIC … “Apa yang akan kamu rencanakan agar dirimu dapat memenuhi keinginanmu tanpa merugikan dirimu sendiri maupun orang lain?”",
+     "page": "Jurus 5 p. 33"
+    },
+    {
+     "tool": "3R",
+     "rows": [
+      {
+       "r": "RESPONSIBILITY",
+       "sukses": "Responsible — Cenderung memenuhi kebutuhan mereka dengan cara yang bertanggung jawab tanpa merugikan diri atau orang lain.",
+       "gagal": "Irresponsible — Cenderung bertindak destruktif, berpikir jangka pendek hanya untuk kesenangan sesaat."
+      },
+      {
+       "r": "REALITY",
+       "sukses": "Realistic — Secara logis dan realistis mau menerima risiko apa pun yang didapatkan dari tindakan yang dipilihnya.",
+       "gagal": "Unrealistic — Tidak mau menerima dampak dan risiko dari tindakan yang dipilihnya."
+      },
+      {
+       "r": "RIGHT",
+       "sukses": "Right — Selaras dengan norma masyarakat, agama, dan sosial.",
+       "gagal": "Wrong — Menyimpang dari nilai-nilai dan norma yang berlaku."
+      }
+     ],
+     "page": "Jurus 5 p. 30"
+    },
+    {
+     "form": "FORMAT OBSERVASI PENDEKATAN KONSELING REALITA (Peer-Counseling)",
+     "page": "Jurus 5 p. 39 (read from rendered image)",
+     "header_fields": [
+      "Nama Guru BK",
+      "Nama Konseli",
+      "Tanggal Praktik",
+      "Nama Observer"
+     ],
+     "rows": [
+      {
+       "no": 1,
+       "text": "Analisis kebutuhan, keinginan dan persepsi — Eksplorasi keluhan konseli saat ini; Identifikasi kebutuhan konseli terkait dengan keluhan yang diungkapkan; Eksplorasi persepsi konseli; Identifikasi tingkat komitmen konseli dalam rangka memenuhi kebutuhan"
+      },
+      {
+       "no": 2,
+       "text": "Analisis arah dan tindakan — Eksplorasi arah dan tindakan yang dilakukan konseli untuk memenuhi kebutuhannya; Identifikasi bentuk perilaku menyeluruh terkait dengan tindakan konseli"
+      },
+      {
+       "no": 3,
+       "text": "Evaluasi diri — Lakukan evaluasi diri dalam enam komponen evaluasi diri; Identifikasi ada/tidaknya perubahan pasca evaluasi diri"
+      },
+      {
+       "no": 4,
+       "text": "Perencanaan — Doronglah konseli untuk membuat perencanaan perubahan perilaku untuk memenuhi kebutuhan; Fasilitasi konseli untuk membuat perencanaan sesuai dengan prinsip SAMI²C³"
+      }
+     ]
+    }
+   ],
+   "system_implications": [
+    "Offer a WDEP session-note template for guru BK (W/D/E/P fields + SAMIC plan with review date) inside the confidential case record.",
+    "Never show the '3R identitas gagal' wording as a label on a pupil; it is a counsellor's working concept."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "MI-Web: Google Site on uny.ac.id domain (author account 'agustri2024'); karirinklusi.com and akupintar.id: operators not stated in the module",
+   "licence_or_copyright": "Not stated in the module; external services with their own terms. Akupintar is a commercial platform.",
+   "public": false,
+   "confidence": "high",
+   "id": "IN-029",
+   "title": "Aplikasi asesmen eksternal yang dirujuk modul: MI-Web (UNY), Karir Inklusi, Akupintar",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-1.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "cf9a398d9fc064fc6967859205fd7f2ceff8525e605627ac10b670338846b36b",
+     "pages_read": "1-24",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Online tests of multiple intelligences (MI-Web; Akupintar tes-kemampuan) and career interest (Karir Inklusi, RIASEC-based).",
+   "form": "Online questionnaires; Karir Inklusi requires account creation; MI-Web asks for pupil identity (name, class, other data).",
+   "scoring": "Automatic in the external apps; results shown or e-mailed.",
+   "summary": "Jurus 1 tells teachers to run the MI-Web test (https://sites.google.com/uny.ac.id/agustri2024/home), entering the pupil's name, class and other requested data, with results shown or e-mailed (p. 22), and Karir Inklusi (https://karirinklusi.com/) after creating an account (p. 23). The workbook points to https://akupintar.id/tes-kemampuan (p. 8, 11). Item content was not examined (public pages only rule; tests require use of the service).",
+   "key_points": [
+    "Personal data of pupils (name, class) go to third-party services; the module says nothing about consent or data protection"
+   ],
+   "items": null,
+   "notes": [
+    "items null: external services, item banks not published in the module; not opened."
+   ],
+   "system_implications": [
+    "Do not embed or auto-send pupil data to these services. If a school uses them, record only the result summary (type, date, source) entered by guru BK.",
+    "Under UU PDP, a child's data sent to a third party needs parental consent: the system should show a consent reminder when guru BK records an external-test result."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-030",
+   "title": "Checklist indikator masalah yang perlu kolaborasi, tingkatan MTSS dan checklist langkah problem solving",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-6.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a5df4697e56c8818d5bdcea2a7eec605a83b3f7b870fd5b74d01e54c63918422",
+     "pages_read": "1-26",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "Decide when a pupil's problem needs collaboration with parents/others and at which support tier; track the problem-solving steps.",
+   "form": "5-item checklist; 3-tier table; 6-step checklist (Langkah, Hasil).",
+   "scoring": "Any ticked indicator -> collaboration. Tier escalation after 6-8 weeks without success (p. 19).",
+   "summary": "Jurus 6 (Bangun Kolaborasi) lists five indicators that a problem should be handled collaboratively (p. 15), describes MTSS Tier 1 (universal), Tier 2 (terarah) and Tier 3 (intensif) with typical problems and who collaborates (pp. 11, 18), a referral ladder from teachers to guru BK to psychologist/doctor (p. 16), and a mechanism: identify, discuss/case conference, set tier and strategy, implement and monitor, evaluate after 6-8 weeks (escalate if not working), document and communicate (pp. 17-19). Parent involvement per tier includes Check-In/Check-Out sheets at Tier 2 and FBA/BIP at Tier 3 (p. 21). The workbook prints a 6-step problem-solving checklist (p. 45).",
+   "key_points": [
+    {
+     "quote": "Setelah 6–8 minggu, tim menilai efektivitas. Jika tidak berhasil, dilakukan eskalasi ke Tier berikutnya atau disesuaikan.",
+     "ref": "Jurus 6 p. 19"
+    },
+    "Check-In/Check-Out is only named (Tier 2 parent communication), no sheet printed (Jurus 6 p. 21)",
+    "Serious cases (risk of suicide, severe bullying, child protection) 'secara formal memerlukan rapat tim sekolah atau konsultasi dengan kepala sekolah dan dinas terkait' (p. 14)"
+   ],
+   "items": [
+    {
+     "checklist": "Indikator masalah yang perlu diselesaikan dengan kolaborasi",
+     "no": 1,
+     "text": "Masalah berulang atau kronis meskipun telah diberikan intervensi awal.",
+     "page": "Jurus 6 p. 15"
+    },
+    {
+     "checklist": "Indikator masalah yang perlu diselesaikan dengan kolaborasi",
+     "no": 2,
+     "text": "Masalah berdampak pada beberapa aspek kehidupan murid (akademik, sosial, emosional).",
+     "page": "Jurus 6 p. 15"
+    },
+    {
+     "checklist": "Indikator masalah yang perlu diselesaikan dengan kolaborasi",
+     "no": 3,
+     "text": "Masalah terjadi di berbagai konteks (sekolah dan rumah).",
+     "page": "Jurus 6 p. 15"
+    },
+    {
+     "checklist": "Indikator masalah yang perlu diselesaikan dengan kolaborasi",
+     "no": 4,
+     "text": "Adanya faktor risiko tinggi seperti trauma, kekerasan, atau kesehatan mental serius.",
+     "page": "Jurus 6 p. 15"
+    },
+    {
+     "checklist": "Indikator masalah yang perlu diselesaikan dengan kolaborasi",
+     "no": 5,
+     "text": "Diperlukan informasi dari guru, orangtua, atau pihak lain untuk memahami masalah",
+     "page": "Jurus 6 p. 15"
+    },
+    {
+     "checklist": "Checklist Langkah Problem Solving",
+     "steps": [
+      "Identifikasi masalah (Apa masalah dan akar masalahnya?",
+      "Konferensi kasus",
+      "Penentuan tingkata (tier)",
+      "Intervensi / monitoring",
+      "Evaluasi",
+      "Dokumentasi"
+     ],
+     "columns": [
+      "No",
+      "Langkah",
+      "Hasil"
+     ],
+     "page": "Lembar Kerja p. 45"
+    },
+    {
+     "table": "Tier",
+     "rows": [
+      {
+       "tier": "Tier 1",
+       "masalah": "Perilaku kelas ringan, keterlambatan ringan, kurang motivasi belajar",
+       "kolaborasi": "Guru, Konselor Sekolah",
+       "peran_konselor": "Membuat kurikulum pencegahan dan pelatihan keterampilan sosial, mendukung guru"
+      },
+      {
+       "tier": "Tier 2",
+       "masalah": "Kecemasan sosial, perilaku berulang, penurunan akademik signifikan",
+       "kolaborasi": "Guru, Konselor Sekolah, Orangtua",
+       "peran_konselor": "Melakukan konseling kelompok kecil,, koordinasi dengan guru dan orangtua"
+      },
+      {
+       "tier": "Tier 3",
+       "masalah": "Depresi, trauma, perilaku agresif, masalah kesehatan mental serius",
+       "kolaborasi": "Konselor Sekolah, Kepala Sekolah, Orangtua, Spesialis eksternal (psikolog/terapis)",
+       "peran_konselor": "Konseling individual, asesmen khusus, rujukan ke layanan eksternal, memimpin tim pendukung"
+      }
+     ],
+     "page": "Jurus 6 p. 18"
+    }
+   ],
+   "system_implications": [
+    "Case record gets a 'tier' field (1/2/3) with history, a 'kolaborasi diperlukan' flag driven by the 5-indicator checklist, and a review date 6-8 weeks after each intervention starts.",
+    "Problem-solving steps = case workflow states (identifikasi -> konferensi -> tier -> intervensi/monitoring -> evaluasi -> dokumentasi), each with date and owner.",
+    "Check-In/Check-Out (Tier 2): a daily behaviour-goal card shared with parents; only goal ratings go to parents, not counselling notes.",
+    "Tier 3 and safety cases (suicide risk, severe bullying, child protection) must trigger a school-team escalation task and kepala sekolah notification, per p. 14."
+   ]
+  },
+  {
+   "year": 2025,
+   "levels": [
+    "semua"
+   ],
+   "owner": "Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (7 Jurus BK Hebat, Juni 2025)",
+   "licence_or_copyright": "Government training module, published openly in full; no licence statement printed. Third-party theories/images inside are credited by name only (see notes).",
+   "public": true,
+   "confidence": "high",
+   "id": "IN-031",
+   "title": "Analisis risiko sekolah (Ancaman, Kerentanan, Kapasitas), indikator aman-nyaman-menggembirakan dan analisis sistem 5R",
+   "sources": [
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/modul-jurus-7.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "d01eec6ee3a638aef1e988b07e5bbd0d9d6e09ece5e3db40a3f56961bcdc1f59",
+     "pages_read": "1-17",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    },
+    {
+     "url": "local:/tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/dl/bkhebat/lembar-kerja.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-06",
+     "sha256": "a2c61fd356353682159df7eb23c80d2179075b98be913ff88675aa8a2b5c7a03",
+     "pages_read": "1-57",
+     "note": "7 Jurus BK Hebat, Direktorat Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (Juni 2025); file downloaded by the lead; page numbers = PDF pages."
+    }
+   ],
+   "purpose": "School-level self-assessment of a safe, comfortable and joyful learning environment and system change planning (e.g. anti-bullying).",
+   "form": "3-column observation (ancaman eksternal, kelemahan internal, kapasitas) x 3 entries each; risk formula; indicator/system table; 5R old-system/new-system table.",
+   "scoring": "Printed formula: 'AxR / K = RISIKO' (Jurus 7 p. 6) — A = Ancaman, R presumably = kerentanan (the letter is not explained), K = Kapasitas; no numeric scale is given.",
+   "summary": "Jurus 7 (Menata Situasi) asks guru BK to list three external threats, three internal weaknesses and three capacities of their learning environment (p. 4), then judge whether risk is high, medium or low (p. 5) and compute risk with the formula (p. 6). It lists indicators and 'sistem yang dibangun' for aman, nyaman and menggembirakan (pp. 9-10), e.g. 'Kotak Curhat Aman', 'skrining ringan perilaku agresif', peer mediators, an SOP for pupil protection, a quiet room, and a simple survey 'Apa yang membuat kamu betah/tidak betah di sekolah?'. The 5R method (Resources, Roles, Relations, Rules, Result) maps old and new systems, with a worked bullying example (pp. 12-17).",
+   "key_points": [
+    "Aman: bebas dari kekerasan fisik, psikis, verbal, daring, seksual; aman secara digital; aman dari bencana; lingkungan sehat dan bersih (p. 9)",
+    "Bullying 5R example target: 'Tindakan bully berkurang 50%'; '70% murid punya pemahaman yang benar tentang bully' (p. 14)",
+    "Risk scale and the meaning of 'R' in the formula are not defined in the module"
+   ],
+   "items": [
+    {
+     "tool": "Observasi lingkungan belajar",
+     "columns": [
+      "A. Ancaman Eksternal (di luar kendali sekolah) — 3 hal",
+      "B. Kelemahan Internal (dari dalam sekolah) — 3 titik rawan",
+      "C. Kapasitas yang Bisa Diperkuat — 3 hal"
+     ],
+     "page": "Jurus 7 p. 4"
+    },
+    {
+     "tool": "Indikator Aman",
+     "indicators": [
+      "Bebas dari kekerasan fisik, psikis, verbal, daring, seksual.",
+      "Aman secara digital.",
+      "Aman dari bencana.",
+      "Lingkungan sehat dan bersih."
+     ],
+     "systems": [
+      "Menyediakan Kotak Curhat Aman",
+      "Melakukan skrining ringan perilaku agresif.",
+      "Melatih murid dan guru menjadi peer mediator atau sahabat anti bullying",
+      "Membuat SOP perlindungan murid bersama kepala sekolah"
+     ],
+     "page": "Jurus 7 p. 9"
+    },
+    {
+     "tool": "Indikator Nyaman",
+     "indicators": [
+      "Relasi yang empatik antara guru, murid, dan staf",
+      "Fasilitas bersih dan ramah anak",
+      "Lingkungan bersih, hijau, bebas dari polusi, sampah, dan bau tidak sedap."
+     ],
+     "systems": [
+      "Menyediakan ruang tenang bagi murid yang sedang cemas",
+      "Guru sebagai fasilitator kegiatan saling mengenal dan membangun relasi",
+      "Pelatihan empati dan komunikasi asertif ke guru dan OSIS",
+      "Membuat survei sederhana “Apa yang membuat kamu betah/tidak betah di sekolah?”"
+     ],
+     "page": "Jurus 7 p. 10"
+    },
+    {
+     "tool": "Indikator Menggembirakan",
+     "indicators": [
+      "Pembelajaran interaktif.",
+      "Waktu dan ruang bermain yang cukup.",
+      "Pengembangan minat dan bakat."
+     ],
+     "systems": [
+      "Sistem pembelajaran berbasis aktivitas dan pengalaman.",
+      "Adanya klub minat bakat yang menyenangkan (tanpa nilai, tanpa beban)",
+      "Sarana dan waktu bermain yang memperhatikan safety."
+     ],
+     "page": "Jurus 7 p. 10"
+    },
+    {
+     "tool": "5R",
+     "rows": [
+      "Resources — Sumber daya, bahan, kapasitas, kemampuan, daya.",
+      "Roles — Perandan fungsi",
+      "Relations — Hubungan antarperan, kerjasama, koordinasi, komunikasi.",
+      "Rules — Aturan, kebijakan, budaya, norma.",
+      "Result — Hasil, dampak."
+     ],
+     "page": "Jurus 7 p. 12"
+    }
+   ],
+   "system_implications": [
+    "School-level module (kepala sekolah, TPPK, guru BK): yearly risk register with threats, weaknesses, capacities and actions; no pupil personal data.",
+    "'Kotak Curhat Aman' implies an anonymous reporting channel: allow anonymous submissions, never log IP/device for anonymous reports, route to guru BK/TPPK with triage.",
+    "A pupil climate survey ('betah/tidak betah') must be anonymous with a minimum group size before results are shown by class.",
+    "Do not implement the risk formula as a number without a defined scale; present it as a qualitative high/medium/low judgement."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-040",
+   "title": "Alat Ungkap Masalah Umum (AUM Umum) dan AUM PTSDL",
+   "year": 2016,
+   "in_force_base": true,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Prayitno dkk., Universitas Negeri Padang (UNP); manuals published by UNP / UNP Press (as cited in secondary sources)",
+   "licence_or_copyright": "Not stated in any source read; manuals are published works of the authors/UNP. Treat as copyrighted; copies circulating on Google Docs/Scribd are of unknown authorisation.",
+   "purpose": "Problem inventories: AUM Umum covers general problem areas (pribadi, sosial, belajar, karier, etc.); AUM PTSDL covers learning problems (Prasyarat penguasaan materi, Keterampilan belajar, Sarana belajar, Diri pribadi, Lingkungan belajar).",
+   "form": "Checklist of problem statements with separate formats per school level (e.g. 'Format 2' for SMP); paper and later digital versions.",
+   "scoring": "Counts of endorsed problems per area; class 'peta masalah' (per Tabel 18 of the 2016 guides). Exact item counts not verified (one secondary source cites 225 items for a paper AUM form without naming the format).",
+   "summary": "Both 2016 government guides name AUM-U and AUM-PTSDL as the problem-based instruments for need assessment (SD p. 25; SMP p. 20) and Tabel 18 uses AUM/DCM results for the 'Peta Masalah' and 'Peta Kerawanan kelas' reports. Secondary sources attribute AUM Umum to Prayitno (UNP) with about ten problem areas and level-specific formats; item counts and licence terms were not found in an owner source.",
+   "key_points": [
+    "Named in Panduan BK SD/SMP 2016 as standard need-assessment instruments",
+    "Item count and licence not verified from UNP"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 24-27, 95"
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. 15-16, 20-21"
+    },
+    {
+     "url": "https://journal.unj.ac.id/unj/index.php/pip/article/view/7151",
+     "kind": "journal",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://repository.unp.ac.id/id/eprint/3248/1/B1_01_DIAN_PURBO_UTOMO_1303700_2943_2017.pdf",
+     "kind": "journal",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Do not ship AUM items. Allow a school to enter an instrument it holds rights to (item bank import with a 'sumber dan izin' field) or to upload results from the licensed AUM software.",
+    "Raw problem answers = sensitive personal data: guru BK only; class problem maps without names for kepala sekolah."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "items null: copyrighted academic instrument (owner UNP/authors); no open licence found."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-041",
+   "title": "Daftar Cek Masalah (DCM)",
+   "year": 2016,
+   "in_force_base": true,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Indonesian adaptation of the Mooney Problem Check List tradition; several Indonesian versions by different authors (not verified in an owner source)",
+   "licence_or_copyright": "Unclear; no owner terms found. Versions circulate as school copies.",
+   "purpose": "Pupil ticks problems they experience; used for need assessment and class problem maps.",
+   "form": "Checklist (yes/tick).",
+   "scoring": "Count per problem area; the SMP guide asks counsellors to identify problems 'sesuai dengan kisi-kisi DCM yang telah dibakukan' (SMP p. 21).",
+   "summary": "The 2016 guides list DCM with AUM as problem-based need-assessment instruments; the SMP guide's example tabulation uses DCM items (Tabel 4, p. 21). No authoritative edition, owner or licence was identified in this pass.",
+   "key_points": [
+    "Named in both 2016 guides; SMP Tabel 4 example uses DCM"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 24-27, 95"
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. 15-16, 20-21"
+    }
+   ],
+   "system_implications": [
+    "Support school-made yes/no checklists with the YA=1/TIDAK=0 tabulation of IN-003 instead of shipping a DCM item bank of unknown provenance."
+   ],
+   "confidence": "low",
+   "notes": [
+    "items null: provenance and licence unknown."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-042",
+   "title": "Inventori Tugas Perkembangan (ITP) dan perangkat lunak ATP",
+   "year": 2016,
+   "in_force_base": true,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Sunaryo Kartadinata dkk., Universitas Pendidikan Indonesia (2003) (as cited in secondary sources)",
+   "licence_or_copyright": "Not found; distributed with the ATP (Analisis Tugas Perkembangan) Windows software through UPI/BK networks. Treat as copyrighted.",
+   "purpose": "Measure attainment of developmental tasks (SKKPD aspects) per pupil and class; the SKKPD-based need-assessment instrument named in the 2016 guides.",
+   "form": "Paired-comparison inventory (4 options per item cluster), SD to university versions; scored with ATP software.",
+   "scoring": "ATP software produces a developmental level and profile per aspect; item counts differ across secondary sources (e.g. 10 aspects / 50 items for SD-SMP; '10 aspek 40 rumpun dengan 4 option' for SLTP).",
+   "summary": "The guides name ITP as the instrument for the SKKPD approach and Tabel 18 lists 'Pengisian ATP' leading to a 'Profil Perkembangan/ profil pencapaian kemandirian'. Secondary sources attribute ITP to Sunaryo Kartadinata and a UPI team (2003) and its processing to ATP software (e.g. version 3.5.6); counts of items vary by version.",
+   "key_points": [
+    "Links directly to SKKPD aspects (IN-001/IN-002)",
+    "Item counts inconsistent across secondary sources"
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 24-27, 95"
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. 15-16, 20-21"
+    },
+    {
+     "url": "https://digilib.unimed.ac.id/id/eprint/4776/1/Fulltext.pdf",
+     "kind": "journal",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://jom.unri.ac.id/index.php/JOMFKIP/article/download/15954/15487",
+     "kind": "journal",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Store ITP/ATP results as imported profiles per SKKPD aspect (aspect code + level + date + source 'ATP vX'); do not re-implement scoring.",
+    "Developmental-level labels are for guru BK planning; pupils and parents get a plain description of strengths and next steps, not a level code."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "items null: copyrighted academic instrument."
+   ]
+  },
+  {
+   "id": "IN-043",
+   "title": "Sosiometri (angket sosiometri, sosiogram, peta relasi sosial)",
+   "year": 2016,
+   "in_force_base": true,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "General method (Moreno); no owner. Named in the 2016 guides as a non-test technique.",
+   "licence_or_copyright": "Method is not owned; school-made question sets.",
+   "public": true,
+   "purpose": "Map peer relations in a class: who chooses whom (and optionally rejects whom) for an activity.",
+   "form": "Short questionnaire naming peers for given criteria; output sosiogram and peta relasi sosial.",
+   "scoring": "Choice counts per pupil (received choices), mutual choices, isolates; drawn as a sosiogram.",
+   "summary": "Both guides list sosiometri among non-test techniques and Tabel 18 defines its steps: fill the angket sosiometri, process and analyse, display as sosiogram and peta relasi sosial, archive, use. No question set is printed in the guides.",
+   "key_points": [
+    "Tabel 18: 'Interaksi Sosial Peserta Didik/Konseli — Sosiometri — Sosiogram, Peta relasi sosial' (SD p. 95)"
+   ],
+   "items": null,
+   "notes": [
+    "items null: the guides print no question set (method only)."
+   ],
+   "sources": [
+    {
+     "url": "https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "954e0425b99da6e0013959d8394a798cda3b5bbd408d2dc0cb78e455ab712f58",
+     "pages_read": "printed pp. 24-27, 95"
+    },
+    {
+     "url": "https://akhmadsudrajat.wordpress.com/wp-content/uploads/2017/03/2-panduan-bk-smp-2016ditjen-gtk-revisi-final.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "4030bbef2e2daa223b65f0ac7bac019ae6f2e3d50eebd041a922bc8a3a3b3c81",
+     "pages_read": "printed pp. 15-16, 20-21"
+    }
+   ],
+   "system_implications": [
+    "Use positive criteria only by default ('ingin duduk/bekerja bersama siapa'); negative-choice questions should be off by default because they can expose and stigmatise children.",
+    "Sociometric answers name other children: highly sensitive. Visible to guru BK only; the sosiogram must never be shown to pupils, displayed in class or sent to parents.",
+    "Isolate/rejected flags are triggers for discreet support, not labels; do not store them as a pupil attribute visible to other staff.",
+    "Answers are about classmates too: retention should be short (e.g. delete raw choices at end of school year, keep only the guru BK's summary)."
+   ],
+   "confidence": "high"
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-044",
+   "title": "Strengths and Difficulties Questionnaire (SDQ) — versi Indonesia; dipakai Kemenkes di SATUSEHAT Mobile (usia 10-17)",
+   "year": 2024,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Robert Goodman; distributed by Youthinmind Ltd (sdqinfo.org)",
+   "licence_or_copyright": "Copyright, 'not in the public domain'. Paper versions may be photocopied without charge by individuals or non-profit organisations provided they are not charged to families; creating or distributing electronic versions requires prior authorisation from Youthinmind; the SDQ 'may not be modified in any way' (no rewording, added items or subsets); unauthorised translations are not permitted (sdqinfo.org, read 2026-11-29). Indonesian versions exist on sdqinfo.org: parent/teacher one-sided form (4-17) and self-report (11-17).",
+   "purpose": "Brief behavioural/emotional screening: emotional symptoms, conduct problems, hyperactivity/inattention, peer problems, prosocial behaviour.",
+   "form": "25 items, 3-point responses (Not true / Somewhat true / Certainly true) + optional impact supplement; parent/teacher (4-17) and self-report (11-17).",
+   "scoring": "Items coded 0/1/2 (some reverse-scored); five 5-item subscales; total difficulties = sum of four difficulty subscales (0-40). Official scoring via sdqscore.org; hand scoring discouraged by the owner.",
+   "summary": "The SDQ is the most cited child screening questionnaire in Indonesia. Kemenkes announced (30 Nov 2024) that SATUSEHAT Mobile offers mental-health self-screening with the SDQ for users aged 10-17 and the SRQ for 18+, based on the last 30 days, with education and service recommendations. For CKG Sekolah 2025 the child/adolescent instrument found in this pass is the MMYS (IN-045), not the SDQ. Licence terms forbid electronic versions without Youthinmind's authorisation, so a school system cannot embed it.",
+   "key_points": [
+    {
+     "quote": "Strength and Difficulties Questionnaire (SDQ) untuk pengguna berusia 10-17 tahun",
+     "ref": "kemkes.go.id release, 30 Nov / 1 Dec 2024"
+    },
+    "Indonesian translation credited on sdqinfo.org (translation/back-translation/validation contributors listed there); page modified 26 Jan 2020",
+    "25 items, 5 subscales, scoring 0-1-2 (sdqinfo.org scoring pages c1/c3)"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sdqinfo.org/",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://www.sdqinfo.org/py/sdqinfo/b3.py?language=Indonesian",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://www.sdqinfo.org/c3.html",
+     "kind": "official",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.kemkes.go.id/id/skrining-kesehatan-jiwa-gratis-lewat-satusehat-mobile",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2024-11-30"
+    }
+   ],
+   "system_implications": [
+    "Do not build an electronic SDQ form or scorer in the school system (owner forbids electronic versions without authorisation); refer pupils/parents to SATUSEHAT Mobile or the puskesmas.",
+    "If a puskesmas shares an SDQ result, store only 'skrining dilakukan, tanggal, rujukan/tindak lanjut' in the BK case, not item answers or scores, unless parents consent.",
+    "Never show an 'abnormal/borderline' label to the child or classmates; health-screening results are specific personal data (health) under UU PDP."
+   ],
+   "confidence": "high",
+   "notes": [
+    "items null: copyrighted; electronic use needs owner authorisation."
+   ]
+  },
+  {
+   "id": "IN-045",
+   "title": "Skrining kesehatan jiwa anak usia sekolah dan remaja pada CKG Sekolah — Mini MindHEAR Youth Scale (MMYS V.1)",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB"
+   ],
+   "owner": "Developer cited as MindHEAR Institute / MindHEAR Research Group (2023 validation report); adopted by Kemenkes (Direktorat kesehatan jiwa) by letter/juknis dated 10 July 2025 (seen only as Scribd titles)",
+   "licence_or_copyright": "Unknown. No official Kemenkes page with the item list or licence was found; copies circulate on Scribd and in a Puskesmas GitHub app. Not treated as openly licensed.",
+   "public": false,
+   "purpose": "Detect anxiety and depression symptoms in children 7-17 during Cek Kesehatan Gratis (CKG) Sekolah; result determines follow-up.",
+   "form": "Questionnaire on the last two weeks; parent/caregiver version for SD (7-9 per Scribd titles) and self-report for 10-18; yes/no answers grouped in two scales (A and B) per secondary descriptions; filled online (link sent ~7 days before CKG) or at school.",
+   "scoring": "Cut-offs not verified from an official source. Kepmenkes 84/2026 tables use the outcome categories 'Tidak ada gejala signifikan' -> education and re-screen next year; 'Menunjukkan Gejala Depresi dan atau Cemas' -> Pemeriksaan Kesehatan Jiwa untuk penegakan diagnosa -> tata laksana or 'Rujuk FPKTL'.",
+   "summary": "CKG Sekolah started on 4 August 2025 for pupils of SD to SMA (about 53 million targeted). Kemenkes said SD pupils are screened indirectly through a questionnaire filled by parents, and the Deputy Minister said SMP and SMA pupils can fill it themselves; follow-up goes to the puskesmas and the school counsellor is mentioned. Search results point to a Kemenkes director's letter and juknis of 10 July 2025 setting the Mini MindHEAR Youth Scale V.1 (MMYS) for PKG/CKG Sekolah, but the documents were only visible as Scribd titles. Kepmenkes HK.01.07/MENKES/84/2026 (signed 9 February 2026) on the CKG technical guide says CKG for ages 7-17 follows a separate 'Petunjuk Teknis CKG Sekolah' and that mental-health screening is no longer done separately from CKG.",
+   "key_points": [
+    {
+     "quote": "Untuk siswa SD, pemeriksaan kesehatan jiwa dilakukan secara tidak langsung melalui kuesioner yang diisi oleh orang tua.",
+     "ref": "kemkes.go.id, 5 Aug 2025"
+    },
+    {
+     "quote": "Kalau SMP dan SMA bisa diisi sendiri.",
+     "ref": "detik.com, 4 Aug 2025 (Wamenkes)"
+    },
+    {
+     "quote": "Pelaksanaan CKG pada usia sekolah dan remaja mengikuti Petunjuk Teknis CKG Sekolah.",
+     "ref": "Kepmenkes 84/2026, Lampiran p. 9"
+    },
+    {
+     "quote": "Skrining Keswa tidak lagi dilakukan secara terpisah.",
+     "ref": "Kepmenkes 84/2026, Lampiran p. 10"
+    },
+    "Adults in CKG fill the mental-health questionnaire themselves 'pada aplikasi SSM atau WA Chatbot Kemenkes' (Kepmenkes 84/2026 p. 11)"
+   ],
+   "items": null,
+   "notes": [
+    "items null: no official publication of the item list found; licence unknown. The Juknis CKG Sekolah PDF was not found on a kemkes.go.id host.",
+    "sehatnegeriku.kemkes.go.id is blocked from this container (DNS); the same release was read on kemkes.go.id."
+   ],
+   "sources": [
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes084.pdf",
+     "kind": "official",
+     "read": "partial",
+     "date_published": "2026-02-09",
+     "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
+     "pages_read": "1-11 and mental-health follow-up tables (grep 'jiwa')"
+    },
+    {
+     "url": "https://kemkes.go.id/id/program-cek-kesehatan-gratis-sekolah-dimulai-sasar-53-juta-pelajar-di-indonesia",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-05"
+    },
+    {
+     "url": "https://health.detik.com/berita-detikhealth/d-8043858/skrining-kesehatan-jiwa-ckg-anak-sekolah-pakai-kuisioner-diisi-di-rumah",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-08-04"
+    },
+    {
+     "url": "https://www.scribd.com/document/893935488/V0-Edaran-Direktur-Juknis-Skrining-Kesehatan-Jiwa-Anak-Dan-Remaja-MMYS-V1-10-Juli-25",
+     "kind": "secondary",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://jurnal.jomparnd.com/index.php/jpabdi/article/download/2264/1514/14524",
+     "kind": "journal",
+     "read": "partial",
+     "sha256": "5648256fea4ea1085fc9b40197f794aedf99f5dcba140d70e1b2fbf298ee4ec9"
+    },
+    {
+     "url": "https://perpus.mantemanggung.sch.id/skrining-kesehatan-jiwa-mental-sehat-generasi-hebat/",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2025-11-14"
+    }
+   ],
+   "system_implications": [
+    "The school system must not administer or score the CKG mental-health questionnaire: it belongs to the health system (puskesmas, Sehat IndonesiaKu/SATUSEHAT). The school's role is logistics: class lists, parent notification, consent, schedule.",
+    "When the puskesmas reports a pupil needing follow-up, record in the BK case only: date, 'perlu tindak lanjut kesehatan jiwa', referral status and the agreed school support; no scores or answers.",
+    "Access: guru BK (and kepala sekolah for safety cases) only; wali kelas sees at most 'mendapat pendampingan BK'. Never a label to the child or class.",
+    "Parent-filled SD questionnaire: the parent portal can show the link and deadline, but answers go directly to Kemenkes' channel, not through the school server.",
+    "Consent and PDP: health data of a child is specific personal data; require documented parental consent before any CKG result is stored by the school."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-046",
+   "title": "Pediatric Symptom Checklist (PSC-35, PSC-17, Y-PSC)",
+   "year": 2024,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Michael Jellinek, J. Michael Murphy et al.; Massachusetts General Hospital (MGH)",
+   "licence_or_copyright": "MGH offers the forms as free downloads for home, school or healthcare settings and asks researchers to send translations/papers; no explicit open licence seen in search results; alteration restrictions appear on some state copies. Not an open licence.",
+   "purpose": "Brief psychosocial screening (internalising, attention, externalising subscales in PSC-17).",
+   "form": "Parent-completed (PSC) or youth self-report (Y-PSC); PSC-17 has 17 items, 3-point frequency (Never/Sometimes/Often).",
+   "scoring": "Sum 0/1/2; PSC-17 total cut-off ≥15 and subscale cut-offs (per MGH scoring instructions; not read in full here).",
+   "summary": "Widely used free US screening checklist; Indonesian use is mostly in research. Licence facts from search snippets of the MGH page only; an official Indonesian translation was not identified.",
+   "key_points": [
+    "Free download from MGH; no explicit licence text found"
+   ],
+   "sources": [
+    {
+     "url": "https://www.massgeneral.org/psychiatry/treatments-and-services/pediatric-symptom-checklist",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Not for school-system administration; if a school psychologist uses it, store only the summary in a restricted record."
+   ],
+   "confidence": "low",
+   "notes": [
+    "items null: no open licence; screening belongs to health/psychology professionals."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-047",
+   "title": "Children's Depression Inventory 2 (CDI 2)",
+   "year": 2024,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Maria Kovacs; published by Multi-Health Systems (MHS)",
+   "licence_or_copyright": "Commercial; sold per form/manual by MHS (e.g. parent forms USD 5.25 each, minimum 25; manual CAD 170 on the Canadian store) and resellers such as ACER; qualification level B.",
+   "purpose": "Depressive symptoms in youth 7-17 (self, parent, teacher, short self-report).",
+   "form": "Self-report 28 items (short 12) plus parent and teacher forms (counts from general knowledge; not verified on MHS page).",
+   "scoring": "T-scores by age/sex norms from the manual.",
+   "summary": "Commercial psychological test restricted to qualified users; no legal Indonesian open version. Only for licensed psychologists/counsellors with purchased forms.",
+   "key_points": [
+    "MHS qualification level B (graduate-level testing coursework)"
+   ],
+   "sources": [
+    {
+     "url": "https://storefront.mhs.com/collections/cdi-2",
+     "kind": "vendor",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://admin.mhs.com/mhs/wp-content/uploads/sites/7/2021/04/CDI2_2021_Sheet.pdf",
+     "kind": "vendor",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Do not include. Store external test reports as restricted uploads with the tester's institution and date."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "items null: commercial."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-048",
+   "title": "Screen for Child Anxiety Related Disorders (SCARED)",
+   "year": 2024,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Boris Birmaher, MD (University of Pittsburgh)",
+   "licence_or_copyright": "Distributed at no cost from the University of Pittsburgh pediatric bipolar site; forms state 'reprinted with permission of test author'. Free to use is not the same as an open licence (no modification/translation rights stated).",
+   "purpose": "Anxiety screening, child (8+) and parent versions.",
+   "form": "41 items, 3-point (0 not true or hardly ever true, 1 somewhat/sometimes true, 2 very/often true).",
+   "scoring": "Total 0-82; total ≥25 may indicate an anxiety disorder, >30 more specific; five subscales.",
+   "summary": "Free-to-use clinical screener; Indonesian translations exist in research but no official Indonesian version was found. Not part of Indonesian school or CKG programmes found in this pass.",
+   "key_points": [
+    "41 items; cut-off 25"
+   ],
+   "sources": [
+    {
+     "url": "https://pediatricbipolar.pitt.edu/sites/default/files/assets/SCAREDChildVersion_1.19.18.pdf",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Not for routine school use; clinical screening belongs to health services. If used by a school psychologist, restricted record only."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "items null: not openly licensed; not a government instrument."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-050",
+   "title": "Survei Lingkungan Belajar (Asesmen Nasional) — iklim keamanan / perundungan",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "owner": "Kemendikdasmen (Pusat Asesmen Pendidikan / Badan Standar, Kurikulum, dan Asesmen Pendidikan)",
+   "licence_or_copyright": "Government survey; full item list not found published by the owner in this pass (only news and sample-question articles).",
+   "purpose": "Map school learning-environment indicators in the Rapor Pendidikan, including safety climate (perundungan, hukuman fisik, kekerasan seksual, narkoba).",
+   "form": "Online questionnaire in ANBK for sampled pupils (and all teachers/head); Likert-type agreement responses per secondary sources.",
+   "scoring": "Indices reported in Rapor Pendidikan at school level; AN 2022 results cited in news: 36.31% pupils with potential bullying, 34.51% potential sexual violence, 26.9% potential physical punishment.",
+   "summary": "Kemendikbud designed the Survei Karakter and Survei Lingkungan Belajar to measure bullying, among other things. Item wording was not found in an official source; only news and unofficial sample questions.",
+   "key_points": [
+    "School-level indices only; no individual pupil results to schools"
+   ],
+   "sources": [
+    {
+     "url": "https://www.medcom.id/pendidikan/news-pendidikan/zNApa8vK-asesmen-nasional-uji-aspek-perundungan-di-sekolah",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://tirto.id/contoh-soal-survei-lingkungan-belajar-smp-kelas-8-anbk-gP6F",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "system_implications": [
+    "Do not copy AN items into a school survey; instead let the school import its Rapor Pendidikan safety-climate indicator values (school level) into the BK/TPPK dashboard.",
+    "Any school-run climate survey must be anonymous (see IN-031)."
+   ],
+   "confidence": "low",
+   "notes": [
+    "items null: not published by the owner (as far as found)."
+   ]
+  },
+  {
+   "items": null,
+   "public": false,
+   "id": "IN-051",
+   "title": "Budaya Sekolah Aman dan Nyaman (BSAN) — Permendikdasmen Nomor 6 Tahun 2026 dan Pedoman Penyelenggaraan (Kepmen Nomor 17 Tahun 2026)",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "owner": "Kemendikdasmen",
+   "licence_or_copyright": "Government regulation and guideline (public). Whether they contain a self-assessment instrument was not verified.",
+   "purpose": "Framework for a safe and comfortable school culture (anti-bullying, anti-violence); possible source of an official self-assessment.",
+   "form": "Regulation + guideline + explanation slides + circular, linked from cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/.",
+   "scoring": "Unknown.",
+   "summary": "The BSAN page cites Permendikdasmen 6/2026 and links the regulation, the Pedoman Penyelenggaraan (Keputusan Menteri Nomor 17 Tahun 2026), explanation slides and a circular, but offers no self-assessment instrument on the page itself. The Pedoman was not opened in this pass.",
+   "key_points": [
+    "No asesmen mandiri on the BSAN landing page (read 2026-11-29)"
+   ],
+   "sources": [
+    {
+     "url": "https://cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/",
+     "kind": "official",
+     "read": "full"
+    }
+   ],
+   "system_implications": [
+    "Next step: open the Pedoman (jdih.kemendikdasmen.go.id) to see if it defines indicators or a self-assessment the system should support."
+   ],
+   "confidence": "medium",
+   "notes": [
+    "items null: instrument not located; follow-up needed (see not_found)."
+   ]
+  }
+ ],
+ "not_found": [
+  {
+   "query": "Panduan Operasional Penyelenggaraan BK SMP 2016 on a Kemendikbud/Kemendikdasmen host",
+   "where": "web search (2 queries)",
+   "date": "2026-11-29",
+   "result": "only copy on akhmadsudrajat.wordpress.com; SD copy on eprints.uny.ac.id"
+  },
+  {
+   "query": "Full need-assessment questionnaire (angket kebutuhan) in the 2016 SD/SMP guides",
+   "where": "both guides, full text",
+   "date": "2026-11-29",
+   "result": "not printed; only an example tabulation"
+  },
+  {
+   "query": "Buku kasus / catatan kasus format in the 2016 guides",
+   "where": "both guides",
+   "date": "2026-11-29",
+   "result": "not printed; Tabel 18 only names 'Buku konseling', 'Catatan harian konselor', 'Buku tamu'"
+  },
+  {
+   "query": "Check-In/Check-Out sheet in 7 Jurus BK Hebat",
+   "where": "modul-jurus-1..7, lembar-kerja, panduan-umum",
+   "date": "2026-11-29",
+   "result": "only named in Jurus 6 p. 21; no sheet"
+  },
+  {
+   "query": "Juknis CKG Sekolah PDF (instrument, cut-offs)",
+   "where": "web search; ayosehat.kemkes.go.id/agenda-kegiatan/cek-kesehatan-gratis-ckg-sekolah (404)",
+   "date": "2026-11-29",
+   "result": "not found on kemkes hosts; only Scribd titles (MMYS juknis 10 Juli 2025)"
+  },
+  {
+   "query": "sehatnegeriku.kemkes.go.id release 20241201",
+   "where": "WebFetch",
+   "date": "2026-11-29",
+   "result": "host not resolvable from container; same text read on kemkes.go.id"
+  },
+  {
+   "query": "MMYS item list / licence from MindHEAR Institute or Kemenkes",
+   "where": "web search (3 queries); site:kemkes.go.id",
+   "date": "2026-11-29",
+   "result": "not found"
+  },
+  {
+   "query": "AUM Umum / PTSDL licence and item counts from UNP",
+   "where": "web search",
+   "date": "2026-11-29",
+   "result": "not found"
+  },
+  {
+   "query": "ITP licence / official item counts from UPI",
+   "where": "web search",
+   "date": "2026-11-29",
+   "result": "not found"
+  },
+  {
+   "query": "Survei Lingkungan Belajar item list (iklim keamanan) from Pusmendik",
+   "where": "web search",
+   "date": "2026-11-29",
+   "result": "not found"
+  },
+  {
+   "query": "BSAN self-assessment instrument",
+   "where": "https://cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/",
+   "date": "2026-11-29",
+   "result": "none on page; Pedoman (Kepmen 17/2026) not opened"
+  },
+  {
+   "query": "Kessler K10 licence terms",
+   "where": "web search",
+   "date": "2026-11-29",
+   "result": "not found"
+  },
+  {
+   "query": "IKMS (instrument named in the brief)",
+   "where": "not searched for lack of time",
+   "date": "2026-11-29",
+   "result": "open"
+  }
+ ],
+ "notes": [
+  "Decision applied: items transcribed only for instruments published openly in full by a government body (2016 Ditjen GTK guides; 2025 7 Jurus BK Hebat). All others items: null.",
+  "2016 guides are 'Alternatif Contoh' formats and still the base government formats (in_force_base: true); copies are on non-government hosts (UNY eprints, a WordPress blog).",
+  "Source errors flagged rather than corrected: SMP observation bands overlap (IN-008); MI indicator lists swapped and count 8 vs 9 (IN-022); '10 TOMBOL' vs 5 (IN-026); Tabel 5 narrative mismatch (IN-003); obsolete 'Nilai UN' (IN-011).",
+  "Third-party images inside the BK Hebat modules (emotion wheel, wheel of choice) were not transcribed.",
+  "Page refs: 2016 guides use printed page numbers (PDF page = printed + 9); BK Hebat refs are PDF page numbers.",
+  "Scripts: /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/scripts-instrumen/; downloads in .../scratchpad/bk/dl-instrumen/.",
+  "IN-049 (Kessler K10) removed by the lead on 2026-11-30: adult instrument, out of scope, no source read."
+ ]
+}

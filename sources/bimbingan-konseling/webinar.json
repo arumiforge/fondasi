@@ -1,0 +1,1022 @@
+{
+  "read_on": "2026-11-29",
+  "agent": "webinar",
+  "items": [
+    {
+      "id": "WB-01",
+      "title": "Webinar Sosialisasi dan Diskusi Permendikdasmen Nomor 6 Tahun 2026 Tentang Budaya Sekolah Aman dan Nyaman (BSAN)",
+      "year": 2026,
+      "levels": [
+        "semua"
+      ],
+      "organizer": "Kementerian Pendidikan Dasar dan Menengah (Sekretariat Jenderal; Ditjen GTKPG; Ditjen PAUD Dikdasmen); stream on the 'Cerdas Berkarakter Kemendikdasmen RI' YouTube channel",
+      "date": "2026-03-04",
+      "platform": "Online webinar, live-streamed on YouTube",
+      "speakers": [
+        "Sekretaris Jenderal Kemendikdasmen (opening)",
+        "Direktur Jenderal Guru, Tenaga Kependidikan, dan Pendidikan Guru (GTKPG), Kemendikdasmen",
+        "Direktur Jenderal PAUD, Pendidikan Dasar, dan Pendidikan Menengah, Kemendikdasmen"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=AQvu5TzWl3g",
+      "topics": [
+        "Permendikdasmen 6/2026 Budaya Sekolah Aman dan Nyaman",
+        "penanganan pelanggaran",
+        "Pokja BSAN daerah",
+        "peran kepala sekolah",
+        "deteksi dini dan respons cepat"
+      ],
+      "summary_basis": "Official press release no. 181/sipers/A6/III/2026 (read in full) plus the YouTube listing of the recording (search snippet only).",
+      "summary": "Kemendikdasmen held a national webinar on 4 March 2026 to socialise Permendikdasmen 6/2026 on safe and comfortable school culture (BSAN) to regional heads, education offices, principals, teachers, staff and students. Participants included provincial and district education office heads and other local agencies (Sekda, Bappeda, PPPA, social affairs, health, family planning, communications). The Secretary-General stressed shared roles between school community, local government, ministry, parents, community and media. The regulation sets two routes for handling violations: enforcement of school rules and codes of conduct by the school, and handling through a working group (Pokja) formed by the local government. The Director-General of GTKPG put the principal at the centre (governance for safety and well-being, supervision, education, early detection, rapid response, partnerships); the Director-General of PAUD Dikdasmen said provinces and districts must form a BSAN Pokja within six months, chaired by the regional secretary with the head of the education office as coordinator.",
+      "key_points": [
+        {
+          "fact": "Date 4 March 2026; press release no. 181/sipers/A6/III/2026"
+        },
+        {
+          "fact": "Two mechanisms for violations: school rules/code of conduct enforcement by the school, and Pokja handling by local government"
+        },
+        {
+          "fact": "Pokja BSAN at province and district/city level within 6 months of the regulation; regional secretary chairs, head of education office coordinates"
+        },
+        {
+          "fact": "Handling must be fair and child-centred: guidance, recovery and education while protecting victims and the child's right to education",
+          "quote": "dilaksanakan secara adil dan berorientasi pada kepentingan anak, dengan pembinaan, pemulihan, dan edukasi"
+        },
+        {
+          "fact": "Recording: about 1 h 50 min, ~50,000 views on 2026-11-29 (YouTube listing)"
+        }
+      ],
+      "system_implications": [
+        "Case records need a 'route' field: handled by the school (tata tertib/kode etik) or referred to the local Pokja BSAN, with referral date and status.",
+        "Case workflow should centre the child: separate steps for victim protection, guidance (pembinaan) and recovery (pemulihan), not only sanctions.",
+        "Principal role needs a dashboard of early-detection signals and response times; BK staff need a quick-response task queue.",
+        "Allow an export/report for the district Pokja without exposing student identities beyond what referral needs."
+      ],
+      "sources": [
+        {
+          "url": "https://www.kemendikdasmen.go.id/siaran-pers/14846-kemendikdasmen-perkuat-kolaborasi-pusat-dan-daerah-dalam-imp",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-03-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AQvu5TzWl3g",
+          "kind": "secondary",
+          "read": "search-snippet",
+          "note": "Listed as 'Streaming 9 bln lalu', 1.50.46, 50.233 x ditonton"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "WB-02",
+      "title": "Webinar Sosialisasi dan Diskusi (Solusi) Panduan Penerapan Budaya Sekolah Aman dan Nyaman di Sekolah",
+      "year": 2026,
+      "levels": [
+        "semua"
+      ],
+      "organizer": "Kemendikdasmen ('Cerdas Berkarakter Kemendikdasmen RI' channel, Webinar SOLUSI series)",
+      "date": "2026-04 (approximate: YouTube listing 'Streaming 7 bln lalu' on 2026-11-29; exact date not found)",
+      "platform": "YouTube live stream",
+      "speakers": [
+        "not read (only the listing was available)"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=tsW-BUjedB4",
+      "topics": [
+        "panduan penerapan BSAN di sekolah",
+        "perlindungan warga sekolah"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "A follow-up SOLUSI (sosialisasi dan diskusi) webinar on the implementation guide for safe and comfortable school culture at school level. The listing describes it as strengthening protection of all school members and building a safe and comfortable school culture. Length 2 h 13 min with about 62,000 views. Content beyond the listing snippet was not read.",
+      "key_points": [
+        {
+          "fact": "Length 2.13.51; ~61,943 views on 2026-11-29"
+        }
+      ],
+      "system_implications": [
+        "Treat the BSAN implementation guide (panduan) as the source for school-level procedures; check the guide itself before building workflows."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=tsW-BUjedB4",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-03",
+      "title": "Webinar Series 7 Jurus BK Hebat (Seri 1–4): Menguatkan Peran Guru Wali sebagai Pendamping Tumbuh Kembang Murid melalui 7 Jurus BK Hebat",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP",
+        "semua"
+      ],
+      "organizer": "Direktorat Guru Pendidikan Menengah dan Pendidikan Khusus, Ditjen GTKPG Kemendikdasmen ('GTK Dikmen Diksus TV' channel)",
+      "date": "2026-09 to 2026-11 (approximate: Seri 1 and 2 listed 'Streaming 2 bln lalu', Seri 3 and 4 'Streaming 1 bln lalu' on 2026-11-29)",
+      "platform": "YouTube live stream",
+      "speakers": [
+        "Direktorat officials (opening by the Director, per transcript snippet)",
+        "practitioner guru BK (content creator) in Seri 4, per transcript snippet"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=HhweVZ39mlw",
+      "episodes": [
+        {
+          "seri": 1,
+          "title": "Menguatkan Peran Guru Wali sebagai Pendamping Tumbuh Kembang Murid melalui 7 Jurus BK Hebat",
+          "url": "https://www.youtube.com/watch?v=HhweVZ39mlw",
+          "length": "1.50.56",
+          "views_2026_11_29": 31936
+        },
+        {
+          "seri": 2,
+          "title": "Peran Guru Wali sebagai Pendamping Tumbuh Kembang Murid melalui 7 Jurus BK Hebat (Kelola Emosi)",
+          "url": "https://www.youtube.com/watch?v=vbS9D6iAQLo",
+          "length": "2.06.25",
+          "views_2026_11_29": 8926
+        },
+        {
+          "seri": 3,
+          "title": "Tangguh Menghadapi Tantangan, Berani Meraih Impian: Peran Guru Membangun Resiliensi Murid",
+          "url": "https://www.youtube.com/watch?v=kJe82ljdTso",
+          "length": "1.56.22",
+          "views_2026_11_29": 5946
+        },
+        {
+          "seri": 4,
+          "title": "Membangun Kebiasaan Baik, Menguatkan Masa Depan: Strategi Menjaga Konsistensi Murid",
+          "url": "https://www.youtube.com/watch?v=6Y3MxXt8De8",
+          "length": "2.02.51",
+          "views_2026_11_29": 9351
+        }
+      ],
+      "topics": [
+        "guru wali",
+        "kenali potensi",
+        "kelola emosi",
+        "tumbuhkan resiliensi",
+        "jaga konsistensi"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read. Episode titles and transcript snippets only.",
+      "summary": "The national webinar series that disseminates the 7 Jurus BK Hebat programme to all teachers, framed around the guru wali (teacher-mentor) role. By 2026-11-29 four episodes had been streamed, following the order of the jurus: an opening episode on the guru wali as companion of students' growth, then Kelola Emosi, Tumbuhkan Resiliensi and Jaga Konsistensi. Snippets confirm it is called 'webinar series 7 jurus BK hebat' and that the Director opened episode 4. Remaining jurus (Jalin Koneksi, Bangun Kolaborasi, Menata Situasi) were not found as episodes yet. The videos were not watched.",
+      "key_points": [
+        {
+          "fact": "4 episodes streamed by 2026-11-29; seri 1 most viewed (~31,900)"
+        },
+        {
+          "fact": "Series follows the 7 jurus order and links them to the guru wali policy (Permendikdasmen 11/2025)"
+        }
+      ],
+      "system_implications": [
+        "Model the guru wali as a role linked to a group of students, with access to the same early-support notes as BK but not to confidential counselling records.",
+        "Offer per-jurus activity templates (emotion check-in, resilience reflection, habit tracker) that non-BK teachers can log against students."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=HhweVZ39mlw",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vbS9D6iAQLo",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=kJe82ljdTso",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6Y3MxXt8De8",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "WB-04",
+      "title": "7 Jurus BK Hebat - 1. Kenali Potensi Asesmen Minat Dan Bakat (and posts 2–7: Kelola Emosi, Tumbuhkan Resiliensi, Jaga Konsistensi, Jalin Koneksi, Bangun Kolaborasi, Menata Situasi)",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP",
+        "semua"
+      ],
+      "format_note": "NOT a webinar. The seven posts on gurudikdas.kemendikdasmen.go.id (category 'Bimbingan Konseling', not 'Seri Webinar') each embed a PDF training module (flipbook) for the LMS-based 7 Jurus BK Hebat training. Kept here because the lead named them; the modules were read in full.",
+      "organizer": "Direktorat Guru Pendidikan Dasar, Ditjen Guru, Tenaga Kependidikan, dan Pendidikan Guru, Kemendikdasmen (publisher of the modules)",
+      "date": "2026-08-27 (all seven posts, 07:33–07:42 WIB); modules dated April 2026 / 'Tahun 2026'",
+      "platform": "Web posts with embedded PDF flipbooks; modules written for an LMS (sections 'KEGIATAN UNTUK LMS', 'BAHAN SLIDE (LMS)')",
+      "speakers": [
+        "Module contributors: lecturers of UIN Syarif Hidayatullah Jakarta, Universitas Pancasila, Universitas Negeri Surabaya, Universitas Negeri Malang; psychologists; Direktorat Guru Pendidikan Dasar staff (roles only)"
+      ],
+      "recording_url": null,
+      "topics": [
+        "asesmen minat dan bakat (RIASEC, kecerdasan majemuk, gaya belajar)",
+        "SEL CASEL, peta emosi, jeda, wheel of choice, pernapasan balon",
+        "resiliensi, growth mindset, ordinary magic",
+        "habit loop, kesadaran vs paksaan",
+        "mendengar aktif, SOLER, segitiga restitusi",
+        "kolaborasi dengan orang tua dan pemangku kepentingan",
+        "budaya sekolah aman nyaman, berpikir sistem, pengurangan risiko (Permendikdasmen 6/2026)"
+      ],
+      "summary_basis": "Seven module PDFs downloaded and read in full with pdftotext (27, 34, 35, 18, 28, 31, 20 pages).",
+      "summary": "Each jurus is a short illustrated module with learning goals, a self-reflection exercise for the teacher, concepts, and classroom tools. Jurus 1 asks BK and non-BK teachers to identify students' potential, interests and learning style with simple instruments (Holland RIASEC, Gardner multiple intelligences, VAK learning-style checklist) and to feed the data into BK services and career orientation. Jurus 2 (written for SD class teachers) teaches the five CASEL SEL competencies with tools such as an emotion map, 'jeda' (pause), wheel of choice and balloon breathing, plus a 24-hour emotion journal. Jurus 3 covers resilience and growth mindset and constructive feedback; Jurus 4 builds habits from inner awareness rather than coercion, using a habit tracker. Jurus 5 trains empathic communication (active listening, SOLER, reflecting feelings, summarising, 'koneksi sebelum koreksi' with the restitution triangle); Jurus 6 sets up collaboration with families, school, community and media around light-to-moderate cases; Jurus 7 applies Permendikdasmen 6/2026, systems thinking and risk reduction (threats, vulnerabilities, capacities) to a safe and comfortable school culture.",
+      "key_points": [
+        {
+          "fact": "Seven jurus: Kenali Potensi, Kelola Emosi, Tumbuhkan Resiliensi, Jaga Konsistensi, Jalin Koneksi, Bangun Kolaborasi, Menata Situasi"
+        },
+        {
+          "fact": "Jurus 2 module is labelled 'Modul Pelatihan Guru Kelas SD'",
+          "quote": "Guru BK dan guru non BK terampil menerapkan bimbingan langsung di kelas untuk membantu murid mengelola emosi dan stres akademik."
+        },
+        {
+          "fact": "Jurus 1 instruments: RIASEC (6 interest dimensions), multiple intelligences, 3 learning styles (VAK)"
+        },
+        {
+          "fact": "Jurus 5 target",
+          "quote": "memberikan dukungan awal kepada murid sesuai dengan kebutuhan psikososial"
+        },
+        {
+          "fact": "Jurus 6 exercise 'Satu masalah, satu panggilan kolaboratif' uses a light-to-moderate case (minor peer conflicts, missing assignments, poor focus)"
+        },
+        {
+          "fact": "Jurus 7 cites Permendikdasmen Nomor 6 Tahun 2026 on budaya sekolah aman dan nyaman"
+        }
+      ],
+      "system_implications": [
+        "Provide interest/talent/learning-style records per student (RIASEC code, MI profile, VAK tendency) with date and instrument name, usable by BK for career guidance.",
+        "SD class teachers need light tools: daily emotion check-in (emotion map), pause/calm-down log, and SEL activity log, not a full counselling case file.",
+        "Separate 'initial psychosocial support' notes by class teachers/guru wali from confidential counselling records kept by guru BK.",
+        "Collaboration cases need a participant list (parents, guru wali, BK, principal, outside agency) and a shared action plan with follow-up dates.",
+        "A school risk register (threats, vulnerabilities, capacities) supports Menata Situasi and BSAN reporting."
+      ],
+      "sources": [
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-1-kenali-potensi-asesmen-minat-dan-bakat",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "32d896cdb59e2dd72bbd1fa3c05670eda5017d702ab90395953029ce4e4e257b",
+          "pages_read": "1-27 (Modul Jurus 01)"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-2-kelola-emosi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "a72e358faf9837cc36a47719e03499b7f4c6bdc8b05a877f7426277878e32872",
+          "pages_read": "1-34"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-3-tumbuhkan-resiliensi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "f28d746033708a75b9a319fa92eb6ba1110b7472a53555a33516b9244b543098",
+          "pages_read": "1-35"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-4-jaga-konsistensi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "d7f5feae418b1af333803486bd81bfab93ff2cfc46088376891b3b47c63f85dd",
+          "pages_read": "1-18"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-5-jalin-koneksi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "d86c4328ae6d698282159dc35c3d6d815d5d7f5952a1325fd9e9504d0ff7a2fb",
+          "pages_read": "1-28"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-6-bangun-kolaborasi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "ecf64ba6a93fa246b9c8e4e9428a5450b101d20a8acf3ff4931ec57eccc42e6b",
+          "pages_read": "1-31"
+        },
+        {
+          "url": "https://gurudikdas.kemendikdasmen.go.id/news/7-jurus-bk-hebat-7-menata-situasi",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-08-27",
+          "sha256": "1d2c1478cef7b9376503dd485eb3f507a87fe69467fca611b1b96e60d4029ede",
+          "pages_read": "1-20"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "WB-05",
+      "title": "Konvensi Nasional XXV, Kongres Asosiasi Bimbingan dan Konseling Indonesia (ABKIN) XV, serta Seminar dan Konferensi Internasional Bimbingan dan Konseling (ISCGC)",
+      "year": 2026,
+      "levels": [
+        "semua"
+      ],
+      "organizer": "PB ABKIN with Universitas Negeri Jakarta (host); opened by Kemendikdasmen",
+      "date": "2026-09-16 (opening, Jakarta)",
+      "platform": "Hybrid: in person in Jakarta, online option for participants (per UNJ announcement)",
+      "speakers": [
+        "Wakil Menteri Pendidikan Dasar dan Menengah (opening)",
+        "Staf Khusus Menteri Bidang Peningkatan STEM dan Kompetensi Guru, Kemendikdasmen",
+        "Ketua Umum Pengurus Besar ABKIN",
+        "Wakil Rektor Bidang Kerja Sama dan Bisnis UNJ"
+      ],
+      "recording_url": null,
+      "theme": "Transformasi Bimbingan dan Konseling untuk Masyarakat Global yang Tangguh dan Inklusif",
+      "topics": [
+        "BK transformatif-komprehensif",
+        "revisi Permendikbud 111/2014",
+        "rasio guru BK 1:150",
+        "7 Jurus BK Hebat untuk 270 ribu guru",
+        "guru wali (Permendikdasmen 11/2025)"
+      ],
+      "summary_basis": "Kemendikdasmen news article on puslapdik.kemendikdasmen.go.id (21 Sep 2026, read in full), gebrak.id report (18 Sep 2026, full), UNJ proceeding announcement (full).",
+      "summary": "At the opening on 16 September 2026 the Deputy Minister said BK must leave the 'school police' paradigm and move from curative-administrative work to a transformative-comprehensive, preventive, proactive and data-driven model. He named four pillars: developmental, comprehensive, systemic and transformative justice, and said the ministry is reconceptualising Permendikbud 111/2014 on BK. The minister's special staff described preparing 270,000 teachers through the LMS-based 'Tujuh Jurus BK Hebat' modules, giving every teacher basic counselling skills rather than turning them into BK professionals, and the guru wali role under Permendikdasmen 11/2025, where 2 teaching hours can be used for in-depth mentoring. The ABKIN chair called for professional BK staffing at one counsellor per 150 students. Papers were published in Proceeding FIP UNJ Vol. 4 No. 1 (2026).",
+      "key_points": [
+        {
+          "fact": "Policy shift",
+          "quote": "Arah kebijakan BK bergeser dari kuratif-administratif menjadi model transformatif-komprehensif"
+        },
+        {
+          "fact": "Four pillars: developmental, komprehensif, sistemik, transformative justice"
+        },
+        {
+          "fact": "Permendikbud 111/2014 is being reconceptualised (status: revision in progress, Sep 2026)"
+        },
+        {
+          "fact": "Target: 270,000 teachers through 7 Jurus BK Hebat LMS in 2026"
+        },
+        {
+          "fact": "Guru wali: 2 jam tatap muka can be allocated to in-depth mentoring (Permendikdasmen 11/2025)"
+        },
+        {
+          "fact": "Ideal ratio: 1 guru BK : 150 murid (ABKIN)"
+        },
+        {
+          "fact": "Registration 15 May–20 Aug 2026; abstracts by 10 Aug; full papers 27 Jun–20 Aug 2026"
+        }
+      ],
+      "system_implications": [
+        "Design the BK module for all students (preventive and developmental services, needs assessment, programme planning), not only for problem cases.",
+        "Report counsellor load (students per guru BK) per school against the 1:150 benchmark.",
+        "Keep BK rules configurable: Permendikbud 111/2014 is under revision, so service types and report formats may change.",
+        "Record guru wali mentoring sessions (2 JP/week) separately from BK counselling and from teaching load."
+      ],
+      "sources": [
+        {
+          "url": "https://puslapdik.kemendikdasmen.go.id/guru-bk-kini-bukan-lagi-polisi-sekolah-tapi-lebih-pada-upaya-berdayakan-murid/",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-09-21"
+        },
+        {
+          "url": "https://www.gebrak.id/2026/09/layanan-bk-di-sekolah-berubah-kemendikdasmen-siapkan-pendampingan-untuk-semua-murid.html",
+          "kind": "news",
+          "read": "full",
+          "date_published": "2026-09-18"
+        },
+        {
+          "url": "https://journal.unj.ac.id/unj/index.php/semnas-ps/announcement/view/281",
+          "kind": "official",
+          "read": "full"
+        }
+      ],
+      "confidence": "high"
+    },
+    {
+      "id": "WB-06",
+      "title": "GI Academy #54 | Pendampingan Emosional, Coaching, dan Penguatan Karakter Berbasis Data untuk Guru BK dan Wali Kelas",
+      "year": 2025,
+      "levels": [
+        "SD",
+        "SMP",
+        "semua"
+      ],
+      "organizer": "Guru Inovatif (guruinovatif.id), Guru Inovatif Academy workshop series",
+      "date": "2025-07-18/2025-07-19",
+      "platform": "Online national workshop (guruinovatif.id); replay on the guruinovatif.id webinar page for members",
+      "speakers": [
+        "one presenter (role and institution not stated on the recap page)"
+      ],
+      "recording_url": "https://guruinovatif.id/webinar/gia-54-pendampingan-emosional-coaching-dan-penguatan-karakter-berbasis-data-untuk-guru-bk-dan-wali-kelas",
+      "topics": [
+        "pendampingan emosional",
+        "coaching vs konseling vs mentoring",
+        "mendengar aktif, pertanyaan reflektif, validasi perasaan",
+        "data akademik dan non-akademik untuk deteksi kebutuhan murid"
+      ],
+      "summary_basis": "Recap article on guruinovatif.id (read in full via WebFetch) and the event page (search snippet).",
+      "summary": "A two-day national workshop for guru BK and homeroom teachers. It opened with emotion awareness (Plutchik's wheel) and cited figures that 1 in 3 Indonesian adolescents have emotional problems and that one guru BK may serve up to 150 students, with some schools having none. It split roles: subject teachers on academics, homeroom teachers as daily 'second parent', guru BK on personal, social and career development. It distinguished coaching, counselling and mentoring and taught three coaching skills: active listening, reflective questions (avoid accusatory 'why'), and validating feelings. It listed data to watch: sudden grade drops, task completion, attendance and unexplained absence, violations and conflicts from the point system, teachers' observations and changes in peer relations; a sample coaching dialogue ended with a small agreed step and a review the next week.",
+      "key_points": [
+        {
+          "fact": "Certificate 12 JP (event page)"
+        },
+        {
+          "fact": "Up to 150 students per guru BK cited"
+        },
+        {
+          "fact": "Warning signs list: grade drop, attendance, violations/point system, peer withdrawal"
+        }
+      ],
+      "system_implications": [
+        "An early-warning view for wali kelas/guru wali combining grade trend, unexplained absences, violation points and teacher observations per student.",
+        "Coaching session notes with an agreed small step and a follow-up date (next week) are a natural record type for homeroom teachers.",
+        "Observation notes from any teacher should be routable to the guru BK."
+      ],
+      "sources": [
+        {
+          "url": "https://guruinovatif.id/artikel/gi-academy-54-pendampingan-emosional-coaching-dan-penguatan-karakter-berbasis-data-untuk-guru-bk-dan-wali-kelas",
+          "kind": "vendor",
+          "read": "full",
+          "date_published": "2025-07-21"
+        },
+        {
+          "url": "https://guruinovatif.id/webinar/gia-54-pendampingan-emosional-coaching-dan-penguatan-karakter-berbasis-data-untuk-guru-bk-dan-wali-kelas",
+          "kind": "vendor",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "WB-07",
+      "title": "Pelatihan Konseling berbasis AI Talent DNA bagi Guru BK MTs / Pelatihan Konseling Dengan Talent DNA Bagi Guru BK di Lingkungan Madrasah",
+      "year": 2025,
+      "levels": [
+        "MI",
+        "MTs"
+      ],
+      "organizer": "Direktorat GTK Madrasah, Ditjen Pendidikan Islam, Kementerian Agama, with Universitas Ary Ginanjar (UAG) and ESQ",
+      "date": "2025-03-05 (in-person training of 72 madrasah BK teachers, Menara 165 Jakarta); streamed sessions on the 'GTK Madrasah Channel' (listed '1 thn lalu')",
+      "platform": "In person, with live streams on YouTube (GTK Madrasah Channel)",
+      "speakers": [
+        "Menteri Agama",
+        "Direktur Jenderal Pendidikan Islam",
+        "Direktur GTK Madrasah",
+        "founder of ESQ / UAG"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=1EBBT9YXbVg",
+      "topics": [
+        "AI TalentDNA",
+        "pemetaan talenta murid sejak dini",
+        "peran guru BK madrasah",
+        "madrasah ramah anak"
+      ],
+      "summary_basis": "Liputan6 news report (read in full via WebFetch); YouTube listings of two streams (search snippet only).",
+      "summary": "Kemenag's madrasah teacher directorate and UAG/ESQ trained 72 madrasah BK teachers from across Indonesia to use the AI TalentDNA tool to map students' talents early and guide them toward suitable paths. The Minister of Religious Affairs stressed early talent mapping; the Director-General of Islamic Education said BK teachers need broad hearts because they handle many student problems; the GTK Madrasah director called it a good start for strengthening madrasah BK. The article links the programme to child-friendly madrasahs and personalised guidance; it gives no follow-up plan or evaluation. Two streams of the training are on the GTK Madrasah Channel (about 1 h and 1 h 20 min). TalentDNA is a commercial ESQ product.",
+      "key_points": [
+        {
+          "fact": "72 madrasah BK teachers; held Thursday 5 March 2025 (article 7 March 2025)"
+        },
+        {
+          "fact": "Quote from Dirjen Pendis",
+          "quote": "Guru BK harus memiliki hati yang luas, karena mereka menghadapi berbagai permasalahan dan keluh kesah murid"
+        },
+        {
+          "fact": "Linked to the 'Sejuta Pelajar Bertalenta' plan (Times Indonesia, search snippet)"
+        }
+      ],
+      "system_implications": [
+        "If a school imports results from a commercial talent test, store them as an external assessment with vendor, date and consent, not as raw item answers.",
+        "Do not let a vendor score decide a student's path: keep it as one input next to interests, grades and the student's own aims (see PB on MTsN 3 Bogor)."
+      ],
+      "sources": [
+        {
+          "url": "https://www.liputan6.com/islami/read/5950001/kembangkan-talenta-berbasis-ai-kemenag-dan-esq-latih-guru-bk-madrasah",
+          "kind": "news",
+          "read": "full",
+          "date_published": "2025-03-07"
+        },
+        {
+          "url": "https://timesindonesia.co.id/indonesia-positif/530640/menag-apresiasi-ary-ginanjar-kembangkan-ai-talentdna-untuk-guru-bk",
+          "kind": "news",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1EBBT9YXbVg",
+          "kind": "secondary",
+          "read": "search-snippet",
+          "note": "GTK Madrasah Channel, 1.01.21"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=b6VhihNKMBc",
+          "kind": "secondary",
+          "read": "search-snippet",
+          "note": "GTK Madrasah Channel, 1.19.51"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "WB-08",
+      "title": "WEBINAR Need Assessment sebagai Fondasi Transformasi Layanan Bimbingan dan Konseling",
+      "year": 2026,
+      "levels": [
+        "MTs"
+      ],
+      "organizer": "MGBK MTs Nasional (national forum of MTs guidance teachers)",
+      "date": "2026-08 (approximate: 'Streaming 3 bln lalu' on 2026-11-29; held on a Saturday per the description snippet)",
+      "platform": "YouTube live stream (two parts)",
+      "speakers": [
+        "not read"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=nYREjYv6hhY",
+      "topics": [
+        "need assessment",
+        "perencanaan program BK berbasis kebutuhan"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "A national webinar of the MTs BK teachers' forum on needs assessment as the basis for transforming BK services, streamed in two parts (32 min and 41 min). The same channel ran a webinar series on adolescent reproductive health from an Islamic perspective on 19 and 29 August 2026 and a 10 January 2026 training on deep learning and 7 Jurus BK Hebat. Content was not watched.",
+      "key_points": [
+        {
+          "fact": "Part 1: 32.25, ~515 views; Part 2: 41.01 (YT Mc4VXIuAHOc)"
+        },
+        {
+          "fact": "Related MGBK MTs Nasional streams: PKRR Perspektif Islam 19 Aug 2026 (4EZp-AbDNzo) and 29 Aug 2026 (WiVlfcpwJyk); Pelatihan Deep Learning & 7 Jurus BK Hebat, Sabtu 10 Januari 2026 (VsWtNlt5BMU)"
+        }
+      ],
+      "system_implications": [
+        "Support a needs-assessment step (survey results by class/grade) that feeds the annual BK programme plan."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=nYREjYv6hhY",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Mc4VXIuAHOc",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VsWtNlt5BMU",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4EZp-AbDNzo",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=WiVlfcpwJyk",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-09",
+      "title": "Webinar From Care to Character: Penguatan Kompetensi Guru BK dalam layanan Bimbingan Berbasis KBC",
+      "year": 2026,
+      "levels": [
+        "MTs"
+      ],
+      "organizer": "MGBK MTs Nasional",
+      "date": "2026-10 (approximate: 'Streaming 1 bln lalu' on 2026-11-29)",
+      "platform": "YouTube live stream",
+      "speakers": [
+        "not read"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=DamoD-kDd-A",
+      "topics": [
+        "Kurikulum Berbasis Cinta (KBC) Kemenag",
+        "layanan bimbingan berbasis KBC",
+        "kompetensi guru BK madrasah"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "A national webinar for MTs guidance teachers on care-based guidance linked to Kemenag's KBC (Kurikulum Berbasis Cinta; the abbreviation is read from the title and is not expanded in the snippet). Two streams of about 4 hours each are listed (about 1,800 and 2,900 views). Content was not watched.",
+      "key_points": [
+        {
+          "fact": "Two listings: DamoD-kDd-A (4.09.31) and cratOuxJAxA (4.09.16)"
+        }
+      ],
+      "system_implications": [
+        "Madrasah deployments may need KBC-aligned service categories or labels in the BK programme plan; keep categories configurable per school type."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=DamoD-kDd-A",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cratOuxJAxA",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-10",
+      "title": "Webinar Peningkatan Kompetensi Guru Melalui 7 Jurus BK Hebat (and other provincial BGTK/BBGTK webinars on 7 Jurus BK Hebat)",
+      "year": 2025,
+      "levels": [
+        "SD",
+        "SMP",
+        "semua"
+      ],
+      "organizer": "Balai Guru dan Tenaga Kependidikan (BGTK/BBGTK) of several provinces: Riau, Sumatera Selatan, Jawa Tengah, Kalimantan Selatan",
+      "date": "2025 to mid-2026 (Riau, Jateng and Kalsel listed '1 thn lalu'; Sumsel 'Seri 4' listed '6 bln lalu' on 2026-11-29)",
+      "platform": "YouTube live streams",
+      "speakers": [
+        "not read"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=-TxOARRyVyo",
+      "episodes": [
+        {
+          "title": "Webinar Peningkatan Kompetensi Guru Melalui 7 Jurus BK Hebat",
+          "channel": "BGTK Provinsi Riau",
+          "url": "https://www.youtube.com/watch?v=-TxOARRyVyo",
+          "length": "1.29.52"
+        },
+        {
+          "title": "Webinar Seri 4 | Implementasi 7 Jurus BK Hebat Bagi Semua Guru",
+          "channel": "BGTK Sumsel",
+          "url": "https://www.youtube.com/watch?v=oUWJgDdwKCg",
+          "length": "2.29.06"
+        },
+        {
+          "title": "Menjadi Guru Inklusif Inspiratif dengan 7 Jurus BK Hebat",
+          "channel": "BBGTK Provinsi Jawa Tengah",
+          "url": "https://www.youtube.com/watch?v=EhUMB6pDt-k",
+          "length": "1.57.40"
+        },
+        {
+          "title": "Webinar \"7 JURUS BK HEBAT\"",
+          "channel": "BGTK KALSEL",
+          "url": "https://www.youtube.com/watch?v=RJm8JodLHBs",
+          "length": "2.14.06"
+        }
+      ],
+      "topics": [
+        "7 Jurus BK Hebat untuk semua guru",
+        "guru inklusif"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "Provincial teacher-development centres ran their own webinars to spread 7 Jurus BK Hebat beyond guru BK to all teachers, including class teachers. Titles show emphasis on 'bagi semua guru' and, in Central Java, on inclusive teaching. These complement the national LMS training and the face-to-face bimtek. Content was not watched.",
+      "key_points": [
+        {
+          "fact": "At least 4 provinces (Riau, Sumsel, Jateng, Kalsel) published recordings; Sumsel ran a numbered series (Seri 4)"
+        }
+      ],
+      "system_implications": [
+        "Teacher training records (which jurus completed, JP) may be useful for principals assigning guru wali; keep it optional and outside student records."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=-TxOARRyVyo",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=oUWJgDdwKCg",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EhUMB6pDt-k",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RJm8JodLHBs",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-11",
+      "title": "Webinar Ngopi Bareng MGBK \"Peran Guru Melalui Implementasi 7 Jurus BK Hebat\" / Webinar Materi 7 Jurus Sakti BK Hebat guru-guru SMP se-Kota Bandung",
+      "year": 2026,
+      "levels": [
+        "SMP"
+      ],
+      "organizer": "BKPSDM Kabupaten Jember with MGBK; Dinas Pendidikan Kota Bandung with MGBK SMP Kota Bandung and SMP facilitators",
+      "date": "Jember: ~2026-02 ('Streaming 9 bln lalu'); Bandung: 2025 ('1 thn lalu')",
+      "platform": "YouTube live stream / recording",
+      "speakers": [
+        "district facilitators of 7 Jurus BK Hebat (guru BK SMP)"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=zycY0zY9i2s",
+      "topics": [
+        "pengimbasan 7 Jurus BK Hebat di tingkat kabupaten/kota",
+        "MGBK SMP"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "Examples of district-level cascade webinars: a Jember 'Ngopi Bareng MGBK' session on the teacher's role in implementing 7 Jurus BK Hebat (1 h 36 min) and a Bandung City education office socialisation of 7 Jurus BK Hebat for SMP teachers delivered by SMP facilitators (2 h 20 min). They show the facilitator cascade (national to regional facilitators to MGBK) working through local forums. Content was not watched.",
+      "key_points": [
+        {
+          "fact": "Bandung listing: 'Dinas Pendidikan Kota Bandung mengadakan SOSIALISASI tentang 7 JURUS BK HEBAT, bersama para Fasilitator SMP Kota ...' (YT 88uW8yxwrYo)"
+        }
+      ],
+      "system_implications": [
+        "MGBK (subject forum) is the natural unit for sharing anonymised BK programme templates between schools in a district."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=zycY0zY9i2s",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=88uW8yxwrYo",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-12",
+      "title": "SINIAR eps. 6: Tujuh Jurus BK Hebat & Kebijakan Guru Wali",
+      "year": 2025,
+      "levels": [
+        "semua"
+      ],
+      "format_note": "Podcast episode (siniar), not a webinar.",
+      "organizer": "Kemendikdasmen (official YouTube channel @dikdasmenRI)",
+      "date": "2025 (listed '1 thn lalu' on 2026-11-29)",
+      "platform": "YouTube (video podcast)",
+      "speakers": [
+        "not read"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=FyaCUzbsMt8",
+      "topics": [
+        "7 Jurus BK Hebat",
+        "kebijakan guru wali"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read. Title confirmed via YouTube oEmbed.",
+      "summary": "A 34-minute official podcast episode introducing 7 Jurus BK Hebat as the ministry's newest initiative to strengthen BK teachers' role and as a joint movement for all teachers, together with the guru wali policy. About 46,000 views. A related Kemendikdasmen episode (18 min) shows the change in BK services at SMAN 1 Bojongsoang with 7 Jurus BK Hebat and guru wali (YT d9m51dTyuwY). Content was not watched.",
+      "key_points": [
+        {
+          "fact": "34.13 length; ~46,019 views on 2026-11-29"
+        }
+      ],
+      "system_implications": [
+        "None beyond WB-03/WB-05 (policy context for guru wali)."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=FyaCUzbsMt8",
+          "kind": "secondary",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=d9m51dTyuwY",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-13",
+      "title": "Sparkling (Seputar Kajian Bimbingan dan Konseling) #6: peran konselor dalam literasi kesehatan mental dan kesejahteraan bagi remaja dan populasi khusus",
+      "year": 2025,
+      "levels": [
+        "SMP",
+        "semua"
+      ],
+      "organizer": "Pusat Kajian Konseling Pendidikan dan Komunitas (PK2PK), Prodi Bimbingan dan Konseling FIPP Universitas Negeri Semarang (UNNES)",
+      "date": "2025-01-09/2025-01-10",
+      "platform": "Zoom Meeting (webinar day 1, workshop day 2)",
+      "speakers": [
+        "Lecturer, Prodi BK FIPP UNNES (2 speakers)",
+        "Professional counsellor, founder of a counselling service",
+        "Chair, ABKIN regional board South Kalimantan",
+        "Dean of FIPP UNNES (opening)"
+      ],
+      "recording_url": null,
+      "topics": [
+        "literasi kesehatan mental",
+        "risiko informasi massal dan self-diagnosis",
+        "konseling keadilan sosial",
+        "populasi khusus berbasis komunitas",
+        "konseling berbasis budaya lokal"
+      ],
+      "summary_basis": "UNNES FIPP news article (read in full via WebFetch).",
+      "summary": "A two-day university webinar and workshop on counsellors' role in adolescents' mental-health literacy and well-being. Speakers described a preventive role (making sure mental-health information comes from clear, trustworthy, competent sources) and a curative role (counselling), warned about self-diagnosis from mass information, and presented social-justice counselling in which the counsellor also acts as researcher and advocate. The workshop had participants identify stigma, learn literacy basics and types of disorders, and introduced a culture-based technique. No recording link and no attendance figure were published.",
+      "key_points": [
+        {
+          "fact": "Preventive and curative roles",
+          "quote": "Peran konselor dalam kesehatan mental punya 2 upaya preventif dan juga kuratif."
+        }
+      ],
+      "system_implications": [
+        "BK content for students should link to vetted sources only; a curated resource list owned by the guru BK is safer than open links."
+      ],
+      "sources": [
+        {
+          "url": "https://unnes.ac.id/fipp/id/2025/01/13/pk2pk-prodi-bk-fipp-unnes-tekankan-peran-konselor-tingkatkan-literasi-kesehatan-mental-dan-kesejahteraan-bagi-remaja-dan-populasi-khusus/",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2025-01-13"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "WB-14",
+      "title": "Kolaborasi Inklusif: UNESA dan SD Muhammadiyah Manyar Latih Guru Tangguh Hadapi Tantangan ADHD (sesi daring)",
+      "year": 2025,
+      "levels": [
+        "SD"
+      ],
+      "organizer": "Prodi Bimbingan dan Konseling (S2/S3) Universitas Negeri Surabaya with SD Muhammadiyah Manyar, Gresik",
+      "date": "2025-05-13 (online session); 2025-05-15 (in-person session)",
+      "platform": "Online session (platform not named) followed by an in-person workshop",
+      "speakers": [
+        "Professor and head of S3 BK programme, UNESA",
+        "Lecturer, BK UNESA",
+        "Person in charge of BK services at the school",
+        "School principal (opening)"
+      ],
+      "recording_url": null,
+      "topics": [
+        "ADHD di SD",
+        "modifikasi perilaku",
+        "permainan edukatif 'Ular Tangga PaDeDi'",
+        "TEACCH",
+        "role play teknik konseling"
+      ],
+      "summary_basis": "UNESA S3 BK news article (read in full via WebFetch).",
+      "summary": "A two-session training for grade 1–6 teachers of an SD in Gresik: an online session on ADHD and basic behaviour-modification principles, then an in-person session with an educational snakes-and-ladders game covering self-concept, social skills, reflection and career orientation, role plays of counselling techniques, and an introduction to TEACCH. The school already runs a therapy room with five functional zones (visual schedule, play therapy, bibliotherapy, rest area, independent study). The article reports no measured outcomes.",
+      "key_points": [
+        {
+          "fact": "Therapy room with 5 zones: jadwal visual, terapi bermain, biblioterapi, area istirahat, belajar mandiri"
+        },
+        {
+          "fact": "Participants: all class teachers grade 1–6 (number not given)"
+        }
+      ],
+      "system_implications": [
+        "SD records for students with special needs should support behaviour plans (target behaviour, strategy, visual schedule) and observation logs by class teachers, with access limited to the teachers involved."
+      ],
+      "sources": [
+        {
+          "url": "https://s3bk.fip.unesa.ac.id/post/kolaborasi-inklusif-unesa-dan-sd-muhammadiyah-manyar-latih-guru-tangguh-hadapi-tantangan-adhd",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2025-07-23"
+        }
+      ],
+      "confidence": "medium"
+    },
+    {
+      "id": "WB-15",
+      "title": "Webinar penguatan kesehatan jiwa anak di satuan pendidikan (Kemenkes bersama KemenPPPA dan Kemendikdasmen)",
+      "year": 2026,
+      "levels": [
+        "semua"
+      ],
+      "organizer": "Kementerian Kesehatan with Kementerian PPPA and Kemendikdasmen",
+      "date": "2026-05-26",
+      "platform": "Webinar (platform not confirmed)",
+      "speakers": [
+        "Kemenkes official on mental health (role as reported)"
+      ],
+      "recording_url": null,
+      "topics": [
+        "skrining kesehatan jiwa anak usia sekolah (CKG)",
+        "SKB sembilan menteri tentang kesehatan jiwa anak di lingkungan pendidikan",
+        "peran sekolah dalam deteksi dini"
+      ],
+      "summary_basis": "Search-engine summaries of an InfoPublik report (the InfoPublik page returned HTTP 503 and could not be opened) and the Kemenko PMK article on the March 2026 joint decree (read in full).",
+      "summary": "Reported as a joint webinar on strengthening children's mental health in schools. Per the InfoPublik report as summarised by the search engine, the Kemenkes speaker said that in 2025 about 7.6 million children aged 7–17 were screened for mental health through the free health check programme, and about 4.8% (over 363,000) showed depressive symptoms. The policy base is a joint decree (SKB) of nine ministers and agencies signed on 5 March 2026 at Kemenko PMK, covering mental-health education and literacy, prevention and early detection, healthy family/school/community environments, integrated services and referral, and governance with data integration and information security. The webinar page itself was not read, so figures should be checked.",
+      "key_points": [
+        {
+          "fact": "2025 screening: ~7.6 million children aged 7–17; ~4.8% (>363,000) with depressive symptoms (secondary, unverified)"
+        },
+        {
+          "fact": "SKB on child mental health in education signed 5 March 2026 by 9 ministries/agencies (Kemenko PMK, read in full)"
+        },
+        {
+          "fact": "SKB areas include 'integrasi data dan keamanan informasi' (governance, data integration, information security)"
+        }
+      ],
+      "system_implications": [
+        "Expect referral links between school BK and puskesmas: a referral record (date, reason category, receiving unit, feedback received) without storing clinical diagnoses in the school system.",
+        "Screening results from health programmes are health data: store only what the school needs (flag for follow-up), with consent and restricted access."
+      ],
+      "sources": [
+        {
+          "url": "https://infopublik.id/kategori/nasional-sosial-budaya/972138/anak-tak-selalu-bisa-bercerita-sekolah-diharapkan-lebih-peka",
+          "kind": "news",
+          "read": "search-snippet"
+        },
+        {
+          "url": "https://www.kemenkopmk.go.id/menko-pmk-penanganan-masalah-kesehatan-jiwa-anak-harus-terintegrasi-lintas-sektor",
+          "kind": "official",
+          "read": "full",
+          "date_published": "2026-03-06"
+        }
+      ],
+      "confidence": "low"
+    },
+    {
+      "id": "WB-16",
+      "title": "WEBINAR LAKON PRIMA: MERAWAT KESEHATAN MENTAL ANAK",
+      "year": 2026,
+      "levels": [
+        "SD",
+        "SMP",
+        "semua"
+      ],
+      "organizer": "BBGTK Jawa Barat, Kemendikdasmen",
+      "date": "2026-07 (approximate: 'Streaming 4 bln lalu' on 2026-11-29)",
+      "platform": "YouTube live stream",
+      "speakers": [
+        "not read"
+      ],
+      "recording_url": "https://www.youtube.com/watch?v=L82t3FWie5k",
+      "topics": [
+        "kesehatan mental anak",
+        "tanggung jawab bersama sekolah dan keluarga"
+      ],
+      "summary_basis": "YouTube search results page (public listing: title, channel, relative date, length, view count, description snippet) read 2026-11-29; the watch page itself could not be opened (rate-limited), so the video was not watched and its full description was not read.",
+      "summary": "A BBGTK West Java webinar in its 'Lakon Prima' series on caring for children's mental health (1 h 54 min). The transcript snippet says children's mental health is a shared responsibility when children grow up in a pressured environment. The BBGTK Jabar website returned HTTP 503, so the announcement could not be read. Content was not watched.",
+      "key_points": [
+        {
+          "fact": "1.54.04; ~306 views on 2026-11-29"
+        }
+      ],
+      "system_implications": [
+        "None specific beyond WB-15."
+      ],
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=L82t3FWie5k",
+          "kind": "secondary",
+          "read": "search-snippet"
+        }
+      ],
+      "confidence": "low"
+    }
+  ],
+  "not_found": [
+    {
+      "query_or_url": "WebSearch: \"7 Jurus BK Hebat\" webinar (no gurudikdas 'Seri Webinar' post on BK; the 7 posts are module PDFs)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "https://gurudikdas.kemendikdasmen.go.id/news/category/seri-webinar (only literacy, numeracy, AKRAB, music training; no BK)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: webinar guru wali Permendikdasmen 11 2025 bimbingan murid YouTube (no official webinar page)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: ISGC UNY 2025 (no 2025/2026 ISGC event found; last ISGC proceedings 2019; UPT LBK UNY virtual seminar 2022)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: Yayasan Sejiwa webinar guru perundungan 2025 OR 2026 (nothing)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: UNICEF Indonesia webinar guru perundungan Roots 2025 (no event page found)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: Kemenag GTK Madrasah webinar guru BK 2025/2026 (only the ESQ TalentDNA training)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "https://infopublik.id/... (all InfoPublik pages: curl failed, WebFetch HTTP 503)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "https://bbgtkjabar.kemendikdasmen.go.id/ (HTTP 503 via curl and WebFetch)",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "YouTube watch pages (rate-limited to google.com/sorry); exact stream dates and full descriptions not read",
+      "date": "2026-11-29"
+    },
+    {
+      "query_or_url": "WebSearch: s2bk.fip.unesa.ac.id webinar (only an undated BK daring kearifan lokal webinar and a Nov 2025 opinion post on 7 Jurus)",
+      "date": "2026-11-29"
+    }
+  ],
+  "notes": [
+    "Dates marked approximate come from YouTube's relative 'Streaming N bln lalu' labels read on 2026-11-29; get exact dates from the video pages before citing.",
+    "The 7 Jurus BK Hebat posts dated 27 Aug 2026 on gurudikdas are training modules (PDF flipbooks), not webinars; the actual webinar series is run by Direktorat Guru Dikmen dan Diksus on 'GTK Dikmen Diksus TV' (WB-03).",
+    "Training programme scale (from gebrak.id 20 Nov 2025, read in full): 1,200 national facilitators, 18,000 regional facilitators; 18,166 of 71,756 guru BK (25.32%) trained by Oct 2025; each jurus studied one week in the LMS; regional facilitators must practise 2 of 7 jurus before recognition; target 270,000 teachers.",
+    "Speaker names were removed; only roles and institutions are kept, as the schema requires."
+  ]
+}

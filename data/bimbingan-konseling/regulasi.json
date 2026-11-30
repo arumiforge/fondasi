@@ -1,0 +1,1218 @@
+{
+ "read_on": "2026-11-30",
+ "agent": "regulasi",
+ "items": [
+  {
+   "id": "PG-BSAN-SOSIALISASI-2026",
+   "title": "Sosialisasi Budaya Sekolah Aman dan Nyaman 2026 (siaran pers Kemendikdasmen 106, 158, 181, 247/2026)",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "operator": "Kemendikdasmen (Pusat Penguatan Karakter, Ditjen PAUD Dikdasmen, Ditjen GTKPG)",
+   "launched": "2026-01-12",
+   "channels": [
+    "web: cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/",
+    "webinar",
+    "portal referensi.data.kemendikdasmen.go.id/bsan/ (Pokja decree upload)",
+    "email puspeka@dikdasmen.go.id"
+   ],
+   "target": "Regional governments, education offices, school leaders, teacher forums (K3S, MKKS, KKG, MGMP, MGBK), pupils, parents",
+   "scale": "Webinar for teacher and principal communities incl. MGBK on 24 Feb 2026; webinar for sekda, Bappeda, PPPA, social, health, KB and Kominfo offices on 4 Mar 2026; Pekalongan dialogue with ~200 principals and teachers on 3 Apr 2026.",
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1643",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-02-10",
+     "sha256": "16b673adc8368bbc186184b565ee7f3bd4c4e65c99e606803518bf89fbb2acea"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1662",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-02-25",
+     "sha256": "ba17b8a63a4cbf7dbccf6bf1abaa8a09fef8bf6f5ec3244e28f61352ad368e0e"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1673",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-04",
+     "sha256": "0a5c2db21c1b46ec95ac6087a761a82f95579a22501b73fe6d62bcf4ceaa6e34"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1720",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-04-03",
+     "sha256": "5427d866c969bade3a5ae0a261f4701a496b3f8ecaa59ab9ef961beb80a973d5"
+    },
+    {
+     "url": "https://cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/",
+     "kind": "official",
+     "read": "partial"
+    }
+   ],
+   "summary": "Press releases explain the shift 'dari reaktif ke promotif dan preventif', the two handling mechanisms, the Pokja deadline and the level-based role split, and present #RukunSamaTeman and Sahabat Hebat as the pupil-facing movements. The Minister links BSAN with strengthening of guidance and counselling and says all teachers should act as guru wali accompanying pupils socially and emotionally, with discipline 'tanpa kekerasan' and dialogue first with parents. The BSAN page lists the regulation, Kepmen 17/2026, paparan, SE, posters, Modul Pembiasaan Karakter Hebat for PAUD, SD 1-3, SD 4-6, SMP and SMA, parent guidance books, complaint links (Itjen posko, LAPOR) and a PPKPSP monitoring dashboard.",
+   "key_points": [
+    "Release 158/2026: Permen 6/2026 'ditetapkan pada 8 Januari, diundangkan pada 9 Januari, dan diluncurkan secara resmi pada 12 Januari 2026'.",
+    "Release 158/2026: case handling via Pokja and a referral system is meant to reduce teachers' administrative burden (paparan: 'mengurangi beban administrasi guru').",
+    "Release 106/2026: Minister names 'penguatan bimbingan konseling' as part of character education policy.",
+    "Release 247/2026: 'semua guru harus menjadi guru wali yang mendampingi siswa, tidak hanya secara akademik, tetapi juga sosial dan emosional'.",
+    "Paparan: Pokja kab/kota covers PAUD, SD, SMP; Pokja provinsi covers SMA, SMK, SLB.",
+    "Complaint links on BSAN page: posko-pengaduan.itjen.kemendikdasmen.go.id and kemendikdasmen.lapor.go.id; bsan.kemendikdasmen.go.id is for Pokja registration, not complaints."
+   ],
+   "system_implications": [
+    "Link out to the ministry's complaint channels (Itjen posko, LAPOR) as escalation options beside the school channel.",
+    "Offer the official Modul Pembiasaan Karakter Hebat per level (SD 1-3, SD 4-6, SMP) as resources in the guidance module rather than re-hosting them."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PG-CKG-SEKOLAH-2025-2026",
+   "title": "Cek Kesehatan Gratis (CKG) Sekolah — Kepmenkes HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis Cek Kesehatan Gratis dan halaman CKG MPLS Ramah 2026",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB"
+   ],
+   "operator": "Kementerian Kesehatan with puskesmas; Kemendikdasmen for school coordination",
+   "launched": "CKG since 2025-02-10; CKG Sekolah 2025 school year; Kepmenkes 84/2026 signed 2026-02-09",
+   "channels": [
+    "SATUSEHAT Mobile (SSM) app",
+    "WA Chatbot Kemenkes",
+    "puskesmas teams at school"
+   ],
+   "target": "Children of school age and adolescents 7-17 years (CKG Sekolah).",
+   "scale": "CKG (all ages) by end 2025: 38 provinces, 514 districts, 10,229 (99%) puskesmas, about 70 million attendances (Kepmenkes 84/2026, Bab I).",
+   "sources": [
+    {
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/2026kepmenkes084.pdf",
+     "kind": "official",
+     "read": "partial",
+     "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
+     "pages_read": "1-12, 30-31 (122 pages)"
+    },
+    {
+     "url": "https://cerdasberkarakter.kemendikdasmen.go.id/cek-kesehatan-gratis/",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://www.tempo.co/gaya-hidup/skrining-kesehatan-jiwa-anak-masuk-cek-kesehatan-gratis-kemenkes-2054068",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://id.scribd.com/document/890972642/Surat-Pemberitahuan-Penggunaan-Instrumen-Skrining-Keswa-AR-10-juli-2025",
+     "kind": "secondary",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "CKG is the government's yearly free health check. The 2026 juknis (Kepmenkes 84/2026) covers all life stages but states that CKG for ages 7-17 is done at school as 'CKG Sekolah' under a separate guideline. In the general juknis the mental-health component is a self-filled questionnaire in the SATUSEHAT Mobile app or WA chatbot, and separate mental-health screening outside CKG is no longer run. For MPLS 2026 the education ministry asks schools to coordinate a schedule with the puskesmas, tell families about the health questionnaire in SATUSEHAT Mobile, check who has registered, host the check, and report only the number registered; parents register TK/SD/SMP pupils, SMA/SMK pupils register themselves, and results do not have to be shown to the school. A 2025 Kemenkes letter (seen only as a search snippet) refers to the 'Mini MindHEAR Youth Scale V.1' for school-age mental-health screening; the separate CKG Sekolah juknis was not obtained.",
+   "key_points": [
+    "Kepmenkes 84/2026 replaces Kepmenkes HK.01.07/Menkes/33/2025 (PKG Hari Ulang Tahun); signed 9 Feb 2026.",
+    "'CKG pada usia sekolah dan remaja dilaksanakan di sekolah dan disebut CKG Sekolah' — follows a separate guideline.",
+    "Mental health in CKG: 'pengisian kuesioner mandiri pada aplikasi SSM atau WA Chatbot Kemenkes'.",
+    "'Skrining Keswa tidak lagi dilakukan secara terpisah' — any mental-health screening in the community becomes a full CKG.",
+    "Follow-up tables in the juknis (adult/adolescent groups): normal -> mental-health education incl. stress management; symptoms of depression and/or anxiety -> further examination; referral to FKRTL (hospital) when needed.",
+    "MPLS 2026 page: school reports only the count of pupils registered for CKG 2026 in the MPLS evaluation instrument; parents/pupils 'hanya perlu menunjukkan bukti pendaftaran' and need not share results."
+   ],
+   "system_implications": [
+    "Do not import or store CKG mental-health results in the school system; at most record 'registered for CKG: yes/no' and the date of the school CKG session.",
+    "Provide a coordination record with the puskesmas (date, contact) and a reminder list of pupils not yet registered, without health details.",
+    "If a parent voluntarily shares a CKG follow-up recommendation, store it only in the restricted counselling/health note visible to guru BK (SMP) or the designated teacher (SD) and the head, with consent recorded.",
+    "Referral directory in the counselling module should list the local puskesmas (psychologist or trained staff) as the first health referral point."
+   ],
+   "confidence": "medium",
+   "notes": "The separate 'Petunjuk Teknis CKG Sekolah' PDF was not found; instrument names for school age (e.g. Mini MindHEAR Youth Scale) not verified from a primary source."
+  },
+  {
+   "id": "PG-GERNAS-RANA-2026",
+   "title": "Gerakan Nasional Ruang Aman dan Nyaman Anak (Gernas RANA) di Satuan Pendidikan dan Satuan Pendidikan Ramah Anak (SRA)",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "operator": "Kemenko PMK, Kemendikdasmen, KemenPPPA (and Kemenag for pesantren/madrasah)",
+   "launched": "2026-07-13 (Malang, start of school year 2026/2027 and MPLS Ramah)",
+   "channels": [
+    "MPLS Ramah",
+    "SAPA 129"
+   ],
+   "target": "Children in schools, families, public and digital spaces",
+   "scale": "SRA: 65,877 schools in 344 districts, of which 49 standardised (KemenPPPA, 2023 news; no 2025-2026 count found).",
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1971",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-07-13",
+     "sha256": "38d6b3ee5a43c4417cc5fa4e4a8640f3fbf3f12191b1a2245017496c2bab87b7"
+    },
+    {
+     "url": "https://www.nu.or.id/nasional/menteri-pppa-sekolah-wajib-punya-mekanisme-pengaduan-kekerasan-anak-s3aa9",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://koran-jakarta.com/2023-07-11/kemen-pppa-dorong-satuan-pendidikan-ramah-anak",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "A cross-ministry movement launched at the start of school year 2026/2027 to make four environments safe for children: family, school, public space and digital space. Kemendikdasmen frames it as the umbrella for MPLS Ramah, BSAN (Permen 6/2026) and the SE on limiting devices. The PPPA minister urged pupils to report violence to teachers or parents and, in April 2026, said every school must have a fast, accessible complaint mechanism as part of SRA. SRA (KemenPPPA's child-friendly school standard) continues, but no current national count was found.",
+   "key_points": [
+    "Four spaces: keluarga, satuan pendidikan, ruang publik, ruang digital.",
+    "Integrates MPLS Ramah, BSAN and SE 18/2026."
+   ],
+   "system_implications": [
+    "Complaint channel must be fast and accessible to pupils (SRA expectation), including younger SD pupils (simple wording, option to report through a trusted adult)."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PG-GURU-BK-JUMLAH-2025",
+   "title": "Jumlah dan kekurangan guru BK nasional 2025 (data Kemendikdasmen dan ABKIN)",
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "MTs",
+    "SD",
+    "MI"
+   ],
+   "operator": "Kemendikdasmen (Ditjen GTKPG); Asosiasi Bimbingan dan Konseling Indonesia (ABKIN)",
+   "launched": null,
+   "channels": [],
+   "target": "Guru BK in schools under Kemendikdasmen",
+   "scale": "71,756 guru BK nationally, of whom 18,166 (25.32%) had joined the ministry's BK training by Oct 2025 (medcom, 21 Nov 2025). ABKIN at a Komisi X DPR hearing (detik, 4 Dec 2025): about 67,000 existing guru BK in Dapodik; 157,802 needed for SMP, SMA and SMK at 5 rombel per guru BK (Permendikdasmen 11/2025); shortage about 90,700; about 89% have a BK academic background (about 6,800 do not); figures exclude SD and Kemenag madrasah. Training target: 270,000 teachers (guru BK, subject and class teachers) via national and regional facilitators; 22,080 teachers in 2025 (klikpendidikan).",
+   "sources": [
+    {
+     "url": "https://www.medcom.id/pendidikan/news-pendidikan/Dkq1nR8k-guru-bk-ini-7-jurus-bentuk-murid-yang-siap-hadapi-tantangan-masa-depan",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2025-11-21"
+    },
+    {
+     "url": "https://www.detik.com/edu/sekolah/d-8242802/kebutuhan-mental-siswa-mendesak-tapi-ri-kekurangan-90-ribu-guru-bk",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2025-12-04"
+    },
+    {
+     "url": "https://www.klikpendidikan.id/pendidikan/35814308702/kabar-baik-mulai-2025-mendikdasmen-targetkan-22080-guru-akan-mendapatkan-pelatihan-kompetensi-guru-bk",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1476",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-11-14"
+    }
+   ],
+   "summary": "The ministry's figure of 71,756 guru BK (Nov 2025) and ABKIN's Dapodik-based figure of about 67,000 differ by method and date. ABKIN calculates a need of 157,802 guru BK for SMP, SMA and SMK using the minimum workload of 5 rombel per year, giving a gap of about 90,700; SD and madrasah are outside this count because SD has no structural guru BK post in the workload rules (guidance at SD is carried by the guru kelas). The Minister said in Nov 2025 that BK training would extend beyond guru BK to class and subject teachers and that all teachers would become guru wali. No official PPG BK quota for 2025-2026 was found.",
+   "key_points": [
+    "71,756 guru BK; 18,166 trained (25.32%) by Oct 2025.",
+    "Need 157,802 (SMP/SMA/SMK) vs ~67,000 existing; gap ~90,700 (ABKIN).",
+    "Siaran Pers 787/2025: 'pelatihan bimbingan dan konseling (BK) tidak terbatas hanya pada guru BK, tetapi juga menyasar guru kelas dan guru mata pelajaran lainnya'."
+   ],
+   "system_implications": [
+    "Design for schools with no guru BK or one guru BK for hundreds of pupils: let the head teacher assign the counselling coordinator role to a guru kelas (SD/MI) or another trained teacher, and support case triage and caseload views.",
+    "SD/MI counselling features must work for guru kelas users (simple notes, referral to puskesmas/Puspaga), not assume a guru BK exists.",
+    "Track the guru BK's assigned rombel (≥5 per year) for workload evidence."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PG-HEALING119",
+   "title": "Healing119.id — layanan hotline kesehatan mental Kementerian Kesehatan (119 ekstensi 8)",
+   "year": 2025,
+   "levels": [
+    "semua"
+   ],
+   "operator": "Kementerian Kesehatan",
+   "launched": "2025 (exact launch date not confirmed in sources read)",
+   "channels": [
+    "phone 119 ext. 8",
+    "web www.healing119.id (call button)",
+    "WhatsApp chat via the healing119.id home page"
+   ],
+   "target": "Anyone, no age limit; counsellors adapt approach for users under 18.",
+   "scale": "News (Nov 2026): about 450-500 contacts a day at start, about 600 a day by Nov 2026; youngest recorded caller 8 years old (journalarta.com, detik video) — not from an official statistic.",
+   "sources": [
+    {
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+     "kind": "official",
+     "read": "full",
+     "sha256": "3874005307619ab1b3be520886cf10ec238ae274c2d13732610e90df55d984fb",
+     "pages_read": "1-4"
+    },
+    {
+     "url": "https://journalarta.com/news/2026/11/16/hotline-kemenkes-600-panggilan-krisis-jiwa/",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-11-16"
+    },
+    {
+     "url": "https://health.detik.com/detiktv/d-8656191/video-pengakses-healing-119-capai-600-per-shift-ada-anak-usia-8-10-tahun",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "A free 24-hour online mental-health hotline of the Ministry of Health offering basic information and consultation by voice and chat, emotional support in psychological crisis, and referral to health facilities. It is psychological first aid, not therapy or long-term counselling, and prioritises suicide-risk and mental-health emergencies. Sessions last 30 minutes, extendable to a maximum of 60 minutes. No registration is needed; conversations are confidential, but users agree that data may be used anonymously for follow-up and programme monitoring. For people without internet the FAQ points to puskesmas with psychologists or trained staff, then hospitals with psychiatrists or clinical psychologists.",
+   "key_points": [
+    "'Healing119.id adalah layanan pertolongan pertama psikologis (psychological first aid), bukan layanan terapi atau konseling jangka panjang.'",
+    "Session: 30 minutes, up to two sessions (60 minutes).",
+    "Open to children and adolescents; approach adapted under 18.",
+    "If not connected: try chat; in an emergency go to the nearest health facility."
+   ],
+   "system_implications": [
+    "Show 119 ext. 8 and healing119.id in the pupil-facing 'butuh bantuan sekarang' panel and in the guru BK crisis checklist, with a note that it is first aid, not ongoing counselling.",
+    "Crisis protocol in the counselling module: immediate safety, call 119 ext. 8 or the nearest puskesmas/hospital, inform the head teacher and parents per BSAN rules, record only actions taken."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PG-KPAI-LAT-2025",
+   "title": "Siaran Pers Laporan Akhir Tahun KPAI 2025",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "operator": "Komisi Perlindungan Anak Indonesia (KPAI)",
+   "launched": "2026-01 (release of 2025 report)",
+   "channels": [
+    "web kpai.go.id",
+    "pengaduan KPAI (mostly online)"
+   ],
+   "target": "Public, government",
+   "scale": "2025: 1,508 people used the complaint service, covering 2,031 cases of child-rights violation and 2,063 child victims (51.5% girls, 47.6% boys); monitoring at 87 loci. Education-environment complaints: 329 (2023), 241 (2024), 215 (2025) per NU Online citing KPAI (not verified in the KPAI PDF).",
+   "sources": [
+    {
+     "url": "https://www.kpai.go.id/files/2026/01/siaran-pers-laporan-akhir-tahun-KPAI-2025.pdf",
+     "kind": "official",
+     "read": "full",
+     "sha256": "8521e2021aca1dc3a11a1b3663bb68277500b77e99b209d3046faed2c09f5472",
+     "pages_read": "1-7"
+    },
+    {
+     "url": "https://nu.or.id/nasional/kpai-catat-lonjakan-kekerasan-anak-dorong-kolaborasi-sekolah-dan-keluarga-untuk-pencegahan-ascIS",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "KPAI's 2025 year-end release says family and alternative care produced most complaints, followed by physical/psychic violence, sexual violence and problems in education. In education it finds that violence including sexual violence still occurs, worsened by weak early detection, accompaniment and school-family coordination and by digital risks, and calls for stronger prevention, 'peran guru BK' and early-warning mechanisms. It highlights self-harm and suicide among children 'terutama pada usia transisi pendidikan' and recommends counselling services, digital literacy and social-emotional education. Its recommendations still cite Permendikbudristek 46/2023, which was revoked days later by Permendikdasmen 6/2026.",
+   "key_points": [
+    "'Lemahnya sistem deteksi dini, pendampingan, serta koordinasi antara sekolah, keluarga, dan lingkungan memperparah kerentanan anak'.",
+    "Recommendation: 'penguatan layanan konseling, literasi digital, dan pendidikan sosial emosional'.",
+    "Perpetrator unknown in 66.3% of complaints; biological fathers 9%, mothers 8.2%, then school parties."
+   ],
+   "system_implications": [
+    "Counselling module should support transition-year attention (grade 1 SD, grade 7 SMP) and self-harm risk escalation to guru BK and health referral.",
+    "Aggregate, anonymised case statistics by type could help schools answer KPAI/Pokja monitoring requests without sharing identities."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PG-MPLS-DETEKSIDINI-2026",
+   "title": "Deteksi Dini MPLS Ramah 2026: Instrumen Data Murid dan Survei Pengenalan Karakteristik dan Kebutuhan Perkembangan Murid",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "SDLB",
+    "SMP",
+    "SMPLB"
+   ],
+   "operator": "Kemendikdasmen (Pusat Penguatan Karakter, laman cerdasberkarakter)",
+   "launched": "2026-07 (MPLS Ramah Tahun Ajaran 2026/2027)",
+   "channels": [
+    "web: cerdasberkarakter.kemendikdasmen.go.id/deteksidini/",
+    "Google Docs/Forms templates copied by the school (s.id/formcetaksurvei-mplssd26, s.id/formcetaksurvei-mplssmp26, s.id/formdaringsurvei-mplssd26, s.id/formdaringsurvei-mplssmp26)",
+    "ULT 177"
+   ],
+   "target": "New pupils of every level; parents fill the SD survey, pupils fill the SMP survey; biodata filled by parents (with the pupil).",
+   "scale": "National template for MPLS 2026; no fill-in numbers published.",
+   "sources": [
+    {
+     "url": "https://cerdasberkarakter.kemendikdasmen.go.id/deteksidini/",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://docs.google.com/document/d/10PXZt2I2RenSDcxmdHinys-ApLbGiqN4 (SMP survey template, text export)",
+     "kind": "official",
+     "read": "full",
+     "sha256": "d2b1acb7eb0796a84e5aaf030650dfe327d9d86399f8bc35f0b38de04d8dd03c"
+    },
+    {
+     "url": "https://docs.google.com/document/d/1VrZqCX6rMhyx129Y7bTvRdvGalRdJ4X- (SD survey template, text export)",
+     "kind": "official",
+     "read": "partial",
+     "sha256": "93b7d3ce71cef5e2130acbb879b95594304134a2ccb0661314daf93990b46c05"
+    }
+   ],
+   "summary": "The ministry's template for the early-detection step of Kepmendikdasmen 17/2026 during the school orientation week. It has a biodata form and a survey on characteristics and developmental needs covering personal traits, background, family and caregivers, academics, health and disability/special needs. Parents fill the SD version about 'Ananda'; pupils fill the SMP version themselves. The page says results are not for grades, labels or diagnoses, are confidential, are used for learning services, mentoring, BK and talent development, and may be seen only by authorised staff such as wali kelas, guru BK and wakasek kesiswaan. Schools may add questions but may not delete template questions or change their essence, or may use their own instrument if it covers all indicators.",
+   "key_points": [
+    "SMP survey sections: Identitas Murid (incl. NISN, admission route, disability checklist), Akademik (feeling about being accepted, favourite and hard subjects, talents, study habits, learning barriers, need for help incl. 'Bimbingan konseling', home study place, device/internet, screen time, parents' phone rules, plans after SMP), Kondisi Keluarga (who the pupil lives with, parents' status, chores, how often parents ask about feelings, aid received), Kesehatan, Karakteristik Personal.",
+    "SMP health section includes one emotional item: 'Dalam 2 minggu terakhir, seberapa sering kamu merasa sangat cemas, sedih, marah, atau tertekan hingga mengganggu aktivitas belajar atau hubungan dengan orang lain?' and asks to whom the pupil talks and whether a professional (psychologist, psychiatrist, counsellor) recommendation exists.",
+    "SD survey (parent): language, who drops off and picks up, caregivers, challenges at the start of SD, how the child is calmed, gadget ownership and limits, major family changes, expected support, immunisation, allergies, chronic conditions, needs for eating/toilet/medicine.",
+    "Template note: 'Seluruh data yang diberikan bersifat rahasia dan hanya digunakan untuk kepentingan layanan pendidikan, pendampingan, dan pengembangan diri'.",
+    "Access: limited to wali kelas, guru BK, wakasek kesiswaan or other staff responsible for follow-up; guru wali not named on the page.",
+    "Follow-up: school coordinates with parents on accompaniment or service recommendations and monitors; no formal referral path given."
+   ],
+   "system_implications": [
+    "Offer a new-pupil intake form that reproduces the official SD (parent) and SMP (pupil) templates without removing questions; allow added school questions.",
+    "Mark the survey as sensitive personal data: visible only to roles named by the school (default wali kelas, guru BK, wakasek kesiswaan; guru kelas at SD), never to all teachers, never used in grades.",
+    "Flag answers that need follow-up (e.g. frequent distress in last 2 weeks, no one to talk to, professional recommendation) to the guru BK (SMP) or guru kelas/kepala sekolah (SD) as a task, not as a label on the pupil profile.",
+    "Pupil-filled SMP form needs age-appropriate consent and a notice of who will read it; parent-filled SD form needs parent consent text.",
+    "Do not store diagnoses typed by parents in free text without restricted access; offer a structured 'has professional recommendation: yes/no' field."
+   ],
+   "confidence": "high",
+   "notes": "Items are public government templates; full item list not transcribed here (instrument agent may add an IN- item)."
+  },
+  {
+   "id": "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
+   "title": "Rapor Pendidikan: indikator D.4 Iklim keamanan satuan pendidikan, D.8 Iklim Kebinekaan, D.10 Iklim Inklusivitas, E.5 Program dan kebijakan satuan pendidikan (Survei Lingkungan Belajar)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "operator": "Kemendikdasmen, Badan Standar, Kurikulum, dan Asesmen Pendidikan (BSKAP); platform raporpendidikan.dikdasmen.go.id",
+   "launched": "Rapor Pendidikan updated with 2025 data on 2026-03-12",
+   "channels": [
+    "web raporpendidikan.dikdasmen.go.id (school and regional accounts)"
+   ],
+   "target": "Schools and regional governments for planning (Perencanaan Berbasis Data)",
+   "scale": "2026 update adds three indicators: 7 Kebiasaan Anak Indonesia Hebat, Ketersediaan Buku Pendidikan, Kesiapsiagaan Bencana dan Perubahan Iklim (Siaran Pers 206/2026). PSPK reported (28 Mar 2025) fewer schools in the 'Baik' category for character, safety climate and diversity climate in Rapor 2025, largest safety drop in SMK/MAK (10.2 points).",
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1685",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-12",
+     "sha256": "bd45a04b54abf68629014c0afa112ff905a9193a9937d03b7a8df3405067c01e"
+    },
+    {
+     "url": "https://smansamendobarat.id/pluginfile.php/12629/coursecat/description/RAPOR-PBD-SMAN-1-MENDO-BARAT-10900237-DATA-2025-HASIL%20KESELURUHAN.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "374b27e2fc3b5709de6752a228498fe381342486117c633343a0f7a42822e406",
+     "pages_read": "1-14"
+    },
+    {
+     "url": "https://www.medcom.id/pendidikan/news-pendidikan/aNrjZ2WN-rapor-pendidikan-2025-indikator-keamanan-di-sekolah-turun",
+     "kind": "news",
+     "read": "partial",
+     "date_published": "2025-03-28"
+    }
+   ],
+   "summary": "The Rapor Pendidikan gives each school indicator scores from the national assessment (Asesmen Nasional), including the Survei Lingkungan Belajar filled by the head teacher, teachers and pupils. D.4 'Iklim keamanan satuan pendidikan' is a composite of indices on sense of safety, bullying, physical punishment, sexual violence, and cigarettes, alcohol and drugs; its sub-indicators include pupil and teacher psychological wellbeing, staff understanding and attitudes, and the percentage of pupils safe from each type of incident. Each indicator has a score, a category (Baik/Sedang/Kurang), a change from the previous year, and provincial and national rank bands. E.5 measures school programmes and policies against bullying, physical punishment, sexual violence, drug abuse, gender equality and intolerance. The ministry says the Rapor is a tool for internal reflection and planning, not for comparing schools. The definitions were read from a school-published copy of an SMA report (format marked 'Dokumen rahasia'); SD and SMP reports use the same indicator families but this was not checked on an SD/SMP copy.",
+   "key_points": [
+    "D.4 definition: 'Nilai komposit nilai indeks rasa aman, perundungan, hukuman fisik, kekerasan seksual, rokok, minuman keras, dan narkoba berdasarkan survei lingkungan belajar.'",
+    "Sub-indicators: D.4.1 Kesejahteraan psikologis (wellbeing) peserta didik; D.4.2 wellbeing guru; D.4.3 Pemahaman dan sikap terhadap perundungan; D.4.4 Pengalaman perundungan peserta didik (% pupils safe from bullying by teachers or peers); D.4.5 Pemahaman dan sikap terhadap hukuman fisik; D.4.6 Pengalaman hukuman fisik peserta didik (%); D.4.7 Pemahaman dan sikap guru tentang kekerasan seksual; D.4.8 Pengalaman kekerasan seksual peserta didik (%); D.4.9 Pemahaman dan sikap guru tentang rokok, minuman keras, dan narkoba; D.4.10 Pengalaman peserta didik terkait rokok, minuman keras, dan narkoba (%).",
+    "Experience indicators are percentages of pupils 'aman' (e.g. 96,67%); attitude indicators are 0-100 composite scores.",
+    "E.5 Program dan kebijakan satuan pendidikan with E.5.1 on perundungan and E.5.2 on hukuman fisik, among others.",
+    "Siaran Pers 206/2026: 'Rapor Pendidikan tidak dimaksudkan sebagai alat pembanding antar sekolah, melainkan sebagai instrumen refleksi internal'."
+   ],
+   "system_implications": [
+    "Let the head teacher record the school's latest D.4/D.8/D.10/E.5 categories and scores manually (no scraping of the protected platform) and link BSAN and BK annual plans to the weak indicators.",
+    "Offer report views of school-level aggregates that mirror the D.4 sub-themes (bullying, physical punishment, sexual violence, drugs/smoking, wellbeing) to support 'Perencanaan Berbasis Data', without any pupil identities.",
+    "Do not present Rapor numbers as rankings between schools in the app."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PG-SAPA129",
+   "title": "SAPA 129 (Layanan Sahabat Perempuan dan Anak) — Kementerian Pemberdayaan Perempuan dan Perlindungan Anak",
+   "year": 2025,
+   "levels": [
+    "semua"
+   ],
+   "operator": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+   "launched": "2021 (in force base; service continued 2024-2026)",
+   "channels": [
+    "hotline 129",
+    "WhatsApp 08111-129-129",
+    "web laporsapa129.kemenpppa.go.id"
+   ],
+   "target": "Women and child victims of violence, and people reporting on their behalf.",
+   "scale": "Jan-Oct 2025: 1,986 child-violence cases handled (reported gender split 1,386 girls and 887 boys does not add up to 1,986); 1,540 reports via WhatsApp (medcom); 96 child victims of bullying aged 4-17 reported in 2025, mostly at school (IDN Times). Integrated with Simfoni PPA (Kontan).",
+   "sources": [
+    {
+     "url": "https://www.medcom.id/gaya/family/Wb7dyxBk-sepanjang-2025-sapa-129-tangani-1-986-kasus-kekerasan-anak-jabar-tertinggi",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://nasional.kontan.co.id/news/sistem-sapa-129-diperkuat-untuk-optimalkan-perlindungan-perempuan-dan-anak",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.idntimes.com/news/indonesia/kemen-pppa-ada-96-anak-korban-bullying-pada-2025-mayoritas-di-sekolah-00-sbfjr-99zzly",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://nasional.kompas.com/read/2026/06/24/16244711/veronica-tan-jawab-layanan-sapa-129-yang-lamban-berakibat-korban-kekerasan",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-06-24"
+    }
+   ],
+   "summary": "The national complaint and referral service for violence against women and children, reachable by phone 129, WhatsApp and a web form, and linked to the Simfoni PPA case database so regional UPTD PPA can follow up. News reports give about 1,986 child-violence cases handled in January-October 2025, most of them reported through WhatsApp, and 96 bullying victims aged 4-17. In June 2026 the deputy minister responded to public complaints that SAPA 129 handling was slow. Under Permendikdasmen 6/2026 the regional PPPA office is a mandatory Pokja member and, before Pokja exists, the co-coordinator of referral with the education office.",
+   "key_points": [
+    "Hotline 129; WA 08111-129-129; laporsapa129.kemenpppa.go.id.",
+    "Figures above come from news articles citing KemenPPPA; no official 2025 annual PDF was read."
+   ],
+   "system_implications": [
+    "List SAPA 129 (phone, WA, web) in the referral directory and in pupil/parent help pages next to the school channel and Pokja.",
+    "For legal-track cases, record whether a report to SAPA 129/UPTD PPA was made and by whom (role), without copying the case narrative."
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "RE-BEBANKERJA-KM221-2025",
+   "title": "Keputusan Menteri Pendidikan Dasar dan Menengah Nomor 221/P/2025 tentang Petunjuk Teknis Pemenuhan Beban Kerja Guru",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "SMP",
+    "SDLB",
+    "SMPLB"
+   ],
+   "doc_type": "Kepmen (juknis)",
+   "number": "221/P/2025",
+   "issuer": "Menteri Pendidikan Dasar dan Menengah",
+   "date_signed": "2025-11-12",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": "Kepmendikbudristek 495/M/2024 (ekuivalensi tugas tambahan lain guru, beban kerja kepala sekolah)",
+   "sources": [
+    {
+     "url": "https://drive.google.com/file/d/1u9V-Mgb2rtzffs1II7GqGqF6Nal3wU06/view (SALINAN scan, mirror linked by bukuyunandra.com)",
+     "kind": "secondary",
+     "read": "partial",
+     "sha256": "3e1cb07d5df779f6564139522a911c5da00bdedc53f1e0becd157c92eb3fb2ab",
+     "pages_read": "1-9, 12-13, 20-21, 31"
+    },
+    {
+     "url": "https://paralegal.id/peraturan/keputusan-menteri-pendidikan-dasar-dan-menengah-nomor-221-p-2025/",
+     "kind": "secondary",
+     "read": "partial"
+    }
+   ],
+   "summary": "The technical guideline for Permendikdasmen 11/2025 (teacher workload). It sets the guru wali task: eight duties, number of guru wali determined by number of pupils divided by number of subject teachers including guru BK (excluding the head), accompaniment from enrolment to completion at the same SMP/SMA/SMK (and special-school equivalents), explicitly 'kecuali taman kanak-kanak dan sekolah dasar'. Evidence is an SK, a one-year accompaniment plan and a yearly accompaniment report covering strategy, academic development, skills and attitude of the accompanied pupils; equivalence is 2 jam tatap muka per week. Wali kelas duties include coordinating with the guru wali. The table of additional tasks still lists the TPPK (2 JTM coordinator, 1 JTM member, team size by pupil numbers), which became obsolete when Permen 6/2026 ended TPPK.",
+   "key_points": [
+    "Guru wali duties: accompany academic, talent/interest and skill development; social, psychological, spiritual maturity and character; national priority programmes; build closeness 'sebagai proses pembimbingan'; 'berkolaborasi dengan guru bimbingan dan konseling dalam memberikan bimbingan konseling secara individual'; collaborate with wali kelas, fellow teachers and head; communicate with parents.",
+    "Ratio rule: number of pupils / number of subject teachers incl. guru BK (head teacher excluded); no fixed number.",
+    "Duration: from registration until completion at the same school; SMP/SMPLB, SMA/SMALB, SMK/SMKLB; not TK and SD.",
+    "Evidence (bukti fisik): SK guru wali; 'rencana pendampingan dalam 1 tahun ajaran'; 'laporan pendampingan (antara lain meliputi strategi pendampingan yang dilakukan, perkembangan akademik, keterampilan dan sikap murid dampingannya) dalam 1 tahun sekali'.",
+    "Equivalence: 2 jam tatap muka per week for guru wali; wali kelas also 2 JTM.",
+    "TPPK row: coordinator 2 JTM, member 1 JTM; SD/TK with 0-200 pupils: 3 members (row now obsolete after 9 Jan 2026).",
+    "The guru BK's own workload rule (at least 5 rombel per year) is in Permendikdasmen 11/2025, covered by the lead; the guru BK section of this juknis was not extracted here (scan, partial read)."
+   ],
+   "provisions": [
+    {
+     "ref": "Lampiran C, Tugas Guru Wali (hal. 7)",
+     "topic": "kolaborasi dengan BK",
+     "quote": "berkolaborasi dengan guru bimbingan dan konseling dalam memberikan bimbingan konseling secara individual",
+     "summary": "Guru wali works with guru BK; therapeutic counselling is not assigned to guru wali."
+    },
+    {
+     "ref": "Lampiran C (hal. 7)",
+     "topic": "jenjang",
+     "quote": "kecuali taman kanak-kanak dan sekolah dasar",
+     "summary": "No guru wali in TK and SD."
+    },
+    {
+     "ref": "Lampiran C (hal. 7)",
+     "topic": "bukti fisik",
+     "quote": "laporan pendampingan (antara lain meliputi strategi pendampingan yang dilakukan, perkembangan akademik, keterampilan dan sikap murid dampingannya) dalam 1 tahun sekali",
+     "summary": "Yearly report."
+    },
+    {
+     "ref": "Lampiran D.2.a (hal. 12)",
+     "topic": "wali kelas",
+     "quote": "berkoordinasi dengan guru wali",
+     "summary": "Wali kelas coordinates with guru wali."
+    }
+   ],
+   "system_implications": [
+    "Guru wali module only for SMP/MTs (and higher); hide it for SD/MI, where the guru kelas holds the accompaniment and early-detection role.",
+    "Assign each SMP pupil to one guru wali for the whole stay at the school (persistent assignment across grades), with ratio suggestion = pupils / (subject teachers + guru BK).",
+    "Provide a yearly 'rencana pendampingan' and a yearly 'laporan pendampingan' per guru wali with sections: strategy, academic development, skills, attitude per accompanied pupil; export as evidence for workload (2 JTM).",
+    "Referral button from guru wali notes to the guru BK for individual counselling; guru wali sees only what the guru BK chooses to share back.",
+    "Do not create a TPPK assignment for new school years; keep the TPPK equivalence only as historical data."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "RE-BSAN-KM17-2026",
+   "title": "Keputusan Menteri Pendidikan Dasar dan Menengah Nomor 17 Tahun 2026 tentang Pedoman Penyelenggaraan Budaya Sekolah Aman dan Nyaman",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "Kepmen (pedoman)",
+   "number": "17 Tahun 2026",
+   "issuer": "Menteri Pendidikan Dasar dan Menengah",
+   "date_signed": "2026-02-06",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": null,
+   "sources": [
+    {
+     "url": "https://jdih.kemendikdasmen.go.id/produk-hukum/peraturan-perundang-undangan/keputusan-menteri-pendidikan-dasar-dan-menengah-nomor-17-tahun-2026-tentang-pedoman-penyelenggaraan-budaya-sekolah-aman-dan-nyaman",
+     "kind": "official",
+     "read": "search-snippet",
+     "date_published": "2026-02"
+    },
+    {
+     "url": "https://drive.google.com/file/d/1Az7UBk_O_-SAeHtVhFitNbE_MdlztM-x/view (SALINAN, mirror linked by bukuyunandra.com; JDIH reset/503 from this container)",
+     "kind": "secondary",
+     "read": "full",
+     "sha256": "eeb43ecf32d84cb9b2b71a26d11b45650680c668348566bd23215166177e510d",
+     "pages_read": "1-80"
+    }
+   ],
+   "summary": "The operational guideline for Permendikdasmen 6/2026 (80 pages, 7 chapters). It gives minimum implementation forms per aspect, detailed early-detection indicators, a step-by-step school-track case procedure, a key-indicator table and six screening questions for referral to Pokja, what the school reports to Pokja, how parents of victim vs suspected pupil are contacted, recovery measures, Pokja formation and complaint services, and annual reporting. It recommends a first response to any complaint within 24 hours and a review of school rules at least yearly. It names guru BK, guru wali, wali kelas or another competent teacher as the people who interview, give psychological first support, and monitor after a case; external counselling can come from puskesmas, Puspaga or CSOs. Reports to Pokja describe the incident without naming the pupil victim or suspect.",
+   "key_points": [
+    "Signed 6 Feb 2026 (Diktum KETIGA: in force on signing). Audience: central and regional government, kepala sekolah, guru, murid, tendik, school foundations, parents, komite, community, media.",
+    "Approach: promotive, preventive, collaborative first; if violations occur, 'kuratif dan rehabilitatif' (restorative focus on repairing character and relationships).",
+    "Early detection by the kepala sekolah helped by teachers, based on behaviour seen, heard or experienced 'tanpa memberikan asumsi'. Pupil profile areas from admission/MPLS: personal traits, background (demography, religion, economy, ethnicity), family and caregiver, academic (learning style, barriers), health (allergies), disability.",
+    "Behaviour-change indicators: sharp drop in achievement, attendance changes (late, truant), social withdrawal, physical signs (wounds, bruises), unusual emotions (crying often, anger).",
+    "Risk indicators of persons who may disturb safety: physical (aggression, interest in weapons, uncontrolled outbursts), psychological (demeaning others, hatred of groups, wish to hurt self or others), social (bullying, intimidation, deviant groups, discrimination), sexual (history of harassment incl. digital, sexual content), learning process (disrupting, recording teachers/pupils without permission, spreading indecent/violent/racist content).",
+    "Complaint channels: suggestion box, school-managed anonymous online form, messaging app; must be accessible, linked to the head teacher or designated teacher, confidential, protect against retaliation, and give an initial response 'paling lambat 24 (dua puluh empat) jam'.",
+    "Results of detection lead to: personal accompaniment of pupil, staff mentoring, progress report to parents, facility repairs, or a request for intervention to Pokja.",
+    "Rules, code of ethics and SOP: drafting team (teachers, tendik, komite, pupil reps) -> draft -> discussion -> head teacher decree -> socialisation -> review at least once a year. Rules use positive-discipline wording; consequences must be proportional (type, first vs repeat, adult vs child) and 'tanpa merendahkan martabat'. Recommended SOPs include POS Penanganan Kekerasan terhadap Murid and terhadap Guru.",
+    "Psychosocial support forms (Tabel 2.10): strengthen guru BK, subject teachers, wali kelas and guru wali for psychosocial accompaniment and/or provide a professional counsellor/psychologist; counselling services that are accessible and guarantee 'kerahasiaan dan keamanan data sesuai dengan konteks jenjang sekolah'; may cooperate with puskesmas, Puspaga or other services.",
+    "Pupil programmes: Sahabat Hebat (peer models/mediators selected from each class, OSIS, extracurricular) and Forum Murid coordinated by guru wali, wali kelas or guru BK. Peer support principle 'melihat, mendengarkan, dan menghubungkan'; peers refer to wali kelas, guru BK or guru wali when a problem looks serious (e.g. violence at home).",
+    "Capacity building for staff on handling: identification, 'pencatatan laporan pelanggaran', investigation, recommendation; restorative approach not sheer punishment, except for sexual violence and/or crimes punishable by more than 5 years.",
+    "Examples of school-track violations (Tabel 4.1): pupils - late, skipping piket, uniform, truancy, graffiti; cheating, insulting teacher or peer, defaming school online, impoliteness. Teachers/tendik - absence from teaching, smoking, discriminatory behaviour, subjective grading, not keeping pupils' privacy, recording and sharing photos/videos without consent.",
+    "Legal-track violations (Tabel 4.2): physical violence, psychic violence (incl. via ICT: exclusion, insults, rumours, mocking names, intimidation, public shaming, extortion), sexual crimes (UU 12/2022 TPKS), discrimination, neglect, economic exploitation, drug abuse (UU Perlindungan Anak); theft, pornography, gambling, extortion, assault, insult, defamation, fraud, vandalism (KUHP UU 1/2023).",
+    "School track steps: head teacher receives report, may appoint a teacher to classify urgency and danger; temporary separation of victim and suspect if danger; first psychological support by guru BK, guru wali, wali kelas or other competent teacher, or psychologist via puskesmas/Puspaga/CSO; separate empathic interviews of victim, suspect, witnesses; evidence (notes, digital messages, observations); case meeting; optional joint meeting with victim (if ready), suspect, wali kelas and guru BK, parents invited when pupils involved; written agreement signed by school, victim and violator; monitoring; head teacher closes the case.",
+    "Referral indicators (Tabel 4.3): serious injury needing further care, weapons, any sexual violence; clear crimes (child abuse, sexual violence, serious assault, theft, threats, vandalism, drugs incl. alcohol); repeated pattern, threats/intimidation/exploitation; outside offender as main perpetrator.",
+    "Six key questions (Tabel 4.5), each Ya/Tidak with notes; one 'Ya' means the head teacher must refer to Pokja immediately: injury needing emergency medical care; intimidation, coercion or weapons; act outside rules/code of ethics; indication of sexual violence; adult suspect with criminal pattern; incident outside school involving external parties.",
+    "When referring: separate suspect and victim safely, call medical emergency or police if needed; report to Pokja coordinator: school identity, short incident description (what, who, where, when) 'tanpa menyebutkan nama korban/terduga pelanggar (jika korban dan/atau terduga pelanggar adalah murid)', evidence, urgent needs, follow-up requested; log time, Pokja officer contacted and Pokja follow-up.",
+    "Parents: victim's parents may be contacted (after communication with Pokja) without waiting for Pokja handling; suspected pupil's parents are contacted on Pokja's advice.",
+    "During Pokja handling the school appoints a liaison teacher, 'dianjurkan guru BK', between school, family and authorities; Pokja-school coordination meetings recommended at least monthly; school keeps responsibility for the pupil's education and reintegration.",
+    "Pokja avoids re-interviewing the victim to prevent re-traumatisation.",
+    "Recovery (Tabel 4.7): if not proven, delete the allegation from internal school records, written statement of non-involvement if needed, academic adjustments, restore participation, accompaniment by guru BK/school counsellor/psychologist, referral with parental consent.",
+    "Personal data (Tabel 2.15): share grades and pupil/teacher data only with authorised parties; secure storage managed only by designated persons; use data ethically and only for learning.",
+    "Reporting: head teacher's M&E (detection activities, rules/SOP, education, roles, parent involvement, report and handling data, recovery support for pupils who were victims, witnesses or suspects) goes yearly to Pokja via the education office, as part of the school's annual M&E report; regents/governors report via the cerdasberkarakter BSAN page."
+   ],
+   "provisions": [
+    {
+     "ref": "Lampiran Bab III.A.1.a.5 (hal. 18)",
+     "topic": "respons awal 24 jam",
+     "quote": "respons cepat yang dianjurkan paling lambat 24 (dua puluh empat) jam untuk respons awal",
+     "summary": "Recommended deadline for first response to a complaint."
+    },
+    {
+     "ref": "Lampiran Bab III.A.2.f (hal. 20)",
+     "topic": "reviu tata tertib",
+     "quote": "sekolah melaksanakan reviu terhadap tata tertib, kode etik, dan POS paling sedikit 1 (satu) kali dalam satu tahun",
+     "summary": "Annual review of rules."
+    },
+    {
+     "ref": "Lampiran Tabel 2.10 (hal. 11-12)",
+     "topic": "layanan konseling",
+     "quote": "Menyediakan layanan konseling bagi warga sekolah yang mudah diakses serta menjamin kerahasiaan dan keamanan data sesuai dengan konteks jenjang sekolah",
+     "summary": "Counselling service must be confidential; links to 7 Jurus BK Hebat."
+    },
+    {
+     "ref": "Lampiran Bab III.B.1.a.3 (hal. 25)",
+     "topic": "pendekatan pemulihan dan pengecualian",
+     "quote": "tidak sekadar hukuman, kecuali untuk pelanggaran terhadap kekerasan seksual dan/atau tindak pidana dengan ancaman pidana lebih dari 5 (lima) tahun",
+     "summary": "Restorative approach does not apply to sexual violence and serious crimes."
+    },
+    {
+     "ref": "Lampiran Bab IV.C.1 (hal. 47)",
+     "topic": "makna kolaboratif",
+     "quote": "tidak dimaknai sebagai proses untuk mempertemukan terduga pelanggar dengan korban untuk memfasilitasi proses kompromi atas suatu pelanggaran yang berpihak pada terduga pelanggar",
+     "summary": "Collaborative handling is not forced mediation."
+    },
+    {
+     "ref": "Lampiran Bab IV.C.1.c (hal. 48-49)",
+     "topic": "kesepakatan tertulis",
+     "quote": "harus disepakati dan ditandatangani oleh seluruh pihak (perwakilan sekolah, korban, dan pelanggar) dalam bentuk kesepakatan tertulis yang adil dan mendidik",
+     "summary": "Written agreement closes the school track."
+    },
+    {
+     "ref": "Lampiran Tabel 4.5 (hal. 51)",
+     "topic": "pertanyaan kunci rujukan",
+     "quote": "Dalam hal 1 (satu) atau lebih pertanyaan indikator memiliki jawaban ‘YA’, mekanisme rujukan oleh kepala sekolah ke pokja harus segera dilakukan.",
+     "summary": "Six screening questions for referral."
+    },
+    {
+     "ref": "Lampiran Bab IV.C.2.b (hal. 52)",
+     "topic": "laporan ke Pokja tanpa nama",
+     "quote": "deskripsi singkat insiden (apa, siapa, dimana, dan kapan) tanpa menyebutkan nama korban/terduga pelanggar (jika korban dan/atau terduga pelanggar adalah murid)",
+     "summary": "Referral content and log."
+    },
+    {
+     "ref": "Lampiran Bab IV.C.2.c.d (hal. 54)",
+     "topic": "guru pendamping",
+     "quote": "menunjuk seorang guru pendamping (dianjurkan guru BK atau guru lainnya yang dianggap kompeten) untuk menjadi penghubung antara sekolah, keluarga, dan pihak berwenang",
+     "summary": "Liaison teacher during referral."
+    },
+    {
+     "ref": "Lampiran Tabel 4.7 (hal. 55)",
+     "topic": "pemulihan",
+     "quote": "Penghapusan catatan dugaan pelanggaran dari dokumen administrasi internal sekolah.",
+     "summary": "Records must be cleared if not proven."
+    },
+    {
+     "ref": "Lampiran Bab VI.B (hal. 76)",
+     "topic": "pelaporan",
+     "quote": "Kepala sekolah melaporkan hasil pemantauan dan evaluasi kepada pokja melalui dinas pendidikan selaku koordinator pokja.",
+     "summary": "Annual reporting line."
+    }
+   ],
+   "system_implications": [
+    "Complaint inbox with a 24-hour first-response timer (recommended, not mandatory) and escalation reminder to the head teacher; record receipt time and first-response time.",
+    "Implement the six key questions (Tabel 4.5) as a required Ya/Tidak checklist with notes at classification; any 'Ya' forces the referral track and blocks the school-only track.",
+    "Referral form to Pokja must default to no pupil names (only what/where/when and roles), with fields for evidence, urgent needs, requested follow-up, and a contact log (time, Pokja officer, follow-up).",
+    "School track workflow: report -> classification -> optional temporary separation -> first psychological support (assign guru BK/guru wali/wali kelas) -> separate interviews (victim, suspect, witnesses) -> case meeting -> optional joint meeting (victim only if ready) -> written agreement signed by school, victim and violator (and parents for pupils) -> monitoring -> closure by head teacher.",
+    "Do not offer 'mediation' as a default for cases with power imbalance; restorative options must be disabled for sexual violence and serious crimes.",
+    "Case outcome 'tidak terbukti' must trigger: removal of the allegation from internal records visible in pupil files, optional written statement, academic adjustment and psychological support tasks.",
+    "Parent contact rules: allow contacting the victim's parents early; require a Pokja-consultation flag before contacting a suspected pupil's parents in referral cases.",
+    "Record a liaison teacher (default guru BK) for referred cases and schedule monthly Pokja-school coordination notes.",
+    "Early detection records must store observed behaviour, not labels or diagnoses; pupil profile fields (family, religion, economy, health, disability) are sensitive personal data and need restricted access.",
+    "Annual BSAN report generator for the head teacher (aggregate counts by category, track, status, recovery given) without names.",
+    "Peer programme support: Sahabat Hebat roster and Forum Murid meetings coordinated by guru wali/wali kelas/guru BK (avoid storing peer reports about classmates as evidence without staff review).",
+    "Annual review reminders for tata tertib, kode etik and SOPs; store the decree date and version."
+   ],
+   "confidence": "high",
+   "notes": "A secondary summary (sevima.com) claims the guideline requires a 'catatan kejadian' kept in a restricted-access place with fixed fields; that wording was not found in the 80-page text read here. The guideline asks to record reports (pencatatan laporan pelanggaran) and the Pokja contact log, but prescribes no form."
+  },
+  {
+   "id": "RE-BSAN-P6-2026",
+   "title": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 6 Tahun 2026 tentang Budaya Sekolah Aman dan Nyaman",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "Permen",
+   "number": "6 Tahun 2026",
+   "issuer": "Menteri Pendidikan Dasar dan Menengah",
+   "date_signed": "2026-01-08",
+   "date_promulgated": "2026-01-09",
+   "status": "berlaku",
+   "revokes": "Permendikbudristek Nomor 46 Tahun 2023 tentang Pencegahan dan Penanganan Kekerasan di Lingkungan Satuan Pendidikan (Pasal 45)",
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1585",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-01",
+     "sha256": "3e6d3deab3fdad8f6dd0d57b5e22eebc396596bb45051ed7c14b66b5c4a7d36f",
+     "pages_read": "1-20"
+    },
+    {
+     "url": "https://cerdasberkarakter.kemendikdasmen.go.id/budayasekolahamannyaman/",
+     "kind": "official",
+     "read": "partial"
+    },
+    {
+     "url": "https://s.id/paparan-permendikdasmen6tahun2026 (Google Drive id 1q9J-droXjSL8F9K-kqlxu5TN5zxmRh0h, Puspeka paparan, 40 slides)",
+     "kind": "official",
+     "read": "full",
+     "sha256": "d7d10b9121ba922d987f5cc67b1594592a8d0ed25ab19ee4917ac3476649d295"
+    }
+   ],
+   "summary": "Replaces the 2023 anti-violence regulation (Permendikbudristek 46/2023, TPPK and Satgas) with a broader 'safe and comfortable school culture' covering four aspects (spiritual, physical, psychological wellbeing and sociocultural safety, digital civility and safety) under nine principles. 7 chapters, 46 articles. Schools must run early detection, write rules/code of ethics/SOPs, educate staff and pupils, divide roles, and handle violations in two tracks: breaches of school rules/code of ethics are handled by the school through 'Penanganan Pelanggaran Kolaboratif'; breaches of law are referred by the head teacher to a regional working group (Pokja) formed by governor/regent. No school-level team replaces TPPK: the kepala sekolah is responsible, helped by teachers and staff. Roles are split by level: in PAUD/SD the guru kelas is the main person responsible for class conditions; in SMP and above the wakasek kesiswaan coordinates detection and handling and the guru BK is 'koordinator layanan psikososial'. The regulation itself sets no case deadlines and does not list violence types; those are in Kepmendikdasmen 17/2026.",
+   "key_points": [
+    "Four aspects (Pasal 3(2)): pemenuhan kebutuhan spiritual; pelindungan fisik; kesejahteraan psikologis dan keamanan sosiokultural; keadaban dan keamanan digital. Press material often counts five (spiritual, physical, psychological, sociocultural, digital).",
+    "Nine principles (Pasal 2): humanis, komprehensif, partisipatif, kepentingan terbaik bagi anak, nondiskriminatif, inklusif, keadilan dan kesetaraan gender, harmonis, berkelanjutan.",
+    "Scope (Pasal 9): inside school, learning locations outside school, and digital/online spaces linked to education or social interaction of school members.",
+    "Early detection (Pasal 12) done routinely: knowing pupils' characteristics and developmental needs; monitoring behaviour change indicating psychosocial problems; identifying school members who may disturb safety; identifying risky spots; providing a complaint/aspiration channel that is accessible (incl. disability), guarantees reporter confidentiality and is directly linked to the kepala sekolah and/or a designated teacher.",
+    "Capacity building for pupils (Pasal 15(2)): dukungan psikologis awal, komunikasi efektif, kesehatan mental, gender equality and inclusivity.",
+    "SD role split (Pasal 18(3)a): guru kelas = main person responsible for class conditions, daily welcome and monitoring of pupils' physical and emotional condition, early detection, response to violations between pupils; religion teacher; PJOK teacher; tendik. No guru BK, guru wali or wakasek roles named for SD.",
+    "SMP role split (Pasal 18(3)b): wakasek kesiswaan coordinates detection/response/handling; wakasek sarpras physical safety; guru BK = koordinator layanan psikososial (asesmen kebutuhan psikologis, deteksi dini, konseling individu/kelompok, fasilitasi Penanganan Pelanggaran Kolaboratif); guru wali accompanies pupils (national priority programmes, academic/talent development, social-psychological-spiritual maturity); wali kelas = class manager (attendance, behaviour, bridge to parents, class agreement); tendik keeps pupils' personal data safe.",
+    "Class agreement (Pasal 19): drawn up by the teacher with pupils; contains virtues, respectful interaction, and educative follow-up for breaches; may be reviewed.",
+    "Two violation categories (Pasal 22): tata tertib/kode etik vs peraturan perundang-undangan.",
+    "Collaborative handling (Pasal 23): identify and classify report; handle; conclusion and recommendation. Priorities: protect victim, educate violator, restore safety.",
+    "Referral (Pasal 24): head teacher identifies/classifies, reports to Pokja, coordinates with parents when pupils are involved. If the head teacher is the suspect, school members report directly to Pokja (Pasal 25).",
+    "Handling must not cut a pupil's right to education; if not proven, the person gets restoration of good name, rights and access to psychological recovery support (Pasal 26).",
+    "Pokja (Pasal 29-34): formed by governor (SMA/SMK/SLB) and regent/mayor (PAUD/SD/SMP); ketua = sekretaris daerah, wakil = Bappeda head, koordinator = head of education office; members from education, PPPA, social, health, population/KB, communication; may include police, academics, CSOs. Pokja runs a complaint service, facilitates counselling, health, legal aid, advocacy, social and spiritual guidance; guarantees confidentiality of reporter and victim. Term 4 years.",
+    "Monitoring and evaluation at least once a year (Pasal 41); kepala sekolah reports M&E results to Pokja; Pokja to governor/regent; they report to the Minister.",
+    "Transition (Pasal 43-44): TPPK and Satgas end; they keep handling open cases until Pokja exists; Pokja to be formed within 6 months (SE Sesjen 3/2026: by 9 July 2026). If Pokja not yet formed, the education office with the PPPA office runs coordination and referral (Pasal 34(2)).",
+    "Promulgated in Berita Negara 2026 Nomor 11; launched 12 January 2026."
+   ],
+   "provisions": [
+    {
+     "ref": "Pasal 1 angka 1",
+     "topic": "definisi",
+     "quote": "keseluruhan tata nilai, sikap, kebiasaan, dan perilaku yang dibangun di lingkungan Sekolah untuk menjamin pemenuhan kebutuhan spiritual, pelindungan fisik, kesejahteraan psikologis dan keamanan sosiokultural, serta keadaban dan keamanan digital",
+     "summary": "Definition of Budaya Sekolah Aman dan Nyaman."
+    },
+    {
+     "ref": "Pasal 1 angka 15",
+     "topic": "penanganan kolaboratif",
+     "quote": "pendekatan penanganan pelanggaran secara menyeluruh yang mengutamakan kerja sama untuk memperoleh solusi terbaik tanpa merugikan pihak yang mengalami perlakuan tidak adil",
+     "summary": "Definition of Penanganan Pelanggaran Kolaboratif."
+    },
+    {
+     "ref": "Pasal 6",
+     "topic": "kesejahteraan psikologis",
+     "quote": "penguatan dukungan psikologis dan sosial bagi Warga Sekolah dalam pengelolaan emosi, daya tahan mental, dan kemampuan beradaptasi",
+     "summary": "Psychological wellbeing aspect: equal chances to speak and develop talents, psychosocial support, inclusion, respectful relations."
+    },
+    {
+     "ref": "Pasal 7",
+     "topic": "keamanan digital",
+     "quote": "pelindungan data pribadi Warga Sekolah dalam proses pembelajaran",
+     "summary": "Digital aspect: online etiquette, digital literacy against hoaxes and cyber violence, personal data protection."
+    },
+    {
+     "ref": "Pasal 12 ayat (2) huruf e",
+     "topic": "kanal pengaduan",
+     "quote": "menjamin kerahasiaan pelapor; dan 3. terhubung langsung dengan Kepala Sekolah dan/atau guru yang ditunjuk",
+     "summary": "School complaint channel requirements."
+    },
+    {
+     "ref": "Pasal 18 ayat (3) huruf a angka 1",
+     "topic": "peran guru kelas SD",
+     "quote": "guru kelas berperan sebagai penanggung jawab utama kondisi kelas, yang meliputi penyambutan dan pemantauan kondisi fisik dan emosi Murid secara rutin, deteksi dini",
+     "summary": "In PAUD/SD the class teacher carries detection and first response."
+    },
+    {
+     "ref": "Pasal 18 ayat (3) huruf b angka 3",
+     "topic": "peran guru BK",
+     "quote": "guru bimbingan dan konseling berperan sebagai koordinator layanan psikososial, yang meliputi asesmen kebutuhan psikologis, deteksi dini, layanan konseling individu maupun kelompok",
+     "summary": "Guru BK in SMP/SMA/SMK."
+    },
+    {
+     "ref": "Pasal 18 ayat (3) huruf b angka 4-5",
+     "topic": "guru wali dan wali kelas",
+     "quote": "wali kelas berperan sebagai manajer pengelolaan kelas yang meliputi pemantauan kehadiran dan perkembangan perilaku, menjadi jembatan komunikasi dengan orang tua/wali",
+     "summary": "Guru wali accompanies individual pupils; wali kelas manages the class."
+    },
+    {
+     "ref": "Pasal 23-24",
+     "topic": "dua jalur penanganan",
+     "quote": "ditindaklanjuti Sekolah melalui mekanisme rujukan. (2) Mekanisme rujukan sebagaimana dimaksud pada ayat (1) ditangani oleh Pokja sesuai kewenangan.",
+     "summary": "School handles rule breaches collaboratively; legal breaches go to Pokja."
+    },
+    {
+     "ref": "Pasal 26",
+     "topic": "hak pendidikan dan pemulihan",
+     "quote": "dilakukan tanpa mengakibatkan terputusnya hak pendidikan Murid",
+     "summary": "No exclusion from education during handling; restoration if not proven."
+    },
+    {
+     "ref": "Pasal 31 ayat (4)",
+     "topic": "kerahasiaan",
+     "quote": "Pokja menjamin kerahasiaan identitas pelapor dan korban.",
+     "summary": "Confidentiality duty of Pokja."
+    },
+    {
+     "ref": "Pasal 36",
+     "topic": "peran orang tua",
+     "quote": "pemantauan dan pendampingan aktivitas Murid di luar jam sekolah, termasuk aktivitas di ruang digital",
+     "summary": "Parents: align values, communicate, monitor including digital, parents' forum, kelas Orang Tua."
+    },
+    {
+     "ref": "Pasal 41 ayat (2)-(3)",
+     "topic": "monev",
+     "quote": "paling sedikit 1 (satu) kali dalam 1 (satu) tahun",
+     "summary": "Annual M&E; head teacher reports to Pokja."
+    },
+    {
+     "ref": "Pasal 43-44",
+     "topic": "peralihan",
+     "quote": "Pokja ... dibentuk paling lambat 6 (enam) bulan sejak Peraturan Menteri ini mulai berlaku.",
+     "summary": "TPPK/Satgas end; open cases continue until Pokja exists."
+    }
+   ],
+   "system_implications": [
+    "Replace any 'TPPK' module/role with a BSAN case module whose owner is the kepala sekolah; let the head teacher designate report receivers ('guru yang ditunjuk') and, for SMP/MTs, a wakasek kesiswaan coordinator.",
+    "Role model must differ by level: SD/MI default handler = guru kelas; SMP/MTs = wakasek kesiswaan coordinates, guru BK runs psychosocial services and facilitates handling, guru wali and wali kelas contribute.",
+    "Every case needs a category field: 'pelanggaran tata tertib/kode etik' (school track) vs 'pelanggaran peraturan perundang-undangan' (referral to Pokja), with the three school-track stages (identifikasi dan klasifikasi, penanganan, kesimpulan dan rekomendasi).",
+    "Provide a complaint channel that can be anonymous, accessible (disability), routes only to the head teacher or designated teacher, and hides reporter identity from everyone else.",
+    "If the suspect is the kepala sekolah, the case must bypass the head teacher: show the Pokja contact and keep the case invisible to the head teacher.",
+    "Never mark a pupil as suspended/excluded as a case outcome; track restoration actions (nama baik, hak, dukungan psikologis) when a case closes as 'tidak terbukti'.",
+    "Store the Pokja contact for the school's regency/province (SD/SMP = kabupaten/kota; SMA/SMK/SLB = provinsi) and, before Pokja exists, the education office plus PPPA office.",
+    "Annual BSAN M&E report from the head teacher to Pokja (via dinas pendidikan): activities, aggregate report and case data, recovery support given; generate it without pupil names.",
+    "Support class agreements (kesepakatan kelas) per class with review dates, drafted with pupils."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "RE-BSAN-SE3-2026",
+   "title": "Surat Edaran Sekretaris Jenderal Kemendikdasmen Nomor 3 Tahun 2026 tentang Penguatan Implementasi Penyelenggaraan Budaya Sekolah Aman dan Nyaman",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "SE",
+   "number": "3 Tahun 2026",
+   "issuer": "Sekretaris Jenderal Kementerian Pendidikan Dasar dan Menengah",
+   "date_signed": "2026-02-27",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": null,
+   "sources": [
+    {
+     "url": "https://s.id/SEimplementasiBSAN (Google Drive id 1dmJvI5VaxeWK_oUvI1gJ2EgIeenebs3m, linked from cerdasberkarakter BSAN page)",
+     "kind": "official",
+     "read": "full",
+     "sha256": "88a0d8326b32a56e00ec307f4521a23ddd71406914ca8bd1ad0fedcf32c86dc8",
+     "pages_read": "1-4"
+    }
+   ],
+   "summary": "Circular to governors, regents/mayors and heads of education offices. It asks regional governments to put BSAN into planning and budgets, coordinate education, child protection, health, social and communication offices, train teachers, provide a safe and inclusive complaint channel, and support schools. It confirms that Satgas and TPPK have ended, that Pokja BSAN must be formed by 9 July 2026 and its decree reported on the official dashboard, and that open cases continue until Pokja exists. It repeats the Pokja structure and duties and asks regions to push schools to use the Modul Pembiasaan Hebat (co-curricular) and parent guidance books.",
+   "key_points": [
+    "Pokja deadline: 'paling lambat 9 Juli 2026'; Permen 6/2026 in force since 9 Jan 2026.",
+    "Pokja decree is reported via the BSAN dashboard; the Puspeka paparan names the portal referensi.data.kemendikdasmen.go.id/bsan/ uploaded by the education office operator and verified by Puspeka.",
+    "Region provides 'kanal aduan yang aman dan inklusif'."
+   ],
+   "provisions": [
+    {
+     "ref": "Isi Edaran 4.b.2",
+     "topic": "batas pembentukan Pokja",
+     "quote": "Pemerintah Daerah membentuk Pokja Budaya Sekolah Aman dan Nyaman paling lambat 9 Juli 2026",
+     "summary": "Deadline and reporting of Pokja decree."
+    }
+   ],
+   "system_implications": [
+    "Keep a per-region Pokja status (formed or not, decree date, complaint contacts) so the referral screen points to the right body; fall back to education office + PPPA office when not formed.",
+    "Do not show TPPK as an active body for cases opened after 9 Jan 2026; keep TPPK-era cases readable and closable."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "RE-GAWAI-SE18-2026",
+   "title": "Surat Edaran Menteri Pendidikan Dasar dan Menengah Nomor 18 Tahun 2026 tentang Pembatasan Penggunaan Gawai di Satuan Pendidikan",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "SE",
+   "number": "18 Tahun 2026",
+   "issuer": "Menteri Pendidikan Dasar dan Menengah",
+   "date_signed": "2026-07-10",
+   "date_promulgated": null,
+   "status": "berlaku",
+   "revokes": null,
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1973",
+     "kind": "official",
+     "read": "full",
+     "sha256": "208bec4fcffb3f93369220bd974fe0529144c38af34fcfc327c0775448395797",
+     "pages_read": "1-4"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/2046",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-07-26"
+    }
+   ],
+   "summary": "Asks head teachers to adapt school rules to limit (not ban) phones, smartwatches and other personal devices during learning and school activities, based on child protection (addiction, negative content, cyberbullying, online violence, physical and mental health), digital literacy, participation and yearly evaluation. Schools write an SOP for collecting, storing, limited use, exceptions and returning devices, inform parents and the komite, and report implementation and impact to the education office. Exceptions include teacher-directed learning, emergencies, disability access, medical and transport needs. Parents are asked to apply '3S' (screen time, screen zone, screen break) at home. It cites PP 17/2025, UU PDP and Permen 6/2026 as its basis.",
+   "key_points": [
+    "Principle: 'Pembatasan penggunaan, bukan pelarangan'.",
+    "Device rules do not apply to school-provided ICT devices for learning.",
+    "SOP must cover collection, safe storage, limited use for learning, exceptions, return.",
+    "A ministry English release (26 Jul 2026) wrongly attributes under-16 device limits to Permen 6/2026; the Permen text has no such clause."
+   ],
+   "provisions": [
+    {
+     "ref": "Isi Edaran 5.c.3",
+     "topic": "pengecualian",
+     "quote": "kebutuhan aksesibilitas bagi murid penyandang disabilitas atau kebutuhan khusus iainnya; d) kebutuhan medis; e) kebutuhan transportasi",
+     "summary": "Allowed exceptions under teacher/head supervision."
+    }
+   ],
+   "system_implications": [
+    "If the app logs device-rule breaches, treat them as tata tertib matters (school track), not as counselling cases, and record approved exceptions (disability, medical, transport) per pupil with restricted visibility.",
+    "Guidance content for parents on 3S can link to the Ruang Orang Tua digital literacy guide."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
+   "title": "Kemenag: PMA 73/2022 (kekerasan seksual di satuan pendidikan Kemenag), KMA 91/2025 (Peta Jalan Pesantren Ramah Anak), Madrasah Ramah Anak dan Matamuda 2026",
+   "year": 2026,
+   "levels": [
+    "MI",
+    "MTs"
+   ],
+   "doc_type": "PMA / KMA / juknis",
+   "number": "PMA 73 Tahun 2022; KMA 91 Tahun 2025",
+   "issuer": "Menteri Agama; Direktur Jenderal Pendidikan Islam",
+   "date_signed": null,
+   "date_promulgated": null,
+   "status": "tidak jelas",
+   "revokes": null,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://peraturan.go.id/files/bn1025-2022.pdf",
+     "kind": "official",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://jateng.antaranews.com/berita/570989/kemenag-terbitkan-regulasi-antikekerasan-bagi-anak-di-pontren",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.nu.or.id/nasional/kemenag-dorong-madrasah-inklusif-dan-bebas-dari-segala-bentuk-kekerasan-melalui-matamuda-2026-mUcqp",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-07-16"
+    },
+    {
+     "url": "https://www.goodnewsfromindonesia.id/2026/07/04/kemenag-ubah-matsama-menjadi-matamuda-lebih-ramah-anak-bebas-kekerasan-dan-perpeloncoan",
+     "kind": "news",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://timesindonesia.co.id/indonesia-positif/571884/ribuan-prestasi-pelajar-madrasah-kemenag-pacu-madrasah-inklusif-dan-berorientasi-riset",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "Madrasah (MI/MTs) fall under the Ministry of Religious Affairs, so Permendikdasmen 6/2026 does not bind them directly. The in-force base is PMA 73/2022 on preventing and handling sexual violence in Kemenag education units (with KMA 83/2023 handling guidelines, per news). In 2025 the Minister issued KMA 91/2025, a roadmap for child-friendly pesantren to 2029, and an anti-violence task force; Kemenag reported 2,665 Madrasah Ramah Anak nationally (Jan 2026). In July 2026 the orientation week was renamed MATSAMA -> MATAMUDA and framed as strengthening Madrasah Ramah Anak, and Kemenag launched a 'Gerakan Nasional Ruang Aman Nyaman Anak' for pesantren and madrasah with a violence reporting system run with police and LPSK. A juknis on Madrasah Ramah Anak was reported as being drafted by the Direktorat KSKK Madrasah; no issued number was found, and no 2024-2026 Kemenag document on BK in madrasah was found. Primary texts could not be opened (jdih.kemenag.go.id and pendis.kemenag.go.id unreachable).",
+   "key_points": [
+    "2,665 Madrasah Ramah Anak (Jan 2026, Dirjen Pendis via news).",
+    "MATAMUDA 2026 juknis reportedly signed by the Dirjen Pendis on 29 June 2026 (komunitasbelajar.id, not verified).",
+    "Madrasah apps cannot assume Pokja BSAN jurisdiction; Kemenag reporting lines and PMA 73/2022 apply."
+   ],
+   "system_implications": [
+    "Make the regulatory profile selectable per school: Kemendikdasmen school (BSAN, Pokja) vs Kemenag madrasah (PMA 73/2022 sexual-violence handling, Madrasah Ramah Anak, Kemenag reporting); do not hard-code Pokja as the only referral body.",
+    "For MI/MTs, label the BSAN workflow as 'good practice' unless the madrasah's own Kemenag rules say otherwise, and keep the referral directory (police, UPTD PPA, SAPA 129, LPSK) common to both."
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "RE-MTM-P25-2025",
+   "title": "Peraturan Menteri Pendidikan Dasar dan Menengah Nomor 25 Tahun 2025 tentang Manajemen Talenta Murid",
+   "year": 2025,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "Permen",
+   "number": "25 Tahun 2025",
+   "issuer": "Menteri Pendidikan Dasar dan Menengah",
+   "date_signed": "2025-12-15",
+   "date_promulgated": "2025-12-17",
+   "status": "berlaku",
+   "revokes": "Provisions on primary and secondary education in Permendikbudristek 71/2024 tentang Manajemen Talenta Peserta Didik (Pasal 42)",
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1583",
+     "kind": "official",
+     "read": "full",
+     "sha256": "a83eddaafe70ce3d4b2e47505c836634f17c0c5287620822496242810f0be017",
+     "pages_read": "1-14"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1624",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-02-03"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1854",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-05-12"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/en/download/file/1692",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-13"
+    }
+   ],
+   "summary": "Sets five stages of pupil talent management: identification of talent and interest, development, actualisation (competitive and non-competitive events), appreciation and capitalisation. Identification has three steps: the Ministry builds the instrument with assessment experts, pupils fill it in at school (possibly at the start of the school year) through a ministry information system facilitated by regional governments, and the Ministry does the identifying and provides the results, which guide talent development policy at school, regional and national level. Development at school runs through intra-, co- and extracurricular activities and through 'pembimbingan', 'pendampingan' and 'pelatihan' by a 'Pemandu Talenta'. The regulation never names the guru BK. All stages are recorded in SIMT Murid, managed by the Ministry. Berita Negara 2025 Nomor 1078.",
+   "key_points": [
+    "Principles: berpusat kepada Murid, inklusif, kolaboratif, berkelanjutan (Pasal 3).",
+    "Instrument by the Ministry (Pasal 6); filled in at school, 'dapat dilakukan pada awal tahun ajaran baru' (Pasal 7(2)); via a ministry system (Pasal 8); identification and results by the Ministry (Pasal 9-10); implementation guideline to be set by the Minister (Pasal 11).",
+    "'Pembimbingan' defined as help and direction so pupils grow and optimise talent and interest (Pasal 13(3)).",
+    "Pemandu Talenta: must have qualifications, competence and experience; plans, runs and evaluates development (Pasal 14).",
+    "Schools must give time and support; development results may be recognised or converted into academic achievement; schedule adjustments when clashes occur (Pasal 19).",
+    "SIMT Murid database covers all five stages and is the basis for policy (Pasal 38).",
+    "Press: about 379,000 'murid unggul' identified of ~40 million in Dapodik (3 Feb 2026); 400,000+ high-achieving pupils in SIMT (12 May 2026), drawn from Puspresnas events and curation.",
+    "Press (3 Feb 2026): at identification stage 'sekolah didorong untuk memetakan minat dan bakat murid sejak awal tahun ajaran melalui ekstrakurikuler'; Puspresnas will provide instruments and systems.",
+    "Kepmendikdasmen 16/2026 sets standards for talent events (socialised 12 Mar 2026), including pupil safety and protection."
+   ],
+   "provisions": [
+    {
+     "ref": "Pasal 5 ayat (2)",
+     "topic": "identifikasi",
+     "quote": "penyusunan instrumen identifikasi bakat dan minat Murid; b. pengisian instrumen identifikasi bakat dan minat Murid; dan c. pengidentifikasian bakat dan minat Murid",
+     "summary": "Three identification steps."
+    },
+    {
+     "ref": "Pasal 8",
+     "topic": "sistem informasi",
+     "quote": "melalui sistem informasi identifikasi bakat dan minat Murid yang disediakan oleh Kementerian",
+     "summary": "Filling-in through the ministry's system."
+    },
+    {
+     "ref": "Pasal 9",
+     "topic": "hasil",
+     "quote": "Hasil pengidentifikasian bakat dan minat Murid sebagaimana dimaksud pada ayat (1) menjadi acuan kebijakan pengembangan bakat dan minat Murid di Satuan Pendidikan, daerah, dan nasional.",
+     "summary": "Results guide development policy."
+    },
+    {
+     "ref": "Pasal 38",
+     "topic": "SIMT Murid",
+     "quote": "SIMT Murid sebagaimana dimaksud pada ayat (1) dikelola dan dikembangkan oleh Kementerian.",
+     "summary": "National talent database."
+    }
+   ],
+   "system_implications": [
+    "Do not build a competing official talent-identification instrument; the official one is the Ministry's. A school app may store the result the Ministry returns (when available) and link to the national system, not re-score it.",
+    "Career/interest inventories used by guru BK remain counselling tools; label them as school counselling assessments distinct from the national 'identifikasi bakat dan minat'.",
+    "Support recording development activities (ekstrakurikuler, pembimbingan, pendampingan, pelatihan) with the responsible Pemandu Talenta, and schedule adjustments for pupils in talent programmes.",
+    "Talent data feeds SIMT; avoid duplicate manual entry, and keep personal data minimal."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "RE-PPTUNAS-PP17-2025",
+   "title": "Peraturan Pemerintah Nomor 17 Tahun 2025 tentang Tata Kelola Penyelenggaraan Sistem Elektronik dalam Pelindungan Anak (PP Tunas)",
+   "year": 2025,
+   "levels": [
+    "semua"
+   ],
+   "doc_type": "PP",
+   "number": "17 Tahun 2025",
+   "issuer": "Presiden Republik Indonesia",
+   "date_signed": "2025-03-27",
+   "date_promulgated": "2025-03-27",
+   "status": "berlaku",
+   "revokes": null,
+   "sources": [
+    {
+     "url": "https://jdih.komdigi.go.id/produk_hukum/unduh/id/965/t/peraturan+pemerintah+nomor+17+tahun+2025",
+     "kind": "official",
+     "read": "partial",
+     "sha256": "eeb775022215a836e7f48058e309f2a9df14da9270a08e7258dc5f3228ac085e",
+     "pages_read": "1-6, 12-14, 33-34, elucidation pages on Pasal 21"
+    },
+    {
+     "url": "https://industri.kontan.co.id/news/pp-tunas-berlaku-platform-digital-wajib-verifikasi-usia-dan-batasi-profiling-anak",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "Regulates any electronic system provider whose products, services or features are used or accessed by children (under 18). Providers must assess risk on seven aspects (contact with strangers, exposure to pornographic/violent/harmful content, exploitation as consumers, threats to children's personal data, addiction, psychological harm, physiological harm); a high score on any aspect makes the product high-risk. Age bands are 3-5, 6-9, 10-12, 13-15 and 16-<18. Children under 13 may hold accounts only on low-risk products designed for children, with parental consent; 13-<16 only on low-risk products with parental consent; 16-<18 with parental consent. Providers must offer parental supervision tools and age verification. Existing providers have 2 years from promulgation (to 27 March 2027) to comply; Permenkomdigi 9/2026 implements it (per news).",
+   "key_points": [
+    "Elucidation of Pasal 21(1)a gives as an example of a low-risk child product an e-learning account 'yang dikembangkan oleh sekolah yang dikhususkan untuk peserta didik pada satuan pendidikan dasar untuk mendistribusikan tugas-tugas atau bahan ajar ... tanpa ada fitur komunikasi antar peserta didik'.",
+    "Risk aspects include 'gangguan kesehatan psikologis Anak' and 'mengancam keamanan Data Pribadi Anak'.",
+    "Personal-data protection impact assessment (Penilaian Dampak Pelindungan Data Pribadi) is a defined duty for processing children's data.",
+    "Transition: adjust 'paling lama 2 (dua) tahun sejak Peraturan Pemerintah ini diundangkan' (Pasal 49). Lembaran Negara 2025 Nomor 36.",
+    "Cited as a basis by Kepmendikdasmen 17/2026 (digital aspect) and SE Mendikdasmen 18/2026 (devices)."
+   ],
+   "provisions": [
+    {
+     "ref": "Pasal 21 ayat (1)",
+     "topic": "batas usia akun",
+     "quote": "Anak berusia 13 (tiga belas) tahun hingga belum berusia 16 (enam belas) tahun ... dapat memiliki akun hanya pada Produk, Layanan, dan Fitur yang memiliki profil risiko rendah dengan persetujuan orang tua",
+     "summary": "Account rules by age band."
+    },
+    {
+     "ref": "Pasal 21 ayat (2)",
+     "topic": "pengawasan orang tua",
+     "quote": "langkah teknis ... bagi orang tua untuk dapat melakukan pengawasan terhadap penggunaan Produk, Layanan, dan Fitur melalui akun Anak",
+     "summary": "Parental supervision tools are required."
+    }
+   ],
+   "system_implications": [
+    "A school counselling app with pupil accounts is itself an electronic system used by children: run and document the seven-aspect risk self-assessment and a children's data protection impact assessment before launch, and finish compliance before 27 March 2027.",
+    "Keep pupil accounts low-risk: no pupil-to-pupil messaging, no contact with unknown adults, no profiling or ads, no engagement mechanics; counsellor messaging limited to school staff with logged access.",
+    "Collect parental consent for pupil accounts of children under 16 (all SD/MI and most SMP/MTs pupils), and give parents a supervision view that does not expose confidential counselling content where that would harm the child (decide and record the policy).",
+    "Store the pupil's age band to drive which features are on."
+   ],
+   "confidence": "high"
+  }
+ ],
+ "not_found": [
+  {
+   "query_or_url": "https://jdih.kemendikdasmen.go.id/produk-hukum/... (Kepmen 17/2026 page)",
+   "date": "2026-11-29",
+   "result": "curl connection reset; WebFetch 503. Used Google Drive SALINAN mirror instead."
+  },
+  {
+   "query_or_url": "https://cerdasberkarakter.kemendikdasmen.go.id/wp-content/uploads/2026/01/Budaya-Sekolah-Aman-dan-Nyaman-Paparan-Permendikdasmen-Nomor-6-Tahun-2026.pdf",
+   "date": "2026-11-29",
+   "result": "404; paparan obtained via s.id/paparan-permendikdasmen6tahun2026 (Drive)."
+  },
+  {
+   "query_or_url": "Official juknis/panduan guru wali (Kemendikdasmen) beyond Kepmen 221/P/2025; 'catatan pendampingan' format",
+   "date": "2026-11-29",
+   "result": "No official guru wali handbook or training module found; only Kepmen 221/P/2025 table and blogs/user Google Docs."
+  },
+  {
+   "query_or_url": "Kepmen 221/P/2025 official copy on kemendikdasmen.go.id download IDs 1400-2500 and paralegal.id",
+   "date": "2026-11-29",
+   "result": "Not in ministry download range; paralegal.id has no file. Used Drive mirror (scan) and read guru wali/wali kelas/TPPK pages only."
+  },
+  {
+   "query_or_url": "Petunjuk Teknis CKG Sekolah (Kemenkes) PDF; mental-health instrument name for school age",
+   "date": "2026-11-29",
+   "result": "Not found; Kepmenkes 84/2026 says CKG Sekolah follows a separate guideline. 'Mini MindHEAR Youth Scale V.1' seen only in a Scribd snippet (2025 letter)."
+  },
+  {
+   "query_or_url": "https://jdih.kemenag.go.id/ and https://pendis.kemenag.go.id/",
+   "date": "2026-11-29",
+   "result": "Connection failed (000) from this container; kemenag.go.id answers 200 but site search returned no relevant links."
+  },
+  {
+   "query_or_url": "Kemenag juknis Madrasah Ramah Anak (issued number), Kemenag BK madrasah rules 2024-2026, guru BK madrasah counts, KMA 450/2024, KMA 1503/2025 BK provisions",
+   "date": "2026-11-29",
+   "result": "Not found; only news on drafting, MATAMUDA 2026 and pesantren rules."
+  },
+  {
+   "query_or_url": "PPG BK quotas 2025-2026 (official)",
+   "date": "2026-11-29",
+   "result": "Not found in official sources searched."
+  },
+  {
+   "query_or_url": "Official Healing119.id usage statistics 2025",
+   "date": "2026-11-29",
+   "result": "Only news (≈600 contacts/day, Nov 2026)."
+  },
+  {
+   "query_or_url": "KemenPPPA official SAPA 129 annual 2025 report PDF; SRA national count 2025-2026",
+   "date": "2026-11-29",
+   "result": "Only news figures (Jan-Oct 2025: 1,986 child cases); SRA latest count 2023."
+  },
+  {
+   "query_or_url": "https://web.disdikbud.sumbawakab.go.id/wp-content/uploads/2025/10/Rapor-Pendidikan-Kabupaten-Sumbawa-Tahun-2025.pdf",
+   "date": "2026-11-29",
+   "result": "Proxy 502; used a school-published Rapor PDF for indicator definitions. No SD/SMP Rapor copy checked."
+  },
+  {
+   "query_or_url": "Survei Lingkungan Belajar official technical guide (item wording, scale) 2025/2026",
+   "date": "2026-11-29",
+   "result": "Not found."
+  }
+ ],
+ "notes": [
+  "Permendikdasmen 6/2026 itself has no case deadlines, no list of violence types and no school team; these details (24-hour first response, six screening questions, violation tables) are in Kepmendikdasmen 17/2026.",
+  "There is no TPPK successor team at school level: the kepala sekolah is responsible; in SMP the wakasek kesiswaan coordinates and the guru BK coordinates psychosocial services. Kepmen 221/P/2025 still lists TPPK as an additional task with workload equivalence; that row is obsolete since 9 Jan 2026.",
+  "Guru wali exists only from SMP up (Kepmen 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar'; Permen 6/2026 Pasal 18 names guru wali only for SMP and SMA/SMK). In SD the guru kelas carries detection and first response.",
+  "A ministry English press release (No. 635, 26 Jul 2026) attributes under-16 device limits to Permen 6/2026; the regulation text has no such clause (they come from SE 18/2026 and PP 17/2025).",
+  "sevima.com's summary of Kepmen 17/2026 mentions a restricted 'catatan kejadian' with fixed fields; not found in the 80-page text.",
+  "Siaran Pers 979/2026 (guru BK at SNT 2 Banyumas) names an individual teacher; not used as an item (good-practice agent may cite it by school only).",
+  "Downloaded files are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-regulasi/ (one folder per document)."
+ ]
+}

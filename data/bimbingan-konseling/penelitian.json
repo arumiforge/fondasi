@@ -1,0 +1,997 @@
+{
+ "read_on": "2026-11-29",
+ "agent": "penelitian",
+ "items": [
+  {
+   "id": "PN-01",
+   "title": "Tantangan Guru Kelas dalam Melaksanakan Bimbingan dan Konseling di Sekolah Dasar",
+   "year": 2025,
+   "levels": [
+    "SD"
+   ],
+   "authors": "Nurlaila, E., Rosidah, A., & Siregar, R. A.",
+   "venue": "Paedagogie, Vol. 20, No. 1 (2025), pp. 39-46, Universitas Muhammadiyah Magelang",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.31603/paedagogie.v20i1.13691",
+   "sources": [
+    {
+     "url": "https://journal.unimma.ac.id/index.php/Paedagogie/article/download/13691/6107",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-07-01",
+     "sha256": "56b696d3fdb2aec7daa1ddff83e13904ff6c2127ef3716fc0cdb42b41db7644e",
+     "pages_read": "39-46"
+    }
+   ],
+   "method": "Descriptive qualitative study: in-depth interviews and field observation of class teachers, plus a review of related articles used as secondary data; Miles and Huberman analysis with triangulation.",
+   "sample": {
+    "n": "not stated (class teachers of one KKG)",
+    "level": "SD class teachers with at least 3 years of teaching and experience handling BK problems",
+    "region": "KKG Kecamatan Purbolinggo, Kabupaten Lampung Timur, Lampung"
+   },
+   "summary": "The study describes what makes BK hard for SD class teachers when no BK teacher is present. Class teachers must identify academic, social, emotional and special needs through observation, talking with pupils, contact with parents and assessment tools. The main obstacles are heavy workload and little time, few resources, low BK competence and training, unclear role, weak supervision, little support from school management and weak parental involvement. The authors recommend ongoing BK training for class teachers, assessment tools and cooperation with BK experts.",
+   "key_points": [
+    "Four need areas the class teacher must identify: akademik, sosial, emosional, kebutuhan khusus.",
+    "Four identification methods named: observasi, komunikasi dengan siswa, kerja sama dengan orang tua, penggunaan alat penilaian.",
+    {
+     "quote": "ambiguitas peran, kurangnya sumber daya, pengawasan yang tidak memadai, dan dukungan yang tidak memadai dari manajemen sekolah",
+     "note": "abstract, p. 39"
+    },
+    "No numbers are reported; the number of teachers interviewed is not stated."
+   ],
+   "findings": "Class teachers in SD carry BK but face workload, time, competence, role ambiguity, supervision and management-support barriers; parental involvement is hard to obtain.",
+   "limitations": "Number of participants not reported; mixes interview data with literature; one KKG in one district; no measured outcomes.",
+   "system_implications": [
+    "For SD/MI without a guru BK, let the class teacher (guru kelas) hold the BK role for their own class, with a light workflow: quick observation note, conversation note, parent contact log.",
+    "Offer a short structured observation checklist per pupil in the four need areas (akademik, sosial, emosional, kebutuhan khusus) instead of long counselling forms.",
+    "Provide a 'minta bantuan' path from the class teacher to a BK teacher at gugus/KKG level or to the principal, so a case is not left with an untrained teacher.",
+    "Keep data entry short (minutes per pupil); time and workload are the first barrier named."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-02",
+   "title": "Peran Strategis Guru Kelas dalam Layanan Bimbingan dan Konseling di SD/MI",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI"
+   ],
+   "authors": "Rahayu, A.",
+   "venue": "Jurnal Guru Kita PGSD (jgkp), Vol. 10 No. 1, Desember 2025, pp. 290-306, Universitas Negeri Medan",
+   "sinta_or_index": "reviewed articles were SINTA-accredited; journal accreditation not shown in the PDF",
+   "doi": "10.24114/jgk.v10i1.71977",
+   "sources": [
+    {
+     "url": "https://jurnal.unimed.ac.id/2012/index.php/jgkp/article/download/71977/29203/169873",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-12-31",
+     "sha256": "cb6a44bff2ff6ddd9d07b26705ea6010063760f245defab980d06a065ea247f9",
+     "pages_read": "290-306"
+    }
+   ],
+   "method": "Literature review of 15 SINTA-accredited national articles, systematic content analysis by theme.",
+   "sample": {
+    "n": "15 articles",
+    "level": "SD/MI",
+    "region": "Indonesia (national journals)"
+   },
+   "summary": "A review of 15 SINTA-accredited articles on BK in SD/MI. Class teachers are the main BK providers because few schools have professional counsellors. Their services are often incidental, reactive and unplanned, based on personal experience and teaching intuition, without a programme, assessment tools or structured evaluation. Barriers include lack of technical competence and training, administrative load and weak structural support. MI programmes are often not designed systematically. The review calls for a systemic approach: teacher training, school policy and cross-party collaboration.",
+   "key_points": [
+    "15 SINTA-accredited articles reviewed.",
+    {
+     "quote": "guru kelas berperan sentral sebagai pelaksana BK akibat keterbatasan konselor profesional",
+     "note": "abstract, p. 290"
+    },
+    "Services named: integration into class learning, individual planning, transition SD/MI to SMP/MTs, handling learning difficulties.",
+    "Metadata inconsistency in the PDF: accepted 2025-10-05 but approved 2025-09-29."
+   ],
+   "findings": "BK in SD/MI is mainly done by class teachers, informally and reactively; it needs planning tools, assessment and structural support.",
+   "limitations": "Small narrative review (15 articles); search strategy and inclusion criteria not reported in detail; no quality appraisal.",
+   "system_implications": [
+    "Give SD/MI a simple annual BK plan template for the class teacher (layanan dasar topics per semester) so services are planned, not only reactive.",
+    "Include a transition module for grade 6 (SD/MI to SMP/MTs) with handover notes the receiving school can read only with consent.",
+    "Record learning-difficulty observations alongside BK notes, since this is the most frequent SD/MI concern in the reviewed studies.",
+    "Report to the principal: number of pupils with notes, planned vs delivered activities, so structural support can be argued with data."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-03",
+   "title": "Analisis Kebutuhan Layanan Bimbingan dan Konseling Siswa SMP: Hasil Asesmen Kebutuhan dan Kajian Literatur",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Salju, St. M., Saman, A., & Yasser, A.",
+   "venue": "Pendas: Jurnal Ilmiah Pendidikan Dasar, Volume 11 Nomor 4, Desember 2026, pp. 640ff, Universitas Pasundan",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://journal.unpas.ac.id/index.php/pendas/article/download/72224/43124",
+     "kind": "journal",
+     "read": "full",
+     "sha256": "aad4fbf60cde4c61238d840c15b56591cb9d66bb8f98f06a499063ed6d480617"
+    }
+   ],
+   "method": "Descriptive quantitative survey with a 40-item need assessment questionnaire on a 4-point scale (Cronbach alpha 0.961) across four domains, supported by a review of 12 articles (2020-2025).",
+   "sample": {
+    "n": 108,
+    "level": "SMP grade VIII (classes VIII.6 to VIII.11 of one school)",
+    "region": "'SMP X', Makassar area (Universitas Negeri Makassar authors); school not named"
+   },
+   "summary": "A need assessment of 108 grade VIII students in four BK domains. The overall mean was 3.04 of 4 (moderately needed), and 75.7% of answers were 'cukup' or 'sangat membutuhkan'. Learning had the highest mean (3.16), then career (3.07), social (2.98) and personal (2.97). The most needed topics were memory strategies, exam preparation, recognising talents and interests, and choosing further education; family and personal problems scored lowest. The authors present the profile as the empirical basis for a planned BK programme.",
+   "key_points": [
+    "n = 108 grade VIII; 40 items; 4-point scale; alpha = 0.961.",
+    "Overall mean 3.04; 75.7% of responses at 3-4.",
+    "Domain means: belajar 3.16, karier 3.07, sosial 2.98, pribadi 2.97.",
+    "Share of students in 'sangat membutuhkan' by domain: belajar 51.9%, karier 41.7%, pribadi 37.0%, sosial 34.3%.",
+    "Highest single item: strategi mudah mengingat pelajaran (mean 3.40; 88.9% at 3-4).",
+    "Lowest: masalah pribadi yang mengganggu pikiran (2.64), mengelola rasa marah (2.82)."
+   ],
+   "findings": "Grade VIII students most want learning and career help; low scores on family/personal items may reflect under-reporting rather than low need.",
+   "limitations": "One school; self-report; sensitive items (family, personal) may be under-reported in a named or class-administered survey; volume dated December 2026, no DOI shown.",
+   "system_implications": [
+    "Support a need-assessment instrument with Likert items grouped by the four BK domains (pribadi, sosial, belajar, karier), with per-domain mean, % at 3-4 and per-item ranking.",
+    "Show results per class and per grade so the BK teacher can plan classical guidance topics from the ranking.",
+    "Let the school choose anonymous mode for sensitive items (family, personal) and named mode for follow-up items; low scores on sensitive items should not be read as 'no need'.",
+    "Store the instrument version and reliability with each administration so results from different years stay comparable."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PN-04",
+   "title": "Pelaksanaan Analisis Kebutuhan Peserta Didik dalam Penyusunan Program Layanan Bimbingan dan Konseling pada Kelas VIII SMPN 3 Selong",
+   "year": 2024,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Hasanah, U., Marfu'atun, & Mahyatun, B.",
+   "venue": "Jurnal Konseling Pendidikan (JKP), Volume 8 Nomor 1, Juni 2024, Universitas Hamzanwadi",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.29408/jkp.v8i1.25997",
+   "sources": [
+    {
+     "url": "https://e-journal.hamzanwadi.ac.id/index.php/jkp/article/download/25997/5919/177229",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2024-06-30",
+     "sha256": "f947ef49bd151394b4ad0ebf218b5b45653151c2c2722f3da1adcbd77810eb5d"
+    }
+   ],
+   "method": "Descriptive quantitative study: a 50-item AKPD (Angket Kebutuhan Peserta Didik) checklist, saturated sampling, percentage analysis; by PPG (teacher professional education) students.",
+   "sample": {
+    "n": 36,
+    "level": "SMP grade VIII (class 8.E), school year 2023/2024",
+    "region": "SMPN 3 Selong, Lombok Timur, NTB"
+   },
+   "summary": "The study shows how a typical AKPD checklist is used to plan classical guidance. Students tick problem statements; each item's count is divided by the total ticks of the class, and items are labelled rendah/sedang/tinggi priority. Of 382 ticks, 43.46% fell in the personal domain, 21.99% social, 17.02% learning and 17.54% career. Twelve items were dominant, including feeling unwell or allergic, an inharmonious family, not feeling at home, fear of asking or answering in class and not knowing about professions. The authors pick 'understanding oneself and becoming independent' as the first classical topic.",
+   "key_points": [
+    "50 AKPD items in four domains; n = 36 grade VIII students.",
+    "Domain share of all ticks: pribadi 166 (43.46%), sosial 84 (21.99%), belajar 65 (17.02%), karier 67 (17.54%).",
+    "Item percentages are counts divided by total ticks (e.g. 14 ticks = 3.66%), not percentage of students.",
+    "Example items with 'TINGGI' priority: 'Kondisi keluarga saya sedang tidak harmonis' (12), 'Saya merasa tidak betah tinggal di rumah sendiri' (13), 'Saya merasa takut bertanya atau menjawab di kelas' (12)."
+   ],
+   "findings": "AKPD gives a class profile that BK teachers use to choose classical guidance topics; the scoring method used in practice is share-of-ticks.",
+   "limitations": "One class; checklist names students with sensitive family items; share-of-ticks scoring hides how many students are affected; no reliability data.",
+   "system_implications": [
+    "When an AKPD/DCM-style checklist is used, compute both the percentage of students who ticked each item and the share of ticks; show the percentage of students by default.",
+    "Mark items about family, home and health as sensitive: show them only to the BK teacher (or class teacher in SD without BK), never in class-wide printouts shared with subject teachers.",
+    "Turn an individual tick on a high-risk item (e.g. not feeling safe at home) into a private follow-up task for the BK teacher, not only a class statistic.",
+    "Allow generating a classical guidance plan directly from the class profile (top items per domain)."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PN-05",
+   "title": "Hasil Pemantauan JPPI 2025 - Kekerasan di Satuan Pendidikan: Temuan dan Tantangan Perlindungan Anak",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "semua"
+   ],
+   "authors": "Sekretariat Nasional Jaringan Pemantau Pendidikan Indonesia (Seknas JPPI)",
+   "venue": "JPPI monitoring report (civil society), released at the year-end discussion of 30 December 2025, PDF uploaded January 2026",
+   "sinta_or_index": "not applicable (NGO report)",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://www.new-indonesia.org/wp-content/uploads/2026/01/02-Hasil-Pemantauan-JPPI-2025_.pdf",
+     "kind": "secondary",
+     "read": "full",
+     "date_published": "2026-01",
+     "sha256": "3b56e40cce7209fd31e42cae83383dbb1e85791ce1b9a1aa9f5d87160d9c7588",
+     "pages_read": "1-13"
+    },
+    {
+     "url": "https://www.detik.com/edu/sekolah/d-8284613/miris-kasus-kekerasan-di-satuan-pendidikan-naik-600-dalam-6-tahun",
+     "kind": "news",
+     "read": "search-snippet"
+    }
+   ],
+   "method": "Case-based monitoring January-December 2025; sources: JPPI complaint channel, national media, field checks (interviews, observation); one violent event = one unit; descriptive tabulation.",
+   "sample": {
+    "n": "614 cases in the text (641 in the chart)",
+    "level": "SD-SMA, madrasah, pesantren, non-formal, higher education",
+    "region": "national, nearly all provinces"
+   },
+   "summary": "JPPI counted violence cases in education units in 2025 from complaints, media and field checks. Cases rose from 91 (2020) to 573 (2024) and 614 or 641 (2025; the text and the chart differ). About 57% of cases were in formal schools (SD-SMA), 14% in pesantren and 13% in madrasah; 48% happened inside the education unit, 40% outside, 10% in dormitories and 2% online; about 70% happened outside school hours. Victims were 90% students; perpetrators were 57% teachers and education staff and 33% students; teacher-student relations made up 46.25% of cases and peer relations 31.11%. The report recommends a school-based child protection system with independent annual audits and proactive recovery services.",
+   "key_points": [
+    "Cases per year: 2020 91, 2021 142, 2022 194, 2023 285, 2024 573, 2025 614 (text) / 641 (chart).",
+    "Top provinces 2025: Jawa Barat 14.82%, Jawa Tengah 14.50%, Banten 11.73%, Jawa Timur 9.77%, Sulawesi Selatan 6.51%, DKI Jakarta 6.03%.",
+    "Institution type: sekolah formal ~57%, pesantren ~14%, madrasah ~13%, nonformal ~8%, perguruan tinggi ~8%.",
+    "Time: 69.71% outside school hours, 25.41% during school hours, 4.23% school activities outside regular hours.",
+    "Victims of sexual violence 79% female; bullying victims 66% male; physical violence victims 96% male.",
+    "Perpetrators: guru dan tenaga kependidikan 57%, siswa 33%, lain-lain 10%.",
+    "Relations: guru-siswa 46.25%, sebaya 31.11%, orang dewasa-anak 16.12%, senior-junior 6.51%.",
+    {
+     "quote": "Analisis bertujuan membaca kecenderungan sistemik, bukan generalisasi statistik.",
+     "note": "methodology, p. 2"
+    }
+   ],
+   "findings": "Recorded violence in education rose sharply 2020-2025; sexual violence and teacher-student relations dominate; much happens outside school hours and outside school grounds.",
+   "limitations": "Media and complaint based, so counts reflect reporting, not prevalence; internal inconsistency 614 vs 641; no breakdown by SD/SMP; NGO report without peer review.",
+   "system_implications": [
+    "A case record must allow the reported perpetrator to be a teacher or staff member; such cases must route away from that staff member and be visible only to the TPPK lead and principal (or to the dinas/Satgas when the principal is involved).",
+    "Record place (inside school, outside school, dormitory, online) and time (school hours, outside hours, school activity) as structured fields so the school can see its own pattern.",
+    "Record type of violence using the official categories and the relation (guru-siswa, sebaya, senior-junior, orang dewasa-anak) for reports, without storing names in report exports.",
+    "Do not treat counts as prevalence; label dashboards as 'kasus yang dilaporkan'.",
+    "Include a recovery plan (pemulihan) step for victims in every case, with referral to psychologist or social worker, not only sanctions or mediation."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-06",
+   "title": "PISA 2025 Results (Volume I) - Indonesia: perundungan (bullying) figures as reported in Indonesian media",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "OECD (PISA 2025); figures relayed by NU Online and Kompas",
+   "venue": "OECD PISA 2025 Results, Volume I, country note Indonesia (published September 2026)",
+   "sinta_or_index": "not applicable",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/indonesia_9c880f8a-en.html",
+     "kind": "official",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://nu.or.id/nasional/pisa-2025-p2g-soroti-24-persen-murid-indonesia-alami-perundungan-K3sNj",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-09-10"
+    },
+    {
+     "url": "https://www.kompas.com/edu/read/2026/09/10/122647571/skor-pisa-indonesia-naik-p2g-ingatkan-pemerintah-soal-bullying-dan-beban",
+     "kind": "news",
+     "read": "search-snippet",
+     "date_published": "2026-09-10"
+    }
+   ],
+   "method": "International assessment of 15-year-olds with student questionnaire (bullying items). Secondary reading only: OECD pages returned HTTP 403 to this container.",
+   "sample": {
+    "n": "national PISA sample (not read)",
+    "level": "15-year-olds, mostly SMP grade 9 and SMA grade 10",
+    "region": "Indonesia"
+   },
+   "summary": "Indonesian media report that in PISA 2025 about 24% of Indonesian 15-year-olds were bullied several times a month (24.1% in one report), against an OECD average of about 20%. The teachers' association P2G called the figure an alarm for government and schools. The OECD country note snippet says Indonesia did not meet PISA sampling standards, although data were judged fit for reporting. PISA 2018 had reported 41.1% of Indonesian students bullied at least a few times a month, but the measures may not be comparable. The primary OECD chapter could not be opened.",
+   "key_points": [
+    "About 24% (24.1%) bullied several times a month, PISA 2025, per NU Online and Kompas, 2026-09-10.",
+    "OECD average about 20%.",
+    "OECD country note snippet: PISA sampling standards not met for Indonesia, data considered fit for reporting.",
+    "PISA 2018 comparison (different item set): 41.1% bullied, OECD average 22.7% (Databoks, 2019)."
+   ],
+   "findings": "Roughly one in four Indonesian 15-year-olds report frequent bullying in PISA 2025, above the OECD average.",
+   "limitations": "Primary OECD text not read (HTTP 403); sampling standards caveat; 15-year-olds only; figures from secondary reports.",
+   "system_implications": [
+    "Plan for bullying as a frequent, not rare, event at SMP/MTs: the module needs a quick, low-friction way for students to report (including anonymous) and for teachers to log incidents.",
+    "Offer an optional periodic school climate/bullying survey for grades 7-9 so a school can compare itself to national figures, with anonymous aggregation only.",
+    "Cite external prevalence figures in the module's guidance with source and date, and mark them as secondary until the OECD text is checked."
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "PN-07",
+   "title": "Peran Tim Pencegahan dan Penanganan Kekerasan (TPPK) dalam Tindakan Perundungan di Sekolah SMP",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Papilaya, E. I., Lambiombir, H., & Gaite, T.",
+   "venue": "SOCIAL: Jurnal Inovasi Pendidikan IPS, Vol. 6, No. 1, Januari-Maret 2026, pp. 481-492",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.51878/social.v6i1.9730",
+   "sources": [
+    {
+     "url": "https://jurnalp4i.com/index.php/social/article/download/9730/6497/80639",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2026-03-14",
+     "sha256": "eef9f5a2e0a0c797bccefe344f6d45ca8229502efe12ba7427e5ecf6687349ff",
+     "pages_read": "481-492"
+    }
+   ],
+   "method": "Descriptive qualitative case study: semi-structured interviews (mid-December 2025), observation and documents (incident reports, internal rules); purposive sampling.",
+   "sample": {
+    "n": "principal, vice principal for student affairs, 3 active TPPK members, OSIS officers",
+    "level": "SMP",
+    "region": "SMP Lab School Unpatti, Ambon, Maluku"
+   },
+   "summary": "A case study of how one SMP's TPPK handles bullying. Prevention centres on education during MPLS and an anti-bullying declaration. Handling is tiered: the homeroom teacher detects and gives first guidance, unresolved cases go to the BK teacher, then to the team and management. Barriers are teachers' heavy load and little supervision during breaks and class changes, late reports, few staff with counselling competence, defensive parents and students' reluctance to report. The authors claim 70% effectiveness and no reports of physical violence, but this figure comes from a 'general performance evaluation' that is not described.",
+   "key_points": [
+    "Tiered flow: wali kelas, then guru BK, then TPPK/management.",
+    "Blind spots: istirahat, pergantian jam, toilet; reports arrive late.",
+    "Barriers: beban kerja guru, few staff with counselling competence, orang tua defensif, siswa enggan melapor.",
+    {
+     "quote": "efektivitas yang mencapai angka tujuh puluh persen berdasarkan hasil evaluasi kinerja secara umum",
+     "note": "p. 488; method of the 70% figure not given"
+    }
+   ],
+   "findings": "TPPK works through prevention at MPLS and a tiered referral chain; reporting delays and parental defensiveness limit it; claimed 70% effectiveness is unsupported by method.",
+   "limitations": "One school; small group of informants from management; no student victims interviewed; 70% figure has no stated measure; qualitative design with a quantitative claim.",
+   "system_implications": [
+    "Model the escalation chain explicitly (wali kelas or guru wali, then guru BK, then TPPK, then dinas/Satgas) with timestamps for each handover, so delays become visible.",
+    "Provide a fast student report channel usable from a phone during or right after breaks, with optional anonymity, because late reporting is the main gap.",
+    "Let TPPK log hot spots (location, time slot) to plan supervision during breaks.",
+    "Record parent meetings in a case with outcome and next step; defensive parents are a common barrier, so evidence attached to the case matters.",
+    "Measure TPPK effectiveness with defined indicators (reports received, time to first response, cases closed with recovery plan, repeat incidents), not a single percentage."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-08",
+   "title": "Cek Kesehatan Gratis (CKG) anak sekolah 2025-2026: hasil skrining kesehatan jiwa (gejala cemas dan depresi)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs"
+   ],
+   "authors": "Kementerian Kesehatan RI; analysis presented by Reconstra at the seminar 'Tindak Lanjut Cek Kesehatan Gratis Anak'",
+   "venue": "Kemenkes press releases (9 March 2026, 13 August 2026) and Kompas.com report of the 13 August 2026 seminar",
+   "sinta_or_index": "not applicable (government screening data)",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://www.kemkes.go.id/eng/alarm-kesehatan-mental-anak-ckg-temukan-ratusan-ribu-anak-bergejala-cemas-dan-depresi",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-09"
+    },
+    {
+     "url": "https://www.kemkes.go.id/id/setahun-cek-kesehatan-gratis-anak-pemerintah-targetkan-seluruh-temuan-penyakit-ditindaklanjuti-tuntas",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-08-13"
+    },
+    {
+     "url": "https://lestari.kompas.com/read/2026/08/14/082059586/kemenkes-gejala-cemas-dan-depresi-anak-meningkat-seiring-usia-tertinggi-di",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-08-14"
+    }
+   ],
+   "method": "National school health screening (CKG sekolah) with a mental health screen for anxiety and depression symptoms from grade 4 SD upward; instrument not named in the pages read. Descriptive analysis of screening records.",
+   "sample": {
+    "n": "23.5 million children Feb 2025-Feb 2026 (all CKG); about 7 million with mental health screen by March 2026",
+    "level": "SD grades 4-6, SMP grades 7-9, SMA",
+    "region": "national"
+   },
+   "summary": "In March 2026 Kemenkes reported that about 7 million children screened in CKG showed nearly 10% with signs of mental health problems: 4.4% anxiety symptoms (about 338 thousand) and 4.8% depression symptoms (about 363 thousand). A one-year analysis (Feb 2025-Feb 2026, 23.5 million children) presented on 13 August 2026 shows symptoms rise with grade: 1.1% anxiety and 1.3% depression in grades 4-6 SD, 7.0% and 7.4% in grade 7, 8.7% and 9.1% in grade 8, 10.3% and 10.7% in grade 9. Follow-up relies on puskesmas (about 203 clinical psychologists), Healing119.id, telemedicine and stronger roles for BK and class teachers. A joint decree (SKB) on child mental health by nine ministries and agencies, signed 5 March 2026, includes guarantees of personal data confidentiality.",
+   "key_points": [
+    "March 2026: ~7 million screened; anxiety 4.4% (~338,000), depression 4.8% (~363,000).",
+    "Grade 4-6 SD: 5.3 million screened; anxiety 1.1%, depression 1.3%.",
+    "Grade 7: 1.7 million; 7.0% / 7.4%. Grade 8: 1.49 million; 8.7% / 9.1%. Grade 9: 1.42 million; 10.3% / 10.7%.",
+    "Grade 10: 14.6% / 15.5%; grades 11-12: 15.3% / 15.9% (context).",
+    "GSHS suicide attempts cited by Kemenkes: 3.9% (2015) to 10.7% (2023).",
+    "Clinical psychologists in puskesmas: about 203 (March 2026).",
+    {
+     "quote": "baru gejala kita belum sampai diagnosis, tapi ini kan perlu tatalaksana",
+     "note": "Reconstra director, seminar 13 Aug 2026, via Kompas"
+    },
+    {
+     "quote": "Data ini bukan hanya angka mati di komputer, tetapi harus disampaikan kepada orang tua agar mereka tahu kondisi anaknya",
+     "note": "Menteri PPPA, Kemenkes release 13 Aug 2026"
+    }
+   ],
+   "findings": "Screen-positive anxiety and depression symptoms rise steeply from SD to SMP (about 1% in grades 4-6 to about 10% in grade 9); follow-up capacity (psychologists, BK) is far below the number of positives.",
+   "limitations": "Screening, not diagnosis; instrument and cut-offs not stated in the pages read; grade-level numbers come from a news report of a seminar, not a published table; coverage differs between releases.",
+   "system_implications": [
+    "Expect roughly 7-11% screen-positive students per SMP grade and about 1% in SD grades 4-6; size BK follow-up queues and reports accordingly.",
+    "Allow the school to record that a student was referred from or to puskesmas after CKG (date, status, follow-up done yes/no) without storing the health screening answers themselves in the school system.",
+    "Health data are sensitive personal data: restrict any CKG-related flag to the BK teacher (or the class teacher in SD without BK) and the principal; never show it to subject teachers or in class lists.",
+    "Provide a parent communication step for screen-positive students, as officials ask that results reach parents, with a record of when and how parents were informed.",
+    "Show crisis contacts (Healing119.id, 119 ext 8, SAPA 129) in the module for urgent cases."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-09",
+   "title": "The mediating role of social media disorder in the relationship between social media use and self-harm behavior in Indonesian adolescents",
+   "year": 2025,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Kaligis, F., Adnyani, C. I. A. D., Wikanta, K. G., Darmawan, M. D., Reza, M., Pramatirta, B., & Masiran, R.",
+   "venue": "Frontiers in Public Health, 13:1663729 (2025)",
+   "sinta_or_index": "Scopus/WoS-indexed international journal",
+   "doi": "10.3389/fpubh.2025.1663729",
+   "sources": [
+    {
+     "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1663729/pdf",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-10-08",
+     "sha256": "f1dcedcac89d6fd8f3a16603a0e861ffb8cf83471df6b2aaf9e0be7ce4d5adbc"
+    }
+   ],
+   "method": "Cross-sectional survey; SONTUS (social media intensity), Social Media Disorder Scale, Indonesian Self-Harm Behavior Questionnaire; CFA and regression; parental consent and student assent; no names collected; ethics approvals 2023 and 2024.",
+   "sample": {
+    "n": 1096,
+    "level": "public and private junior and senior high schools, grades 7-12, ages 13-18 (median 15)",
+    "region": "Jakarta"
+   },
+   "summary": "Among 1,096 Jakarta secondary students aged 13-18, 20.3% reported ever self-harming; 83.0% of them were female. Of those who self-harmed, 84.3% did so more than once, 74.9% started at 12-16 years and 20.6% before age 12. Only 34.5% had told anyone and only 4.0% had seen a doctor. 18.6% were problematic social media users; social media disorder was linked to self-harm (beta 0.353, p < 0.001) and partly mediated the link between usage time and self-harm.",
+   "key_points": [
+    "Lifetime self-harm 223/1,096 (20.3%).",
+    "Among self-harmers: female 83.0%; repeated 84.3%; onset 12-16 years 74.9%, before 12 years 20.6%.",
+    "Disclosed to anyone 34.5% (parents, friends, partners or teachers); saw a doctor 4.0%.",
+    "Most common method: cutting with sharp objects (60.5% of self-harmers).",
+    "Problematic social media users 18.6%; extremely high use intensity 2.5%.",
+    "Regression: usage time to social media disorder beta 0.277 (p = 0.035); disorder to self-harm beta 0.353 (p < 0.001)."
+   ],
+   "findings": "One in five Jakarta secondary students report self-harm, often starting in SMP age or earlier, and most never tell an adult; problematic social media use is a risk marker.",
+   "limitations": "Cross-sectional; self-report; Jakarta only; SMP and SMA not reported separately; school selection not fully described.",
+   "system_implications": [
+    "Self-harm disclosures will occur at SMP/MTs and sometimes earlier: the module needs a risk flag with an immediate safety protocol (who to inform, same-day contact with parents unless that puts the child at risk, referral to puskesmas or psychologist).",
+    "Because few students disclose, offer a private self-referral channel ('aku ingin bicara') visible only to the BK teacher.",
+    "Never show self-harm notes outside the BK teacher, principal and referral staff; log every view of such a note.",
+    "Include optional digital wellbeing topics (screen time, problematic social media use) in classical guidance plans for grades 7-9."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PN-10",
+   "title": "Inovasi Media Layanan Bimbingan dan Konseling Berbasis Digital melalui Instagram dan WhatsApp di MTsN 6 Sumedang",
+   "year": 2025,
+   "levels": [
+    "MTs"
+   ],
+   "authors": "Oktaviani, E. C.",
+   "venue": "Jurnal Bimbingan Penyuluhan Islam (JBPI), Vol. 07, No. 02, Juli-Desember 2025, pp. 163ff, UIN Jurai Siwo Lampung",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.32332/ccjmkb97",
+   "sources": [
+    {
+     "url": "https://e-journal.metrouniv.ac.id/JBPI/article/download/11160/4901/45853",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-12-30",
+     "sha256": "62d2de8c06898585fde97e296001a77e9343660dac999c0468e79322a9b2db5f"
+    }
+   ],
+   "method": "Participatory Action Research: Islamic counselling content on Instagram (with Qur'an verses) and WhatsApp text counselling with Islamic greetings; observation, digital literacy questionnaire pre/post, document analysis of chat archives, FGD.",
+   "sample": {
+    "n": 128,
+    "level": "MTs grades VII-IX, purposive (involved in BK, with device access)",
+    "region": "MTsN 6 Sumedang, Jawa Barat"
+   },
+   "summary": "A madrasah BK teacher ran Islamic guidance content on Instagram and text counselling on WhatsApp for 128 students. Digital literacy scores rose 21.4%, Instagram story engagement averaged 61%, 78% of students said they felt safer and more comfortable telling problems by WhatsApp text, and 44% helped make content. Counselling cases rose from 5 to 18 in three months, which the author reads as growing trust. Problems brought were academic anxiety, family relations and confusion about the future. The article does not discuss consent, confidentiality or data protection of chat archives.",
+   "key_points": [
+    "Digital literacy score +21.4% after intervention.",
+    "78% felt safer and more comfortable via WhatsApp counselling.",
+    "Counselling cases: 5 to 18 in three months.",
+    "Chat archives were used as research documents; no privacy safeguards described.",
+    {
+     "quote": "Assalamu'alaikum, ananda...",
+     "note": "greeting style used in WhatsApp counselling, p. 167"
+    }
+   ],
+   "findings": "Text-based counselling raised help-seeking in an MTs; Islamic framing was welcomed; privacy practice was not addressed.",
+   "limitations": "No control group; self-designed measures; percentages without denominators for some indicators; one madrasah; ethics and consent not reported.",
+   "system_implications": [
+    "Offer an in-app text counselling channel (asynchronous chat) so schools do not need personal WhatsApp numbers; students clearly prefer text for first contact.",
+    "Chat messages are counselling records: store them in the school system with role-limited access, retention rules and no export to personal phones.",
+    "Show office hours and expected response time, and an emergency notice pointing to 119 ext 8 / SAPA 129 outside those hours.",
+    "Let madrasah enable Islamic counselling content (greetings, verse-based materials) as an optional content pack, not as a default for all schools.",
+    "Count new self-referrals per month as a service indicator (trust/access), separate from problem prevalence."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-11",
+   "title": "Artificial Intelligence dalam Bimbingan dan Konseling: Tinjauan Sistematis tentang Peluang, Efektivitas, dan Isu Etis",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "authors": "Widyarto, W. G., Apriatama, D., Widyastuti, D. A., Prasetiawan, H., Hadi, D., & Pohan, R. A.",
+   "venue": "Jurnal Bimbingan dan Konseling Pandohop, Volume 6, Nomor 1, 2026, pp. 163ff, Universitas Palangka Raya",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://e-journal.upr.ac.id/index.php/pdhp/article/download/25222/8350",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2026-04-19",
+     "sha256": "f929c53f2b35f9619e2339d244703535cdc4ec4c5ba3f895510b2f518f8ca89c"
+    }
+   ],
+   "method": "Systematic literature review following PRISMA 2020; articles 2021-2025; 87 records identified, 19 included; narrative thematic synthesis.",
+   "sample": {
+    "n": "19 articles",
+    "level": "mixed (school and higher education)",
+    "region": "Indonesia and international"
+   },
+   "summary": "The review screened 87 records and kept 19 on AI and digital services in guidance and counselling. Three themes emerged: AI widens access, personalisation and efficiency; cybercounselling, chatbots and hybrid AI-human models can reduce some psychological problems; and ethical issues dominate, namely data privacy, algorithmic bias, information security and counsellors' readiness. The authors conclude that AI should support humanistic counselling and must not replace human counsellors. Most included evidence is from university settings, not SD/SMP.",
+   "key_points": [
+    "PRISMA 2020; 87 identified, 14 duplicates removed, 19 included.",
+    "Ethical themes: privasi data, bias algoritmik, keamanan informasi, kesiapan profesional konselor.",
+    {
+     "quote": "AI paling tepat diposisikan sebagai mitra strategis yang mendukung layanan konseling humanistik, bukan sebagai pengganti penuh bagi konselor manusia",
+     "note": "abstract, p. 163"
+    }
+   ],
+   "findings": "Digital and AI tools can help access and some outcomes, but privacy, security, bias and counsellor readiness are the main concerns; human counsellors stay central.",
+   "limitations": "Few included studies; little evidence from SD/SMP children; mixed designs; narrative synthesis.",
+   "system_implications": [
+    "Any AI feature in the counselling module must assist the BK teacher (drafting, summarising, suggesting topics) and never answer students directly about personal problems without a human in the loop.",
+    "Never send identifiable student counselling data to an external AI provider; mask names and identifiers if any AI summarisation is used, and let the school switch AI off.",
+    "Document what an AI feature does and does not do in the guide pages, and keep an audit log of AI-assisted outputs added to a case.",
+    "Children under 18 need parental consent for direct digital counselling features; treat age as a gating field."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-12",
+   "title": "Empowering career exploration: Designing a vocational interest instrument for junior high school students",
+   "year": 2025,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Artosandi, Y. S. R., Prijowuntato, S. W., & Abdul Kadir, N. B.",
+   "venue": "Jurnal Penelitian dan Evaluasi Pendidikan (JPEP), Volume 29, No. 2, December 2025, pp. 154-166, Universitas Negeri Yogyakarta",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.21831/pep.v29i2.84561",
+   "sources": [
+    {
+     "url": "https://journal.uny.ac.id/index.php/jpep/article/download/84561/24532",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-12",
+     "sha256": "0dfcfc8cf687eb05be3ad4b0f275068d8f4d3907ad0668e4183890bfaa0cc37f",
+     "pages_read": "154-166"
+    }
+   ],
+   "method": "Research and development: expert judgement (5 experts), pilot, CFA (LISREL 8.80) and multidimensional scaling of a RIASEC-based scale.",
+   "sample": {
+    "n": 906,
+    "level": "senior high school respondents (despite the title)",
+    "region": "Surakarta, Boyolali, Pacitan, Purwokerto (Jawa Tengah/Jawa Timur)"
+   },
+   "summary": "The authors built a 24-item Vocational Interest Scale covering Holland's six RIASEC types to help students choose a school after SMP. CFA showed loadings 0.61-0.89, construct reliability 0.80 and RMSEA 0.039. The paper argues junior high students lack tools for choosing SMA or SMK and that BK teachers lack time and instruments. However, the validation sample was 906 respondents in several senior high schools, so validity for SMP students is not shown. Data were stored anonymously with a right to withdraw.",
+   "key_points": [
+    "24 items, 6 RIASEC domains (4 per domain).",
+    "Factor loadings 0.61-0.89; construct reliability 0.80; RMSEA 0.039.",
+    "Validation sample: 906 respondents in senior high schools in Surakarta, Boyolali, Pacitan and Purwokerto.",
+    "Authors call for cultural adaptation and long-term predictive validity checks."
+   ],
+   "findings": "A short RIASEC scale with good fit exists, but it was validated on SMA students; SMP use still needs evidence.",
+   "limitations": "Title-sample mismatch (SMP vs SMA respondents); no predictive validity; licence of items not stated.",
+   "system_implications": [
+    "Store career-interest results as a RIASEC profile (six scores plus top-two code) with the instrument name, version and date, so different instruments can be compared later.",
+    "Do not bundle a third-party RIASEC instrument without checking its licence; let schools record results from an instrument they are entitled to use.",
+    "Show the profile to the student and parent in plain language as a starting point for exploration, not a decision about SMA/SMK.",
+    "Link grade 9 career guidance records to the further-school choice (SMA, SMK, MA, MAK) so the BK teacher can follow up after SPMB."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PN-13",
+   "title": "Guru Wali dalam Perspektif Bimbingan Konseling di Sekolah (Peran guru wali sebagai beban tambahan bagi guru umum di sekolah)",
+   "year": 2025,
+   "levels": [
+    "SMP",
+    "MTs",
+    "semua"
+   ],
+   "authors": "Saputra, T. A., & Zuriah",
+   "venue": "Counselle: Journal of Islamic Guidance and Counseling, Vol. 5 No. 2 (2025), pp. 105-114, IAIN Syaikh Abdurrahman Siddik Bangka Belitung",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.32923/4aq8j294",
+   "sources": [
+    {
+     "url": "https://rumahjurnal.iainsasbabel.ac.id/counselle/article/download/6002/2323/19499",
+     "kind": "journal",
+     "read": "full",
+     "date_published": "2025-11-22",
+     "sha256": "13d6750dbdba35c65d94d1b7bc4c86d094ad4dd4f31e36da59c2c85bf0b3adcf",
+     "pages_read": "105-114"
+    }
+   ],
+   "method": "Library research, descriptive qualitative, analysing literature and regulations including Permendikdasmen 11/2025 (Pemenuhan Beban Kerja Guru) and Permendiknas 27/2008.",
+   "sample": {
+    "n": "documents",
+    "level": "all school levels",
+    "region": "Indonesia"
+   },
+   "summary": "The article analyses the guru wali role created by Permendikdasmen 11/2025 from a BK perspective. A guru wali is a subject teacher assigned to accompany a group of students academically and in character, counted as 2 face-to-face hours per week for at least one school year, and distinct from the wali kelas who handles class administration. The regulation requires the guru wali to collaborate with the BK teacher and wali kelas (the authors cite Pasal 9 ayat 5 and Pasal 14). The authors argue that guidance can be done by any teacher but counselling is a professional service only for qualified BK teachers (S-1 BK); the guru wali detects early, monitors and refers, and must not do therapeutic counselling.",
+   "key_points": [
+    "Guru wali workload: equivalent to 2 JP tatap muka per week, minimum one school year (Lampiran I as cited).",
+    "Permendikdasmen 11/2025 replaces Permendikbud 15/2018 and Permendikbudristek 25/2024 (as stated by the authors).",
+    {
+     "quote": "guru wali berperan sebagai mitra kolaboratif guru BK, bukan sebagai pelaksana konseling",
+     "note": "abstract, p. 106"
+    },
+    {
+     "quote": "bimbingan dapat dilakukan oleh guru siapa pun, tetapi konseling hanya boleh dilaksanakan oleh guru BK",
+     "note": "conclusion, p. 114"
+    },
+    "Article numbers are as cited by the authors and need checking against the regulation text."
+   ],
+   "findings": "Guru wali is a guidance and monitoring partner of the BK teacher, not a counsellor; roles need clearer boundaries to avoid overlap and overload.",
+   "limitations": "Conceptual desk study; no field data; regulation articles quoted second-hand and not verified here.",
+   "system_implications": [
+    "Create a separate 'guru wali' role: sees its assigned students, writes mentoring notes (akademik, keterampilan, karakter) and refers to BK; cannot open or read confidential counselling sessions.",
+    "Referral from guru wali to guru BK should be a one-tap action with reason category, and the guru wali sees only the status (diterima, ditangani, selesai), not counselling content.",
+    "Keep guru wali, wali kelas and guru BK as distinct assignments per school year, since one teacher can hold more than one role.",
+    "Record guru wali mentoring activities as evidence for the 2-JP workload equivalence, exportable for the teacher's own reporting."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-14",
+   "title": "Dynamics Of Implementation Of The 7 Great Guidance And Counseling Program (7 Jbh) In 2025: A Qualitative Study Of The Ministry Of Education And Elementary School Policy",
+   "year": 2026,
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "authors": "Elevry, P. A., Ruyadi, Y., Nurdin, E. S., Dahliyana, A., Ganeswara, G. M., & Hakam, K. A.",
+   "venue": "International Journal of Educational Vocational and Social Science (IJEVSS), Volume 05 Issue 03, 2026, pp. 7183ff",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://e-journal.citakonsultindo.or.id/index.php/IJEVSS/article/download/5929/4523/",
+     "kind": "journal",
+     "read": "full",
+     "sha256": "36b3c4b5b9d1c0176bef048f65a5cfbebc1996e68eb3f5c3b563acff8351b1eb"
+    }
+   ],
+   "method": "Qualitative case study: in-depth semi-structured interviews with policymakers, trainers (widyaiswara) and BK teachers, participant observation of online and offline training, document review (juknis, modules, LMS assignments); 15 participants to saturation; Edwards III implementation model.",
+   "sample": {
+    "n": 15,
+    "level": "BK teachers, trainers, policymakers in the 7 Jurus BK Hebat training (levels not separated)",
+    "region": "not stated"
+   },
+   "summary": "The study looks at how the 2025 '7 Jurus BK Hebat' BK teacher training was carried out. Many participants treated it as administrative compliance: finishing LMS tasks to get 'green' ticks and certificates, with copy-pasted assignments. Online sessions slid back to one-way lectures because participants stayed passive. Heavy platforms and weak connectivity in remote areas wasted time on log-in and upload problems. After training, principals often did not give room for new practice and gave BK teachers Dapodik or duty tasks instead. The authors call for post-training mentoring rather than event-based training.",
+   "key_points": [
+    "15 participants; interviews, observation, document review.",
+    {
+     "quote": "the most important thing is that all assignments in the LMS are 'green' and certificates are issued",
+     "note": "BK teacher, 15 years of service, p. 7189 (English translation in the article)"
+    },
+    {
+     "quote": "Right now, let's help manage the Dapodik data.",
+     "note": "principal's reply reported by a junior BK teacher, p. 7191"
+    },
+    "Cites PSKP-MAARIF Institute (2025) initial implementation study: OJL support, mentor roles and hybrid monitoring decide success."
+   ],
+   "findings": "Training produced 'pseudo-competence' when measured by LMS completion; transfer to practice depends on principal support, light technology and ongoing mentoring.",
+   "limitations": "Small purposive sample; region and school levels not reported; title mentions elementary school policy but data are not level-specific; English translation of quotes.",
+   "system_implications": [
+    "Keep BK tools light: low data use, simple log-in, works on low-end phones and weak connections; heavy platforms were a stated barrier.",
+    "Avoid adding pure compliance paperwork: every form in the module should feed a service decision or a report the school already needs.",
+    "Give the principal a simple view of BK activity (sessions held, classical guidance delivered, referrals) so BK time is visible and protected from unrelated admin work.",
+    "Support reflective practice records (what was tried, student response, next step) that a mentor can comment on, matching an OJL mentoring model."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-15",
+   "title": "ARKA in Phase OJL 7 Great BK Moves: A Portrait of the Initial Shift of BK Services from Reactive to Participatory",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Elevri, P. A., Ruyadi, Y., Nurdin, E. S., Dahliyana, A., Nurihsan, J., & Suryadi, A.",
+   "venue": "Sosioedukasi: Jurnal Ilmiah Ilmu Pendidikan dan Sosial, Volume 15 No. 2, June 2026, pp. 2240ff, Universitas PGRI Banyuwangi",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://ejournal.unibabwi.ac.id/index.php/sosioedukasi/article/download/8447/5184",
+     "kind": "journal",
+     "read": "partial",
+     "date_published": "2026-06-30",
+     "sha256": "bdfba8f7647cf51314182b0890af0d5a312dc6d1cf64d422ea840eeef7a59985",
+     "pages_read": "2240-2242 and method section"
+    }
+   ],
+   "method": "Qualitative secondary document analysis of the published PSKP report on the initial implementation of 7 Jurus BK Hebat and Guru Wali (OJL phase); no raw interviews or FGD transcripts used.",
+   "sample": {
+    "n": "1 report (PSKP study at 5 sites)",
+    "level": "PSKP data from SMP, SMA, SMK",
+    "region": "Mataram, Pekanbaru, Banjarmasin, Manado, Kabupaten Bandung (sites of the PSKP study)"
+   },
+   "summary": "The article reads the PSKP report on the on-the-job learning (OJL) phase of 7 Jurus BK Hebat through the ARKA flow (Aktivitas, Refleksi, Konseptualisasi, Aplikasi). It finds early signs of more interactive, needs-based, reflective and applied BK sessions, but the change is preliminary and uneven. Obstacles reported in the PSKP data include no official classical BK sessions in some schools, OJL depending on 'jam kosong', regional facilitators (Fasda) covering too many students, short service time, infrastructure, uneven monitoring and weak legitimacy of Fasda toward other teachers. The PSKP report itself was not found online.",
+   "key_points": [
+    "ARKA = Activities, Reflection, Conceptualization, Application (Kolb-based).",
+    "PSKP study sites: Mataram, Pekanbaru, Banjarmasin, Manado, Kabupaten Bandung; interviews and observation in SMP, SMA, SMK.",
+    "Barriers: no official classical hours in some schools, OJL in empty hours, limited Fasda capacity, monitoring uneven.",
+    "Seven jurus (from programme materials): Kenali Potensi, Kelola Emosi, Tumbuhkan Resiliensi, Jaga Konsistensi, Jalin Koneksi, Bangun Kolaborasi, Menata Situasi (from search results, not this PDF)."
+   ],
+   "findings": "ARKA can make BK sessions participatory, but early OJL practice is uneven and limited by time, staff and monitoring.",
+   "limitations": "Secondary analysis of a single report not publicly located; partial reading of a long article; no student outcome data.",
+   "system_implications": [
+    "Offer a session plan template with the four ARKA steps and a short reflection field after each classical or group session.",
+    "Let BK teachers tag sessions with the 7 Jurus BK Hebat theme to report programme coverage per class.",
+    "Record whether a class has scheduled BK hours or only uses empty periods, so the principal sees the time gap.",
+    "Allow a facilitator/mentor role across schools (Fasda) with read access to anonymised session plans and reflections only."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-16",
+   "title": "Mindset Transformation in School Counseling Services After the Training Program 7 Jurus BK Hebat: A Mixed Method Study",
+   "year": 2026,
+   "levels": [
+    "semua"
+   ],
+   "authors": "Mulawarman, M., Aryani, F., Nurfitri, A. D., Hilman, N. S. N., Nadhita, G., Nugraini, E. D., Prabawa, A. F., & Antika, E. R.",
+   "venue": "Jurnal Kajian Bimbingan dan Konseling (JKBK), Universitas Negeri Malang, Vol. 11, No. 1, 2026, pp. 1-16",
+   "sinta_or_index": "not shown on the landing page",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://citeus.um.ac.id/jkbk/vol11/iss1/1/",
+     "kind": "journal",
+     "read": "partial",
+     "pages_read": "landing page and abstract only; PDF returned HTTP 403"
+    }
+   ],
+   "method": "Convergent mixed methods: mindset transformation scale (alpha .939) and open-ended questionnaire; descriptive and thematic analysis; convenience sampling.",
+   "sample": {
+    "n": 411,
+    "level": "BK teachers after 7 Jurus BK Hebat training (levels not shown in abstract)",
+    "region": "not shown in abstract"
+   },
+   "summary": "A mixed-methods study of 411 BK teachers after the 7 Jurus BK Hebat training, measuring mindset change with a scale (alpha .939) and open questions on what helped or hindered change. The abstract frames the training as moving BK from remedial work to development and prevention, requiring reflective and adaptive counsellors. The full text could not be opened, so results are not reported here. It is the largest-sample study of the programme found.",
+   "key_points": [
+    "n = 411 BK teachers; scale alpha = .939.",
+    {
+     "quote": "School counseling services have shifted from a remedial approach to one of development and prevention.",
+     "note": "abstract"
+    },
+    "Full text blocked (HTTP 403) from this container."
+   ],
+   "findings": "Not read; abstract only.",
+   "limitations": "Only the abstract was read; convenience sample.",
+   "system_implications": [
+    "Re-read this study when access works before using its results in module design.",
+    "Design the module around preventive and developmental services (classical guidance, group activities) as first-class records, not only case handling."
+   ],
+   "confidence": "low"
+  },
+  {
+   "id": "PN-17",
+   "title": "Sosiologi Ruang Konseling Religius di SMP Islam: Studi Kolaborasi Guru BK, Guru PAI, dan Orang Tua dalam Pendampingan Remaja MTS NU 1 Purwokerto",
+   "year": 2026,
+   "levels": [
+    "MTs"
+   ],
+   "authors": "Hanif, M., & Ariibah, G. S.",
+   "venue": "Ikhlas: Jurnal Ilmiah Pendidikan Islam, Volume 3 Nomor 3, 2026 (header shows both Juli and April 2026), pp. 10-21",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.61132/ikhlas.v3i3.2142",
+   "sources": [
+    {
+     "url": "https://ejournal.aripafi.or.id/index.php/Ikhlas/article/download/2142/1624/11909",
+     "kind": "journal",
+     "read": "full",
+     "sha256": "19e2f165ac2d80f30e9a1d2d6d047d19ee1762a80e1bfe805648b4d26343c26b",
+     "pages_read": "10-21"
+    }
+   ],
+   "method": "Qualitative collaborative case study: observation, semi-structured interviews with BK teacher, PAI teacher, students and parents; documentation of per-student counselling records and development programmes; triangulation and limited member checking.",
+   "sample": {
+    "n": "not stated (purposive informants)",
+    "level": "MTs",
+    "region": "MTs NU 1 Purwokerto, Banyumas, Jawa Tengah"
+   },
+   "summary": "The study describes how an MTs handles student problems (low confidence, learning difficulty, peer problems, emotional problems) through a mix of psychological counselling by the BK teacher and religious advice and worship habits from the PAI teacher. Parents are involved when change at home is needed, through face-to-face meetings, phone calls or short messages. Per-student counselling records and development programmes document the joint work and allow follow-up. The link weakens when communication is infrequent or parents do not understand the counsellor's role.",
+   "key_points": [
+    "Three actors: guru BK (psychological), guru PAI (religious), orang tua (home reinforcement).",
+    "Parent contact channels: pertemuan langsung, telepon, pesan singkat.",
+    "Per-student counselling records (catatan konseling per siswa) used to monitor progress.",
+    "School programmes: salat berjamaah, salat dhuha, asmaulhusna as part of pembinaan."
+   ],
+   "findings": "In a madrasah, case handling works as a BK-PAI-parent collaboration documented in per-student records; communication frequency and parents' understanding decide success.",
+   "limitations": "Number of informants not stated; one madrasah; descriptive; inconsistent issue month in headers.",
+   "system_implications": [
+    "Allow a case to have collaborators with limited roles (e.g. guru PAI in madrasah) who can add supporting notes but not read confidential counselling notes unless the BK teacher shares a specific note.",
+    "Record parent contacts per case (channel, date, agreed actions at home, next check) and show overdue follow-ups.",
+    "Provide a plain-language parent explainer of what the BK teacher does, because parents' misunderstanding weakens cooperation.",
+    "Keep per-student progress notes in a timeline so pendampingan can be monitored over months."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-18",
+   "title": "Evaluasi Pelaksanaan Program Bimbingan Kelompok Model CIPP pada Siswa ABK di SMPN 11 Surabaya dan SMPN 27 Surabaya",
+   "year": 2026,
+   "levels": [
+    "SMP"
+   ],
+   "authors": "Muzacky, M., Pratiwi, T. I., Winingsih, E., & Ilhamuddin, M. F.",
+   "venue": "Jurnal BK Unesa (Universitas Negeri Surabaya), pp. 155ff; volume and year not printed in the PDF (references up to 2025)",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": null,
+   "sources": [
+    {
+     "url": "https://ejournal.unesa.ac.id/index.php/jurnal-bk-unesa/article/download/75335/53559",
+     "kind": "journal",
+     "read": "full",
+     "sha256": "c9aa739578f8bfbd9d81d32454b72a46f2ce780aa576c501bbfff433591dfdca"
+    }
+   ],
+   "method": "Qualitative descriptive-comparative programme evaluation with the CIPP model; interviews, participant observation and documentation with BK teachers, principals and ABK students.",
+   "sample": {
+    "n": "2 schools (BK teachers, principals, ABK students; counts not stated)",
+    "level": "SMP negeri inklusif",
+    "region": "Surabaya, Jawa Timur"
+   },
+   "summary": "The study evaluates group guidance for students with special needs in two inclusive state SMPs in Surabaya, where the city policy has increased ABK enrolment. Both schools run group guidance that fits real ABK needs (social and emotional skills, adaptive behaviour) and have basic resources and principal support. Process was structured but flexible, and students took part reasonably well with positive effects on social skills and confidence. Differences between the schools were in planning, delivery and especially documentation, and in BK teachers' experience with ABK.",
+   "key_points": [
+    "CIPP: Context (need), Input (BK teachers, facilities, support), Process (delivery), Product (impact).",
+    "Main gap between schools: planning, implementation and documentation of the programme.",
+    "Difference in BK teachers' experience handling ABK affects input quality."
+   ],
+   "findings": "Group guidance for ABK in inclusive SMPs runs but is unevenly planned and documented; experience of BK teachers matters.",
+   "limitations": "Two schools; qualitative; outcome claims not measured; year/volume missing in PDF.",
+   "system_implications": [
+    "Allow group guidance sessions with mixed groups including ABK, with fields for adaptations used (visual aids, shorter sessions, GPK present).",
+    "Link a student's special-needs profile (from the inclusion team or GPK) to BK planning as a need flag, visible only to staff who need it.",
+    "Provide a simple group guidance programme record (plan, sessions, attendance, evaluation) so documentation gaps can be closed and CIPP-style evaluation done.",
+    "Let the school add the GPK (guru pendamping khusus) as a collaborator on ABK cases."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PN-19",
+   "title": "Gambaran Tingkat Keterampilan Sosial Siswa dalam Mewujudkan Inklusi Sosial dan Peran Guru BK di Sekolah Dasar",
+   "year": 2026,
+   "levels": [
+    "SD"
+   ],
+   "authors": "Rosita, T., & Wijaya, R. M. P.",
+   "venue": "FOKUS (Kajian Bimbingan & Konseling dalam Pendidikan), Vol. 9, No. 1, Maret 2026, pp. 288ff, IKIP Siliwangi",
+   "sinta_or_index": "not shown in the PDF",
+   "doi": "10.22460/fokus.v9i2.29890 (as printed; volume/issue in DOI differs from header)",
+   "sources": [
+    {
+     "url": "https://journal.ikipsiliwangi.ac.id/fokus/article/download/29890/8246",
+     "kind": "journal",
+     "read": "partial",
+     "sha256": "9e51a2889a1e37444a2ecd916640fe15ddeb5ebf4d1e8da9235605f9237dc2c7",
+     "pages_read": "288-290"
+    }
+   ],
+   "method": "Quantitative survey with a social skills questionnaire, purposive sampling of peers who have a classmate with a disability.",
+   "sample": {
+    "n": 137,
+    "level": "SD grades 4 and 5",
+    "region": "SD Negeri 08 Lubang Buaya, Jakarta Timur"
+   },
+   "summary": "A survey of 137 grade 4-5 pupils who share a class with a pupil with special needs. 70.1% had moderate social skills, 19% high and 10.9% low. The authors conclude that empathy, interaction and acceptance of difference have started but are not yet strong, and that BK should run individual and group programmes to build empathy, cooperation and acceptance. The article cites 44,477 inclusive schools nationally (2023) and 83 inclusive SDs in DKI Jakarta (2025).",
+   "key_points": [
+    "n = 137 grade 4-5 pupils; moderate 96 (70.1%), high 26 (19%), low 16 (10.9%).",
+    "44,477 inclusive schools in Indonesia in 2023 (Dapodik, as cited); 83 inclusive SDs in DKI Jakarta in 2025.",
+    "SD BK role discussed although most SDs have no BK teacher."
+   ],
+   "findings": "Peers of pupils with special needs in an inclusive SD mostly have moderate social skills; BK-led social skills work is recommended.",
+   "limitations": "One school; descriptive only; instrument details read only partly; percentages do not sum to 100 exactly.",
+   "system_implications": [
+    "In inclusive SD/SMP, support class-level social climate activities (empathy, acceptance) as classical guidance records, not only individual ABK cases.",
+    "Allow an optional peer-acceptance or social-skills screening for a class, reported as class distribution (rendah/sedang/tinggi) without labelling individual pupils publicly.",
+    "Where SD has no BK teacher, these activities are done by the class teacher; templates must be usable by non-specialists."
+   ],
+   "confidence": "medium"
+  }
+ ],
+ "not_found": [
+  {
+   "query_or_url": "OECD PISA 2025 Indonesia country note and 'Student school life and beyond' chapter (oecd.org, read.oecd-ilibrary.org)",
+   "date": "2026-11-29",
+   "result": "HTTP 403 to curl and WebFetch; used secondary reports"
+  },
+  {
+   "query_or_url": "PSKP report on initial implementation of 7 Jurus BK Hebat and Guru Wali (OJL phase), PSKP with MAARIF Institute 2025",
+   "date": "2026-11-29",
+   "result": "cited by two articles, no public copy found by web search"
+  },
+  {
+   "query_or_url": "pskp.kemendikdasmen.go.id kajian kesehatan mental peserta didik 2025 policy brief",
+   "date": "2026-11-29",
+   "result": "no PSKP document returned by search"
+  },
+  {
+   "query_or_url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info Singkat-XVII-22-II-P3DI-November-2025-2416.pdf (DPR note on bullying, PPKSP and TPPK)",
+   "date": "2026-11-29",
+   "result": "HTTP 403 to curl and WebFetch"
+  },
+  {
+   "query_or_url": "https://citeus.um.ac.id/cgi/viewcontent.cgi?article=1480&context=jkbk (JKBK 7 Jurus BK Hebat mixed-methods PDF)",
+   "date": "2026-11-29",
+   "result": "HTTP 403 (Cloudflare); abstract read on landing page"
+  },
+  {
+   "query_or_url": "https://jurnaldikbud.kemdikbud.go.id/index.php/jpnk/article/download/4556/646/9956 (Roots implementation in DKI Jakarta, 2024)",
+   "date": "2026-11-29",
+   "result": "host not reachable from this container (DNS not allowed)"
+  },
+  {
+   "query_or_url": "https://archive.lstmed.ac.uk/25463/1/PIIS1054139X24003768.pdf (Pham et al. 2024, J Adolesc Health)",
+   "date": "2026-11-29",
+   "result": "HTTP 404; abstract read at scholar.ui.ac.id; study is ages 16-18 (SMA), so not included as an item"
+  },
+  {
+   "query_or_url": "U-Report UNICEF Indonesia bullying poll 2024-2025",
+   "date": "2026-11-29",
+   "result": "no 2024-2025 poll result found; only older fact sheet (45% online bullying, ages 14-24)"
+  },
+  {
+   "query_or_url": "alih tangan kasus / rujukan guru BK SMP ke psikolog puskesmas penelitian 2024-2025",
+   "date": "2026-11-29",
+   "result": "no 2024-2026 empirical study found; older home-visit studies (2013-2016) only"
+  },
+  {
+   "query_or_url": "ABKIN position paper 2025-2026 on 7 Jurus BK Hebat or guru wali",
+   "date": "2026-11-29",
+   "result": "not searched in depth; nothing surfaced in related searches"
+  },
+  {
+   "query_or_url": "career awareness (kesadaran karier) SD studies 2024-2026",
+   "date": "2026-11-29",
+   "result": "not found in searches run"
+  },
+  {
+   "query_or_url": "https://jurnal.unipasby.ac.id/jurnal_buana_pendidikan/article/view/12028 (web-based RIASEC, 47 grade 9 students, SMPN 4 Kota Bengkulu, Buana Pendidikan 22(2) 2026, DOI 10.36456/bp.vol22.no2.a12028)",
+   "date": "2026-11-29",
+   "result": "found by search only; full text not opened"
+  },
+  {
+   "query_or_url": "https://journal2.um.ac.id/index.php/icsar/article/download/60341/14840 (Dewi 2025, BK for special-needs students in DKI Jakarta inclusive schools, DOI 10.17977/um005v9i22025p258-265)",
+   "date": "2026-11-29",
+   "result": "HTTP 403"
+  },
+  {
+   "query_or_url": "https://ojs.unpkediri.ac.id/index.php/efektor/article/download/22091/3984 (career guidance SMP to SMA/SMK, n 186)",
+   "date": "2026-11-29",
+   "result": "HTTP 468 block"
+  },
+  {
+   "query_or_url": "https://jppipa.unram.ac.id/index.php/jppipa/article/download/8643/5758/46645 (Pontianak junior high DASS-Y 2024, n 277)",
+   "date": "2026-11-29",
+   "result": "HTTP 403"
+  }
+ ],
+ "notes": [
+  "19 items; 18 opened as full text (PN-15 and PN-19 partly read), PN-16 abstract only, PN-06 secondary only.",
+  "Excluded after reading: Syahrul, 'Implementasi Layanan BK di SD: Studi Kasus pada SD Inpres Mallengkeri Bertingkat', JIKAP PGSD Vol 8 No 3 '2024' (https://ojs.unm.ac.id/JIKAP/article/download/90284/38019): the issue is labelled 2024 but fieldwork is stated as September-October 2026 and references are from 2026; metadata unreliable. Content: 2 homeroom teachers, persuasive and motivational approach, no BK teacher, recommends an information system.",
+  "Many Indonesian BK journal PDFs carry inconsistent dates (accepted before submitted, two months in headers, issue year before fieldwork). Recorded as printed; treat dates with care.",
+  "Quality of the evidence is mostly small qualitative single-school studies; the strongest quantitative sources are CKG screening data (PN-08), Kaligis et al. 2025 (PN-09), Salju et al. (PN-03) and JPPI monitoring (PN-05).",
+  "Theme coverage: 1 SD without BK (PN-01, PN-02, PN-19); 2 need assessment/data-driven (PN-03, PN-04); 3 bullying/violence (PN-05, PN-06, PN-07); 4 mental health (PN-08, PN-09); 5 digital/AI (PN-10, PN-11); 6 career (PN-12); 7 guru wali (PN-13); 8 7 Jurus BK Hebat (PN-14, PN-15, PN-16); 9 parents/collaboration (PN-17, partly PN-07, PN-08); 10 madrasah (PN-10, PN-17, PN-02); 11 inclusive (PN-18, PN-19).",
+  "Downloads are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-penelitian/ (one folder per item)."
+ ]
+}

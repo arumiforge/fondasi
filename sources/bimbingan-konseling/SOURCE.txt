@@ -1,0 +1,27 @@
+bimbingan-konseling — sources (read 2026-11-29 by a cloud session)
+
+Kept here (public government documents, small):
+- Permendikbud_111_2014_Bimbingan_dan_Konseling.pdf
+  SALINAN, mirror https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf
+  official copy peraturan.go.id/files/bn1544-2014.pdf (BN 2014 No 1544) reset the connection from the cloud.
+  sha256 5cea636ffc62f6787e8eed9235377e5894d71413fab49eaf9876f645fe21a5f4, 64594 bytes, 7 pages
+- Lampiran_Permendikbud_111_2014_Pedoman_BK.pdf
+  SALINAN, mirror https://akhmadsudrajat.wordpress.com/wp-content/uploads/2014/11/lampiran-permendikbud-no-111-tahun-2014-tentang-bimbingan-dan-konseling.pdf
+  sha256 9bb055ac316a9d8097842e4568381dce29603bfbc4fbf94ce37bec136933dae9, 467378 bytes, 38 pages
+- Permendikdasmen_11_2025_Pemenuhan_Beban_Kerja_Guru.pdf
+  SALINAN of the Biro Hukum, published by BGTK Aceh:
+  https://bgtkaceh.kemendikdasmen.go.id/wp-content/uploads/2025/07/Permendikdasmen_No_11_Tahun_2025_tentang_Pemenuhan_Beban_Kerja_Guru.pdf
+  sha256 616ad0175ed4e0ed3e457cebd953b0fc978178353e6cbcd65fa7a96a2cc3ae2a, 110124 bytes, 16 pages
+- Kepdirjen_GTKPG_17_B_HK.03.01_2025_Juknis_Bangkom_Layanan_BK.pdf
+  linked as "Kepdirjen BK" on https://gtkdikmendiksus.kemendikdasmen.go.id/bk/ (Google Drive file 1VYuh31cyL5EmdYrSv4Xu6P7NjQ0ETfgU,
+  Drive title "Kepdirjen GTKPG 17BHK.03.012025 tentang Juknis Bangkom Guru dalam Memberikan Layanan BK.pdf")
+  sha256 9bc74d20dfce79016efde1c842e2ef9492aa6384b8794db539002e629b0e636f, 840278 bytes, 43 pages
+
+Pinned only (2-20 MB each; the converter downloads them into CACHE_DIR):
+the "Materi" and "Materi Pendukung" downloads of https://gtkdikmendiksus.kemendikdasmen.go.id/bk/ — each download page of the
+site embeds a Google Drive file; ids, names and SHA-256 are in tools/converters/bimbingan-konseling.py (MODULES) and in
+data/bimbingan-konseling/dokumen.json. Not used: board game, poster, kartu capaian (Kartu Reward.pdf, images only).
+
+Research notes (regulasi.json, penelitian.json, praktik-baik.json, aplikasi.json, webinar.json, instrumen.json,
+fitur-sistem.json) were written in this session from the sources each item lists, with the read date in `read_on`.
+Online services: public pages only (no sign-up, no trial accounts).

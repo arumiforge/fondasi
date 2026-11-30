@@ -1,0 +1,2232 @@
+{
+ "read_on": "2026-11-29",
+ "agent": "aplikasi",
+ "items": [
+  {
+   "id": "PR-aduankonten-komdigi",
+   "title": "aduankonten.id — aduan konten negatif (Kementerian Komunikasi dan Digital)",
+   "operator": "Kementerian Komunikasi dan Digital (Komdigi)",
+   "url": "https://aduankonten.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://aduankonten.id/",
+     "kind": "official",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.kompas.tv/info-publik/628079/temukan-konten-berbahaya-di-internet-ini-cara-melaporkannya",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-11-05"
+    }
+   ],
+   "summary": "aduankonten.id is Komdigi's portal for reporting negative online content (pornography, gambling, hate speech, hoaxes, terrorism, online sexual violence). A report needs the link or screenshot of the content and the reason. Other published channels are the X account @aduankonten and Instagram @aduankonten.official; an email address is published but was obfuscated in the copy read. The portal blocked automated access (403). For child victims of online abuse, news coverage points to SAPA 129 and to the police cyber portal patrolisiber.id.",
+   "key_points": [
+    "Web aduankonten.id; X @aduankonten; Instagram @aduankonten.official",
+    "Report needs URL/screenshot and reason",
+    "Polri cyber portal: patrolisiber.id (blocked 403 to curl)",
+    "No WhatsApp channel confirmed"
+   ],
+   "channels": {
+    "web": "https://aduankonten.id",
+    "social": "@aduankonten (X), @aduankonten.official (Instagram)",
+    "related": "https://patrolisiber.id (Polri)"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Aduan konten negatif dengan tautan/tangkapan layar"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Not readable.",
+   "pages_read": [
+    "https://www.kompas.tv/info-publik/628079/temukan-konten-berbahaya-di-internet-ini-cara-melaporkannya"
+   ],
+   "system_implications": [
+    "For cyberbullying or intimate images of a student, guide guru BK to report the content URL to aduankonten.id and the platform, and the child case to SAPA 129; do not upload or store copies of sexual images of children in our system (record only that evidence exists and where it was reported).",
+    "Add 'perundungan daring' and 'konten seksual anak' as case categories that trigger the confidential mode and show these links."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-akupintar",
+   "title": "Aku Pintar — Asesmen Psikologi & Karakter Siswa (AkuPintar+: Tes Minat Bakat)",
+   "operator": "PT. Aku Pintar Indonesia",
+   "url": "https://akupintar.id",
+   "levels": [
+    "SD",
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://akupintar.id/",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://akupintar.id/program-sekolah/",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://akupintar.id/untuk-sekolah/",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://akupintar.id/kebijakan-privasi/",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2025-12-15"
+    },
+    {
+     "url": "https://akupintar.id/syarat-ketentuan/",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=id.akupintar.siswaplus&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-11-02"
+    }
+   ],
+   "summary": "Aku Pintar sells school packages of psychologist-signed assessments (interest, personality, learning style, multiple intelligences) for SD to SMA/SMK, plus tracking of the 7 Kebiasaan Anak Indonesia Hebat and 8 Dimensi Profil Lulusan, counselling sessions for students and parents, and an AI companion 'Aster'. Its school page states that schools and teachers receive aggregate class patterns while individual psychological reports are held by students and parents, and that the test maps potential but does not decide a student's track. Its terms (min. age 7) and privacy policy (version 2.0, effective 15 December 2025) apply PP 17/2025 (PP Tunas): verified parental consent for under-13s, parental consent for paid or sensitive features under 18, data minimisation and no behavioural ad profiling of children. Prices are given only on request; the student app had 10K+ installs and a 3.43 rating.",
+   "key_points": [
+    "Claims 100+ sekolah mitra, 2 juta+ siswa aktif",
+    "Packages: Asesmen Psikologi; Journey Pintar Cakap/Mahir/Unggul (+1–2 sesi konseling siswa dan orang tua, data agregat)",
+    "Process: visit ≤14 hari after Order Form; assessment ≤180 hari; softfile 3 hari kerja, hardfile 7 hari kerja",
+    "Minimum user age 7; under 13 linked to verified parent account (age-gate)",
+    "Free 'Tes Minat Bakat Gratis' entry point",
+    "Play AkuPintar+: 10 rb+ installs, rating 3.43, updated 2 Nov 2026; includes 'Aster AI 24/7' chat"
+   ],
+   "quotes": [
+    {
+     "quote": "Sekolah dan guru menerima data agregat — pola per kelas dan tren. Isi laporan psikologis individual dipegang siswa dan orang tua, sesuai etika profesi psikologi.",
+     "ref": "untuk-sekolah FAQ"
+    },
+    {
+     "quote": "Asesmen memetakan minat, bakat, dan potensi sebagai dasar pengambilan keputusan — bukan penentu akhir.",
+     "ref": "program-sekolah FAQ"
+    }
+   ],
+   "pricing": {
+    "as_published": "Per school on request ('Kami kirim rincian biaya dan cakupan'); free interest test for individuals",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Asesmen psikologi sesuai jenjang, dianalisis dan ditandatangani psikolog",
+    "Laporan individu (softfile & hardfile) untuk siswa dan orang tua",
+    "Data agregat per kelas untuk sekolah",
+    "Ringkasan untuk guru BK dan daftar siswa yang perlu didahulukan",
+    "Pemantauan 7 Kebiasaan Anak Indonesia Hebat, 8 Dimensi Profil Lulusan",
+    "Sesi konseling siswa dan orang tua",
+    "Aster AI",
+    "Eksplorasi sekolah, kampus, karier; tryout"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "PP Tunas-based child protections; 'Anak' = under 18 or unmarried; verified parental consent under 13; parents may review, delete, refuse further collection; encryption in transit and at rest; psychological records restricted per HIMPSI code and UU 23/2022.",
+   "pages_read": [
+    "https://akupintar.id/",
+    "https://akupintar.id/program-sekolah/",
+    "https://akupintar.id/untuk-sekolah/",
+    "https://akupintar.id/kebijakan-privasi/",
+    "https://akupintar.id/syarat-ketentuan/",
+    "https://play.google.com/store/apps/details?id=id.akupintar.siswaplus&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "Copy the data split: individual psychological reports belong to the student and parents; guru BK/school get class-level patterns plus a 'perlu didahulukan' list, not raw scores.",
+    "If our module imports external assessment results, import only the summary the parent agrees to share, with consent recorded.",
+    "Present interest results as 'bahan diskusi', never as an automatic track decision (SMA vs SMK).",
+    "Follow PP 17/2025 age-gate wording: under-13 accounts tied to a verified parent."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-alodokter-psikolog",
+   "title": "Alodokter — konsultasi psikolog",
+   "operator": "PT Alodokter Teknologi Solusi (Alodokter)",
+   "url": "https://www.alodokter.com",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.alodokter.com/syarat-dan-ketentuan",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-08-26"
+    }
+   ],
+   "summary": "Alodokter's terms (updated 26 August 2026) require users to be at least 21 or married and not under guardianship; under-21 unmarried users must have parent or legal-guardian permission. Patients under 17 may use a parent or guardian's identity card for in-person bookings. Users acting on behalf of a child are deemed to have the child's consent. The psychologist search page did not render without script.",
+   "key_points": [
+    "Minimal 21 tahun atau sudah menikah; under 21 with parent/guardian permission",
+    "Pasien di bawah 17 tahun may use parent's KTP/SIM/Passport for booking"
+   ],
+   "pricing": {
+    "as_published": "Not readable from static pages",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Konsultasi psikolog online dan booking tatap muka"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Terms only read; on-behalf use requires consent of the person concerned.",
+   "pages_read": [
+    "https://www.alodokter.com/syarat-dan-ketentuan",
+    "https://www.alodokter.com/cari-psikolog"
+   ],
+   "system_implications": [
+    "Same as Halodoc: parent-booked referral only for SD/SMP students."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-aman-kemenag",
+   "title": "AMAN (Aplikasi Manajemen Aduan Anti Kekerasan) — Kementerian Agama",
+   "operator": "Kementerian Agama RI",
+   "url": "https://aman.kemenag.go.id",
+   "levels": [
+    "MI",
+    "MTs",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://aman.kemenag.go.id/",
+     "kind": "official",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.suarasurabaya.net/kelanakota/2026/masyarakat-bisa-laporkan-dugaan-kekerasan-di-lingkungan-pendidikan-lewat-aplikasi-aman/?page=all",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-07-22"
+    }
+   ],
+   "summary": "Kemenag introduced AMAN under the Gerakan Nasional Ruang Aman Nyaman Anak (Gernas RANA, launched 12 July 2026) as the reporting channel for suspected violence in religious education settings (madrasah, pesantren). Students, santri, parents, teachers, staff and the public can report physical, sexual, psychological and digital violence at aman.kemenag.go.id. Kemenag's public-relations head said reports are handled prioritising the victim's safety and keeping the reporter's identity confidential. The site itself renders by script and its content could not be read.",
+   "key_points": [
+    "aman.kemenag.go.id",
+    "Gernas RANA launched 12 Juli 2026; AMAN described as live by 22 Juli 2026",
+    "Kekerasan fisik, seksual, psikis, berbasis digital",
+    "Pelapor: santri, siswa, orang tua, pendidik, tenaga kependidikan, masyarakat"
+   ],
+   "quotes": [
+    {
+     "quote": "menjaga kerahasiaan identitas pelapor",
+     "ref": "suarasurabaya.net 22 Jul 2026 (Kepala Biro Humas Kemenag)"
+    }
+   ],
+   "channels": {
+    "web": "https://aman.kemenag.go.id"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Aduan dugaan kekerasan di satuan pendidikan keagamaan",
+    "Kerahasiaan identitas pelapor"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Reporter confidentiality stated by the ministry; site terms not readable.",
+   "pages_read": [
+    "https://aman.kemenag.go.id/",
+    "https://www.suarasurabaya.net/kelanakota/2026/masyarakat-bisa-laporkan-dugaan-kekerasan-di-lingkungan-pendidikan-lewat-aplikasi-aman/?page=all"
+   ],
+   "system_implications": [
+    "For MI/MTs tenants, show AMAN (aman.kemenag.go.id) next to SAPA 129 on help pages; for SD/SMP show the Kemendikdasmen/TPPK route instead.",
+    "Store the school's ministry (Kemendikdasmen vs Kemenag) on the tenant so the right channels appear automatically."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-appso-bk",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Aplikasi BK (Bimbingan Konseling) Sekolah Digital — APPSO",
+   "operator": "PT. Pengembang Aplikasi Anak Negeri (APPSO)",
+   "url": "https://appso.id/fitur/bimbingan-konseling-bk",
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://appso.id/fitur/bimbingan-konseling-bk",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "APPSO's BK module is the most fully described commercial BK feature set found. It combines structured individual counselling notes, a configurable violation-point book with escalation thresholds, positive achievement notes, automatic referral from attendance and report-card data, classroom guidance sessions, sociometry with a relationship graph, conflict mediation records and a principal dashboard. It markets a three-mode sharing model per case (light notification, consultation, confidential) citing the ABKIN code of ethics and UU PDP, role-based access with audit log, and handover of BK history SMP to SMA with guardian consent. Pricing is flat per school per year.",
+   "key_points": [
+    "Nyala Growth Rp2.500.000/tahun: full BK incl. auto-referal, sosiometri, klasikal, mediasi — positioned for SD/MI/SMP/MTs",
+    "Merdeka Growth Rp5.000.000/tahun (+ website + PPDB); Merdeka Enterprise Rp6.000.000/tahun (+ karier UTBK, pesantren, multi-unit)",
+    "Auto-referral triggers: alpa 3 hari berturut; bolos >5 hari/bulan; nilai turun >15 poin; poin pelanggaran >50 = wajib konseling",
+    "Access: guru BK full; wali kelas read-only non-confidential for own class; kepala sekolah summary only; guru mapel points only",
+    "Vendor claims 500.000+ catatan BK and 85% fewer violations (marketing claims, unverified)",
+    "Bonus 3 bulan gratis for new schools"
+   ],
+   "quotes": [
+    {
+     "quote": "Konfidensial — catatan internal BK saja, wali murid tidak diberitahu (sesuai kode etik konseling untuk isu sensitif)",
+     "ref": "FAQ privacy"
+    },
+    {
+     "quote": "Kepala Sekolah : read-only summary, tidak detail kasus.",
+     "ref": "FAQ akses wali kelas"
+    }
+   ],
+   "pricing": {
+    "as_published": "Rp2.500.000 / Rp5.000.000 / Rp6.000.000 per sekolah per tahun; 'bukan per-siswa, bukan per-kasus'",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Catatan konseling individu (tujuan, isu, kesimpulan, rencana tindak lanjut, sikap siswa)",
+    "Poin pelanggaran digital dengan buku saku dan eskalasi ambang",
+    "Catatan prestasi & apresiasi positif",
+    "Auto-referal dari absensi dan rapor (early warning)",
+    "Konseling klasikal per kelas",
+    "Sosiometri kelas dengan graf relasi",
+    "Mediasi konflik (kronologi, kesepakatan, follow-up)",
+    "Lapor ke wali murid 3 mode (Notif Ringan / Konsultasi / Konfidensial)",
+    "Riwayat multi-tahun dan hand-off antarjenjang dengan persetujuan wali",
+    "Dashboard BK kepala sekolah",
+    "Audit log",
+    "Konseling karier SMA/SMK, modul akhlak santri (higher tiers)"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "FAQ: encryption at rest and in transit, role-based access, audit log, daily isolated backup, 'Konfidensial' mode for KDRT, mental health, sexual violence cases; claims compliance with UU PDP and ABKIN code. Transfer to another school by PDF summary 'sesuai persetujuan wali'. Linked privacy page (/kebijakan-privasi) returned HTTP 500 on 2026-11-29, so these are marketing statements only.",
+   "pages_read": [
+    "https://appso.id/fitur/bimbingan-konseling-bk"
+   ],
+   "system_implications": [
+    "Copy the per-record sensitivity level (e.g. ringan / konsultasi / konfidensial) that decides whether parents and wali kelas see a note; default sensitive categories (sexual violence, KDRT, self-harm) to confidential.",
+    "Copy the role matrix: guru BK full; wali kelas read-only, non-confidential, own class; kepala sekolah aggregates without case detail; subject teachers points only; log every read of a case.",
+    "Offer early-warning referral rules from attendance and grades, but make thresholds editable and show them as 'perlu perhatian', not as labels on the student.",
+    "Require explicit guardian consent before handing BK history to another unit or school; export as a minimal summary, not the full notes.",
+    "Avoid unverifiable outcome claims ('pelanggaran turun 85%') in our own marketing."
+   ],
+   "confidence": "medium",
+   "year": 2026
+  },
+  {
+   "id": "PR-bicarakan",
+   "title": "Bicarakan.id — konseling dengan psikolog",
+   "operator": "Bicarakan.id",
+   "url": "https://www.bicarakan.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.bicarakan.id",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://www.bicarakan.id/faq",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://www.bicarakan.id/privacy-policy",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://www.bicarakan.id/Syarat%20dan%20Ketentuan%20Pengguna%20Bicarakan.id.pdf",
+     "kind": "vendor",
+     "read": "full",
+     "sha256": "2cfd751ecf54c624d81041c48837d5e2903b52f64ddabff36805f47bd13229c8",
+     "pages_read": "1-8"
+    }
+   ],
+   "summary": "Bicarakan.id lists licensed psychologists with session prices (shown as Rp249.000, struck from Rp349.000) and offers online and face-to-face sessions, including with a child or family member. Its terms require users to be at least 17 or married or to have a guardian, and users under 17 must be accompanied by a guardian throughout. Parents may create accounts for their children. The terms advise against use in medical emergencies and tell users in danger to contact local emergency services. The privacy policy (largely a generic template mentioning CCPA/GDPR) says it does not knowingly collect data from children under 13.",
+   "key_points": [
+    "Session price on home page: Rp249.000 (coret Rp349.000) per listed psychologist",
+    "Extension: 95 ribu rupiah per 30 menit; cancellation fees Rp11.000–Rp98.000",
+    "Age: minimal 17 tahun atau menikah atau punya wali/pendamping; under 17 accompanied by guardian",
+    "Under 13: no knowing collection (privacy policy)",
+    "Face-to-face location 'Rumah Bicara Bintaro'"
+   ],
+   "quotes": [
+    {
+     "quote": "Untuk Anda yang dibawah 17 tahun, Anda diwajibkan untuk didampingi oleh wali/ pendamping untuk segala proses yang berlangsung.",
+     "ref": "S&K PDF p.3"
+    }
+   ],
+   "pricing": {
+    "as_published": "Rp249.000 per sesi (promo, normal Rp349.000); perpanjangan Rp95.000/30 menit",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pilih psikolog sendiri atau dicocokkan",
+    "Konseling online (chat/video) dan tatap muka",
+    "Konseling bersama pasangan/anak/orang tua",
+    "Akun atas nama anak oleh orang tua"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Template privacy policy (cookies, ad partners, CCPA/GDPR rights); under-13 no knowing collection; FAQ promises '100%' confidentiality by psychologists' code of ethics.",
+   "pages_read": [
+    "https://www.bicarakan.id",
+    "https://www.bicarakan.id/faq",
+    "https://www.bicarakan.id/privacy-policy",
+    "https://www.bicarakan.id/Syarat%20dan%20Ketentuan%20Pengguna%20Bicarakan.id.pdf"
+   ],
+   "system_implications": [
+    "When guru BK refers a student to a paid psychologist, the referral goes to parents (who book), not to the student alone; record only 'dirujuk ke psikolog' and date, not the provider's notes.",
+    "Age thresholds differ by provider (13, 17, 18, 21); keep a referral list with each provider's age rule."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-buataplikasi-bk",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Aplikasi Bimbingan Konseling Digital (buataplikasi.id)",
+   "operator": "buataplikasi.id (custom app developer)",
+   "url": "https://buataplikasi.id/aplikasi-bimbingan-konseling-digital/",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://buataplikasi.id/aplikasi-bimbingan-konseling-digital/",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2025-07-14"
+    }
+   ],
+   "summary": "A custom-development studio's product page (14 July 2025) describing a BK app it builds on request. Listed features are a dashboard, student data and counselling history with a 'perhatian khusus' flag, case records with evidence uploads, counselling scheduling with reminders, a confidential one-to-one chat between guru BK and student, and progress reports with charts. It offers integration with attendance and grades and multi-role access. No price or privacy terms for the product are given.",
+   "key_points": [
+    "Built to order; contact via WhatsApp",
+    "Chat rahasia 1:1 siswa–guru BK, 'terenkripsi'",
+    "Upload bukti (foto, surat, file) on case records"
+   ],
+   "pricing": {
+    "as_published": "Not published (custom quote)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Dashboard (jumlah kasus, jadwal hari ini, statistik)",
+    "Data siswa & riwayat konseling, tanda perhatian khusus",
+    "Catatan kasus (jenis masalah, deskripsi, solusi sementara, unggah bukti)",
+    "Jadwal konseling dengan pengingat",
+    "Chat rahasia 1:1 guru BK–siswa",
+    "Laporan & grafik perkembangan",
+    "Integrasi presensi dan nilai, multi-akses"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "Claims end-to-end style 'hanya bisa diakses dua pihak' for chat; no supporting terms. Site privacy policy is for the website only (not read).",
+   "pages_read": [
+    "https://buataplikasi.id/aplikasi-bimbingan-konseling-digital/"
+   ],
+   "system_implications": [
+    "A student-initiated 'minta bertemu guru BK' request is worth copying; full chat raises duty-of-care issues (messages at night, crisis disclosures) — if offered, show office hours and crisis numbers (SAPA 129, Healing119) in the chat.",
+    "Evidence uploads on case records must go to private storage with signed URLs and strict access."
+   ],
+   "confidence": "medium",
+   "year": 2026
+  },
+  {
+   "id": "PR-digicom-bk",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Sistem Administrasi Guru BK — Digicom Media Solution",
+   "operator": "Digicom Media Solution",
+   "url": "https://pojoksatu.id/edugov/digicom-media-solution-dorong-transformasi-digital-layanan-bk-di-sekolah-indonesia",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://pojoksatu.id/edugov/digicom-media-solution-dorong-transformasi-digital-layanan-bk-di-sekolah-indonesia",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-10-27"
+    }
+   ],
+   "summary": "A news article of 27 October 2025 reports the launch of a 'Sistem Administrasi Guru BK' by Digicom Media Solution. Described features are student point management (positive and negative behaviour), integrated BK services, a home-visit feature to record field observations from a mobile device, student case reports and real-time reporting visible to wali kelas and principal, and a mobile-friendly interface. No product site, pricing or privacy terms were found.",
+   "key_points": [
+    "Launch reported 27 Okt 2025",
+    "Home visit recorded from mobile",
+    "Case reports visible to wali kelas and kepala sekolah 'secara transparan'"
+   ],
+   "pricing": {
+    "as_published": "Not published",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Manajemen poin siswa (positif dan negatif)",
+    "Layanan BK terintegrasi",
+    "Kunjungan rumah dari perangkat mobile",
+    "Laporan kasus siswa",
+    "Pelaporan real-time untuk wali kelas dan kepala sekolah"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "No public privacy terms found. Article stresses transparency of case reports to wali kelas and principal, without mention of confidentiality.",
+   "pages_read": [
+    "https://pojoksatu.id/edugov/digicom-media-solution-dorong-transformasi-digital-layanan-bk-di-sekolah-indonesia"
+   ],
+   "system_implications": [
+    "Home-visit records need an offline-capable mobile form; but they hold family details, so store them under the strictest access level.",
+    "'Transparent' case reports to wali kelas and principal conflict with counselling confidentiality; share status and summaries, not case narratives."
+   ],
+   "confidence": "low",
+   "year": 2026
+  },
+  {
+   "id": "PR-github-bk-oss",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Open-source BK apps on GitHub (search 'bimbingan konseling')",
+   "operator": "Individual developers / students (public repositories)",
+   "url": "https://github.com/search?q=bimbingan+konseling&type=repositories",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://github.com/search?q=bimbingan+konseling&type=repositories",
+     "kind": "secondary",
+     "read": "partial"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/budimanfajarf/bklaravel/master/README.md",
+     "kind": "secondary",
+     "read": "full"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sayfudin13/AplikasiBimbinganKonseling/master/README.md",
+     "kind": "secondary",
+     "read": "full"
+    }
+   ],
+   "summary": "A GitHub repository search on 2026-11-29 returned about 30 repositories named for BK (SIBK, e-counseling, poinpelanggaran, layanan bimbingan konseling), nearly all student projects with 0–4 stars. The most-starred have only minimal READMEs: one is a default Laravel README, another publishes a default admin/admin login. Only a few declare a licence (MIT). None is a maintained product suitable to reuse; they confirm that the common data model is students, violations with points, counselling notes and reports.",
+   "key_points": [
+    "Top repos: 4 stars (prasetyodimas/bk, MIT; sayfudin13/AplikasiBimbinganKonseling), 3 stars (budimanfajarf/bklaravel)",
+    "Most repos unlicensed (no licence = cannot reuse)",
+    "README of one PHP/MySQL BK app publishes default credentials 'admin/admin'"
+   ],
+   "pricing": {
+    "as_published": "Free source; mostly no licence",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Typical: data siswa, pelanggaran & poin, catatan konseling, laporan, login admin/guru BK/siswa/orang tua"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "Not applicable; READMEs only. Default credentials in public READMEs show low security maturity.",
+   "pages_read": [
+    "https://github.com/search?q=bimbingan+konseling&type=repositories",
+    "https://raw.githubusercontent.com/budimanfajarf/bklaravel/master/README.md",
+    "https://raw.githubusercontent.com/sayfudin13/AplikasiBimbinganKonseling/master/README.md"
+   ],
+   "system_implications": [
+    "Nothing to copy as code; build our own module.",
+    "Never ship default accounts; first admin is created through an invite with forced password change and 2FA for BK roles."
+   ],
+   "confidence": "medium",
+   "year": 2026
+  },
+  {
+   "id": "PR-guruinovatif-ela",
+   "title": "Tes Minat Bakat Online ELA (Entry Level Assessment) — Guruinovatif.id",
+   "operator": "Guruinovatif.id",
+   "url": "https://guruinovatif.id/tes-minat-bakat",
+   "levels": [
+    "SMP",
+    "MTs",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://guruinovatif.id/tes-minat-bakat",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://guruinovatif.id/tes-minat-bakat/katalog-paket",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://guruinovatif.id/tes-minat-bakat/tes-kecocokan-jurusan-smk-jenjang-smp",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://guruinovatif.id/tes-minat-bakat/tes-penentuan-kecocokan-masuk-sma-atau-smk-v2",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://guruinovatif.id/entry-level-assessment/kemitraan-b2b/tes-pemetaan-pendidikan-menengah",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "Guruinovatif's ELA is a paid online psychometric battery with SMP products: 'Tes Potensi, Gaya Belajar & Minat Bakat SMP' (grades 7–9), 'Tes Penentuan Kecocokan Masuk SMA atau SMK' and 'Tes Kecocokan Jurusan SMK Jenjang SMP' (grades 8–9). They measure cognitive potential, learning style, interest and talent, and learning support (environment, parents, internet use), take about 120 minutes in sessions with 3-minute breaks, and produce a PDF report with a parent guide. A B2B version for SMP/MTs gives a school dashboard and an executive report on the whole cohort, which receiving SMA/SMK can also use to screen applicants. Buyers enter name, WhatsApp, school and class at checkout; the test login username and password are the student's NISN.",
+   "key_points": [
+    "SMP packages Rp150.000 (coret Rp200.000); SMA packages from Rp75.000",
+    "Duration ~120 menit; HP or laptop",
+    "Pembayaran via Midtrans (GoPay, ShopeePay, QRIS, VA, Alfamart)",
+    "Login: 'Username dan password (berupa NISN peserta ...)'",
+    "B2B: Laporan Individu, Laporan Eksekutif (rekap angkatan), dashboard, unduh PDF/Excel",
+    "Claims 10,000+ siswa & orang tua"
+   ],
+   "quotes": [
+    {
+     "quote": "Username dan password (berupa NISN peserta; jika NISN dikosongkan, sistem membuatkannya otomatis)",
+     "ref": "FAQ, tes-kecocokan-jurusan-smk-jenjang-smp"
+    }
+   ],
+   "pricing": {
+    "as_published": "SMP: Rp150.000 per test (normal Rp200.000); SMA/SMK: Rp75.000; B2B by quote",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Tes potensi kognitif, gaya belajar (V/A/K), minat bakat, kesiapan belajar",
+    "Rekomendasi SMA vs SMK dan jurusan SMK",
+    "Laporan PDF dengan panduan orang tua",
+    "Konsultasi Learning Expert pasca tes",
+    "Dashboard B2B sekolah, laporan eksekutif angkatan"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "No privacy or terms page found linked from the home page. NISN used as both username and password. Cohort reports offered to receiving SMA/SMK 'untuk menyaring calon peserta didik baru'.",
+   "pages_read": [
+    "https://guruinovatif.id/",
+    "https://guruinovatif.id/tes-minat-bakat",
+    "https://guruinovatif.id/tes-minat-bakat/katalog-paket",
+    "https://guruinovatif.id/tes-minat-bakat/tes-kecocokan-jurusan-smk-jenjang-smp",
+    "https://guruinovatif.id/tes-minat-bakat/tes-penentuan-kecocokan-masuk-sma-atau-smk-v2",
+    "https://guruinovatif.id/entry-level-assessment/kemitraan-b2b/tes-pemetaan-pendidikan-menengah"
+   ],
+   "system_implications": [
+    "Never use NISN (or any guessable ID) as a password; NISN is a personal identifier under the Fondasi web baseline.",
+    "Do not pass grade-9 interest results to receiving schools for admission screening; SPMB rules decide admission, and the results belong to the student and parents.",
+    "A grade 8–9 'SMA atau SMK?' guidance step is a real need for SMP BK; our module can link to such tests and record the discussion, rather than run its own psychometrics."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-halodoc-psikolog",
+   "title": "Halodoc — chat dengan psikolog/psikiater",
+   "operator": "PT Media Dokter Investama (Halodoc)",
+   "url": "https://www.halodoc.com",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.halodoc.com/syarat-dan-ketentuan",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-03-18"
+    },
+    {
+     "url": "https://www.halodoc.com/kebijakan-privasi",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://www.halodoc.com/tanya-dokter/psikolog-klinis",
+     "kind": "vendor",
+     "read": "partial"
+    }
+   ],
+   "summary": "Halodoc is a general telehealth platform whose service providers include psychologists and psychiatrists for chat consultation. Its terms (updated 18 March 2026) require users to be 21 or married; under-21 unmarried users warrant that they have permission from a parent or legal guardian. The privacy notice says users under 18 must review it with a parent or guardian, who must understand and consent before use. Psychology consultation prices were not readable on static pages.",
+   "key_points": [
+    "Terms: minimal 21 tahun atau sudah menikah; under 21 needs parent/guardian permission",
+    "Privacy: under 18 must review with parents; guardian consent to processing",
+    "Providers include 'psikolog' and 'psikiater'"
+   ],
+   "quotes": [
+    {
+     "quote": "Jika Anda berusia di bawah 21 (dua puluh satu) tahun dan belum menikah, Anda menyatakan dan menjamin bahwa Anda telah memperoleh izin dari orang tua atau wali hukum Anda",
+     "ref": "Syarat dan Ketentuan"
+    }
+   ],
+   "pricing": {
+    "as_published": "Not readable from static pages",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Chat dengan psikolog klinis/psikiater",
+    "Rujukan ke layanan kesehatan jiwa lanjutan"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Guardian consent required for minors' data; user may enter data of others (children) when using on their behalf.",
+   "pages_read": [
+    "https://www.halodoc.com/syarat-dan-ketentuan",
+    "https://www.halodoc.com/kebijakan-privasi",
+    "https://www.halodoc.com/tanya-dokter/psikolog-klinis"
+   ],
+   "system_implications": [
+    "Treat commercial telehealth as a parent-booked referral; our system records the referral and consent, not the session."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-healing119",
+   "title": "Healing119.id — layanan kesehatan mental berbasis daring (119 ext. 8)",
+   "operator": "Kementerian Kesehatan RI",
+   "url": "https://www.healing119.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+     "kind": "official",
+     "read": "full",
+     "sha256": "3874005307619ab1b3be520886cf10ec238ae274c2d13732610e90df55d984fb",
+     "pages_read": "1-4"
+    },
+    {
+     "url": "https://www.healing119.id",
+     "kind": "official",
+     "read": "partial"
+    }
+   ],
+   "summary": "Healing119.id is the Ministry of Health's free online mental-health hotline for anyone under pressure, in despair or with suicidal urges. The official FAQ describes it as psychological first aid, not therapy: voice call on 119 extension 8 or via the website, and WhatsApp chat from the website, 24 hours, no registration. Sessions are 30 minutes, extendable to at most 60 minutes, with referral to Puskesmas or hospitals and coordination with emergency medical teams when needed. It has no age limit; counsellors adapt their approach for users under 18. The website itself returns only a script shell with noindex to non-browsers.",
+   "key_points": [
+    "Telepon 119 ekstensi 8; chat WhatsApp via tombol di www.healing119.id",
+    "24 jam; gratis; tanpa registrasi",
+    "Durasi 30 menit per sesi, maksimal dua sesi (60 menit)",
+    "Tanpa batas usia; pendekatan disesuaikan untuk di bawah 18 tahun",
+    "Data may be used anonymously for follow-up and programme monitoring",
+    "No certificates/letters issued"
+   ],
+   "quotes": [
+    {
+     "quote": "Healing119.id adalah layanan pertolongan pertama psikologis (psychological first aid), bukan layanan terapi atau konseling jangka panjang.",
+     "ref": "FAQ no. 3"
+    },
+    {
+     "quote": "Siapa pun, tanpa batas usia, jenis kelamin, atau domisili.",
+     "ref": "FAQ no. 7"
+    }
+   ],
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Konsultasi dasar kesehatan jiwa via panggilan suara dan chat",
+    "Dukungan emosional pada krisis psikologis",
+    "Rujukan ke fasilitas pelayanan kesehatan",
+    "Pendampingan bagi yang menolong orang lain"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Conversations confidential per professional ethics; by using the service users agree data may be used anonymously for follow-up and monitoring. No age gate or parental consent requirement.",
+   "pages_read": [
+    "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/FAQ_Cegah_Bunuh_Diri%2C_Dukung_Kesehatan_Jiwa__Kenali_Layanan_Healing119.id.pdf",
+    "https://www.healing119.id"
+   ],
+   "system_implications": [
+    "Show Healing119 (119 ext. 8 and the website) on every student-facing help page and in any self-report or chat screen, labelled for 'kalau kamu merasa ingin menyakiti diri'.",
+    "Because it needs no account and has no age limit, it is the right crisis link for SD/SMP students who cannot use commercial services alone.",
+    "In-app content must say the school BK is not a 24-hour service and point to 119 ext. 8 outside school hours."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-himpsi-cari-psikolog",
+   "title": "HIMPSI — Cari Psikolog / Cari Psikolog Fasyankes",
+   "operator": "Himpunan Psikologi Indonesia (HIMPSI)",
+   "url": "https://himpsi.or.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://himpsi.or.id/",
+     "kind": "official",
+     "read": "full"
+    }
+   ],
+   "summary": "HIMPSI is the professional body (Induk Organisasi Profesi) for psychology under UU 23/2022 on psychology education and services, with branches in 37 provinces and 22 associations. Its site offers 'Cari Anggota HIMPSI' and 'Cari Psikolog Fasyankes' to verify psychologists and find those in health facilities, and publishes its code of ethics. No free counselling service was found on the public home page in this session.",
+   "key_points": [
+    "IOP psikologi per UU No. 23 Tahun 2022",
+    "Organisasi wilayah di 37 provinsi, 22 asosiasi/ikatan",
+    "Menu: Kode Etik, Cari Anggota HIMPSI, Cari Psikolog Fasyankes"
+   ],
+   "pricing": {
+    "as_published": "Directory free",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pencarian psikolog anggota HIMPSI",
+    "Pencarian psikolog di fasilitas pelayanan kesehatan",
+    "Kode etik psikologi"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Directory only.",
+   "pages_read": [
+    "https://himpsi.or.id/"
+   ],
+   "system_implications": [
+    "Referral records to an external psychologist should allow guru BK to note that the professional was checked in the HIMPSI directory.",
+    "Do not call guru BK 'psikolog' or BK tests 'psikotes' in the UI; psychological testing belongs to licensed psychologists."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-ibunda",
+   "title": "Ibunda.id / WellMe — konseling online, curhat gratis dengan peer counselor",
+   "operator": "Ibunda.id",
+   "url": "https://www.ibunda.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.ibunda.id",
+     "kind": "vendor",
+     "read": "partial"
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=id.ibunda.wellmev1&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-11-13"
+    }
+   ],
+   "summary": "Ibunda.id offers premium counselling with licensed psychologists (chat, call, video), face-to-face 'Counseling Corner' in Jakarta and Bandung, couple counselling, free 'curhat' with peer counsellors, online classes, a mood tracker and psychological tests. Its WellMe app had 10K+ installs and a 4.24 rating (updated 13 November 2026). The home page is rendered by script; prices, age rules and terms could not be read from the static page.",
+   "key_points": [
+    "Play 'WellMe: Curhat & Konseling': 10 rb+ installs, rating 4.24 (58)",
+    "Free peer-counsellor 'curhat' and 'Konseling Free'",
+    "Counseling Corner: Jakarta and Bandung"
+   ],
+   "pricing": {
+    "as_published": "Not readable from static pages (premium counselling paid; curhat/konseling free tier exists)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Konseling Premium dengan psikolog",
+    "E-counseling chat/call/video",
+    "Couple counseling",
+    "Curhat gratis dengan peer counselor",
+    "Match Expert",
+    "Kelas online, mood tracker, tes psikologis"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "Terms and privacy not found in static HTML; age limit unknown.",
+   "pages_read": [
+    "https://www.ibunda.id",
+    "https://play.google.com/store/apps/details?id=id.ibunda.wellmev1&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "Peer 'curhat' services are not appropriate referrals for SD/SMP children without parental involvement; list only government crisis lines for students."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-intothelight",
+   "title": "Into The Light Indonesia — panduan mencari layanan kesehatan jiwa dan pencegahan bunuh diri",
+   "operator": "Into The Light Indonesia (komunitas pencegahan bunuh diri)",
+   "url": "https://www.intothelightid.org",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.intothelightid.org/",
+     "kind": "secondary",
+     "read": "full"
+    },
+    {
+     "url": "http://www.intothelightid.org/tentang-bunuh-diri/layanan-konseling-psikolog-psikiater/",
+     "kind": "secondary",
+     "read": "full"
+    }
+   ],
+   "summary": "Into The Light is a suicide-prevention advocacy community, not a counselling service. Its site publishes guides on helping someone with suicidal thoughts, first aid for self-harm, myths and facts, reporting guidelines for media, and a directory of mental-health service providers (Puskesmas, hospitals, psychology bureaus, peer support). It explains that 3,000+ Puskesmas offer mental-health services, that BPJS can cover some psychiatric care via Puskesmas referral, and that life-threatening situations should go to 119 or the nearest emergency department. The site states it does not provide crisis counselling.",
+   "key_points": [
+    "'Situs ini tidak memberikan layanan konseling bunuh diri atau layanan krisis 24 jam.'",
+    "Directs life-threatening cases to 119 or IGD",
+    "Lists Puskesmas, RSUD, RS Jiwa, biro psikologi; BPJS route via Puskesmas",
+    "Guide: 'Panduan Peliputan Bunuh Diri' (reporting guidelines)"
+   ],
+   "pricing": {
+    "as_published": "Free information",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Panduan menolong orang dengan pemikiran bunuh diri",
+    "Pertolongan pertama self-harm",
+    "Daftar penyedia layanan keswa, layanan curhat dan support group",
+    "Panduan peliputan"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Information site; no user data service.",
+   "pages_read": [
+    "https://www.intothelightid.org/",
+    "http://www.intothelightid.org/tentang-bunuh-diri/layanan-konseling-psikolog-psikiater/"
+   ],
+   "system_implications": [
+    "Link its guide for teachers and parents ('menolong orang dengan pemikiran bunuh diri') from staff help pages, not from student pages.",
+    "Follow safe-messaging rules in any text about self-harm in the app (no method details, always a help number)."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-kalm",
+   "title": "KALM — Konseling Online",
+   "operator": "KALM (PT Teknologi Kalm Indonesia per app store; company name on terms not captured)",
+   "url": "https://get-kalm.com",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://get-kalm.com",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://get-kalm.com/term",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://get-kalm.com/privacy-policy",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://play.google.com/store/apps/details?id=id.kalm.app&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-09-15"
+    }
+   ],
+   "summary": "KALM offers chat, video and offline counselling with 'Kalmselor', with multi-day ongoing chat packages starting at Rp33.000 per day, plus paid online events, journaling and a wellbeing tracker. Its terms require users to be adults aged 18 or older. The terms say the platform is not intended for users with suicidal or self-harm tendencies and that if such intent appears, the counsellor must stop the service and report to the police. The Play listing shows 10K+ installs and a 3.88 rating.",
+   "key_points": [
+    "Konseling chat/video/offline 'mulai dari Rp33.000 per hari'",
+    "Events Rp50.000–Rp65.000 (Nov–Dec 2026)",
+    "Terms: user 'berusia 18 tahun atau lebih'",
+    "Play: 10 rb+ installs, rating 3.88 (261)",
+    "50.000+ orang 'sudah bercerita' (vendor claim)"
+   ],
+   "quotes": [
+    {
+     "quote": "Anda merupakan individu yang dewasa, berusia 18 tahun atau lebih",
+     "ref": "get-kalm.com/term"
+    },
+    {
+     "quote": "Konselor harus langsung menghentikan Layanan Dari Konselor dan melaporkannya kepada pihak Kepolisian.",
+     "ref": "get-kalm.com/term"
+    }
+   ],
+   "pricing": {
+    "as_published": "Mulai Rp33.000 per hari (chat konseling); event Rp50.000–Rp65.000",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Chat konseling berlangsung beberapa hari",
+    "Video call dan konseling offline",
+    "Pencocokan Kalmselor (4 rekomendasi) atau kode Kalmselor",
+    "Arsip chat, kirim gambar",
+    "Gratitude journal & wellbeing tracker",
+    "KALM for Business"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "18+ only. Collects age among other data; states confidentiality of communications 'tidak dapat dijamin'; Google Analytics; crisis disclosures lead to service stop and police report.",
+   "pages_read": [
+    "https://get-kalm.com",
+    "https://get-kalm.com/term",
+    "https://get-kalm.com/privacy-policy",
+    "https://play.google.com/store/apps/details?id=id.kalm.app&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "Do not refer SD/SMP students to KALM directly: its terms exclude under-18s.",
+    "Our module needs a written crisis protocol (who is called, when parents and police are involved) rather than 'stop and report' — and should route to Healing119/SAPA 129."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-kpai-pengaduan",
+   "title": "Pengaduan KPAI (Komisi Perlindungan Anak Indonesia)",
+   "operator": "Komisi Perlindungan Anak Indonesia (KPAI)",
+   "url": "https://www.kpai.go.id/formulir-pengaduan",
+   "levels": [
+    "semua"
+   ],
+   "year": 2024,
+   "sources": [
+    {
+     "url": "https://www.kpai.go.id/",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://www.kpai.go.id/formulir-pengaduan",
+     "kind": "official",
+     "read": "full"
+    }
+   ],
+   "summary": "KPAI's complaint page announces that from 13 May 2024 all complaints are handled via WhatsApp on 0811-1002-7727 (wa.me/6281110027727), replacing the old web form. The site footer lists a complaints phone (021) 31901556 and the office address in Menteng, Central Jakarta. KPAI is the oversight commission for child protection: it receives complaints about violations of children's rights (including at school) and refers or monitors handling, rather than providing direct counselling.",
+   "key_points": [
+    "Mulai 13 Mei 2024 pengaduan dialihkan ke WhatsApp 081110027727",
+    "Telepon pengaduan (+62) 021 31901556",
+    "Old online form replaced; news sources still cite pengaduan.kpai.go.id (did not resolve 2026-11-29)"
+   ],
+   "quotes": [
+    {
+     "quote": "Mulai tanggal 13 Mei 2024, kami ingin memberitahukan bahwa semua pengaduan akan dialihkan melalui WhatsApp ke nomor 081110027727 .",
+     "ref": "kpai.go.id/formulir-pengaduan"
+    }
+   ],
+   "channels": {
+    "whatsapp": "0811-1002-7727 (wa.me/6281110027727)",
+    "phone": "(021) 31901556",
+    "web": "https://www.kpai.go.id/formulir-pengaduan"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pengaduan pelanggaran hak anak",
+    "Pengawasan penyelenggaraan perlindungan anak"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "No privacy statement on the complaint page.",
+   "pages_read": [
+    "https://www.kpai.go.id/",
+    "https://www.kpai.go.id/formulir-pengaduan"
+   ],
+   "system_implications": [
+    "List KPAI on the parent help page as the channel when a parent believes the school is not handling a case properly; SAPA 129 stays first for violence itself.",
+    "Record escalations to KPAI on the case (date, channel), so the school can respond to KPAI requests."
+   ],
+   "confidence": "high",
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-lapor-sp4n",
+   "title": "LAPOR! — Layanan Aspirasi dan Pengaduan Online Rakyat (SP4N-LAPOR!)",
+   "operator": "Kantor Staf Presiden with KemenPAN-RB and Ombudsman RI (as shown on site)",
+   "url": "https://www.lapor.go.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://lapor.go.id/",
+     "kind": "official",
+     "read": "full"
+    }
+   ],
+   "summary": "LAPOR! is the national public-service complaint system. The web form takes a title, description, date and location, target agency, category and attachment, with options to report anonymously ('Anonim') or confidentially ('Rahasia'). The published flow is verification and forwarding within 3 days, agency follow-up and reply within 5 days, reporter response within 10 days. Social accounts use the handle LAPOR1708. It suits complaints about a public school's or education office's service, not emergencies.",
+   "key_points": [
+    "Options: Pengaduan, Aspirasi, Permintaan Informasi",
+    "Pilihan 'Anonim' dan 'Rahasia'",
+    "Verifikasi 3 hari; tindak lanjut instansi 5 hari; tanggapan pelapor 10 hari",
+    "© 2026 Kantor Staf Presiden"
+   ],
+   "channels": {
+    "web": "https://www.lapor.go.id",
+    "social": "@lapor1708 (Instagram), LAPOR1708 (X, YouTube)"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Formulir pengaduan dengan lampiran",
+    "Mode anonim dan rahasia",
+    "Disposisi ke instansi berwenang",
+    "Tanggapan dan tindak lanjut bertahap"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Anonymous and confidential reporting modes offered; login required to submit ('Masuk untuk Lapor').",
+   "pages_read": [
+    "https://lapor.go.id/",
+    "https://lapor.go.id/faq"
+   ],
+   "system_implications": [
+    "Copy the two levels of reporter protection: anonymous (identity not collected) versus confidential (identity known to handler only); a school-internal report form should offer both and explain the difference in plain words.",
+    "Copy published response deadlines (e.g. acknowledged within 3 school days) and show the reporter the status.",
+    "Link LAPOR! for parents' complaints about school services (not for child-protection emergencies)."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-mysch-bkpoin",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Aplikasi Bimbingan Konseling & Poin Siswa (BK POIN Sekolah)",
+   "operator": "PT Edu Tekno Indonesia (MySCH.id)",
+   "url": "https://mysch.id/poin",
+   "levels": [
+    "SD",
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://mysch.id/poin",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://mysch.id/kebijakan-privasi",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "MySCH.id sells a hosted BK and discipline-point app as a yearly package with its own domain and hosting. The public page centres on violation and achievement points, counselling history, a discipline dashboard and parent access from a phone. Points can be numeric or text-only and the school configures whether each violation carries points. Higher tiers add a counselling journal, scholarships/achievements and, only in the most expensive tier, parent/guardian access. The privacy page is a generic website-registration notice and says nothing about student or counselling data.",
+   "key_points": [
+    "Paket Profesional Rp1.300.000/tahun (coret Rp1.400.000): database siswa, poin pelanggaran, poin prestasi",
+    "Paket Exlusive Rp2.000.000/tahun: + Jurnal Konseling, Beasiswa & Prestasi, training online",
+    "Paket Customize Rp3.400.000/tahun: + Akses Orang Tua / Wali, cPanel",
+    "Client logos include SMPN and SD sites; vendor claims +5000 schools"
+   ],
+   "quotes": [
+    {
+     "quote": "Sistem poin bisa menggunakan poin angka ataupun hanya menggunakan teks / kata- kata sesuai kebutuhan sekolah",
+     "ref": "mysch.id/poin"
+    },
+    {
+     "quote": "BK POIN Sekolah menggunakan teknologi enkripsi dan kebijakan perlindungan data yang ketat",
+     "ref": "FAQ"
+    }
+   ],
+   "pricing": {
+    "as_published": "Rp1.300.000 / Rp2.000.000 / Rp3.400.000 per tahun (three packages; renewal 'dapat berubah sewaktu-waktu')",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Database siswa",
+    "Poin pelanggaran dan poin prestasi (angka atau teks)",
+    "Pelanggaran poin dan nonpoin",
+    "Jurnal konseling / riwayat konseling",
+    "Dashboard kedisiplinan",
+    "Pelaporan dan analisa",
+    "Beasiswa & prestasi",
+    "Rekam jejak alumni",
+    "Akses orang tua / wali (top tier only)"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "FAQ claims encryption and strict data-protection policy without detail. The linked Kebijakan Privasi only covers account email registration and marketing email; no statement on student data, counselling confidentiality, retention, server location or consent. Policy states it 'tidak mengikat'.",
+   "pages_read": [
+    "https://mysch.id/poin",
+    "https://mysch.id/kebijakan-privasi"
+   ],
+   "system_implications": [
+    "Make the point catalogue configurable per school (numeric points or text-only categories) rather than hard-coded.",
+    "Do not lock parent access behind a premium tier; parent visibility of points is a basic expectation in the market.",
+    "Publish a real privacy notice for counselling data (purpose, retention, who sees what); a generic website policy is a gap competitors have."
+   ],
+   "confidence": "high",
+   "year": 2026
+  },
+  {
+   "id": "PR-pijar-psikologi",
+   "title": "Pijar Psikologi — artikel, Cari Psikolog, Tes Kesehatan Mental",
+   "operator": "Pijar Psikologi",
+   "url": "https://pijarpsikologi.org",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://pijarpsikologi.org/",
+     "kind": "secondary",
+     "read": "full"
+    }
+   ],
+   "summary": "Pijar Psikologi is a mental-health education site publishing articles (latest seen March 2026), books, a 'Cari Psikolog' directory link and a mental-health test. No counselling pricing, age rules or school offering appeared on the public home page.",
+   "key_points": [
+    "Menu: Artikel, Sumbang Tulisan, Cari Psikolog, Buku, Tes Kesehatan Mental",
+    "Latest article dated 29 March 2026"
+   ],
+   "pricing": {
+    "as_published": "Not published on home page",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Artikel psikologi populer",
+    "Direktori psikolog",
+    "Tes kesehatan mental daring"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Not reviewed (no terms opened).",
+   "pages_read": [
+    "https://pijarpsikologi.org/"
+   ],
+   "system_implications": [
+    "Possible source of plain-language reading for parents; not a referral channel for children."
+   ],
+   "confidence": "low",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-polri-110",
+   "title": "Layanan Polisi 110 (Call Center 110 Polri)",
+   "operator": "Kepolisian Negara Republik Indonesia (Polri)",
+   "url": "https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country",
+     "kind": "official",
+     "read": "full"
+    },
+    {
+     "url": "https://inp.polri.go.id/artikel/inp-invites-public-to-call-110-in-any-emergency-situation",
+     "kind": "official",
+     "read": "full"
+    }
+   ],
+   "summary": "Polri's 110 is a toll-free, nationally integrated police hotline available 24/7 for information, incident reports and complaints such as threats or violence; callers are connected to an operator and interactions are recorded in an integrated application. Polri's English news site stresses that it works from any mobile phone across Indonesia (one article quotes a statement dated '1/12/2026', later than this read date, so the article date is unclear). A WhatsApp number reported in 2025 news was not confirmed on an official page.",
+   "key_points": [
+    "110 bebas pulsa, 24 jam, seluruh Indonesia",
+    "Layanan: informasi, pelaporan, pengaduan",
+    "Legal base cited in news: Perpol No. 1 Tahun 2018 tentang Layanan Polisi 110"
+   ],
+   "channels": {
+    "phone": "110"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pelaporan keadaan darurat dan tindak pidana",
+    "Pengaduan ancaman atau kekerasan"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Calls recorded digitally (per Polri).",
+   "pages_read": [
+    "https://inp.polri.go.id/artikel/110-hotline-service-to-be-accessible-across-the-country",
+    "https://inp.polri.go.id/artikel/inp-invites-public-to-call-110-in-any-emergency-situation"
+   ],
+   "system_implications": [
+    "Show 110 (police) and 119 (medical emergency) as the first line for immediate danger on student and staff help pages, above all other channels.",
+    "The crisis checklist for guru BK starts with 'apakah ada bahaya sekarang?' → 110/119, then SAPA 129, then the school TPPK."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-potensiku",
+   "title": "Potensiku - Tes Kepribadian (tes minat dan bakat online)",
+   "operator": "Potensiku Indonesia",
+   "url": "https://play.google.com/store/apps/details?id=com.potensiku.app",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.potensiku.app&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-09-01"
+    }
+   ],
+   "summary": "Potensiku is the most-installed interest/talent test app found (500K+ installs, 4.74 rating from 10.6K reviews, updated 1 September 2026). It offers free personality (MBTI-style 16 types), interest and talent tests, reports with career and major recommendations including SMA and SMK track recommendations, campus and job consultations, and describes itself as AI-based. It targets SMP, SMA and SMK students up to professionals and says it can help schools, teachers and parents.",
+   "key_points": [
+    "Installs 500 rb+; rating 4.74 (10.620)",
+    "Gratis: tes psikologi, kepribadian, minat, bakat",
+    "Rekomendasi Jurusan SMA dan SMK",
+    "Basis: 'berbasis Jungian dan MBTI'"
+   ],
+   "pricing": {
+    "as_published": "Core tests free; paid consultations (prices not in listing)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Tes 16 tipe kepribadian",
+    "Tes minat, tes bakat",
+    "Laporan rekomendasi karier dan jurusan kuliah",
+    "Rekomendasi jurusan SMA/SMK",
+    "Konsultasi kampus dan persiapan kerja"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "Privacy policy not opened in this session.",
+   "pages_read": [
+    "https://play.google.com/store/apps/details?id=com.potensiku.app&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "Students already take free MBTI-style tests; BK pages can explain plainly that such results are self-reflection, not a scientific assessment, and should not be uploaded as student records."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-pusmendik-tbm",
+   "title": "Tes Bakat Minat (TBM) — Pusat Asesmen Pendidikan (Pusmendik)",
+   "operator": "Pusat Asesmen Pendidikan (Pusmendik), Kemendikdasmen",
+   "url": "https://pusmendik.kemdikbud.go.id/produk/kategori-test/page-tes-bakat-minat-tbm",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "year": 2022,
+   "in_force_base": true,
+   "sources": [
+    {
+     "url": "https://pusmendik.kemdikbud.go.id/produk/kategori-test/page-tes-bakat-minat-tbm",
+     "kind": "official",
+     "read": "search-snippet"
+    }
+   ],
+   "summary": "Pusmendik lists a Tes Bakat Minat (TBM) product for SMP, SMA and SMK students measuring aspects such as verbal, numerical, logical and spatial ability, according to a search snippet of a page dated 2022. The host pusmendik.kemdikbud.go.id was not reachable from this session (DNS blocked by the session network), so the page, administration mode and access rules were not read. In 2025–2026 Pusmendik's public focus is the Tes Kemampuan Akademik (TKA) for SD and SMP (registration 19 Jan–28 Feb 2026; SMP test 6–16 April 2026, per news), which is an academic test, not an interest test.",
+   "key_points": [
+    "Target per snippet: SMP, SMA, SMK",
+    "Aspects per snippet: verbal, numerik, logika, spasial",
+    "Host blocked in session; not read"
+   ],
+   "pricing": {
+    "as_published": "Unknown",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Tes bakat (verbal, numerik, logika, spasial) dan minat — per snippet"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "Not read.",
+   "pages_read": [],
+   "system_implications": [
+    "Re-check once pusmendik.kemdikbud.go.id is allowed: if TBM is available to schools free of charge, it is the preferred official instrument to link from the SMP career-guidance page."
+   ],
+   "confidence": "low",
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-rencanamu",
+   "category": "asesmen-minat-karier",
+   "year": 2026,
+   "title": "Rencanamu.id — Asesmen Studi & Karier (layanan individual ditutup)",
+   "operator": "Rencanamu.id (partnership contact on sekolahmu.co.id domain)",
+   "url": "https://rencanamu.id",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://rencanamu.id/",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "Rencanamu.id, long a common study-and-career assessment site for Indonesian students, now shows only a closure notice: its service for individual users ended on 28 August 2026 at 23:59 WIB. Former users are told to contact customer service to access or download earlier assessment reports and for refunds of unused purchased assessments. The study and career assessment continues only through partnerships with schools, universities and institutions, with a partnership address on the sekolahmu.co.id domain.",
+   "key_points": [
+    "Individual service stopped 28 Agustus 2026, 23.59 WIB",
+    "Report download and refunds via customer service",
+    "Asesmen Studi & Karier still offered via school/institution partnership",
+    "Old BK materials and teacher guides that link rencanamu.id tests for students are now dead ends"
+   ],
+   "quotes": [
+    {
+     "quote": "layanan Rencanamu.id untuk pengguna individual akan dihentikan pada 28 Agustus 2026, pukul 23.59 WIB.",
+     "ref": "rencanamu.id"
+    }
+   ],
+   "pricing": {
+    "as_published": "Individual service closed; institutional pricing not published",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Asesmen Studi & Karier (institutional only)"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "Closure notice tells users to request their past reports; no statement on deletion of remaining user data.",
+   "pages_read": [
+    "https://rencanamu.id/",
+    "https://rencanamu.id/tes-minat-bakat"
+   ],
+   "system_implications": [
+    "Keep external links (test providers, hotlines) in a settings table with a 'last checked' date and an automated link check; services close.",
+    "If students' results live only with an external provider, export them to the student/parent while the service exists; our module should let parents attach a report they choose to share."
+   ],
+   "confidence": "high"
+  },
+  {
+   "id": "PR-riliv",
+   "title": "Riliv — asesmen, konseling profesional, dashboard kesejahteraan (Perusahaan, Pendidikan, Individu)",
+   "operator": "Riliv (PT Riliv Teknologi Indonesia per policy; contact center published)",
+   "url": "https://riliv.co",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://riliv.co",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://riliv.co/programs/education",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://riliv.co/about/policy-and-privacy",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "Riliv now sells B2B mental-wellbeing programmes to companies, educational institutions and insurers: assessments (mental health, wellbeing, interest and talent), licensed-psychologist counselling, events, psychological first aid training and an analytics dashboard with aggregate insights. It claims 64,000+ students assessed across institutions. Its education page targets universities' PPKPT task forces (Satgas), with an intake chatbot, urgency triage, assigned person in charge, deadlines and follow-up tracking, while stressing that the Satgas keeps formal investigation and decisions. No SD/SMP product is published.",
+   "key_points": [
+    "Claims: 1 juta+ pengguna, 1.500+ organisasi, 64.000+ pelajar assessed, 100+ psikolog",
+    "Education programme aimed at Perguruan Tinggi / Satgas PPKPT; cites 1.911 aduan to Satgas PPKPT nationally in 2025",
+    "Role split: Riliv = intake, initial check, referral, monitoring, documentation; Satgas = analysis, formal examination, decisions, sanctions",
+    "Privacy: consent-based, may transfer data abroad and to third-party processors"
+   ],
+   "quotes": [
+    {
+     "quote": "Riliv menyiapkan prosesnya. Satgas tetap memegang analisis, keputusan, dan tindakan institusional.",
+     "ref": "programs/education"
+    }
+   ],
+   "pricing": {
+    "as_published": "Not published (B2B, 'Jadwalkan Demo')",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Asesmen kesehatan mental & wellbeing, minat dan bakat",
+    "Konseling profesional (chat, voice, video, offline)",
+    "Event/webinar, pelatihan Psychological First Aid",
+    "Dashboard analytics (risk level, utilisation)",
+    "Alur PPKPT: laporan masuk, kronologi, urgensi, PIC, koordinasi bantuan, pantau tindak lanjut, dokumentasi"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "Privacy policy: acceptance by use; personal data of others only with their consent; cross-border transfer possible; third-party processors; retention as long as needed. No children-specific section found.",
+   "pages_read": [
+    "https://riliv.co",
+    "https://riliv.co/programs/education",
+    "https://riliv.co/about/policy-and-privacy"
+   ],
+   "system_implications": [
+    "Copy the case workflow for TPPK at school level: intake, urgency, PIC, deadline, follow-up, documentation — with the TPPK (not the software) making decisions.",
+    "Show TPPK/BK overdue and no-progress cases on a work queue ('lewat tenggat', 'perlu follow-up').",
+    "Institution dashboards should show aggregates only; individual counselling content stays with the counsellor."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-sapa129",
+   "title": "SAPA 129 (Sahabat Perempuan dan Anak) — layanan pengaduan kekerasan terhadap perempuan dan anak",
+   "operator": "Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (KemenPPPA)",
+   "url": "https://laporsapa129.kemenpppa.go.id",
+   "levels": [
+    "semua"
+   ],
+   "year": 2025,
+   "sources": [
+    {
+     "url": "https://laporsapa129.kemenpppa.go.id",
+     "kind": "official",
+     "read": "search-snippet"
+    },
+    {
+     "url": "https://www.medcom.id/gaya/family/Wb7dyxBk-sepanjang-2025-sapa-129-tangani-1-986-kasus-kekerasan-anak-jabar-tertinggi",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2025-12-08"
+    },
+    {
+     "url": "https://data.unwomen.org/global-database-on-violence-against-women/country-profile/Indonesia/measures/Hotline%20and%20Mobile%20Application%20for%20Reporting%20Violence%20Against%20Women%20and%20Children",
+     "kind": "secondary",
+     "read": "full"
+    }
+   ],
+   "summary": "SAPA 129 is the national state channel for reporting violence against women and children, launched 8 March 2021. Reports go by phone 129 or WhatsApp 08111-129-129, and by the web portal laporsapa129.kemenpppa.go.id (renewed in August 2025 with Save the Children Indonesia). Anyone who sees, hears of or experiences violence may report, not only victims. Reports link to Simfoni PPA for real-time case tracking, and the service operates in 34 provinces with operators at UPTD PPA. January–October 2025: 1,986 child-violence cases handled, 1,540 reports via WhatsApp. The official portal and ministry site blocked automated access (Cloudflare 403) in this session, so numbers come from news and UN Women's database.",
+   "key_points": [
+    "Telepon 129; WhatsApp 08111-129-129; web laporsapa129.kemenpppa.go.id",
+    "Launched 8 Maret 2021; website renewed Agustus 2025",
+    "Jan–Okt 2025: 1.986 kasus kekerasan anak; 1.540 laporan via WhatsApp; Jawa Barat 470 kasus",
+    "Active in 34 provinces with UPTD PPA operators; integrated with Simfoni PPA",
+    "Reporters: victims, witnesses, anyone aware (UN Women database)",
+    "Also used for children exposed to online gambling and harmful digital content (KemenPPPA statements 2026, news)"
+   ],
+   "quotes": [
+    {
+     "quote": "Melalui nomor 129 atau WhatsApp 08111-129-129, masyarakat dapat melaporkan berbagai bentuk kekerasan terhadap perempuan dan anak",
+     "ref": "medcom.id 8 Des 2025 (Media Talk KemenPPPA 15 Nov 2025)"
+    }
+   ],
+   "channels": {
+    "phone": "129",
+    "whatsapp": "08111-129-129",
+    "web": "https://laporsapa129.kemenpppa.go.id",
+    "app": "SAPA 129 (mobile app per UN Women; not found on Google Play search 2026-11-29)"
+   },
+   "pricing": {
+    "as_published": "Gratis (layanan pemerintah)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pengaduan kekerasan terhadap perempuan dan anak",
+    "Rujukan ke UPTD PPA (pendampingan, layanan lanjutan)",
+    "Pelacakan kasus via Simfoni PPA"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Official privacy terms not readable (portal blocked automated access). Treat as government case system: identity handling per KemenPPPA.",
+   "pages_read": [
+    "https://www.medcom.id/gaya/family/Wb7dyxBk-sepanjang-2025-sapa-129-tangani-1-986-kasus-kekerasan-anak-jabar-tertinggi",
+    "https://data.unwomen.org/global-database-on-violence-against-women/country-profile/Indonesia/measures/Hotline%20and%20Mobile%20Application%20for%20Reporting%20Violence%20Against%20Women%20and%20Children"
+   ],
+   "system_implications": [
+    "Put SAPA 129 (call 129, WA 08111-129-129, web) on the student help page, the parent portal and the BK case screen for violence categories, as tap-to-call/tap-to-chat links.",
+    "Add a case field 'dilaporkan ke SAPA 129 / UPTD PPA' with date and reference number, not the content of the external report.",
+    "Never send case details from our system over WhatsApp; the student or guru BK contacts SAPA directly. Our system stores only that a referral happened.",
+    "Re-check the numbers each school year against the KemenPPPA site; keep them in a settings table, not hard-coded."
+   ],
+   "confidence": "medium",
+   "category": "kanal-aduan"
+  },
+  {
+   "id": "PR-satupersen",
+   "title": "Satu Persen — Konseling Remaja, Konseling Anak, Psikotes, Satu Persen for School",
+   "operator": "PT Satu Persen Indonesia (Satu Persen – Indonesian Life School)",
+   "url": "https://satupersen.net",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://satupersen.net",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://satupersen.net/page/konseling-remaja",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://satupersen.net/page/satu-persen-for-school",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://satupersen.net/terms-and-conditions",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-03-26"
+    },
+    {
+     "url": "https://satupersen.net/privacy-policy",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-03-26"
+    }
+   ],
+   "summary": "Satu Persen sells life coaching, counselling (incl. 'Konseling Remaja' for ages 15–17 and 'Konseling Anak'), premium online psychological tests from Rp79.000 and free screening quizzes (stress, anxiety, depression, burnout, interest/talent, RIASEC-based career). Its 'Satu Persen for School' offers student and teacher training, online RIASEC interest tests with mentor interpretation, and basic mental-health training, with past partnerships at SMP and SMA schools. Terms (effective 26 March 2026) require users to be 18+ or to use the service with parental or guardian consent. The teen counselling page states the service is not for life-threatening crisis and points to 119.",
+   "key_points": [
+    "Konseling Remaja 'khusus untuk usia 15-17 tahun' (price not rendered without JS)",
+    "Psikotes premium 'Mulai dari: Rp79.000*' (promo); membership from Rp19.000/bulan",
+    "Terms: 18+ or under 18 'dengan persetujuan orang tua atau wali yang sah'; completed sessions non-refundable",
+    "Privacy (UU PDP cited): transaction data 5 years, communication data 2 years, analytics max 2 years",
+    "School partnerships: webinar at an SMP on 8 Aug 2025"
+   ],
+   "quotes": [
+    {
+     "quote": "Jika Anda sedang mengalami krisis psikologis yang mengancam hidup Anda, layanan ini tidak direkomendasikan. Silakan menghubungi 119.",
+     "ref": "konseling-remaja"
+    }
+   ],
+   "pricing": {
+    "as_published": "Psikotes premium mulai Rp79.000 (promo); membership mulai Rp19.000/bulan; kelas Rp125.000–Rp145.000; konseling remaja price not shown in static HTML",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Konseling Remaja 1-on-1 dengan psikolog anak dan remaja (15–17 tahun)",
+    "Laporan psikotes dan catatan konsultasi, worksheet",
+    "Konseling Anak",
+    "Tes gratis: MBTI-inspired, Big Five, stres, kecemasan, depresi, minat bakat, jurusan",
+    "Satu Persen for School: pelatihan siswa & guru, tes RIASEC daring, Basic Mental Health Training"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Retention periods published (5y transactions, 2y communications, 2y analytics) then deletion or anonymisation; Indonesian law/UU PDP; under-18 requires parental consent per terms.",
+   "pages_read": [
+    "https://satupersen.net",
+    "https://satupersen.net/page/konseling-remaja",
+    "https://satupersen.net/page/satu-persen-for-school",
+    "https://satupersen.net/terms-and-conditions",
+    "https://satupersen.net/privacy-policy"
+   ],
+   "system_implications": [
+    "Copy the pattern of publishing retention periods per data type in the privacy notice.",
+    "Free online 'depression/anxiety tests' are not diagnostic; our module must not run clinical screening on students without a psychologist and parental consent — keep to AKPD/needs assessment.",
+    "Teen counselling from 15 means most SMP students are outside the age band; do not present such services as options for SMP students without parents."
+   ],
+   "confidence": "high",
+   "year": 2026,
+   "category": "konseling-online"
+  },
+  {
+   "id": "PR-satupersen-psikotes",
+   "category": "asesmen-minat-karier",
+   "year": 2026,
+   "title": "Satu Persen — Psikotes minat bakat (gratis dan premium) dan Tes Minat dan Bakat RIASEC untuk sekolah",
+   "operator": "PT Satu Persen Indonesia",
+   "url": "https://satupersen.net",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://satupersen.net",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://satupersen.net/page/satu-persen-for-school",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "Besides counselling (see PR-satupersen), Satu Persen publishes free online interest-and-talent quizzes for self-potential, university major and career, and premium tests from Rp79.000 (promo). For schools and OSIS it offers an online RIASEC test (based on Holland's theory) with mentors who help students interpret results, alongside other psychological tests. No SMP-specific product or school price was published.",
+   "key_points": [
+    "Free quizzes: minat bakat (potensi diri, jurusan kuliah, karier), MBTI-inspired, Big Five, enneagram",
+    "Premium psikotes 'Mulai dari: Rp79.000*' (promo)",
+    "School programme: 'Tes yang digunakan akan dilaksanakan secara daring menggunakan RIASEC'"
+   ],
+   "pricing": {
+    "as_published": "Free quizzes; premium from Rp79.000 (promo); school programme by contact",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Tes minat bakat daring gratis",
+    "Psikotes premium",
+    "Tes RIASEC daring untuk sekolah dengan mentor"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "See PR-satupersen (terms: 18+ or parental consent; retention periods published).",
+   "pages_read": [
+    "https://satupersen.net",
+    "https://satupersen.net/page/satu-persen-for-school"
+   ],
+   "system_implications": [
+    "RIASEC is the common interest framework across vendors; if our module stores a career-interest summary, store the RIASEC code and source, not the item answers."
+   ],
+   "confidence": "medium"
+  },
+  {
+   "id": "PR-sibk-mkreatif",
+   "category": "aplikasi-bk-sekolah",
+   "title": "SiBK - Bimbingan Konseling (Google Play: com.mkreatif.sibk)",
+   "operator": "MKreatif (CV MKreatif)",
+   "url": "https://play.google.com/store/apps/details?id=com.mkreatif.sibk",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.mkreatif.sibk&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-09-15"
+    },
+    {
+     "url": "https://cvmkreatif.blogspot.com/p/kebijakan-privasi-sibk.html",
+     "kind": "vendor",
+     "read": "full"
+    }
+   ],
+   "summary": "SiBK is an Android app plus desktop website sold to individual guru BK. The store listing describes daily attendance with monthly matrices, counselling schedules, a home-visit form (chronology, condition, follow-up), discipline points by category with priority warnings, AKPD needs-assessment analysis by bidang pribadi, sosial, belajar and karier, AI-based career and major recommendations and official PDF reports. It had 500+ installs and a 5-star rating from 5 reviews, last updated 15 September 2026. The privacy policy says the free/trial version shows Google AdMob ads using the advertising ID, while the data held include student names, NISN, counselling notes and AKPD results.",
+   "key_points": [
+    "Installs: 500+; rating 5 (5 ratings); updated 15 Sep 2026",
+    "Trial gratis 3 hari; Paket Pro Tahunan Rp120.000/tahun; Lifetime VIP Rp3.000.000",
+    "Play Data safety: data encrypted in transit; users can request deletion",
+    "Data collected: nama siswa, NISN, kelas, jurusan, jenis kelamin, absensi, catatan konseling, poin kedisiplinan, hasil angket AKPD",
+    "Student data isolated per school NPSN"
+   ],
+   "quotes": [
+    {
+     "quote": "Aplikasi Android SIBK terintegrasi dengan Google AdMob untuk menyajikan iklan pada pengguna versi gratis/trial.",
+     "ref": "Kebijakan Privasi SIBK §3"
+    }
+   ],
+   "pricing": {
+    "as_published": "Trial 3 hari; Pro Rp120.000/tahun; Lifetime VIP Rp3.000.000",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Form absensi harian & matriks bulanan/semesteran",
+    "Jadwal konseling individu/kelompok",
+    "Form kunjungan rumah (home visit)",
+    "Timeline histori pembinaan",
+    "Rekap poin kedisiplinan (ringan/sedang/berat) dengan peringatan ambang",
+    "Angket Kebutuhan Peserta Didik (AKPD) dengan profil kelas",
+    "Rekomendasi karier/jurusan berbasis AI",
+    "Cetak PDF: kartu poin, laporan absensi, jadwal konseling, hasil home visit"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "Collects NISN and counselling notes; free version runs AdMob ads with advertising ID in the same app that holds counselling data; AI processing of student data for career recommendations (provider not named); deletion on email request; no statement on parental consent, children or server location.",
+   "pages_read": [
+    "https://play.google.com/store/apps/details?id=com.mkreatif.sibk&hl=id&gl=ID",
+    "https://cvmkreatif.blogspot.com/p/kebijakan-privasi-sibk.html"
+   ],
+   "system_implications": [
+    "Never show ads or embed ad SDKs in any part of the product that holds counselling data.",
+    "Include AKPD and home-visit forms; individual guru BK pay for these out of pocket, which shows the need.",
+    "Do not send student data to an AI provider for career recommendations without a disclosed provider, purpose and school consent.",
+    "Do not use NISN where an internal ID suffices."
+   ],
+   "confidence": "high",
+   "year": 2026
+  },
+  {
+   "id": "PR-sikawan-mtsn1lumajang",
+   "category": "aplikasi-bk-sekolah",
+   "title": "SIKAWAN MTsN 1 Lumajang (Sistem Informasi Kesiswaan)",
+   "operator": "MTsN 1 Lumajang (madrasah's own app, published on Google Play)",
+   "url": "https://play.google.com/store/apps/details?id=id.sch.mtsn1lumajang.sikawan.twa",
+   "levels": [
+    "MTs"
+   ],
+   "sources": [
+    {
+     "url": "https://play.google.com/store/apps/details?id=id.sch.mtsn1lumajang.sikawan.twa&hl=id&gl=ID",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-08-25"
+    }
+   ],
+   "summary": "A single madrasah publishes its own student-affairs app on Google Play, linking students, wali kelas, teachers, BK and parents. Listed features are attendance, Qur'an memorisation records, achievement records, violation and discipline points handled by guru BK, automatic WhatsApp notifications to parents and student profiles. Accounts are issued by the madrasah. It shows the pattern of a school building a BK-adjacent kesiswaan app in house rather than buying one.",
+   "key_points": [
+    "Installs 100+; updated 25 Aug 2026",
+    "Login requires an official account from MTsN 1 Lumajang",
+    "Hafalan (Qur'an) tracking alongside discipline points — madrasah-specific need"
+   ],
+   "pricing": {
+    "as_published": "Not applicable (school-owned, accounts issued by the madrasah)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Presensi kehadiran",
+    "Catatan hafalan surat/juz",
+    "Catatan prestasi",
+    "Catatan pelanggaran & kedisiplinan oleh guru BK",
+    "Notifikasi WhatsApp ke orang tua",
+    "Profil & data akademik"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Store listing only; no privacy policy read (not opened). Uses WhatsApp for parent notifications.",
+   "pages_read": [
+    "https://play.google.com/store/apps/details?id=id.sch.mtsn1lumajang.sikawan.twa&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "For madrasah (MI/MTs) tenants, allow religious-practice records (hafalan, ibadah) as a separate module from BK points, so faith practice is not scored as discipline.",
+    "WhatsApp notices to parents should carry only that something needs attention plus a link to log in, never violation or counselling details."
+   ],
+   "confidence": "medium",
+   "year": 2026
+  },
+  {
+   "id": "PR-simt-talenta",
+   "title": "Sistem Informasi Manajemen Talenta (SIMT) — Manajemen Talenta Murid (Permendikdasmen 25/2025)",
+   "operator": "Pusat Prestasi Nasional (Puspresnas), Kemendikdasmen",
+   "url": "https://www.kemendikdasmen.go.id/siaran-pers/14659-perkuat-manajemen-talenta-murid-melalui-permendikdasmen-nomor-25-tahun-2025",
+   "levels": [
+    "SD",
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://www.kemendikdasmen.go.id/siaran-pers/14659-perkuat-manajemen-talenta-murid-melalui-permendikdasmen-nomor-25-tahun-2025",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-02-03"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/siaran-pers/14836-kemendikdasmen-pastikan-keberlanjutan-murid-berprestasi-lewat-beasiswa-talenta-indonesia",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-03-02"
+    },
+    {
+     "url": "https://www.gebrak.id/2026/05/kemendikdasmen-ungkap-fakta-simt-400-ribu-murid-berprestasi-sudah-masuk-database-nasional.html",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-05-12"
+    }
+   ],
+   "summary": "Kemendikdasmen's Manajemen Talenta Murid policy (Permendikdasmen 25/2025) moves talent management from event-based to system-based, with SIMT as the national database of student talent and achievements. Stages are identification of talent and interest, development, actualisation, appreciation and capitalisation; principles are student-centred, inclusive, collaborative and sustainable, covering academic and non-academic talent. SIMT data come from curated national competitions (OSN, O2SN, FLS3N, FIKSI, LKS); over 400,000 students were in SIMT by May 2026. The regulation states the ministry prepares the instruments for identifying talent and interest (search snippet of the regulation PDF; regulation itself is for the regulation agent). No public student-facing interest test from SIMT was found.",
+   "key_points": [
+    "Siaran pers 84/sipers/A6/II/2026 (3 Feb 2026); 176/sipers/A6/III/2026 (2 Mar 2026)",
+    "SIMT 'gerbang utama' for national recording of talent and achievements",
+    "400 ribu+ murid berprestasi in SIMT (12 Mei 2026)",
+    "Beasiswa Talenta Indonesia: >6 ribu beasiswa LPDP in 2026",
+    "Kepmendikdasmen 16/2026 tentang Standar Penyelenggaraan Ajang",
+    "Target implementation all regions 2026–2030"
+   ],
+   "quotes": [
+    {
+     "quote": "Sekarang kita tidak lagi event based , tetapi system based .",
+     "ref": "Siaran pers 3 Feb 2026"
+    }
+   ],
+   "pricing": {
+    "as_published": "Government system (no fee)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pangkalan data talenta dan prestasi murid",
+    "Informasi ajang talenta, pemantauan capaian, pemetaan potensi"
+   ],
+   "student_facing": false,
+   "parent_facing": false,
+   "privacy_notes": "Not published in material read.",
+   "pages_read": [
+    "https://www.kemendikdasmen.go.id/siaran-pers/14659-perkuat-manajemen-talenta-murid-melalui-permendikdasmen-nomor-25-tahun-2025",
+    "https://www.kemendikdasmen.go.id/siaran-pers/14836-kemendikdasmen-pastikan-keberlanjutan-murid-berprestasi-lewat-beasiswa-talenta-indonesia",
+    "https://www.gebrak.id/2026/05/kemendikdasmen-ungkap-fakta-simt-400-ribu-murid-berprestasi-sudah-masuk-database-nasional.html"
+   ],
+   "system_implications": [
+    "Record student achievements (ajang, tingkat, tahun, penyelenggara) in a structure compatible with SIMT/Puspresnas curated events, so BK talent notes can be reported later.",
+    "Watch for the ministry's own talent/interest identification instrument under Permendikdasmen 25/2025; prefer linking to it over commercial tests once published."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-sipandai",
+   "category": "aplikasi-bk-sekolah",
+   "title": "Sipandai — catatan pelanggaran & BK",
+   "operator": "Sipandai (pengelola Sipandai; legal entity not named on public pages)",
+   "url": "https://sipandai.id",
+   "levels": [
+    "SD",
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://sipandai.id",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://sipandai.id/kebijakan-privasi",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-11-13"
+    }
+   ],
+   "summary": "Sipandai is an all-in-one school app (attendance, teacher journal, CBT, report cards, quiz games) with a discipline module described as 'Catatan pelanggaran & BK'. Teachers record violations on a phone with date, time and location; each violation type carries school-defined points; the app suggests actions by point total from verbal warning to warning letter and parent summons; case handling status is visible to guru BK and wali kelas. Pricing is per month by student count with a 30-day free trial. Its privacy notice (effective 13 November 2026) states data are separated per school and backups are stored on the operator's Google Drive.",
+   "key_points": [
+    "Starter Rp89.000/bulan (≤100 siswa); Hemat Rp149.000 (≤300); Standar Rp349.000 (≤800); Pro Rp499.000 (unlimited)",
+    "All packages: 'Akses penuh semua fitur'; gratis 30 hari",
+    "Sign-up form asks school name, NPSN, jenjang (SD/SLTP/SLTA), email, WhatsApp",
+    "Database backup copies stored on 'Google Drive milik pengelola Sipandai'"
+   ],
+   "quotes": [
+    {
+     "quote": "Sipandai menunjukkan tindakan yang sesuai: dari teguran lisan sampai surat peringatan dan panggilan orang tua.",
+     "ref": "home, Kedisiplinan"
+    }
+   ],
+   "pricing": {
+    "as_published": "Rp89.000–Rp499.000 per bulan by number of students; yearly option shown; 30-day free trial",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Pencatatan pelanggaran dari HP (tanggal, jam, lokasi)",
+    "Bobot poin per jenis pelanggaran ditentukan sekolah",
+    "Tindakan sesuai jumlah poin (teguran lisan → surat peringatan → panggilan orang tua)",
+    "Riwayat pembinaan dan status penanganan untuk guru BK dan wali kelas",
+    "Chat antarwarga sekolah",
+    "AI for essay grading and question generation (other modules)"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Roles: admin, guru, siswa, wali. Data per school stored separately; no sale or ad use; data kept while school subscribes; deletion on school request; students/parents request correction through school admin. Backups and project attachments on the operator's Google Drive (location outside Indonesia not stated). No section on children, consent or counselling confidentiality.",
+   "pages_read": [
+    "https://sipandai.id",
+    "https://sipandai.id/kebijakan-privasi"
+   ],
+   "system_implications": [
+    "Model the escalation ladder (teguran lisan, pembinaan BK, SP, panggilan orang tua) as configurable thresholds that propose, never auto-send, an action.",
+    "Keep counselling notes out of the general school chat; a shared chat is not a channel for case details.",
+    "State where backups live; storing student case backups on a consumer cloud drive is something to avoid."
+   ],
+   "confidence": "high",
+   "year": 2026
+  },
+  {
+   "id": "PR-situntas-epoin",
+   "category": "aplikasi-bk-sekolah",
+   "title": "SiTuntas e-Poin — Aplikasi Poin Pelanggaran Siswa dan Pembinaan BK Berbasis Tata Tertib",
+   "operator": "CV Inusi Solusindo (SiTuntas)",
+   "url": "https://situntas.id/fitur/aplikasi-poin-pelanggaran-siswa-bk",
+   "levels": [
+    "SD",
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://situntas.id",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://situntas.id/fitur/aplikasi-poin-pelanggaran-siswa-bk",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://situntas.id/harga",
+     "kind": "vendor",
+     "read": "full"
+    },
+    {
+     "url": "https://situntas.id/kebijakan-privasi",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-11-23"
+    }
+   ],
+   "summary": "SiTuntas is a school information system whose e-Poin module (included in the free plan) records violations and achievements against the school's own rulebook, keeps a running balance, and drafts numbered warning letters (SP1–SP3) and a per-student 'Kartu Kendali Poin' when thresholds are crossed. Entries are append-only: corrections are reversal entries with a stated reason, giving a full audit trail. Students see 'Poin Saya' and the rulebook; parents see the same history in a parent portal, with scheduled WhatsApp notices on paid plans. Its privacy policy (effective 23 November 2026) is the most complete in this category: it addresses children under 18 and under 13, parental consent, a 3×24-hour breach notice, servers in Jakarta and third-party AI processing outside Indonesia.",
+   "key_points": [
+    "Paket Gratis Rp0 selamanya: 6 modul inti incl. e-Poin, 512 MB storage",
+    "Paid plans from Rp70.000/bulan (≤220 siswa); example Paket Dasar tahunan Rp462.000 for 220 siswa (≈Rp175/siswa)",
+    "14-day trial of all 21 modules",
+    "Saldo modes: Penebusan (achievements offset violations, default) or Terpisah",
+    "Attendance-to-points sync exists but is off by default",
+    "Servers and database in a data centre in Jakarta; separate database per school"
+   ],
+   "quotes": [
+    {
+     "quote": "Catatan poin tidak dapat dihapus diam-diam demi menjaga jejak audit.",
+     "ref": "FAQ e-Poin"
+    },
+    {
+     "quote": "Sekolah bertanggung jawab memperoleh persetujuan orang tua atau wali sebelum memproses data anak",
+     "ref": "Kebijakan Privasi §8"
+    }
+   ],
+   "pricing": {
+    "as_published": "Gratis Rp0 (6 modul inti); berbayar mulai Rp70.000/bulan untuk ≤220 siswa; tahunan Dasar Rp462.000 (220 siswa)",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Kategori Poin sesuai tata tertib (ringan/sedang/berat, prestasi) dengan pustaka rekomendasi",
+    "Ambang & Jenjang pembinaan (teguran lisan, pembinaan BK, SP1, SP2, SP3)",
+    "Draf Surat Peringatan bernomor otomatis, cetak PDF berkop",
+    "Kartu Kendali Poin per siswa (PDF), Rekap Poin Excel",
+    "Input massal, foto bukti",
+    "Buku besar anti-hapus, koreksi dengan entri pembalik",
+    "Toko Hadiah untuk poin prestasi",
+    "Menu Poin Saya (siswa), Portal Orang Tua, notifikasi WhatsApp (paket Lengkap/Premium)",
+    "Articles/templates: buku kasus, surat panggilan orang tua, surat pernyataan siswa"
+   ],
+   "student_facing": true,
+   "parent_facing": true,
+   "privacy_notes": "Mentions UU PDP; users include children under 18 and under 13; accounts created only by the school; school must obtain parental consent before processing child data (incl. face data); no ads or marketing profiles; parents can request access/correction/deletion; breach notice within 3×24 hours; servers in Jakarta; Google and third-party AI providers may process data outside Indonesia and users are told to avoid entering unnecessary student personal data in AI features; Meta Pixel and Google Analytics on the marketing site.",
+   "pages_read": [
+    "https://situntas.id",
+    "https://situntas.id/fitur/aplikasi-poin-pelanggaran-siswa-bk",
+    "https://situntas.id/harga",
+    "https://situntas.id/kebijakan-privasi"
+   ],
+   "system_implications": [
+    "Copy the append-only ledger: violation/achievement entries are never deleted, only reversed with a reason and author, which protects students against silent edits.",
+    "Generate warning letters and parent summons only as drafts for guru BK review; the letter is a human decision.",
+    "Let students see their own points and the rulebook; transparency reduces disputes.",
+    "Keep AI features away from counselling notes, or tell users plainly that text goes to an external AI provider; SiTuntas's notice is a good model of that disclosure.",
+    "Write the child-data section of our privacy notice to the same level (under-13 consent, breach notice deadline, server location)."
+   ],
+   "confidence": "high",
+   "year": 2026
+  },
+  {
+   "id": "PR-temanbakat",
+   "title": "Teman Bakat — psikotes online, konseling karier",
+   "operator": "Teman Bakat (developer listed as Hara Anargya)",
+   "url": "https://play.google.com/store/apps/details?id=com.temanbakat",
+   "levels": [
+    "SMP",
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://play.google.com/store/apps/details?id=com.temanbakat&hl=id&gl=ID",
+     "kind": "vendor",
+     "read": "full",
+     "date_published": "2026-11-28"
+    }
+   ],
+   "summary": "Teman Bakat is an app offering online psychological tests for SMA and university major choice, emotional intelligence, personality and leadership, plus online career counselling and psychological consultation with psychologists and self-development content. It had 10K+ installs and a 4.23 rating, updated 28 November 2026. The listing does not give prices or an SMP-specific product.",
+   "key_points": [
+    "Installs 10 rb+; rating 4.23 (252)",
+    "Psikotes penjurusan kuliah dan SMA"
+   ],
+   "pricing": {
+    "as_published": "Not in listing",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Psikotes online (penjurusan, kecerdasan emosional, kepribadian)",
+    "Konseling karier online",
+    "Konsultasi psikologis online",
+    "Pengembangan diri"
+   ],
+   "student_facing": true,
+   "parent_facing": false,
+   "privacy_notes": "Not reviewed.",
+   "pages_read": [
+    "https://play.google.com/store/apps/details?id=com.temanbakat&hl=id&gl=ID"
+   ],
+   "system_implications": [
+    "Keep external test providers as links in a curated list maintained by the school, with age suitability noted."
+   ],
+   "confidence": "low",
+   "year": 2026,
+   "category": "asesmen-minat-karier"
+  },
+  {
+   "id": "PR-ult-kemendikdasmen",
+   "title": "Unit Layanan Terpadu (ULT) Kemendikdasmen — hotline 177, WhatsApp, email pengaduan",
+   "operator": "Kementerian Pendidikan Dasar dan Menengah (Kemendikdasmen)",
+   "url": "https://ult.kemendikdasmen.go.id",
+   "levels": [
+    "semua"
+   ],
+   "sources": [
+    {
+     "url": "https://ult.kemendikdasmen.go.id/",
+     "kind": "official",
+     "read": "partial"
+    },
+    {
+     "url": "https://www.detik.com/edu/sekolah/d-8605247/data-anak-dicatut-di-dapodik-segera-laporkan-ke-sini/amp",
+     "kind": "news",
+     "read": "full",
+     "date_published": "2026-08-05"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/siaran-pers/13327-kemendikdasmen-perkuat-peran-guru-bk-dan-tppk-untuk-cegah-kekerasan-dan-jaga-kesehatan-mental-siswa",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-01"
+    },
+    {
+     "url": "https://www.kemendikdasmen.go.id/siaran-pers/15639-sekolah-harus-menjadi-rumah-kedua-yang-aman-dan-nyaman-bagi-anak",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-06-26"
+    }
+   ],
+   "summary": "No dedicated national online channel of Kemendikdasmen for reporting violence at school was found; the ministry's general complaint channels are the Unit Layanan Terpadu: website ult.kemendikdasmen.go.id, hotline 177, WhatsApp 0812-18040427 and email pengaduan@kemendikdasmen.go.id (as published by the ministry's Instagram, quoted by detikEdu on 5 August 2026 for Dapodik data misuse). Handling of violence inside schools rests on each school's TPPK (Tim Pencegahan dan Penanganan Kekerasan) and regional Satgas, now under Permendikdasmen 6/2026 on Budaya Sekolah Aman dan Nyaman, which replaced Permendikbudristek 46/2023 (per secondary sources). Ministry press releases (Aug 2025, Jun 2026) stress strengthening guru BK and TPPK; TPPK membership counts as 2 lesson hours per week under Permendikdasmen 11/2025.",
+   "key_points": [
+    "ULT: hotline 177; WA 0812-18040427; pengaduan@kemendikdasmen.go.id; ult.kemendikdasmen.go.id",
+    "ULT web returned a script-only page to curl (1 byte text) on 2026-11-29",
+    "TPPK duty convertible to 2 JP/minggu (Permendikdasmen 11/2025, press release 1 Aug 2025)",
+    "Gerakan RANA launched 25 Jun 2026; MPLS 2026 rules in Permendikdasmen 12/2026",
+    "Permendikdasmen 6/2026 'Budaya Sekolah Aman dan Nyaman' — reporting mechanism not read here (see regulation agent)"
+   ],
+   "quotes": [
+    {
+     "quote": "Saat ini Kemendikdasmen memprioritaskan pendidikan konseling dan memperkuat peran guru BK.",
+     "ref": "Siaran pers 1 Agustus 2025 (Wamen)"
+    }
+   ],
+   "channels": {
+    "phone": "177",
+    "whatsapp": "0812-18040427",
+    "email": "pengaduan@kemendikdasmen.go.id",
+    "web": "https://ult.kemendikdasmen.go.id"
+   },
+   "pricing": {
+    "as_published": "Gratis",
+    "read_on": "2026-11-29"
+   },
+   "features": [
+    "Layanan informasi dan pengaduan kementerian (umum)"
+   ],
+   "student_facing": false,
+   "parent_facing": true,
+   "privacy_notes": "Not read.",
+   "pages_read": [
+    "https://ult.kemendikdasmen.go.id/",
+    "https://www.detik.com/edu/sekolah/d-8605247/data-anak-dicatut-di-dapodik-segera-laporkan-ke-sini/amp",
+    "https://www.kemendikdasmen.go.id/siaran-pers/13327-kemendikdasmen-perkuat-peran-guru-bk-dan-tppk-untuk-cegah-kekerasan-dan-jaga-kesehatan-mental-siswa",
+    "https://www.kemendikdasmen.go.id/siaran-pers/15639-sekolah-harus-menjadi-rumah-kedua-yang-aman-dan-nyaman-bagi-anak"
+   ],
+   "system_implications": [
+    "The school's own TPPK is the first channel for violence at SD/SMP; the module needs a TPPK role, a report intake form and a case workflow, separate from ordinary BK counselling notes.",
+    "Show ULT 177 to parents for complaints about the ministry or data (e.g. Dapodik misuse), not as a violence hotline.",
+    "Verify the reporting duties and deadlines in Permendikdasmen 6/2026 before fixing workflow deadlines (coordinate with the regulation map)."
+   ],
+   "confidence": "medium",
+   "year": 2026,
+   "category": "kanal-aduan"
+  }
+ ],
+ "not_found": [
+  {
+   "query": "https://wme.co.id/aplikasi-bimbingan-konseling/ (and without slash)",
+   "result": "HTTP 500 to curl and WebFetch",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://appso.id/kebijakan-privasi",
+   "result": "HTTP 500",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://temanbincang.com, https://www.temanbincang.com",
+   "result": "DNS/connection failure (000)",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://konselia.com, https://www.konselia.com",
+   "result": "58-byte script shell, no content",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://laporsapa129.kemenpppa.go.id, https://www.kemenpppa.go.id",
+   "result": "Cloudflare challenge (403) to curl and WebFetch",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://aduankonten.id, https://patrolisiber.id",
+   "result": "403 (Cloudflare) to curl and WebFetch",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://pengaduan.kpai.go.id, https://lapor.kemendikdasmen.go.id, https://pengaduan.kemenag.go.id",
+   "result": "no response / DNS failure",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://pusmendik.kemdikbud.go.id/produk/kategori-test/page-tes-bakat-minat-tbm",
+   "result": "curl 000; WebFetch: host outside session's allowed network (needs allowing)",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://www.healing119.id, https://ult.kemendikdasmen.go.id, https://aman.kemenag.go.id, https://sejutacita.id",
+   "result": "script-only pages, no readable text without a browser",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://www.ibunda.id prices, age limits, terms",
+   "result": "rendered by script; not in static HTML",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://get-kalm.com/terms-and-conditions, /terms, /konseling",
+   "result": "404 (terms are at /term)",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "https://www.ruangguru.com/tes-minat-bakat, https://www.zenius.net/tes-minat-bakat",
+   "result": "404; no public interest test page found at these URLs",
+   "date": "2026-11-30"
+  },
+  {
+   "query": "Google Play search 'sapa 129', 'pengaduan kekerasan anak', 'lapor kekerasan sekolah'",
+   "result": "no official SAPA 129 or Kemendikdasmen reporting app listed",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "WebSearch 'DCM online' / 'AUM online' aplikasi; 'e-BK' / 'SIMBK'; adminsekolah.net BK",
+   "result": "only academic prototypes (journals), no commercial product pages",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "GitHub README via gh api (prasetyodimas/bk etc.)",
+   "result": "gh API blocked for repos not attached; raw.githubusercontent used for two READMEs; prasetyodimas/bk README not found on master/main",
+   "date": "2026-11-29"
+  },
+  {
+   "query": "Rencanamu.id, Sejuta Cita, Ruangguru/Zenius career tests via WebFetch/WebSearch",
+   "result": "usage limit hit mid-session; Rencanamu read by curl (closure notice); Sejuta Cita and Ruangguru/Zenius not covered",
+   "date": "2026-11-30"
+  }
+ ],
+ "notes": [
+  "Pages read 2026-11-29, continued 2026-11-30 after a usage-limit pause. Public pages only; no sign-up, trial or demo account used.",
+  "Downloads (HTML text extracts, two PDFs) are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-aplikasi/ (one folder per page).",
+  "Common feature set in aplikasi-bk-sekolah: violation/achievement points with school-defined catalogue and escalation thresholds (all 9); counselling notes/history (8); parent access or notification, often WhatsApp (6); reports/PDF letters (SP, panggilan orang tua, kartu poin) (6); home visit (2: SiBK, Digicom); AKPD needs assessment (1: SiBK); sociometry (1: APPSO); early warning from attendance/grades (1: APPSO; SiTuntas attendance-to-points sync off by default); confidentiality levels per case (1: APPSO); append-only audit trail (1: SiTuntas). No commercial product publicly lists AUM/DCM online, peta kerawanan or a case book in the BK-regulation sense.",
+  "Pricing range aplikasi-bk-sekolah (published 2026-11-29): free (SiTuntas e-Poin in Gratis plan) to Rp6.000.000/school/year (APPSO Enterprise); per-teacher app Rp120.000/year (SiBK); monthly Rp89.000–Rp499.000 (Sipandai). Counselling: Rp33.000/day chat (KALM) to Rp249.000–Rp349.000/session (Bicarakan); government services free. Career tests: free quizzes to Rp150.000 per SMP test (Guruinovatif ELA).",
+  "Age rules found: Healing119 none; Aku Pintar min 7 with verified parent under 13; Bicarakan under 17 with guardian, no under-13 data; Satu Persen 18+ or parental consent, teen counselling 15–17; KALM 18+ only; Halodoc and Alodokter 21+ or parental permission. No commercial online counselling service is designed for SD or early SMP children alone.",
+  "Officials and psychologists appearing on pages are not named in this file (roles only)."
+ ]
+}

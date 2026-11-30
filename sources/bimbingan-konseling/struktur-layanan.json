@@ -1,0 +1,204 @@
+{
+ "about": "Normative structure of BK services for SD/MI and SMP/MTs as printed in the official documents read in full on 2026-11-29. Every `quote` is checked by tools/converters/bimbingan-konseling.py against the text layer of the pinned document (`doc`); the converter adds the PDF page where it is found. Labels stay as printed.",
+ "documents_used": ["p111", "p111l", "p11", "kd17", "m1", "m2", "m3", "m4", "m5", "m6", "m7"],
+ "definitions": [
+  {"key": "bimbingan_dan_konseling", "doc": "p111", "ref": "Pasal 1 angka 1", "quote": "Bimbingan dan Konseling adalah upaya sistematis, objektif, logis, dan berkelanjutan serta terprogram yang dilakukan oleh konselor atau guru Bimbingan dan Konseling untuk memfasilitasi perkembangan peserta didik/Konseli untuk mencapai kemandirian dalam kehidupannya."},
+  {"key": "konseli", "doc": "p111", "ref": "Pasal 1 angka 2", "quote": "Konseli adalah penerima layanan Bimbingan dan Konseling pada satuan pendidikan."},
+  {"key": "konselor", "doc": "p111", "ref": "Pasal 1 angka 3", "quote": "Konselor adalah pendidik profesional yang berkualifikasi akademik minimal Sarjana Pendidikan (S-1) dalam bidang Bimbingan dan Konseling dan telah lulus pendidikan profesi guru Bimbingan dan Konseling/konselor."},
+  {"key": "guru_bk", "doc": "p111", "ref": "Pasal 1 angka 4", "quote": "Guru Bimbingan dan Konseling adalah pendidik yang berkualifikasi akademik minimal Sarjana Pendidikan (S-1) dalam bidang Bimbingan dan Konseling dan memiliki kompetensi di bidang Bimbingan dan Konseling."},
+  {"key": "pembimbingan", "doc": "p11", "ref": "Pasal 5 ayat (3)", "quote": "Pelaksanaan pembimbingan sebagaimana dimaksud pada ayat (1) dilakukan melalui bimbingan dan konseling untuk mendukung pembelajaran dan kemandirian murid."}
+ ],
+ "tujuan": {"doc": "p111", "ref": "Pasal 3", "quote": "Layanan Bimbingan dan Konseling memiliki tujuan membantu Konseli mencapai perkembangan optimal dan kemandirian secara utuh dalam aspek pribadi, belajar, sosial, dan karir."},
+ "fungsi": {"doc": "p111", "ref": "Pasal 2", "items": [
+  "pemahaman diri dan lingkungan",
+  "fasilitasi pertumbuhan dan perkembangan",
+  "penyesuaian diri dengan diri sendiri dan lingkungan",
+  "penyaluran pilihan pendidikan, pekerjaan, dan karir",
+  "pencegahan timbulnya masalah",
+  "perbaikan dan penyembuhan",
+  "pemeliharaan kondisi pribadi dan situasi yang kondusif untuk perkembangan diri Konseli",
+  "pengembangan potensi optimal",
+  "advokasi diri terhadap perlakuan diskriminatif",
+  "membangun adaptasi pendidik dan tenaga kependidikan terhadap program dan aktivitas pendidikan sesuai dengan latar belakang pendidikan, bakat, minat, kemampuan, kecepatan belajar, dan kebutuhan Konseli"
+ ]},
+ "asas": {"doc": "p111", "ref": "Pasal 4", "items": [
+  {"key": "kerahasiaan", "text": "kerahasiaan sebagaimana diatur dalam kode etik Bimbingan dan Konseling"},
+  {"key": "kesukarelaan", "text": "kesukarelaan dalam mengikuti layanan yang diperlukan"},
+  {"key": "keterbukaan", "text": "keterbukaan dalam memberikan dan menerima informasi"},
+  {"key": "keaktifan", "text": "keaktifan dalam penyelesaian masalah"},
+  {"key": "kemandirian", "text": "kemandirian dalam pengambilan keputusan"},
+  {"key": "kekinian", "text": "kekinian dalam penyelesaian masalah yang berpengaruh pada kehidupan Konseli"},
+  {"key": "kedinamisan", "text": "kedinamisan dalam memandang Konseli dan menggunakan teknik layanan sejalan dengan perkembangan ilmu Bimbingan dan Konseling"},
+  {"key": "keterpaduan", "text": "keterpaduan kerja antarpemangku kepentingan pendidikan dalam membantu Konseli"},
+  {"key": "keharmonisan", "text": "keharmonisan layanan dengan visi dan misi satuan pendidikan, serta nilai dan norma kehidupan yang berlaku di masyarakat"},
+  {"key": "keahlian", "text": "keahlian dalam pelayanan yang didasarkan pada kaidah-kaidah akademik dan profesional di bidang Bimbingan dan Konseling"},
+  {"key": "tut_wuri_handayani", "text": "Tut Wuri Handayani dalam memfasilitasi setiap peserta didik untuk mencapai tingkat perkembangan yang optimal"}
+ ]},
+ "prinsip": {"doc": "p111", "ref": "Pasal 5", "items": [
+  "diperuntukkan bagi semua dan tidak diskriminatif",
+  "merupakan proses individuasi",
+  "menekankan pada nilai yang positif",
+  "merupakan tanggung jawab bersama antara kepala satuan pendidikan, Konselor atau guru Bimbingan dan Konseling, dan pendidik lainnya dalam satuan pendidikan",
+  "mendorong Konseli untuk mengambil dan merealisasikan keputusan secara bertanggungjawab",
+  "berlangsung dalam berbagai latar kehidupan",
+  "merupakan bagian integral dari proses pendidikan",
+  "dilaksanakan dalam bingkai budaya Indonesia",
+  "bersifat fleksibel dan adaptif serta berkelanjutan",
+  "dilaksanakan sesuai standar dan prosedur profesional Bimbingan dan Konseling",
+  "disusun berdasarkan kebutuhan Konseli"
+ ]},
+ "komponen_layanan": {"doc": "p111", "ref": "Pasal 6 ayat (1)", "items": [
+  {"key": "layanan_dasar", "label": "layanan dasar"},
+  {"key": "peminatan_perencanaan_individual", "label": "layanan peminatan dan perencanaan individual"},
+  {"key": "layanan_responsif", "label": "layanan responsif"},
+  {"key": "dukungan_sistem", "label": "layanan dukungan sistem"}
+ ]},
+ "bidang_layanan": {"doc": "p111", "ref": "Pasal 6 ayat (2)", "items": [
+  {"key": "pribadi", "label": "bidang layanan pribadi"},
+  {"key": "belajar", "label": "bidang layanan belajar"},
+  {"key": "sosial", "label": "bidang layanan sosial"},
+  {"key": "karir", "label": "bidang layanan karir"}
+ ]},
+ "beban_kelas": [
+  {"doc": "p111", "ref": "Pasal 6 ayat (4)", "quote": "yang diselenggarakan di dalam kelas dengan beban belajar 2 (dua) jam perminggu."},
+  {"doc": "p111", "ref": "Pasal 6 ayat (5)", "quote": "yang diselenggarakan di luar kelas, setiap kegiatan layanan disetarakan dengan beban belajar 2 (dua) jam perminggu."}
+ ],
+ "strategi_layanan": {"doc": "p111", "ref": "Pasal 7", "by": [
+  {"key": "jumlah_individu", "label": "jumlah individu yang dilayani", "items": ["layanan individual", "layanan kelompok", "layanan klasikal", "kelas besar"]},
+  {"key": "permasalahan", "label": "permasalahan", "items": ["pembimbingan", "konseling", "advokasi"]},
+  {"key": "cara_komunikasi", "label": "cara komunikasi layanan", "items": ["tatap muka", "media"]}
+ ],
+  "lampiran_detail": {"doc": "p111l", "ref": "Lampiran IV.E", "quote": "dilaksanakan melalui bimbingan klasikal, bimbingan kelompok, bimbingan individual, konseling individual, konseling kelompok, atau advokasi.", "media_quote": "Media bimbingan dan konseling yang dimaksudkan misalnya : papan bimbingan, kotak masalah, leaflet, website, email, buku, telepon, dan lainnya."}
+ },
+ "mekanisme_pengelolaan": {"doc": "p111", "ref": "Pasal 8 ayat (2)", "steps": ["analisis kebutuhan", "perencanaan", "pelaksanaan", "evaluasi", "pelaporan", "tindak lanjut pengembangan program"]},
+ "mekanisme_penyelesaian_masalah": {"doc": "p111", "ref": "Pasal 8 ayat (3)", "steps": ["identifikasi", "pengumpulan data", "analisis", "diagnosis", "prognosis", "perlakuan", "evaluasi", "tindak lanjut pelayanan"]},
+ "sistematika_program": {"doc": "p111l", "ref": "Lampiran IV.D.3.a", "quote": "rasional, visi dan misi, deskripsi kebutuhan, komponen program, bidang layanan, rencana operasional, pengembangan tema/topik, pengembangan RPLBK, evaluasi-pelaporan-tindak lanjut, dan anggaran biaya.",
+  "parts": ["Rasional", "Visi dan Misi", "Deskripsi Kebutuhan", "Tujuan", "Komponen Program", "Bidang layanan", "Rencana Operasional (Action Plan)", "Pengembangan Tema/Topik (dan RPLBK)", "Evaluasi, pelaporan dan tindak lanjut", "Anggaran biaya"],
+  "program_levels": [
+   {"key": "tahunan", "label": "Program Tahunan", "quote": "program layanan bimbingan dan konseling meliputi kegiatan mencakup komponen, strategi dan bidang layanan selama satu tahun ajaran untuk masingmasing kelas rombongan belajar pada satuan pendidikan."},
+   {"key": "semesteran", "label": "Program Semesteran", "quote": "merupakan jabaran kegiatan lebih rinci dari program tahunan."}
+  ]
+ },
+ "alokasi_waktu": {"doc": "p111l", "ref": "Lampiran IV.D.4.b, Tabel 2", "note": "Percentages of a counsellor's working time per component; each school sets its own split from its need assessment (the Lampiran says the percentages may differ between schools).",
+  "quote": "Besaran persentase dalam setiap layanan dan setiap jenjang satuan pendidikan didasarkan data hasil asesmen kebutuhan peserta didik/konseli dan satuan pendidikan.",
+  "rows": [
+   {"komponen": "layanan_dasar", "SD/MI": [45, 55], "SMP/MTs": [35, 45], "SMA/MA/SMK/MAK": [25, 35]},
+   {"komponen": "peminatan_perencanaan_individual", "SD/MI": [5, 10], "SMP/MTs": [15, 25], "SMA/MA/SMK/MAK": [25, 35]},
+   {"komponen": "layanan_responsif", "SD/MI": [20, 30], "SMP/MTs": [25, 35], "SMA/MA/SMK/MAK": [15, 25]},
+   {"komponen": "dukungan_sistem", "SD/MI": [10, 15], "SMP/MTs": [10, 15], "SMA/MA/SMK/MAK": [10, 15]}
+  ],
+  "direct_service": {"quote": "Sebagian besar waktu konselor atau guru bimbingan dan konseling (80%-85%) untuk pelayanan langsung kepada peserta didik, sisanya (15%-20%) untuk aktivitas manajemen dan administrasi."},
+  "data_horizons": {"quote": "Data yang dikumpulkan dipilah menjadi data tiga:", "items": ["data jangka pendek: data setiap akhir aktivitas", "data jangka menengah: data kumpulan dari periode waktu tertentu (misalnya satu semester)", "data jangka panjang: data akhir serangkaian program (misalnya program tahunan)"]}
+ },
+ "kegiatan_ekuivalensi": {"doc": "p111l", "ref": "Lampiran IV.D.4.a, Tabel 1", "status_note": "Hour equivalences of Permendikbud 111/2014 Tabel 1. The workload rule itself is now Permendikdasmen 11/2025 (minimum 5 rombongan belajar per year); the activity list and its evidence (pelaporan) remain the most detailed official list of BK activities and the documents each one produces.",
+  "items": [
+   {"no": 1, "kegiatan": "Konseling individual", "bukti": "laporan dan status konseling", "durasi": "40 menit (SMP), 45 menit (SMA); 20–39 menit dihitung 2 pertemuan atau 2 konseli", "ekuivalen": "1 pertemuan = 2 jam pelajaran"},
+   {"no": 2, "kegiatan": "Konseling kelompok", "bukti": "laporan, RPLBK, status konseling", "durasi": "40/45 menit", "ekuivalen": "1 pertemuan = 2 jam pelajaran"},
+   {"no": 3, "kegiatan": "Bimbingan kelompok", "bukti": "laporan, RPLBK, status bimbingan", "durasi": "40/45 menit", "ekuivalen": "1 pertemuan = 2 jam pelajaran"},
+   {"no": 4, "kegiatan": "Bimbingan klasikal", "bukti": "laporan, RPLBK, perkembangan peserta didik", "durasi": "2 x 40 menit (SMP), 2 x 45 menit (SMA)", "ekuivalen": "1 pertemuan = 2 jam pelajaran"},
+   {"no": 5, "kegiatan": "Bimbingan kelas besar atau lintas kelas", "bukti": "laporan dengan surat/foto", "durasi": "100–120 menit, 100–160 peserta didik", "ekuivalen": "1 pertemuan = 3 jam pelajaran"},
+   {"no": 6, "kegiatan": "Konsultasi", "bukti": "catatan konsultasi", "durasi": "+/- 20 menit", "ekuivalen": "2 pertemuan atau 2 konseli = 1 jam pelajaran"},
+   {"no": 7, "kegiatan": "Kolaborasi dengan guru", "bukti": "catatan komunikasi", "ekuivalen": "1 bidang studi 1 pertemuan = 1 jam pelajaran"},
+   {"no": 8, "kegiatan": "Kolaborasi dengan orang tua", "bukti": "catatan komunikasi", "ekuivalen": "1 pertemuan untuk orang tua dari 1 peserta didik = 1 jam pelajaran"},
+   {"no": 9, "kegiatan": "Kolaborasi dengan ahli lain", "bukti": "laporan, naskah kerja sama atau surat penugasan kepala satuan pendidikan", "ekuivalen": "1 ahli 1 pertemuan = 1 jam pelajaran"},
+   {"no": 10, "kegiatan": "Kolaborasi dengan lembaga lain", "bukti": "laporan, naskah kerja sama atau surat penugasan", "ekuivalen": "1 lembaga 1 pertemuan = 2 jam pelajaran"},
+   {"no": 11, "kegiatan": "Konferensi kasus", "bukti": "catatan/notulen konferensi kasus dan status penyelesaian kasus", "ekuivalen": "1 kali = 2 jam pelajaran"},
+   {"no": 12, "kegiatan": "Kunjungan rumah (home visit)", "bukti": "laporan kunjungan rumah dan surat penugasan kepala satuan pendidikan", "durasi": "40–60 menit efektif bertemu orang tua/wali", "ekuivalen": "1 kali = 1 jam pelajaran"},
+   {"no": 13, "kegiatan": "Layanan advokasi", "bukti": "laporan advokasi", "ekuivalen": "1 kali = 1 jam pelajaran"},
+   {"no": 14, "kegiatan": "Pengelolaan papan bimbingan", "bukti": "dokumen dan bukti pernah dipasang", "durasi": "1 karya, 10–15 hari sekali", "ekuivalen": "2 jam pelajaran"},
+   {"no": 15, "kegiatan": "Pengelolaan kotak masalah", "bukti": "surat dari peserta didik dan layanan yang telah diberikan", "ekuivalen": "1 masalah = 1 jam pelajaran"},
+   {"no": 16, "kegiatan": "Pengelolaan leaflet", "bukti": "leaflet dan bukti dibagikan", "ekuivalen": "1 karya 1 kali cetak = 2 jam pelajaran"},
+   {"no": 17, "kegiatan": "Pengembangan media BK", "bukti": "hasil karya (softcopy, film, elektronik dan non elektronik)", "ekuivalen": "1 karya = 2 jam pelajaran"},
+   {"no": 18, "kegiatan": "Kegiatan tambahan (pembina ekstrakurikuler, instruktur; koordinator BK)", "bukti": "laporan dan bukti fisik; surat penugasan", "ekuivalen": "pembina: tidak dihitung untuk beban kerja; koordinator BK: satu minggu = 4 jam pembelajaran"},
+   {"no": 19, "kegiatan": "Melaksanakan dan menindaklanjuti asesmen kebutuhan", "bukti": "laporan dan dokumen asesmen", "ekuivalen": "2 jam pelajaran"},
+   {"no": 20, "kegiatan": "Menyusun dan melaporkan program kerja", "bukti": "hasil need assessment, program tahunan dan semesteran", "ekuivalen": "tidak dihitung tetapi harus dilakukan"},
+   {"no": 21, "kegiatan": "Membuat evaluasi", "bukti": "form laporan evaluasi pelaksanaan program", "ekuivalen": "tidak dihitung tetapi harus dilakukan"},
+   {"no": 22, "kegiatan": "Melaksanakan administrasi dan manajemen BK", "bukti": "buku masalah, buku kasus, buku komunikasi, data siswa di komputer, lembar kerja/portofolio, rekap absensi, surat panggilan orang tua", "durasi": "setiap minggu", "ekuivalen": "1 jam pelajaran"}
+  ]
+ },
+ "penyelenggara": [
+  {"levels": ["SD", "MI", "SDLB"], "doc": "p111", "ref": "Pasal 10 ayat (1)", "quote": "Penyelenggaraan Bimbingan dan Konseling pada SD/MI atau yang sederajat dilakukan oleh Konselor atau Guru Bimbingan dan Konseling.",
+   "lampiran": [
+    {"doc": "p111l", "ref": "Lampiran V.A.1.b", "quote": "Pada satu SD/MI/SDLB atau gugus/sejumlah SD/MI/SDLB dapat diangkatkonseloratau guru Bimbingan dan Konseling"},
+    {"doc": "p111l", "ref": "Lampiran V.A.1.c", "quote": "dengan guru kelasdalam membantu tercapainya perkembangan peserta didik/konseli dalam bidang layanan pribadi, sosial, belajar, dan karir secara utuh dan optimal."}
+   ],
+   "note": "No ratio is set for SD/MI. In practice most SD/MI have no guru BK post; the class teacher carries BK tasks (see research items). Permendikdasmen 11/2025 names guru wali only from SMP up."},
+  {"levels": ["SMP", "MTs", "SMPLB"], "doc": "p111", "ref": "Pasal 10 ayat (2)", "quote": "dengan rasio satu Konselor atau Guru Bimbingan dan Konseling melayani 150 orang Konseli atau peserta didik.",
+   "lampiran": [
+    {"doc": "p111l", "ref": "Lampiran V.A.2.b", "quote": "rasio 1 : (150 - 160) (satu konselor atau guru bimbingan dan konseling melayani 150 - 160 orang peserta didik/konseli)."},
+    {"doc": "p111l", "ref": "Lampiran V.A.2.c", "quote": "Setiap SMP/MTs/SMPLB diangkat koordinatorbimbingan dan konseling"}
+   ]}
+ ],
+ "tanggung_jawab": [
+  {"doc": "p111", "ref": "Pasal 9 ayat (3)", "quote": "Pada satuan pendidikan yang mempunyai lebih dari satu Konselor atau Guru Bimbingan dan Konseling kepala satuan pendidikan menugaskan seorang koordinator."},
+  {"doc": "p111", "ref": "Pasal 9 ayat (4)", "quote": "Tanggung jawab pengelolaan program layanan Bimbingan dan Konseling pada satuan pendidikan dilakukan oleh kepala satuan pendidikan."},
+  {"doc": "p111", "ref": "Pasal 9 ayat (6)", "quote": "mitra layanan, sumber data/informasi, konsultan, dan narasumber melalui strategi layanan kolaborasi, konsultasi, kunjungan, ataupun alih-tangan kasus."}
+ ],
+ "sarana": {"doc": "p111l", "ref": "Lampiran IV.F.1", "quote": "Ruang kerja konselor atau guru bimbingan dan konselor disiapkan secara terpisah dan antar ruangan tidak tembus pandang dan suara.",
+  "rooms": ["ruang kerja sekaligus ruang konseling individual", "ruang tamu", "ruang bimbingan dan konseling kelompok", "ruang data", "ruang konseling pustaka (bibliocounseling)", "ruang lainnya sesuai dengan perkembangan profesi bimbingan dan konseling"]},
+ "beban_kerja_2025": {
+  "doc": "p11",
+  "provisions": [
+   {"ref": "Pasal 13 ayat (2)", "topic": "minimum BK workload", "quote": "Pelaksanaan pembimbingan sebagaimana dimaksud dalam Pasal 5 ayat (1) dipenuhi oleh Guru bimbingan dan konseling paling sedikit 5 (lima) rombongan belajar per tahun."},
+   {"ref": "Pasal 20 ayat (2)", "topic": "exception for small schools", "quote": "dapat dikecualikan dalam hal jumlah rombongan belajar dalam satuan pendidikan kurang dari 5 (lima) rombongan belajar."},
+   {"ref": "Pasal 15 ayat (1)", "topic": "BK teacher as wakasek/kepala perpustakaan/kepala lab", "quote": "pembimbingan terhadap 3 (tiga) rombongan belajar per tahun bagi Guru bimbingan dan konseling"},
+   {"ref": "Pasal 16 ayat (2)", "topic": "two or more other extra tasks", "quote": "Guru bimbingan dan konseling dapat diekuivalensikan dengan pelaksanaan pembimbingan terhadap 1 (satu) rombongan belajar per tahun."},
+   {"ref": "Pasal 11 ayat (1) huruf k", "topic": "violence prevention team as extra task", "quote": "tim pencegahan dan penanganan kekerasan/satuan tugas perlindungan pendidik dan tenaga kependidikan;", "note": "The TPPK itself was replaced by Permendikdasmen 6/2026 (see regulasi.json)."},
+   {"ref": "Lampiran huruf a", "topic": "wali kelas", "note": "Wali kelas: one teacher, one class, at least one school year, 2 JP tatap muka per week."}
+  ],
+  "date_signed": "2025-06-26", "date_promulgated": "2025-07-01", "in_force": "tahun ajaran 2025/2026"
+ },
+ "guru_wali": {
+  "doc": "p11",
+  "provisions": [
+   {"ref": "Pasal 9 ayat (2)", "quote": "Tugas Guru wali sebagaimana dimaksud pada ayat (1) paling sedikit melaksanakan pendampingan akademik, pengembangan kompetensi, keterampilan, dan karakter murid dampingannya."},
+   {"ref": "Pasal 9 ayat (3)", "quote": "sejak yang bersangkutan terdaftar sebagai murid hingga menyelesaikan pendidikannya pada satuan pendidikan yang sama."},
+   {"ref": "Pasal 9 ayat (4)", "quote": "merupakan Guru mata pelajaran pada sekolah menengah pertama/sekolah menengah pertama luar biasa, sekolah menengah atas/sekolah menengah atas luar biasa, dan sekolah menengah kejuruan/sekolah menengah kejuruan luar biasa."},
+   {"ref": "Pasal 9 ayat (5)", "quote": "Dalam melaksanakan tugas, Guru wali berkolaborasi dengan Guru bimbingan dan konseling dan Guru wali kelas."},
+   {"ref": "Pasal 14", "quote": "Pelaksanaan pendampingan sebagaimana dimaksud dalam Pasal 9 ayat (2) diekuivalensikan dengan 2 (dua) jam Tatap Muka per minggu."},
+   {"ref": "Pasal 18 ayat (2)", "quote": "dilaksanakan dengan mempertimbangkan jumlah murid dibagi dengan jumlah Guru mata pelajaran yang tersedia pada satuan pendidikan tersebut kecuali kepala satuan pendidikan."}
+  ],
+  "system_notes": ["A guru wali keeps the same students from enrolment to graduation: the assignment is per student and outlives classes and school years.", "Guru wali exists for SMP/SMPLB (and up), not for SD/MI; MTs follows Kemenag rules (not covered by this Permen).", "Group size = students / subject teachers (excluding the head), so a typical SMP guru wali has 15–25 students."]
+ },
+ "kompetensi_2025": {
+  "doc": "kd17",
+  "number": "17/B/HK.03.01/2025", "date_signed": "2025-06-26",
+  "title": "Petunjuk Teknis Pengembangan Kompetensi Guru dalam Memberikan Layanan Bimbingan dan/atau Konseling pada Satuan Pendidikan Jenjang Pendidikan Dasar dan Pendidikan Menengah",
+  "sasaran": [
+   {"quote": "Guru Bimbingan dan Konseling pada SMP, SMA, SMK, dan SLB; dan"},
+   {"quote": "Guru non-Bimbingan dan Konseling yang terdiri dari Guru kelas dan Guru mata pelajaran pada SD, SMP, SMA, SMK, dan SLB."}
+  ],
+  "approach": {"quote": "menggunakan pendekatan yang disingkat menjadi akronim ARKA (Aktivitas, Refleksi, Konseptualisasi, dan Aplikasi).", "lms": "LMS in Rumah Pendidikan, Ruang GTK", "ojl_quote": "Guru Bimbingan dan Konseling mengimplementasikan 2 (dua) Jurus BK Hebat kepada Murid"},
+  "jurus": [
+   {"no": 1, "key": "kenali_potensi", "label": "Kenali Potensi", "capaian": "Guru mampu membantu Murid mengeksplorasi potensi, minat, dan bakat melalui teknik asesmen psikologis;", "module": "m1", "concepts": ["Kecerdasan majemuk (Multiple Intelligences)", "Gaya belajar (Learning Style)", "Pengenalan minat dan bakat", "Tes minat karier Holland (RIASEC)"]},
+   {"no": 2, "key": "kelola_emosi", "label": "Kelola Emosi", "capaian": "Guru terampil menerapkan bimbingan langsung di kelas untuk membantu Murid mengelola emosi dan stres akademik;", "module": "m2", "concepts": ["5 kompetensi SEL", "Peta Emosi (self awareness)", "wheel of choice / Roda Pilihan dan mindfulness (self management)", "decision making", "Jurnal Emosi 24 Jam"]},
+   {"no": 3, "key": "tumbuhkan_resiliensi", "label": "Tumbuhkan Resiliensi", "capaian": "Guru mampu membantu Murid membentuk growth mindset yang menumbuhkan resiliensi sehingga Murid berkembang optimal pada aspek pribadi, sosial, akademik, dan karier;", "module": "m3", "concepts": ["growth mindset", "grit", "daya lenting", "dukungan dan pujian yang menguatkan"]},
+   {"no": 4, "key": "jaga_konsistensi", "label": "Jaga Konsistensi", "capaian": "Guru mampu menumbuhkan pembiasaan karakter positif yang dikembangkan berdasarkan nilai-nilai agama dan budaya bangsa;", "module": "m4", "concepts": ["kesadaran internal", "tombol-tombol motivasi internal", "habit loop", "habit tracker", "7 Kebiasaan Anak Indonesia Hebat"]},
+   {"no": 5, "key": "jalin_koneksi", "label": "Jalin Koneksi", "capaian": "Guru mampu menjalin koneksi dan melakukan komunikasi empatik dalam upaya memberikan dukungan awal kepada Murid sesuai dengan kebutuhan psikososial;", "module": "m5", "concepts": ["mendengar aktif", "koneksi sebelum koreksi", "SOLER", "segitiga restitusi", "konseling realita, WDEP (guru BK)"]},
+   {"no": 6, "key": "bangun_kolaborasi", "label": "Bangun Kolaborasi", "capaian": "Guru menguasai Kompetensi sebagai penghubung partisipasi semesta antara keluarga, satuan pendidikan, masyarakat dan media serta berbagai pihak dalam melaksanakan proses bimbingan karakter dan pengembangan potensi Murid secara maksimal; dan", "module": "m6", "concepts": ["MTSS (Multi-Tiered Systems of Support), Tier 1–3", "indikator perlunya kolaborasi", "referal", "konferensi kasus", "pelibatan orang tua per tier"]},
+   {"no": 7, "key": "menata_situasi", "label": "Menata Situasi", "capaian": "Guru menguasai berbagai pendekatan untuk mengoptimalkan peran seluruh ekosistem satuan pendidikan dalam menciptakan iklim satuan pendidikan yang aman, nyaman, dan menggembirakan.", "module": "m7", "concepts": ["berpikir sistem (5R)", "prinsip pengurangan risiko (ancaman, kerentanan, kapasitas)", "sekolah aman, nyaman, dan menggembirakan"]}
+  ]
+ },
+ "dukungan_bertingkat": {
+  "doc": "m6",
+  "ref": "Modul Jurus 6 Bangun Kolaborasi (Juni 2025)",
+  "intro_quote": "MTSS terdiri dari tiga tingkatan intervensi, mulai dari dukungan umum (Tier 1) hingga intervensi intensif (Tier 2 dan Tier 3), dengan fokus pada pencegahan, identifikasi dini, dan pemberian dukungan yang tepat untuk memastikan kesuksesan murid secara holistik.",
+  "tiers": [
+   {"tier": 1, "label": "Universal", "who": "Mayoritas murid, kebutuhan umum, tanpa risiko tinggi", "examples": ["Kesulitan akademik ringan karena instruksi umum yang kurang efektif", "Ketidakteraturan perilaku ringan, seperti gangguan kecil di kelas", "Kurangnya keterampilan sosial dasar atau kesadaran emosional", "Ketidakhadiran atau keterlambatan ringan", "Kebutuhan akan keterampilan transisi atau karier dasar"], "collaboration": "Guru, Konselor Sekolah", "counsellor_role": "Membuat kurikulum pencegahan dan pelatihan keterampilan sosial, mendukung guru", "parents": ["Memberikan informasi tentang harapan perilaku dan kurikulum sosial-emosional", "Mengundang orangtua dalam kegiatan sekolah seperti workshop atau parenting class", "Menyediakan komunikasi rutin seperti newsletter atau update program sekolah"]},
+   {"tier": 2, "label": "Terarah", "who": "Murid dengan kesulitan yang mulai terlihat, membutuhkan dukungan tambahan", "examples": ["murid yang tidak merespons intervensi Tier 1", "Perilaku mengganggu berulang, seperti pelanggaran aturan kelas atau bolos", "Prestasi akademik menurun, meskipun sudah ada dukungan dasar", "Kecemasan sosial atau kesulitan berinteraksi dengan teman sebaya", "Ketidakmampuan mengelola stres atau konflik secara produktif"], "collaboration": "Guru, Konselor Sekolah, Orangtua", "counsellor_role": "Melakukan konseling kelompok kecil, koordinasi dengan guru dan orangtua", "parents": ["Komunikasi terjadwal tentang perkembangan murid (contoh: lembar Check-In/Check-Out)", "Mengajak orangtua berbagi observasi dari rumah dalam pertemuan konferensi kasus", "Memberikan panduan atau pelatihan singkat strategi pendukung di rumah"]},
+   {"tier": 3, "label": "Intensif", "who": "Murid dengan kebutuhan signifikan dan kompleks, memerlukan layanan individual", "examples": ["Gangguan mental seperti kecemasan berat, depresi, atau PTSD", "Masalah perilaku berat: agresi, impulsivitas, outburst emosional", "Ketidakmampuan belajar yang parah atau gangguan neuropsikologis", "Trauma mendalam atau masalah sosial-ekonomi yang signifikan", "Pengabaian atau kekerasan dalam rumah tangga", "Hambatan budaya atau diskriminasi sistemik"], "collaboration": "Konselor Sekolah, Kepala Sekolah, Orangtua, Spesialis eksternal (psikolog/terapis)", "counsellor_role": "Konseling individual, asesmen khusus, rujukan ke layanan eksternal, memimpin tim pendukung", "parents": ["Mengundang orangtua dalam penyusunan dan evaluasi Rencana Intervensi Perilaku (BIP)", "Melibatkan mereka dalam asesmen FBA melalui wawancara rumah", "Melakukan rujukan bersama kelayanan kesehatan mental atau terapi eksternal", "Memberikan dukungan pengasuhan atau pelatihan coping skills"]}
+  ],
+  "collaboration_indicators": ["Masalah berulang atau kronis meskipun telah diberikan intervensi awal.", "Masalah berdampak pada beberapa aspek kehidupan murid (akademik, sosial, emosional).", "Masalah terjadi di berbagai konteks (sekolah dan rumah).", "Adanya faktor risiko tinggi seperti trauma, kekerasan, atau kesehatan mental serius.", "Diperlukan informasi dari guru, orangtua, atau pihak lain untuk memahami masalah"],
+  "serious_cases_quote": "Beberapa kasus yang sangat serius, seperti risiko bunuh diri, bullying berat, atau perlindungan anak, secara formal memerlukan rapat tim sekolah atau konsultasi dengan kepala sekolah dan dinas terkait",
+  "referral_flow": {"source_note": "Diagram 'Referal' in the module, adapted by the module from Unit Bimbingan dan Konseling SMAN 11 Ambon.", "ringan": ["Guru Kelas", "Wali Kelas", "Guru Piket", "Guru Mapel", "Orangtua"], "then": "Guru BK/Konselor", "sedang_berat": ["Kepala Sekolah", "Mitra: Psikolog, Dokter, Ahli"]},
+  "procedure": [
+   {"step": 1, "label": "Identifikasi Masalah", "text": "Masalah diidentifikasi oleh guru, orangtua, atau staf melalui observasi dan skrining menyeluruh. Kolaborasi dimulai dengan guru, konselor sekolah, dan orangtua untuk pengumpulan data awal."},
+   {"step": 2, "label": "Diskusi Awal dan Konferensi Kasus", "text": "Konferensi kasus bersama guru dan guru BK/Konselor Sekolah bertemu untuk menganalisis data dan menentukan level intervensi (Tier 1, 2, atau 3)."},
+   {"step": 3, "label": "Penetapan Tujuan dan Strategi Intervensi Berdasarkan Tingkatan", "text": "Mengidentifikasi skala masalahnya dan mengkategorikan masuk tier mana dan strategi intervensi yang akan di jalankan."},
+   {"step": 4, "label": "Implementasi dan monitoring", "text": "Intervensi dijalankan sesuai rencana tim. Data hasil dikumpulkan oleh guru dan konselor secara berkala untuk monitoring kemajuan."},
+   {"step": 5, "label": "Evaluasi dan Tindak lanjut", "text": "Setelah 6–8 minggu, tim menilai efektivitas. Jika tidak berhasil, dilakukan eskalasi ke Tier berikutnya atau disesuaikan."},
+   {"step": 6, "label": "Dokumentasi dan Komunikasi", "text": "Semua hasil dan keputusan dicatat dan dikomunikasikan kepada seluruh pihak terkait (guru, kepala sekolah, orang tua)."}
+  ],
+  "procedure_check_quote": "Setelah 6–8 minggu, tim menilai efektivitas."
+ }
+}
