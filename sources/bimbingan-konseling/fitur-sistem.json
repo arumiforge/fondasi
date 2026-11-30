@@ -31,7 +31,9 @@
     "PN-01",
     "PN-02",
     "PN-13",
-    "PG-GURU-BK-JUMLAH-2025"
+    "PG-GURU-BK-JUMLAH-2025",
+    "RE-KEMENAG-KMA736-2026",
+    "RE-KEMENAG-KMA943-2026"
    ],
    "notes": [
     "Guru wali is hidden for SD/MI (KM 221/P/2025: 'kecuali taman kanak-kanak dan sekolah dasar').",
@@ -335,7 +337,10 @@
     "PR-aman-kemenag",
     "IN-051",
     "PG-BSAN-SOSIALISASI-2026",
-    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
+    "RE-KEMENAG-PMA73-2022",
+    "RE-KEMENAG-KMA736-2026",
+    "PG-KEMENAG-AMAN-2026"
    ],
    "notes": [
     "Madrasah are under Kemenag: check whether Kemenag adopts an equivalent before applying this workflow to MI/MTs."
@@ -376,7 +381,8 @@
     "PG-HEALING119",
     "PG-KPAI-LAT-2025",
     "PG-GERNAS-RANA-2026",
-    "RE-PPTUNAS-PP17-2025"
+    "RE-PPTUNAS-PP17-2025",
+    "PG-KEMENAG-AMAN-2026"
    ]
   },
   {
@@ -421,7 +427,9 @@
    "basis": [
     "struktur:guru_wali",
     "RE-BEBANKERJA-KM221-2025",
-    "PN-13"
+    "PN-13",
+    "RE-KEMENAG-KMA736-2026",
+    "RE-KEMENAG-KMA943-2026"
    ]
   },
   {
@@ -572,7 +580,8 @@
     "IN-009",
     "IN-013",
     "PG-RAPOR-PENDIDIKAN-IKLIM-KEAMANAN",
-    "PG-GURU-BK-JUMLAH-2025"
+    "PG-GURU-BK-JUMLAH-2025",
+    "RE-KEMENAG-PMA73-2022"
    ]
   },
   {
@@ -598,7 +607,8 @@
     "RE-BSAN-KM17-2026",
     "RE-GAWAI-SE18-2026",
     "IN-031",
-    "IN-051"
+    "IN-051",
+    "RE-KEMENAG-SE-SEKJEN-19-2026"
    ]
   },
   {
@@ -667,7 +677,10 @@
     "WB-07",
     "PR-sikawan-mtsn1lumajang",
     "PR-aman-kemenag",
-    "RE-KEMENAG-PERLINDUNGAN-MADRASAH"
+    "RE-KEMENAG-PERLINDUNGAN-MADRASAH",
+    "RE-KEMENAG-PMA73-2022",
+    "PG-KEMENAG-MATAMUDA-2026",
+    "PG-KEMENAG-AMAN-2026"
    ]
   },
   {
