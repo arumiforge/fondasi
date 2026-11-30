@@ -33,7 +33,9 @@ FONDASI_DIR=/path/to/fondasi /path/to/fondasi/tools/fondasi-sync wilayah     # c
 
 The app gets `data/fondasi/<set>/` and a line in `fondasi.lock` (`<set> <version> <commit>`), commits both and
 imports the files with its own importer, keyed on the manifest version (re-import only when it changes; SPMB's
-`referensi:import --bawaan` is the model). In a Claude cloud session, attach Fondasi first
+`referensi:import --bawaan` is the model). A set is a reference too (F-052): an agent copies it only after an
+interview with the user (which set, which version, what the app uses of it) and records a `D-…` decision; it checks
+for newer versions only when the user asks, by comparing `fondasi.lock` with the manifests here. In a Claude cloud session, attach Fondasi first
 (`add_repo arumiforge/fondasi`, cloned at `/home/user/fondasi`); `fondasi-sync` finds it there.
 
 ## Full-precision boundaries on a server (`batas-wilayah`, F-035)

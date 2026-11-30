@@ -5,6 +5,10 @@ description: Design, review or audit how an Arumi Studios web app gives feedback
 
 # Feedback (toast, undo, inline errors, dialogs, banners)
 
+> In another repository this skill is a **reference, not binding** (Fondasi F-052): adapt it to that repository;
+> interview the user before turning anything from it into new content there and record a `D-…` decision; check
+> Fondasi for newer versions only when the user asks. Only the commit rule (no AI attribution) is fixed.
+
 The standard is `docs/feedback.md` in Fondasi (tiers 0–5, placement, copy, accessibility, audit checklist). Apply it;
 do not restate or change it here — propose changes to that page instead.
 

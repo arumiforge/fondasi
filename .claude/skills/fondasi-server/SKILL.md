@@ -5,6 +5,10 @@ description: Prepare, check and change any Arumi Studios VPS and the Docker apps
 
 # Server work
 
+> In another repository this skill is a **reference, not binding** (Fondasi F-052): adapt it to that repository;
+> interview the user before turning anything from it into new content there and record a `D-…` decision; check
+> Fondasi for newer versions only when the user asks. Only the commit rule (no AI attribution) is fixed.
+
 1. **Ask for the state first.** Get the output of `sudo bash /opt/apps/_fondasi/server/check.sh` (or
    `bash check.sh` uploaded to a new server; an app may wrap it, e.g. SPMB's `spmb check`). Its State/Next/Needs attention block replaces
    re-explaining the server. Which server? `docs/servers.md`.

@@ -1,8 +1,11 @@
 # Adopting Fondasi in a repository (F-016)
 
-Fondasi gives every repository the same **base**; the details of each app are decided later by the user and Claude
-in that repository. This page is the procedure a Claude session follows in another repository (new or existing),
-with the `fondasi-adopt` skill.
+Fondasi offers every repository the same **reference base**; the details of each app are decided by the user and
+Claude in that repository. Nothing in Fondasi binds another repository (F-052): an audit status "missing" means "not
+taken yet", not a fault; each item is adopted, adapted or declined in an interview with the user and recorded as a
+`D-…` decision. The only rule fixed everywhere is the commit rule (Arumi Studios identity, no AI attribution). This
+page is the procedure a Claude session follows in another repository (new or existing), with the `fondasi-adopt`
+skill.
 
 ## How the user starts it
 
@@ -26,9 +29,10 @@ skills (`fondasi-*`, `bahasa-indonesia-plain`) are available in that session.
    routes, views, migrations, CI, deploy files, existing `CLAUDE.md`/`AGENTS.md`/docs). No changes yet.
 2. **Audit** the app against each area below and write the report (format below) as `docs/fondasi-audit.md` in
    the app repository, on a branch.
-3. **Ask** the user only what the repository cannot answer: purpose and users, clients (public institution or not —
-   storage rule F-006), chat language, which gaps to fix first, any rule that should be an exception. Use a short
-   interview (a few questions at a time); record answers as `D-…` decisions in the app.
+3. **Ask** the user what the repository cannot answer: purpose and users, clients (public institution or not —
+   storage rule F-006), chat language, and, for every Fondasi item the audit proposes, whether to take it as is, adapt
+   it (how) or leave it out. Use a short interview (a few questions at a time); record answers as `D-…` decisions in
+   the app with the Fondasi source and version. Nothing from Fondasi is written into the app before this answer.
 4. **Set up the base** (small PRs, never merged without the user):
    - `CLAUDE.md` from `templates/repo/CLAUDE.md` (keep what the repo already had, add the Fondasi block, language,
      commit rules; leave app-specific sections as placeholders to fill with the user);
@@ -40,7 +44,18 @@ skills (`fondasi-*`, `bahasa-indonesia-plain`) are available in that session.
 5. **Plan** the fixes: the audit's gaps as ordered next steps in `docs/progress.md`; the user chooses what comes first.
 
 Never rewrite working code just to match a rule in one go; never copy SPMB's own choices (modules, roles, school
-identity) into another app — only Fondasi's rules.
+identity) into another app — only Fondasi's references, as agreed with the user.
+
+## Later: taking more from Fondasi, checking for updates
+
+Fondasi keeps changing (new data versions, new or revised references). In an adopted repository:
+
+- **Taking something new** (a rule, feature, data set, template or skill): interview the user first, every time —
+  what, from which Fondasi page or set and version, what would change for this app, what would be left out — then
+  record a `D-…` decision and only then write it.
+- **Checking for updates happens only when the user asks** ("cek Fondasi"): compare the app's `fondasi.lock` and the
+  `D-…` decisions that cite Fondasi with Fondasi's current data versions and `F-…` decisions, report what is new and
+  what it would mean for the app, and take nothing without the interview above.
 
 ## Audit areas
 
@@ -81,5 +96,5 @@ Questions for the user: <numbered>.
 Proposed first steps: <ordered list>.
 ```
 
-Status `n/a` always carries a reason. Re-run the audit after big changes or a new Fondasi decision; the report keeps
-its date and the Fondasi commit it was checked against.
+Status `n/a` always carries a reason; `missing` is an option to discuss, not a failure (F-052). Re-run the audit when
+the user asks; the report keeps its date and the Fondasi commit it was checked against.

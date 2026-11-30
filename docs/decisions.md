@@ -430,3 +430,31 @@ Decision:
 5. Permendikbud 111/2014: quotes stay checked against the SALINAN mirror (the 43 MB official scan is not kept and its
    host does not answer the cloud); the differences are recorded in the converter's `DOCS` and in `SOURCE.txt`, and
    `struktur-layanan.json` is unchanged. K-15 and IN-060 are unchanged: the Kemenkes MMYS letter is on no `*.go.id` host.
+
+## F-052 — Fondasi is a reference, not binding; every adoption goes through an interview (2026-11-30)
+Status: accepted (user, 2026-11-30: "semua aturan di fondasi tidak mengikat, dan hanya sebagai rujukan, perlu
+penyesuaian lagi sesuai kondisi masing-masing repo"; interview: only the commit rule stays mandatory everywhere, an
+interview every time content is taken, update checks only on request, all existing wording changed)
+Context: CLAUDE.md, the app pointer, the repository templates and some pages (F-048 for `counselling.md`) described
+Fondasi's rules as rules apps follow or as binding. Each app has its own users, stack and constraints, so a rule that
+fits one repository may not fit another, and Fondasi keeps changing as newer data arrives.
+Decision:
+1. **Reference only.** Every rule, standard, skill, template and data set in Fondasi is a reference for other
+   repositories, not an obligation. A repository adopts what fits, adapted to its own conditions, and records the
+   result as its own decision (`D-…`). Fondasi's decisions (`F-…`) bind only work inside Fondasi itself. Where a page
+   says "binding", "must" or "apps follow", read it as the recommended default for an app that adopts it. This
+   replaces the binding status of `counselling.md` in F-048 point 1 and the pointer line "Its decisions (F-…) apply
+   here unless this repo records an exception".
+2. **One exception:** the commit rule stays mandatory in every Arumi Studios repository: author and committer
+   `Arumi Studios <arumiforge@gmail.com>`, no AI attribution anywhere (commits, PR titles, bodies, comments). Legal
+   duties (personal data, child protection) still bind apps by law; Fondasi only describes ways to meet them.
+3. **Interview every time.** Before an agent in another repository turns anything from Fondasi into new content there
+   (a rule, a feature, a data set, a template, a skill), it opens an interview: what it wants to take, from which
+   Fondasi page or set and version, what it would change for this repository and why, and what it would leave out. It
+   writes nothing until the user answers, then records the answer as a `D-…` decision with the Fondasi source.
+4. **Updates on request.** Fondasi is updated continually. An agent in another repository checks Fondasi for newer
+   data or rules only when the user asks (for example "cek Fondasi"): it compares the repository's `fondasi.lock` and
+   the `D-…` decisions that cite Fondasi with Fondasi's current versions and decisions, reports what is new and what it
+   would mean, and takes nothing without the interview of point 3.
+5. Wording: `CLAUDE.md`, `AGENTS.md`, `README.md`, `docs/app-pointer.md`, `docs/adopting.md`, `docs/data.md`, the
+   repository templates, the `fondasi-*` skills and pages that said "binding" are rewritten to match.

@@ -17,6 +17,10 @@ PHP/MySQL). The user prefers unrestricted network for it (may switch it to Full 
 `docs/cloud-environment.md` are allowed. Sources blocked from the cloud go through Claude in Chrome briefs
 (`docs/data-requests.md`); the user runs those and uploads the zip.
 
+**Fondasi is a reference, not binding (user, 2026-11-30, F-052):** other repositories adapt what fits after an
+interview every time something is taken, check Fondasi for updates only when the user asks; only the commit rule
+(Arumi Studios identity, no AI attribution) is fixed everywhere. Write new pages as recommendations, not obligations.
+
 **Standing permission (user, 2026-11-25):** sessions in this repository may merge their own PRs into `main` once CI is
 green and there is no conflict, then report (F-026). The GitHub merge API sometimes answers 500/502 for this repository:
 retry once later; if it still fails, ask the user to merge in the GitHub UI.
@@ -173,6 +177,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-11-30 · session bk-r23b · `nty/intelligent-euler-dpek9m` — F-052 after a short interview: Fondasi is a reference, not binding (only the commit rule is fixed); interview every time content is taken; update checks on request; CLAUDE.md, AGENTS.md, README, app pointer, adopting, templates, skills and "binding" pages rewritten.
 - 2026-11-30 · session bk-r23b · `nty/intelligent-euler-dpek9m` — R-23b intake: first zip without PDFs, re-upload; files checked against the browser's SOURCE.txt; three sub-agents (KMA 736/943 official = scans; KMA 83/2023, SE 19/2026, SRA; 111/2014 BN vs mirror); quotes spot-checked; interview → F-051 (§7 M-02/M-03/M-05, S-12).
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Session ended at the user's request; R-23b intake handoff (zip check, three-way sub-agent split) in Next steps 9.
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Brief R-23b written out in full for Claude in Chrome (four parts, exact titles, hosts, excluded copies, hashes to compare).
@@ -182,4 +187,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-048 review with the user: structure, safe-school workflow (replacing TPPK) and roles per level become rules; research implications filtered (high/medium confidence) into `docs/counselling.md` (105 evidence ids checked); ADM-21 split into ADM-21, ADM-40, ADM-41; madrasah as practice with a note; instruments: open government ones plus Arumi's own questionnaire (planned `angket-kebutuhan-bk`).
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-047: interview (all as data, four kinds of online services, copy instrument items only when published openly, depth over breadth); official BK documents read in full (111/2014, 11/2025, Kepdirjen 17/2025, 7 Jurus BK Hebat modules; Permendikdasmen 6/2026 ends TPPK); five sub-agents (regulations, studies, apps, webinars and practices, instruments; two usage-limit stops, resumed); `data/bimbingan-konseling` draft with quotes checked and 27 candidate features; brief R-23.
 - 2026-11-29 · session typing-module · `pw/amazing-maxwell-r8cl0x` — F-046: interview on adapting typing.com for school apps (PC labs, SD + SMP first, assignments/targets/grades, charts not chat), then levels by skill instead of by class after the user's point about regions; `docs/typing-practice.md`, catalog ADM-39 and register Pr P-02. Next: content set `latihan-mengetik` when an app starts the module.
-- 2026-11-29 · session admin-data · `pw/dazzling-curie-jk6us8` — Five catalog data sets built by parallel sub-agents and checked here (rebuild byte-identical, checksums, no personal data): `skema-ptk` (89 fields on the Dapodik PTK form), `komponen-bosp` (Permendikdasmen 8/2026), `klasifikasi-arsip` (Permendagri 83/2022, KMA 44/2010), `kebiasaan-anak-hebat` (SEB 1/2025 + six guides), `asesmen-rapor` (Panduan 2025, SPP, SKL; partial); F-041…F-045; briefs R-19…R-22. User deferred tenancy, incident response, legal texts and CI maps.

@@ -5,6 +5,10 @@ description: Add, update or use Fondasi's shared public data (regions, schools o
 
 # Shared data
 
+> In another repository this skill is a **reference, not binding** (Fondasi F-052): adapt it to that repository;
+> interview the user before turning anything from it into new content there and record a `D-…` decision; check
+> Fondasi for newer versions only when the user asks. Only the commit rule (no AI attribution) is fixed.
+
 - Catalogue and status: `data/README.md`. How sets are built and versioned: `docs/data.md`.
 - Using a set in an app: `tools/fondasi-sync <set> [ref]` from the app root, commit `data/fondasi/<set>` and
   `fondasi.lock`, import with the app's own importer keyed on the manifest version. Never edit copied files.

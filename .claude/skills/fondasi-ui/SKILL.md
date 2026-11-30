@@ -5,6 +5,10 @@ description: Build or review any page or component in any Arumi Studios app so i
 
 # UI work
 
+> In another repository this skill is a **reference, not binding** (Fondasi F-052): adapt it to that repository;
+> interview the user before turning anything from it into new content there and record a `D-…` decision; check
+> Fondasi for newer versions only when the user asks. Only the commit rule (no AI attribution) is fixed.
+
 Read `docs/ui.md` in Fondasi and apply it, then the app's own UI skill (SPMB: `spmb-ui`). Text: `bahasa-indonesia-plain`.
 Messages, confirmations and errors: `docs/feedback.md` (`fondasi-feedback`).
 URLs: Indonesian slugs (`docs/conventions.md`). Visual assets: Codex briefs (`fondasi-visual`), never stock-looking

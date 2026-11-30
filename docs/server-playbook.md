@@ -2,7 +2,7 @@
 
 One flow for every VPS, from "I just got SSH access" to "the apps answer" (F-002). Every command is
 idempotent, so the flow can restart at any point. App-specific steps live in each app's own docs
-(SPMB: `docs/deployment.md` in `arumiforge/spmb`); what every app must follow is in
+(SPMB: `docs/deployment.md` in `arumiforge/spmb`); the recommended contract for apps (a reference, F-052) is
 [app-contract.md](app-contract.md).
 
 ## Always start here: the check

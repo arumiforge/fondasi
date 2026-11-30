@@ -14,5 +14,7 @@ Rules for every agent:
 - Open a pull request into `main` and never merge it; Arumi Studios merges.
 - The repository is private and proprietary (`LICENSE`); never publish its contents.
 - Docs, briefs and commits in English; anything users see in Indonesian; URL slugs in Indonesian.
+- Fondasi (`arumiforge/fondasi`) is a reference, not binding: ask the user before adopting anything from it; only
+  the commit rule above is fixed (Fondasi F-052).
 
 **Claude** (application work): read [`CLAUDE.md`](CLAUDE.md).

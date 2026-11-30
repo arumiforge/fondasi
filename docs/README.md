@@ -1,5 +1,9 @@
 # Fondasi documentation
 
+Everything here is a **reference, not binding** for other repositories (F-052): each repository adapts what fits
+after an interview with the user and records it as its own `D-…` decision; only the commit rule (Arumi Studios
+identity, no AI attribution) is fixed everywhere.
+
 | Document | Purpose |
 | --- | --- |
 | [progress.md](progress.md) | **Read first.** Current state, active work, next steps, blockers |
