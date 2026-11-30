@@ -34,7 +34,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 | `pw/amazing-maxwell-r8cl0x` | session typing-module | F-046 `docs/typing-practice.md`: typing practice module spec (ADM-39) | PR open |
 | `pw/dazzling-curie-jk6us8` | session admin-data (2026-11-29) | Catalog follow-ups in parallel sub-agents: `skema-ptk`, `kebiasaan-anak-hebat`, `komponen-bosp`, `klasifikasi-arsip`, `asesmen-rapor` (each only its own `data/`, `sources/`, converter) | all five built; PR #42 |
 | `nty/intelligent-newton-xmgfuk` | session bk-research (2026-11-29) | Research map of guidance and counselling (BK) at SD/MI and SMP/MTs, 2024–2026, as draft data set `bimbingan-konseling` (regulations, research, practices, apps, webinars, public instruments); review later whether it becomes Fondasi (ADM-21); five parallel sub-agents | PRs #45, #47, #48 merged (F-047, F-048, F-049); session ended 2026-11-30, R-23 handed to a new session |
-| `nty/zen-fermat-ekkwtx` | session bk-r23 (2026-11-30) | R-23: Kemenag BK and safety rules for madrasah, Juknis CKG Sekolah and its mental-health instrument, PSKP report on 7 Jurus BK Hebat, official 111/2014 copy; three parallel sub-agents; only `sources/bimbingan-konseling/`, `data/bimbingan-konseling/`, its converter and BK docs | done (F-050); PR open |
+| `nty/zen-fermat-ekkwtx` | session bk-r23 (2026-11-30) | R-23: Kemenag BK and safety rules for madrasah, Juknis CKG Sekolah and its mental-health instrument, PSKP report on 7 Jurus BK Hebat, official 111/2014 copy; three parallel sub-agents; only `sources/bimbingan-konseling/`, `data/bimbingan-konseling/`, its converter and BK docs | PRs #50, #51 merged (F-050, brief R-23b); session ended 2026-11-30, R-23b intake handed to a new session |
 | `pw/exciting-goldberg-mqpkx5` | akun-2 | R-18 support: `tools/checks/batas-wilayah.py` (coverage, areas, cross-regency arcs, `--big`, `--render`), docs/data.md "Using boundaries in apps", `fondasi-data` line. Does not touch the converter or `data/batas-wilayah/` | PR #29 merged |
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
@@ -128,7 +128,16 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
    `ayosehat.kemkes.go.id`, `kemkes.go.id`, `pskp.kemendikdasmen.go.id`; unreachable `jdih.kemenag.go.id`,
    `pendis.kemenag.go.id`, `sehatnegeriku.kemkes.go.id`, `jdih.kemendikdasmen.go.id`, `peraturan.go.id`. Left: browser
    brief R-23b (official KMA 736/943, KMA 83/2023, Satgas decree, Madrasah Ramah Anak guideline, SE Sekjen 19/2026,
-   official 111/2014, the MMYS letter; written out in full 2026-11-30, ready for Claude in Chrome), optional. When
+   official 111/2014, the MMYS letter; written out in full 2026-11-30, ready for Claude in Chrome), optional.
+   **R-23b intake handoff (user, 2026-11-30):** when the user uploads `R-23b-bimbingan-konseling.zip`, a new session
+   verifies every SHA-256 against `SOURCE.txt`, unpacks into one folder per document (untrusted, `python3 -I` only), and
+   splits the work over parallel sub-agents writing to the scratchpad in the `regulasi.json` schema: (1) KMA 736/943
+   official vs the pinned scans (bytes, then text; BK workload BAB II angka 9/17/20, team table row j, guru wali row s);
+   (2) KMA 83/2023, the Satgas Anti Kekerasan decree, the Madrasah Ramah Anak guideline, SE Sekjen 19/2026 and any BK
+   guideline (new `RE-KEMENAG-*` items, revised `RE-KEMENAG-PERLINDUNGAN-MADRASAH`); (3) Permendikbud 111/2014 official
+   vs the mirror and its JDIH status, plus the MMYS letter (developer, licence; IN-060). Then merge, rebuild, interview
+   the user before changing `counselling.md` §7 (M-09), record F-051 if rules change, keep official copies under 1 MB
+   in `sources/bimbingan-konseling/` (add them to `DOCS` in the converter when quotes are checked against them). When
    Permendikbud 111/2014 is replaced, rebuild `struktur-layanan.json` and review the rules. Rebuild the set: `python3
    -I tools/converters/bimbingan-konseling.py sources/bimbingan-konseling data CACHE_DIR` (≈ 76 MB of module PDFs into
    CACHE_DIR), then `tools/data-check --write`.
@@ -158,6 +167,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Session ended at the user's request; R-23b intake handoff (zip check, three-way sub-agent split) in Next steps 9.
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Brief R-23b written out in full for Claude in Chrome (four parts, exact titles, hosts, excluded copies, hashes to compare).
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — R-23 with three parallel sub-agents (one usage-limit stop, resumed): Kemenag (PMA 73/2022, KMA 736/943/2026, Matamuda, AMAN), Kemenkes (CKG Sekolah juknis 770/2025, MMYS V.1 as reference only), PSKP (PN-20 … PN-29); quotes and the KMA scans checked; interview → F-050 Kemenag profile in `counselling.md` §7, guru wali on in MTs; brief R-23b.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — Session ended at the user's request; R-23 handoff with a host check and a sub-agent split in Next steps 9.
@@ -167,4 +177,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-29 · session typing-module · `pw/amazing-maxwell-r8cl0x` — F-046: interview on adapting typing.com for school apps (PC labs, SD + SMP first, assignments/targets/grades, charts not chat), then levels by skill instead of by class after the user's point about regions; `docs/typing-practice.md`, catalog ADM-39 and register Pr P-02. Next: content set `latihan-mengetik` when an app starts the module.
 - 2026-11-29 · session admin-data · `pw/dazzling-curie-jk6us8` — Five catalog data sets built by parallel sub-agents and checked here (rebuild byte-identical, checksums, no personal data): `skema-ptk` (89 fields on the Dapodik PTK form), `komponen-bosp` (Permendikdasmen 8/2026), `klasifikasi-arsip` (Permendagri 83/2022, KMA 44/2010), `kebiasaan-anak-hebat` (SEB 1/2025 + six guides), `asesmen-rapor` (Panduan 2025, SPP, SKL; partial); F-041…F-045; briefs R-19…R-22. User deferred tenancy, incident response, legal texts and CI maps.
 - 2026-11-28 · session admin-catalog · `pw/dazzling-curie-jk6us8` — F-040: `docs/school-admin.md`, a map of school administration needs from three sources (public pages of online services, field observation, official documents); 38 features with sensitivity, Fondasi rules and data, priority and basis; situntas.id read as the first service.
-- 2026-11-28 · session data-round 8 · `pw/practical-thompson-r2to0p` — PR #39 merged (`referensi-dapodik` labels). Session ended at the user's request; Dapodik codes, PDDikti list and PASI U14/U16 rules deferred (Blockers).
