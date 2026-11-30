@@ -173,15 +173,17 @@ Gaps the catalog shows. Each one becomes its own PR, with a decision when it nee
 
 1. **`skema-ptk`**: done 2026-11-29 (F-041). Still open: its pending option lists (R-07) and pangkat/golongan from
    BKN (ADM-02, ADM-25).
-2. **BOSP components**: done 2026-11-29 (`komponen-bosp`, Permendikdasmen 8/2026, F-042). Still open: the ARKAS
-   account codes from an official list and a byte comparison with the ministry's copy (R-19) (ADM-29).
+2. **BOSP components**: `komponen-bosp` (F-042, ADM-29) includes Permendikdasmen 8/2026, verified against the
+   ministry's byte-identical copy, and the three Rumah Pendidikan ARKAS activity tables. The published Reguler
+   account rules cover honor and maintenance. A complete 2026 spending-account catalog is pending (R-19).
 3. **Archive classification codes**: done 2026-11-29 (`klasifikasi-arsip`, Permendagri 83/2022 and KMA 44/2010,
-   F-043). Still open: a newer Kemenag KMA if one exists (R-20), the letter-number layout (tata naskah dinas) and
-   retention schedules (JRA) (ADM-24).
-4. **Character habits**: done 2026-11-29 (`kebiasaan-anak-hebat`, SEB 1/2025 and the six guides, F-044). Still
-   open: SE Sesjen 14/2025 (R-21) and the per-habit tips (ADM-17).
-5. **Assessment and report rules**: done 2026-11-29 (`asesmen-rapor`, F-045), partial. Still open: the madrasah
-   report guideline of Ditjen Pendis and the Panduan Kokurikuler 2025 (R-22) (ADM-11).
+   F-043). PMA 12/2026 verifies classification use and madrasah numbering authority. The R-20 search found
+   no newer classification schedule. Letter-number layouts and retention schedules remain separate (ADM-24).
+4. **Character habits**: `kebiasaan-anak-hebat` (F-044, ADM-17) includes SEB 1/2025, six guides, and one
+   parent tip per habit. R-21 awaits a signed final SE Sesjen 14/2025.
+5. **Assessment and report rules**: `asesmen-rapor` (F-045, ADM-11) includes the Kemendikdasmen Panduan
+   Kokurikuler 2025. Madrasah assessment wording is checked against the official KMA 1503/2025 circulation.
+   Madrasah-specific report details remain partial while the Ditjen Pendis guide is pending (R-22).
 
 Official sources only. If a source is blocked from cloud sessions, it goes through a browser brief in
 `data-requests.md`.

@@ -26,11 +26,20 @@ KMA_No_44_Tahun_2010_Pedoman_Penataan_Kearsipan_Kemenag.pdf  111 pages, 6,214,89
   100 dpi) with a poor OCR layer: the classification (Lampiran BAB III B.2.a, PDF p. 41-73, printed p. 35-67) was
   read on the page images and typed into tools/converters/klasifikasi_arsip_kemenag.py, then checked against the OCR.
   URL:  https://sulteng.kemenag.go.id/files/show/R5R5R43hVTog6sPMbjSm.pdf  (Kanwil Kemenag Sulawesi Tengah)
-  Status: still listed in 2026 as Kemenag's classification instrument, beside PMA 12/2026 Tata Naskah Dinas, by the
-  Kemenag office of Kabupaten Belitung Timur (kemenagbelitungtimur.id/produk-hukum-arsip/); no newer Kemenag
-  classification found (jdih.kemenag.go.id is not reachable from the cloud). PMA 12/2026 itself was read only in a
-  watermarked copy (barsel.kemenag.go.id) for context: it states that Kemenag classification codes combine
-  letters and numbers and serve letter numbering, and that madrasah are among the UPT that number their own letters.
+  Official listing: https://ppidjatim.kemenag.go.id/page/pedoman-pengelolaan-administrasi
+  Kanwil Kemenag Sulawesi Tengah also cites KMA 44/2010 for records management at madrasah:
+  https://sulteng.kemenag.go.id/banggaikab/giat-kemenag/25/06/2025/kemenag-parimo-gelar-pembekalan-petugas-kearsipan-pada-kua-dan-madrasah-melalui-zoom-meeting
+  R-20: no replacement classification schedule found in official results as of 2026-12-01 WIB; JDIH Kemenag timed
+  out directly. The PPID listing also links KMA 727/2024, which concerns Gerakan Nasional Sadar dan Tertib Arsip.
+
+permenag-no-12-tahun-2026.pdf  84 pages, 4,356,314 bytes
+  SHA-256 01ec67f6a48a6261550eaa4eee511ce3182221a824c5675b227dba2e41d454d9
+  Peraturan Menteri Agama Nomor 12 Tahun 2026 tentang Tata Naskah Dinas pada Kementerian Agama, set 2026-07-13.
+  JDIH BPK records promulgation as 2026-07-20 (BN 2026/489). Pasal 16 says it takes effect upon promulgation.
+  Page: https://peraturan.bpk.go.id/Details/353924/peraturan-menag-no-12-tahun-2026
+  File: https://peraturan.bpk.go.id/Download/417834/permenag-no-12-tahun-2026.pdf
+  Retrieved 2026-11-30T19:10:50Z. Lampiran pp. 52–53 confirms how classification codes are used and who numbers
+  official documents signed by an UPT head, including madrasah. The PMA gives no replacement classification schedule.
 
 Tried and not usable (2026-11-29):
   jdih.kemendagri.go.id                      proxy 502 (no answer from the cloud)

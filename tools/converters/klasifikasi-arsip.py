@@ -9,6 +9,8 @@ Sources (sources/klasifikasi-arsip/, SOURCE.txt; untrusted input, parsed only):
   - KMA 44/2010, Pedoman Penataan Kearsipan di Lingkungan Kementerian Agama (Ditjen Bimas Islam printing, 2011),
     a scan published by Kanwil Kemenag Sulawesi Tengah. Its classification (p. 41-73) is transcribed by hand from
     the page images in klasifikasi_arsip_kemenag.py and checked against the scan's OCR layer.
+  - PMA 12/2026, Tata Naskah Dinas pada Kementerian Agama (JDIH BPK), for the use of classifications and
+    numbering authority in madrasah, not for the code list.
 
 Kemendagri: every line that starts with a code opens an entry; following lines continue its label. Spaces are
 collapsed, a line ending in letter + hyphen joins the next without a space. The script stops unless every code is
@@ -20,17 +22,25 @@ lists each case. Labels stay exactly as printed (typos included).
   python3 -I tools/converters/klasifikasi-arsip.py sources/klasifikasi-arsip data/klasifikasi-arsip
 """
 import collections
+import hashlib
 import json
 import os
 import re
 import subprocess
 import sys
+from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import klasifikasi_arsip_kemenag as KEMENAG  # noqa: E402
 
 PDF_KEMENDAGRI = "Permendagri_No_83_Tahun_2022_Kode_Klasifikasi_Arsip.pdf"
 PDF_KEMENAG = "KMA_No_44_Tahun_2010_Pedoman_Penataan_Kearsipan_Kemenag.pdf"
+PDF_TATA_NASKAH = "permenag-no-12-tahun-2026.pdf"
+SOURCE_HASHES = {
+    PDF_KEMENDAGRI: "868da02a73a2ba93fb2d5cbc7a12cde453094d348a7501f166349af4291959d8",
+    PDF_KEMENAG: "a1e8eb6d404c66f9f2df1d1c339ab7c95916fa3f3ab07971e3e723fdc3c9ead1",
+    PDF_TATA_NASKAH: "01ec67f6a48a6261550eaa4eee511ce3182221a824c5675b227dba2e41d454d9",
+}
 FIRST_PAGE, LAST_PAGE = 6, 129  # Lampiran
 
 CODE_LINE = re.compile(r"^(\s*)(\d{3}(?:\.\d+)*)\s+(\S.*)$")
@@ -217,13 +227,43 @@ def build_kemendagri(src):
     }
 
 
+def classification_use(src):
+    pdf = os.path.join(src, PDF_TATA_NASKAH)
+    refs = (
+        (52, "Lampiran angka 4",
+         "kode Klasifikasi Arsip dalam bentuk kombinasi huruf dan angka",
+         "Kode klasifikasi arsip berbentuk gabungan huruf dan angka. Kode dipakai untuk penomoran naskah dinas, "
+         "pemeliharaan arsip aktif dan inaktif, serta penyusutan arsip."),
+        (53, "Lampiran angka 6 huruf b angka 6",
+         "Pemberian nomor Naskah Dinas UPT yang ditandatangani Kepala UPT dilakukan oleh fungsi tata usaha pada UPT.",
+         "Tata usaha madrasah sebagai UPT memberi nomor pada naskah dinas yang ditandatangani kepala UPT."),
+    )
+    rules = []
+    for page, ref, evidence, text in refs:
+        extracted = run(["pdftotext", "-f", str(page), "-l", str(page), pdf, "-"])
+        if evidence not in " ".join(extracted.split()):
+            raise SystemExit(f"{PDF_TATA_NASKAH} p. {page}: missing {ref}")
+        rules.append({"page": page, "ref": ref, "text": text})
+    return {
+        "source": {"title": "Peraturan Menteri Agama Nomor 12 Tahun 2026 tentang Tata Naskah Dinas pada Kementerian Agama",
+                   "set": "2026-07-13", "file": PDF_TATA_NASKAH, "sha256": SOURCE_HASHES[PDF_TATA_NASKAH],
+                   "url": "https://peraturan.bpk.go.id/Download/417834/permenag-no-12-tahun-2026.pdf"},
+        "rules": rules,
+    }
+
+
 def main():
     if len(sys.argv) != 3:
         raise SystemExit(__doc__)
     src, out = sys.argv[1], sys.argv[2]
-    os.makedirs(out, exist_ok=True)
+    for name, expected in SOURCE_HASHES.items():
+        path = Path(src, name)
+        if hashlib.sha256(path.read_bytes()).hexdigest() != expected:
+            raise SystemExit(f"{path}: SHA-256 differs from the pinned source")
     kd = build_kemendagri(src)
     km = KEMENAG.build(os.path.join(src, PDF_KEMENAG))
+    km["classification_use"] = classification_use(src)
+    os.makedirs(out, exist_ok=True)
     for name, obj in (("kemendagri.json", kd), ("kemenag.json", km)):
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             json.dump(obj, f, ensure_ascii=False, indent=1)

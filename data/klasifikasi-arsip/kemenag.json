@@ -1655,5 +1655,26 @@
    "status": "kept_as_printed",
    "reason": "the description of MADRASAH DINIYAH speaks of 'mahasiswa'"
   }
- ]
+ ],
+ "classification_use": {
+  "source": {
+   "title": "Peraturan Menteri Agama Nomor 12 Tahun 2026 tentang Tata Naskah Dinas pada Kementerian Agama",
+   "set": "2026-07-13",
+   "file": "permenag-no-12-tahun-2026.pdf",
+   "sha256": "01ec67f6a48a6261550eaa4eee511ce3182221a824c5675b227dba2e41d454d9",
+   "url": "https://peraturan.bpk.go.id/Download/417834/permenag-no-12-tahun-2026.pdf"
+  },
+  "rules": [
+   {
+    "page": 52,
+    "ref": "Lampiran angka 4",
+    "text": "Kode klasifikasi arsip berbentuk gabungan huruf dan angka. Kode dipakai untuk penomoran naskah dinas, pemeliharaan arsip aktif dan inaktif, serta penyusutan arsip."
+   },
+   {
+    "page": 53,
+    "ref": "Lampiran angka 6 huruf b angka 6",
+    "text": "Tata usaha madrasah sebagai UPT memberi nomor pada naskah dinas yang ditandatangani kepala UPT."
+   }
+  ]
+ }
 }

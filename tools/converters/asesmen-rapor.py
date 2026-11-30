@@ -13,6 +13,7 @@ Sources (SOURCE.txt in sources/asesmen-rapor/; two PDFs are reused from sources/
   P13   Permendikdasmen 13/2025 (sources/mapel/): kokurikuler competencies (Pasal 17) and the assessment of
         ekstrakurikuler (Lampiran).
   KMA   KMA 1503/2025 (sources/mapel/), Lampiran I and II BAB IV C: madrasah. Scanned: read on page images.
+  PK    Panduan Kokurikuler 2025 (BSKAP), BAB III §2–3: assessment and semester report guidance.
 
 Everything below is transcribed as printed. Every Indonesian text unit from P21, P10, P13 and PPA is checked against
 the PDF text layer (letters and digits, running heads and page numbers removed so text runs across pages); KMA text
@@ -30,6 +31,8 @@ import subprocess
 import sys
 
 FILES = {
+    "PK": ("asesmen-rapor", "1753779343_manage_file.pdf",
+           "340d1fc4ffb35572acc4da8b452fb295161021a2147e948f54f76ebf77f7ee46"),
     "PPA": ("asesmen-rapor", "Panduan_Pembelajaran_dan_Asesmen_Edisi_Revisi_2025.pdf",
             "922cfc46ad344a02dbaf836aa5295c4ecc83e9c6fd408710363d450810d2eb59"),
     "P21": ("asesmen-rapor", "Permendikbudristek_No_21_Tahun_2022_Standar_Penilaian_Pendidikan.pdf",
@@ -63,8 +66,34 @@ SOURCES = {
             "file": "sources/mapel/ (shared with the set mapel)"},
     "KMA": {"title": "Keputusan Menteri Agama Nomor 1503 Tahun 2025 tentang Perubahan atas KMA Nomor 450 Tahun 2024 "
                      "tentang Pedoman Implementasi Kurikulum pada RA, MI, MTs, MA, dan MAK", "set": "2025-09-22",
-            "kind": "decree", "file": "sources/mapel/ (shared with the set mapel); scanned, read on page images"},
+            "kind": "decree", "file": "sources/mapel/ (shared with the set mapel); scanned, read on page images",
+            "published_copy": "https://sulteng.kemenag.go.id/files/show/20251020162801surat-penyampaian-kma-"
+                              "kurikulum-2025%2Blampiran_compressed-tzR.pdf",
+            "note": "Madrasah assessment wording follows the Ditjen Pendis circulation published by Kanwil Kemenag "
+                    "Sulawesi Tengah (printed p. 68). See SOURCE.txt for two differences from the stored scan."},
+    "PK": {"title": "Panduan Kokurikuler Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang "
+                    "Pendidikan Menengah", "year": 2025, "kind": "guide", "issuer": "BSKAP, Kemendikdasmen",
+           "url": "https://kurikulum.kemendikdasmen.go.id/file/1753779343_manage_file.pdf",
+           "file": FILES["PK"][1], "sha256": FILES["PK"][2], "pages": "PDF page = printed page + 6"},
 }
+
+KOKURIKULER_GUIDANCE = [
+    ("formatif", 61, "Asesmen formatif digunakan untuk memantau efektifitas strategi pembelajaran",
+     "Gunakan asesmen formatif untuk memantau pemahaman murid dan memberi umpan balik selama kegiatan."),
+    ("sumatif", 61, "Asesmen sumatif pada kokurikuler mengacu pada alur perkembangan delapan dimensi profil lulusan",
+     "Nilai hasil kegiatan secara sumatif dengan mengacu pada alur perkembangan dimensi profil lulusan."),
+    ("lintas_disiplin", 61, "Hasil asesmen dari bentuk ini dapat diintegrasikan pada nilai di intrakurikuler",
+     "Hasil asesmen kegiatan lintas disiplin dapat masuk ke nilai intrakurikuler mata pelajaran terkait."),
+    ("pelaporan", 62, "Pelaporan berisi deskripsi tentang kegiatan yang dilakukan murid dalam kokurikuler",
+     "Isi kolom Kokurikuler dengan deskripsi kegiatan murid dan pencapaian pada dimensi profil lulusan yang dipilih."),
+    ("pelaporan_paud", 62, "dapat diintegrasikan dalam deskripsi elemen CP yang paling terkait",
+     "Untuk PAUD, masukkan hasil kegiatan yang terintegrasi ke deskripsi elemen CP yang paling terkait. "
+     "Jika kegiatannya terpisah, rapor dapat memakai kolom Kokurikuler tersendiri."),
+    ("cakupan_semester", 62, "dalam rapor mencakup seluruh kegiatan kokurikuler yang dilakukan dalam tiap semester",
+     "Rangkum seluruh kegiatan dalam satu deskripsi per semester, termasuk bila ada lebih dari satu kegiatan."),
+    ("deskripsi", 62, "Menggunakan bahasa yang positif dan edukatif",
+     "Deskripsikan pencapaian dimensi secara ringkas dengan bahasa yang positif dan edukatif."),
+]
 
 # Printing errors (F-031), kept as printed; each `printed` must occur in the data and on its page.
 ERRATA = [
@@ -971,11 +1000,12 @@ MADRASAH = {
                    "text": "Pembelajaran Mendalam difokuskan pada pencapaian delapan dimensi Profil Lulusan, yaitu (1) "
                            "keimanan dan ketakwaan kepada Tuhan YME, (2) kewargaan, (3) penalaran kritis, (4) "
                            "kreativitas, (5) kolaborasi, (6) kemandirian, (7) kesehatan, dan (8) komunikasi."},
-    "assessment": {"page": 67, "ref": "Lampiran II, BAB IV Pembelajaran dan Asesmen, C. Asesmen",
+    "assessment": {"page": 67, "published_printed_page": 68,
+                   "ref": "Lampiran II, BAB IV Pembelajaran dan Asesmen, C. Asesmen",
                    "definition": "Asesmen merupakan proses pengumpulan dan pengolahan informasi untuk mengetahui "
                                  "kebutuhan belajar, perkembangan, dan pencapaian hasil belajar Peserta Didik.",
                    "principles": [
-                       "terpadu dan tidak terpisah dengan pembelajaran;",
+                       "terpadu, berarti tidak terpisah dengan proses pembelajaran, bukan hanya penilaian di akhir;",
                        "berkeadilan, berarti asesmen tidak menguntungkan atau merugikan Peserta Didik tertentu "
                        "berdasarkan perbedaan gender, agama, suku, budaya, adat istiadat, status sosial ekonomi, "
                        "maupun Peserta Didik berkebutuhan khusus;",
@@ -986,7 +1016,7 @@ MADRASAH = {
                    "forms": "Asesmen meliputi asesmen formatif dan asesmen sumatif. Asesmen formatif bertujuan untuk "
                             "mengetahui kesiapan belajar siswa, merefleksi dan memperbaiki proses pembelajaran. "
                             "Asesmen sumatif pada pendidikan anak usia dini digunakan untuk mengetahui capaian "
-                            "perkembangan Peserta Didik. Sedangkan asesmen sumatif pada pendidikan dasar dan menengah "
+                            "perkembangan Peserta Didik. Sementara itu, asesmen sumatif pada pendidikan dasar dan menengah "
                             "bertujuan untuk mengetahui pencapaian hasil belajar Peserta Didik dan mengevaluasi "
                             "efektivitas program pembelajaran.",
                    "techniques": "Asesmen dapat dilakukan dengan menggunakan teknik observasi, penilaian kinerja, tes "
@@ -994,9 +1024,9 @@ MADRASAH = {
                                  "penilaian.",
                    "further_rules": "Ketentuan lebih lanjut mengenai pembelajaran dan asesmen pada Madrasah diatur dan "
                                     "ditetapkan oleh Direktur Jenderal."},
-    "pending": "The Direktur Jenderal Pendidikan Islam's guideline (Panduan Pembelajaran dan Asesmen Madrasah, sent "
-               "with letter B-572/Dt.I.I/PP.00/11/2025 of 2025-11-19 according to secondary sites) was not found on a "
-               "reachable official host; madrasah report details wait for it (browser brief).",
+    "pending": "Kanwil Kemenag DKI Jakarta confirms the Panduan Pembelajaran dan Asesmen for madrasah. A public "
+               "official copy of the guide and separate rapor or Rapor Digital Madrasah specifications remain "
+               "pending (R-22).",
 }
 
 # ------------------------------------------------------------------ build and check
@@ -1062,6 +1092,9 @@ def check(paths, data):
     need("P10", [DIMENSIONS_INTRO, [d[2:] for d in DIMENSIONS], SKL_LEVELS, SKL_FOCUS, SKL_GRADUATION])
     need("P21", P21_RULES)
     need("P13", P13_RULES)
+    for key, page, evidence, _ in KOKURIKULER_GUIDANCE:
+        if all(norm(evidence) not in corpus(pages["PK"], page, page) for pages in (raw, lay)):
+            bad.append(f"PK p. {page}: {key}")
     ppa = [PPA_SCOPE, PPA_DIMENSIONS, PPA_PRINCIPLES, PPA_FORMS, PPA_DIAGNOSTIK, PPA_FUNCTIONS, PPA_REMEDIAL,
            PPA_CRITERIA, PPA_INSTRUMENTS, PPA_TECHNIQUES, PPA_TECHNIQUE_RULES, PPA_SMK, PPA_PROCESSING,
            PPA_REPORT_GENERAL, REPORT_MIN_SD_SMK, REPORT_MIN_PAUD, [f[2:] for f in REPORT_FORMAT_FIELDS],
@@ -1183,7 +1216,12 @@ def build():
                                 "the descriptions are the 'deskripsi capaian perkembangan' of Pasal 5 ayat (4).",
             "levels": [{k: v for k, v in lv.items() if k != "competencies"} for lv in SKL_LEVELS],
             "focus": SKL_FOCUS, "graduation": SKL_GRADUATION,
-            "kokurikuler": {"source": "P13", "rules": [r for r in P13_RULES if r["topic"].startswith("kokurikuler")]},
+            "kokurikuler": {
+                "source": "P13", "rules": [r for r in P13_RULES if r["topic"].startswith("kokurikuler")],
+                "guide": {"source": "PK", "section": "Bab III §2–3",
+                          "rules": [{"key": key, "page": page, "text": text}
+                                    for key, page, _, text in KOKURIKULER_GUIDANCE]},
+            },
         },
         "standar_penilaian": {"source": "P21", "rules": P21_RULES},
         "ekstrakurikuler": {"source": "P13", "rules": [r for r in P13_RULES if r["topic"].startswith("ekstra")]},

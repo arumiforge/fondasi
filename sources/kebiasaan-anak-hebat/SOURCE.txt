@@ -46,10 +46,19 @@ Templates folder https://bit.ly/template7kaih (printed in every guide's Lampiran
     data was read from the .xlsx without macros with openpyxl (sheets, labels, validation, category formulas);
     the workbook's file properties name a person, which is not copied.
 
-Referenced, not retrieved
+  The parent tips added in the 2026-12-01 release summarize the Orang Tua/Wali guide at PDF pp. 22, 29, 36,
+  43, 50, 57 and 63. The converter checks the supporting phrases on those pages.
+
+R-21 (signed final copy pending)
   Surat Edaran Sekretaris Jenderal Nomor 14 Tahun 2025 tentang Optimalisasi Pelaksanaan Gerakan Tujuh Kebiasaan Anak
-  Indonesia Hebat di Satuan Pendidikan (announced 2025-09-12): its only official copy
-  (https://s.id/se_optimalisasi7kaih -> jdih.kemendikdasmen.go.id/sjdih/siperpu/dokumen/salinan/SE_SESJEN_No_14_Tahun_
-  2025_...pdf) does not answer from this environment. Nothing from it is in the data.
+  Indonesia Hebat di Satuan Pendidikan (announced 2025-09-12). The JDIH-indexed PDF linked via
+  https://s.id/se_optimalisasi7kaih displays DRAFT. Two official downloads also display DRAFT, with no signature
+  or date in the text. Excluded from the rules:
+    https://paudpedia.kemendikdasmen.go.id/download/2025/peraturan/SE_SESJEN_7G_KAIH.pdf
+      2 pages, 172,817 bytes, retrieved 2026-11-30T19:04:55Z
+      SHA-256 b7549542ef219478f2d291fbd74619f26cecb341eb52a89337a824045955ef3f
+    https://www.kemendikdasmen.go.id/download/file/1394
+      2 pages, 169,024 bytes, retrieved 2026-11-30T19:05:44Z
+      SHA-256 e93d326fd4300787c4d1affe5174aa93bd03400e4ee1d1ee7ee6af2e4e32fc2b
 
 Licence: public government documents (Kemendikdasmen; SEB of three ministers).
