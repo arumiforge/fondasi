@@ -677,7 +677,7 @@
   },
   {
    "id": "PG-CKG-SEKOLAH-2025-2026",
-   "title": "Cek Kesehatan Gratis (CKG) Sekolah — Kepmenkes HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis Cek Kesehatan Gratis dan halaman CKG MPLS Ramah 2026",
+   "title": "Cek Kesehatan Gratis (CKG) Sekolah — Kepmenkes HK.01.07/MENKES/770/2025 tentang Petunjuk Teknis CKG Sekolah, Kepmenkes HK.01.07/MENKES/84/2026 tentang Petunjuk Teknis CKG, dan Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja 2026 (revised)",
    "year": 2026,
    "levels": [
     "SD",
@@ -687,56 +687,65 @@
     "SDLB",
     "SMPLB"
    ],
-   "operator": "Kementerian Kesehatan with puskesmas; Kemendikdasmen for school coordination",
-   "launched": "CKG since 2025-02-10; CKG Sekolah 2025 school year; Kepmenkes 84/2026 signed 2026-02-09",
+   "doc_type": "programme summary (revision of the existing item)",
+   "number": "HK.01.07/MENKES/770/2025; HK.01.07/MENKES/84/2026",
+   "issuer": "Menteri Kesehatan; Direktorat Pelayanan Kesehatan Kelompok Rentan (pocket book)",
+   "date_signed": "2025-08-06",
+   "date_promulgated": "2025-08-06",
+   "status": "in force",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Puskesmas with schools; Kemendikdasmen/dinas pendidikan coordinate",
    "channels": [
-    "SATUSEHAT Mobile (SSM) app",
-    "WA Chatbot Kemenkes",
-    "puskesmas teams at school"
+    "SATUSEHAT Mobile",
+    "WhatsApp Chatbot Kemenkes (WhatsApp Layanan Kesehatan Primer)",
+    "SATUSEHAT IndonesiaKu / ASIK (puskesmas recording)",
+    "puskesmas team at school"
    ],
-   "target": "Children of school age and adolescents 7-17 years (CKG Sekolah).",
-   "scale": "CKG (all ages) by end 2025: 38 provinces, 514 districts, 10,229 (99%) puskesmas, about 70 million attendances (Kepmenkes 84/2026, Bab I).",
+   "target": "Pupils grades 1–12 (ages 7–17) at school; children 7–17 out of school at puskesmas.",
    "sources": [
     {
-     "url": "https://kesprimkom.kemkes.go.id/assets/uploads/contents/others/2026kepmenkes084.pdf",
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025kepmenkes770.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-08",
+     "sha256": "44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613",
+     "pages_read": "1-50 (50 pages)"
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes084.pdf",
      "kind": "official",
      "read": "partial",
+     "date_published": "2026-02-09",
      "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
-     "pages_read": "1-12, 30-31 (122 pages)"
+     "pages_read": "5, 9 (122 pages)"
+    },
+    {
+     "url": "https://drive.usercontent.google.com/download?id=10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL&export=download&confirm=t",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10",
+     "sha256": "48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf",
+     "pages_read": "1-32 (32 pages)"
     },
     {
      "url": "https://cerdasberkarakter.kemendikdasmen.go.id/cek-kesehatan-gratis/",
      "kind": "official",
-     "read": "full"
-    },
-    {
-     "url": "https://www.tempo.co/gaya-hidup/skrining-kesehatan-jiwa-anak-masuk-cek-kesehatan-gratis-kemenkes-2054068",
-     "kind": "news",
-     "read": "search-snippet"
-    },
-    {
-     "url": "https://id.scribd.com/document/890972642/Surat-Pemberitahuan-Penggunaan-Instrumen-Skrining-Keswa-AR-10-juli-2025",
-     "kind": "secondary",
-     "read": "search-snippet"
+     "read": "full",
+     "note": "read in the earlier pass (MPLS 2026 page); not re-read"
     }
    ],
-   "summary": "CKG is the government's yearly free health check. The 2026 juknis (Kepmenkes 84/2026) covers all life stages but states that CKG for ages 7-17 is done at school as 'CKG Sekolah' under a separate guideline. In the general juknis the mental-health component is a self-filled questionnaire in the SATUSEHAT Mobile app or WA chatbot, and separate mental-health screening outside CKG is no longer run. For MPLS 2026 the education ministry asks schools to coordinate a schedule with the puskesmas, tell families about the health questionnaire in SATUSEHAT Mobile, check who has registered, host the check, and report only the number registered; parents register TK/SD/SMP pupils, SMA/SMK pupils register themselves, and results do not have to be shown to the school. A 2025 Kemenkes letter (seen only as a search snippet) refers to the 'Mini MindHEAR Youth Scale V.1' for school-age mental-health screening; the separate CKG Sekolah juknis was not obtained.",
+   "summary": "CKG Sekolah is governed by its own juknis, Kepmenkes HK.01.07/MENKES/770/2025 (6 August 2025, in force), which the general CKG juknis (Kepmenkes 84/2026) refers to. Mental health is a self-filled questionnaire for SD/MI, SMP/MTs and SMA levels; for SD the parent or a teacher may help; the questionnaire link is filled from H-7 via SATUSEHAT Mobile or the WhatsApp chatbot after registration; puskesmas staff review answers on the day, record in SATUSEHAT IndonesiaKu and send results to pupils/parents via WhatsApp/SSM. Outcomes 'Normal' (teacher-led mental-health education) and 'Berisiko Masalah Kesehatan Jiwa' (referral to the puskesmas). The instrument, set by Kemenkes' 2026 pocket book, is the 6-item yes/no MMYS V.1 (IN-060): parents fill it for ages 7–9, pupils from 10; results: no / possible mild / possible severe anxiety or depression symptoms; mild or severe -> education package 2 and referral to FKTP. The school sees no individual results through official channels; it receives registration/completion counts at H-2 and joins the per-school aggregate analysis.",
    "key_points": [
-    "Kepmenkes 84/2026 replaces Kepmenkes HK.01.07/Menkes/33/2025 (PKG Hari Ulang Tahun); signed 9 Feb 2026.",
-    "'CKG pada usia sekolah dan remaja dilaksanakan di sekolah dan disebut CKG Sekolah' — follows a separate guideline.",
-    "Mental health in CKG: 'pengisian kuesioner mandiri pada aplikasi SSM atau WA Chatbot Kemenkes'.",
-    "'Skrining Keswa tidak lagi dilakukan secara terpisah' — any mental-health screening in the community becomes a full CKG.",
-    "Follow-up tables in the juknis (adult/adolescent groups): normal -> mental-health education incl. stress management; symptoms of depression and/or anxiety -> further examination; referral to FKRTL (hospital) when needed.",
-    "MPLS 2026 page: school reports only the count of pupils registered for CKG 2026 in the MPLS evaluation instrument; parents/pupils 'hanya perlu menunjukkan bukti pendaftaran' and need not share results."
+    "Juknis: Kepmenkes 770/2025 (PG-CKG-SEKOLAH-JUKNIS-2025); launch circular SE 731/2025 (RE-KEMKES-SE-731-2025); instrument guide: Buku Saku 2026 (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, IN-060).",
+    "Earlier key points on Kepmenkes 84/2026 and the MPLS 2026 page remain valid."
    ],
    "system_implications": [
-    "Do not import or store CKG mental-health results in the school system; at most record 'registered for CKG: yes/no' and the date of the school CKG session.",
-    "Provide a coordination record with the puskesmas (date, contact) and a reminder list of pupils not yet registered, without health details.",
-    "If a parent voluntarily shares a CKG follow-up recommendation, store it only in the restricted counselling/health note visible to guru BK (SMP) or the designated teacher (SD) and the head, with consent recorded.",
-    "Referral directory in the counselling module should list the local puskesmas (psychologist or trained staff) as the first health referral point."
+    "Unchanged from the earlier item and K-15; refined: the school records registration/questionnaire completion as reported by the puskesmas (H-2), parent information and permission, CKG date; never answers, categories or scores.",
+    "BK accompaniment after CKG only once the puskesmas hands the case back (pocket book conditions)."
    ],
-   "confidence": "medium",
-   "notes": "The separate 'Petunjuk Teknis CKG Sekolah' PDF was not found; instrument names for school age (e.g. Mini MindHEAR Youth Scale) not verified from a primary source."
+   "confidence": "high",
+   "notes": "Revision by R-23-B: the separate CKG Sekolah juknis and the instrument guide were found and read in full on official hosts; the earlier not_found entry is resolved."
   },
   {
    "id": "PG-HEALING119",
@@ -1142,6 +1151,365 @@
     "Complaint channel must be fast and accessible to pupils (SRA expectation), including younger SD pupils (simple wording, option to report through a trusted adult)."
    ],
    "confidence": "medium"
+  },
+  {
+   "id": "PG-CKG-SEKOLAH-JUKNIS-2025",
+   "title": "Keputusan Menteri Kesehatan Republik Indonesia Nomor HK.01.07/MENKES/770/2025 tentang Petunjuk Teknis Cek Kesehatan Gratis Sekolah",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Keputusan Menteri Kesehatan (Kepmenkes) with Lampiran 'Petunjuk Teknis CKG Sekolah'",
+   "number": "HK.01.07/MENKES/770/2025",
+   "issuer": "Menteri Kesehatan Republik Indonesia (drafted under Ditjen Kesehatan Primer dan Komunitas)",
+   "date_signed": "2025-08-06",
+   "date_promulgated": "2025-08-06",
+   "status": "in force ('Berlaku' on JDIH Kemenkes, read 2026-11-30); in force from the date it was set (Diktum KESEMBILAN). Kepmenkes HK.01.07/MENKES/84/2026 (general CKG juknis) refers to it as the separate 'Petunjuk Teknis CKG Sekolah'. No later CKG Sekolah juknis found.",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Puskesmas (and Pustu/UPKDK by delegation) with schools, madrasah, pesantren and Sekolah Rakyat; dinas kesehatan, dinas pendidikan, Kemenag offices and dinas sosial coordinate.",
+   "channels": [
+    "SATUSEHAT Mobile (SSM): registration, 'profil tertaut' for parents, Tiket CKG, self-screening questionnaire, results",
+    "WhatsApp Chatbot / WhatsApp Layanan Kesehatan Primer Kemenkes RI (keyword 'kado'): registration, questionnaire link, results",
+    "Website SATUSEHAT IndonesiaKu (SSI, sehatindonesiaku.kemkes.go.id; also called ASIK): puskesmas recording in real time, dashboards",
+    "Puskesmas link/QR code for pupils without a phone",
+    "Puskesmas team at the school on the CKG day"
+   ],
+   "target": "Pupils in grades 1–12 or equivalent incl. pesantren (ages 7–17, and pupils under 7 or over 17 in those grades); children 7–17 out of school (at puskesmas/FKTP); teachers and education staff (birthday-check standard, at FKTP).",
+   "sources": [
+    {
+     "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes7702025",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-06",
+     "note": "JDIH record: Tgl. Penetapan 06 Aug 2025, Status Berlaku, subject 'PETUNJUK TEKNIS - CEK KESEHATAN GRATIS SEKOLAH', tema Kesehatan Primer dan Komunitas."
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2025kepmenkes770.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-08-08",
+     "sha256": "44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613",
+     "pages_read": "1-50 (50 pages; figures on pp. 26 and 28 viewed as images)",
+     "note": "Signed copy ('ttd.'), JDIH watermark; PDF created 2025-08-08. Page refs below are PDF pages = printed page numbers."
+    },
+    {
+     "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes084.pdf",
+     "kind": "official",
+     "read": "partial",
+     "date_published": "2026-02-09",
+     "sha256": "c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec",
+     "pages_read": "5, 9 (122 pages)",
+     "note": "Cross-reference: 'Pelaksanaan CKG pada usia sekolah dan remaja mengikuti Petunjuk Teknis CKG Sekolah' (p. 9)."
+    }
+   ],
+   "summary": "The official CKG Sekolah technical guide. CKG Sekolah runs every new school year from July, at the school by puskesmas staff together with teachers. Mental health ('Kesehatan Jiwa') is part of the package for SD/MI (all grades), SMP/MTs and SMA/SMK/MA, done by 'pengisian kuesioner mandiri' (self-filled questionnaire); for SD/MI pupils the questionnaire 'dapat dibantu oleh orang tua/wali atau guru'. The juknis names no instrument and no cut-off. Pupils (or parents through a linked profile) register in SATUSEHAT Mobile or the WhatsApp chatbot, get a CKG ticket and fill in the questionnaire from H-7; the school informs families, makes sure pupils are registered and have filled in the questionnaire, and coordinates schedule and rooms with the puskesmas. On the day, puskesmas staff review the self-screening answers, record results in real time in SATUSEHAT IndonesiaKu, give results and advice directly, and send the full results to the pupil/parent by WhatsApp and/or SSM. Mental-health follow-up: 'Normal' -> mental-health education by teachers (or health workers if teachers are not yet prepared); 'Berisiko Masalah Kesehatan Jiwa' -> referral to the puskesmas for further examination by health workers. Group follow-up is planned after an analysis of results per school by the puskesmas, dinas kesehatan and the school. CKG needs parents' knowledge and permission.",
+   "key_points": [
+    {
+     "quote": "Sasaran CKG Sekolah meliputi: a. peserta didik yang berada di satuan pendidikan dari kelas 1 hingga kelas 12 atau sederajat termasuk pesantren; b. anak usia 7-17 tahun yang berada di luar satuan pendidikan; dan c. tenaga pendidik dan tenaga kependidikan.",
+     "ref": "Diktum KETIGA, p. 3"
+    },
+    {
+     "quote": "dilaksanakan di satuan pendidikan termasuk pesantren oleh petugas Puskesmas bersama tenaga pendidik dan/atau tenaga kependidikan.",
+     "ref": "Diktum KEEMPAT, p. 4"
+    },
+    {
+     "quote": "CKG Sekolah dilaksanakan mulai tahun ajaran baru bulan Juli tahun berjalan.",
+     "ref": "Lampiran Bab II.B, p. 10"
+    },
+    "Kesehatan Jiwa is listed for SD/MI (item h, no grade limit; other items carry grade limits such as 'kelas 4, 5, dan 6'), SMP/MTs (item g) and SMA/SMK/MA (item g) (pp. 10-12).",
+    {
+     "quote": "Kesehatan jiwa: pengisian kuesioner mandiri.",
+     "ref": "Bab II.D Metode Pemeriksaan, p. 12"
+    },
+    {
+     "quote": "Pengisian kuesioner pada anak SD/MI/pesantren atau satuan pendidikan lain yang sederajat atau pada anak usia 7-12 tahun yang berada di luar satuan pendidikan dapat dibantu oleh orang tua/wali atau guru.",
+     "ref": "p. 13"
+    },
+    {
+     "quote": "Memastikan peserta didik atau orang tua/wali telah melakukan pendaftaran CKG Sekolah dan mengisi kuesioner skrining mandiri sebelum pelaksanaan CKG Sekolah.",
+     "ref": "Bab III.B.7 (school role) huruf c, p. 21"
+    },
+    "School role (Bab III.B.7, pp. 21-22): list pupils by level and sex for the puskesmas; inform pupils/parents about registration and the self-screening questionnaire (literacy hour, MPLS, parent and committee meetings, teacher-parent WhatsApp groups, notice board, school social media); make sure pupils registered and filled in the questionnaire; prepare rooms, equipment and teachers; coordinate readiness and schedule with the puskesmas.",
+    "Registration (pp. 22-23): SSM with full biodata incl. 'nomor induk kependudukan'; parents may add children through 'profil tertaut'; after registration a 'Tiket CKG'; questionnaire to be filled 'H-7' from the ticket page; or the WhatsApp chatbot (official number 0812-7887-8812, keyword 'kado'); puskesmas registers pupils without a phone in SSI and helps them with a link/QR code.",
+    {
+     "quote": "Setelah mendapatkan pelayanan CKG, peserta didik atau orang tua/wali dapat mengakses hasil pemeriksaan kesehatan melalui SATUSEHAT Mobile (SMM) dan whatsapp.",
+     "ref": "p. 23"
+    },
+    "Timeline (p. 24): H-7 puskesmas coordinates with the school and reminds about the self-screening questionnaire, school/teacher informs parents; H-2 puskesmas checks registrations and questionnaire completion and tells the school how many registered and who has not completed the questionnaire.",
+    {
+     "quote": "tenaga pendidik dan/atau tenaga kependidikan membantu memastikan peserta didik telah mengisi data diri dan kuesioner mandiri.",
+     "ref": "Hari pelaksanaan, p. 24"
+    },
+    {
+     "quote": "Petugas melakukan identifikasi dan mengkaji hasil skrining mandiri yang telah didapatkan.",
+     "ref": "p. 25"
+    },
+    {
+     "quote": "Keseluruhan hasil pemeriksaan CKG Sekolah akan dikirimkan melalui WA dan/atau dapat diakses pada akun SSM.",
+     "ref": "p. 25"
+    },
+    "Flow figures (Gambar 4 SD p. 26, Gambar 5 SMP p. 28, image text): step 1 'Tenaga kesehatan/guru melihat hasil isian kuesioner mandiri atau menanyakan' incl. 'Skrining Kesehatan Jiwa'; the H-7 box says the puskesmas sends the 'link kuesioner yang perlu diisi oleh orang tua / Siswa' and the school/teacher gives parents a letter with a 'link atau barcode yang berisi kuesioner skrining'.",
+    {
+     "quote": "Edukasi kesehatan jiwa oleh guru. Bila guru belum dibekali untuk memberi edukasi ini, dapat meminta bantuan tenaga kesehatan",
+     "ref": "Tabel 2 (SD), Jiwa, hasil 'Normal', p. 27; same in Tabel 3 (SMP) p. 30 and Tabel 4 (SMA) p. 34"
+    },
+    {
+     "quote": "Dirujuk ke Puskesmas dan Pemeriksaan kesehatan lanjutan oleh petugas kesehatan",
+     "ref": "Tabel 2 (SD), Jiwa, hasil 'Berisiko Masalah Kesehatan Jiwa', p. 27; same in Tabel 4 p. 34"
+    },
+    "Tabel 3 (SMP, p. 30) prints for 'Berisiko Masalah Kesehatan Jiwa' both the teacher-education sentence and 'Dirujuk ke Puskesmas dan Pemeriksaan kesehatan lanjutan oleh petugas kesehatan' (layout of the cell is ambiguous; referral applies as in SD and SMA).",
+    {
+     "quote": "Tindak lanjut secara kelompok dilakukan setelah analisis hasil CKG Sekolah di setiap satuan pendidikan. Analisis dilakukan oleh Puskesmas, Dinas Kesehatan, dan sekolah untuk melihat masalah kesehatan pada peserta didikdi wilayah kerjanya.",
+     "ref": "p. 37"
+    },
+    {
+     "quote": "Pelaksanaan CKG pada anak sekolah dilakukan atas sepengetahuan dan pemberian izin dari orang tua/wali",
+     "ref": "Bab VI, p. 42"
+    },
+    "Recording (Bab V, p. 40): puskesmas staff record and report through SATUSEHAT IndonesiaKu in real time; dashboards for puskesmas/dinkes/Kemenkes; any PSE processing CKG data must integrate with SATUSEHAT (UU 17/2023 Pasal 345 ayat 3).",
+    "Dinas pendidikan and dinas sosial: 'Melakukan tindak lanjut pelaksanaan CKG Sekolah baik edukasi, konseling dan rujukan ke Puskesmas'; Kemenag offices: 'Mendorong tindak lanjut' (pp. 20-21).",
+    "Key message example (Tabel 6, pp. 45-46): 'Kendalikan emosi berlebihan dengan konsul ke Guru BK/keluarga terdekat, kelola stres dan minum obat sesuai anjuran dokter.'",
+    "Funding (Bab IV, p. 39): APBN/APBD; puskesmas transport via BOK; follow-up treatment via JKN for active members, otherwise self-paid; parents asked to activate JKN (p. 23)."
+   ],
+   "system_implications": [
+    "School app role in CKG Sekolah is logistics only: per-class list by level and sex for the puskesmas, parent notice with the official SSM/WhatsApp link or QR (never a school-hosted copy of the questionnaire), registration and questionnaire-completion status as reported by the puskesmas at H-2 (yes/no per pupil), CKG date and puskesmas contact.",
+    "Results go from the puskesmas (SSI) to the pupil/parent (SSM, WhatsApp). The juknis gives the school no individual results channel; do not request or import CKG results. A follow-up flag enters the school app only when the puskesmas or a parent shares it (K-15).",
+    "SD/MI: the juknis lets a teacher help fill in the questionnaire and its flow figure lets 'tenaga kesehatan/guru' view the self-filled answers on the day. A school app must not reproduce this: answers stay in the Kemenkes channel; a teacher helping on the day uses the puskesmas device/link.",
+    "Mental-health follow-up for 'Normal' is education by teachers: provide a classical-guidance plan item 'Edukasi kesehatan jiwa (tindak lanjut CKG)' for all classes, without linking it to any pupil's result.",
+    "Group follow-up: the school takes part in the puskesmas' per-school analysis; store only aggregate topics agreed with the puskesmas (e.g. 'many pupils with stress complaints -> classroom session'), never counts small enough to identify pupils.",
+    "Parent consent: record per pupil that the parent was informed and did not object (or gave permission), with date and channel; the juknis calls information and permission 'mutlak diperlukan'.",
+    "Point parents to activate JKN before CKG (follow-up care is paid through JKN)."
+   ],
+   "confidence": "high",
+   "notes": [
+    "The juknis names no mental-health instrument, item count or cut-off; the instrument (MMYS V.1) comes from the Kemenkes pocket book (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026, IN-060).",
+    "SD/MI lists Kesehatan Jiwa without a grade limit, but Kemenkes' 2026 CKG data report mental-health results from grade 4 upward (PN-08); the 2026 pocket book sets the instrument for ages 7–18 with parents filling it in for ages 7–9.",
+    "The text has a scattered 'KEMENTERIAN KESEHATAN' watermark; quotes were taken after removing those fragments; minor source typos kept ('peserta didikdi', 'SMM').",
+    "Personal phone numbers printed in other Kemenkes letters read for this brief were not recorded; only the official WhatsApp service number is noted.",
+    "Also covers: pesantren, Sekolah Rakyat (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-SE-731-2025",
+   "title": "Surat Edaran Menteri Kesehatan Nomor HK.02.01/MENKES/731/2025 tentang Peningkatan Pelaksanaan Cek Kesehatan Gratis Ulang Tahun dan Pelaksanaan Cek Kesehatan Gratis Sekolah",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK",
+    "SLB"
+   ],
+   "doc_type": "Surat Edaran Menteri Kesehatan",
+   "number": "HK.02.01/MENKES/731/2025",
+   "issuer": "Menteri Kesehatan Republik Indonesia",
+   "date_signed": "2025-07-14",
+   "date_promulgated": "2025-07-14",
+   "status": "issued; addressed to governors, regents/mayors, heads of provincial and district health offices and heads of puskesmas/FKTP; its CKG Sekolah part points to the juknis later set by Kepmenkes 770/2025. Not checked on JDIH (copy read from a provincial health office host).",
+   "revokes": [],
+   "in_force_base": false,
+   "operator": "Regional governments, dinas kesehatan, puskesmas with schools",
+   "channels": [
+    "Sistem Informasi Kesehatan integrated with the national health information system (SATUSEHAT)"
+   ],
+   "target": "Pupils grades 1–12 in public and private schools incl. pesantren; children 7–17 out of school; teachers and education staff.",
+   "sources": [
+    {
+     "url": "https://pdf2.sumselgo.id/ppiddinkes/unggah/2025/94194146-SE%20No.%20HK.02.01-MENKES-731-2025%20ttg%20Peningkatan%20Pelaksanaan%20Cek%20Kesehatan%20Gratis%20Ulang%20Tahun%20dan%20Pela.pdf",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2025-07-22",
+     "sha256": "7b026af3bfab4eb5f3ef5b93097e7759a89cae5f17e526496fefbf232658bd1a",
+     "pages_read": "1-6 (6 pages)",
+     "note": "Copy hosted by the PPID of Dinas Kesehatan Provinsi Sumatera Selatan; carries the jdih.kemkes.go.id watermark."
+    }
+   ],
+   "summary": "Ministerial circular that launched CKG Sekolah: regions must ensure it runs; dinas kesehatan coordinate with education, religious affairs and social offices and map schools and puskesmas links; puskesmas plan with each school; CKG Sekolah outside Sekolah Rakyat starts with the new school year and no later than 18 August 2025 for all SD/MI, SMP/MTs, SMA/MA/SMK, SLB and pesantren; puskesmas and schools deliver CKG 'termasuk memastikan tindak lanjut hasil pemeriksaan kesehatan'; puskesmas record through the integrated health information system. It does not mention mental health or instruments.",
+   "key_points": [
+    {
+     "quote": "CKG Sekolah di luar Sekolah Rakyat dilaksanakan mulai tahun ajaran baru selambat-lambatnya 18 Agustus 2025, untuk menjangkau seluruh SD/MI/sederajat, SMP/MTs/sederajat, SMA/MA/SMK/sederajat, termasuk Sekolah Luar Biasa (SLB), dan Pesantren",
+     "ref": "B.7.b, p. 4"
+    },
+    {
+     "quote": "Puskesmas bersama dengan satuan pendidikan milik Pemerintah maupun milik swasta termasuk pesantren memberikan pelayanan CKG Sekolah termasuk memastikan tindak lanjut hasil pemeriksaan kesehatan",
+     "ref": "B.7.c, pp. 4-5"
+    },
+    {
+     "quote": "Puskesmas melakukan pencatatan dan pelaporan CKG Sekolah melalui Sistem Informasi Kesehatan yang terintegrasi dengan Sistem Informasi Kesehatan Nasional",
+     "ref": "B.7.d, p. 5"
+    },
+    "CKG Sekolah may be run with professional organisations or hospitals under puskesmas and dinkes responsibility (B.10, p. 5).",
+    "Copies to the Coordinating Minister for Human Development, Home Affairs, Primary and Secondary Education, Religious Affairs, Social Affairs, KSP and BPJS Kesehatan (p. 6)."
+   ],
+   "system_implications": [
+    "SLB pupils are explicitly in scope: the school app's CKG logistics (lists, parent notice, schedule) must work for SDLB/SMPLB too, with accessible parent notices.",
+    "'Memastikan tindak lanjut' is a shared puskesmas-school duty: the BK/UKS module should track follow-up status the puskesmas shares (done / not yet), not health details."
+   ],
+   "confidence": "high",
+   "notes": [
+    "Superseded in operational detail by Kepmenkes 770/2025 (PG-CKG-SEKOLAH-JUKNIS-2025), which the circular anticipates in B.11.",
+    "Also covers: pesantren, Sekolah Rakyat (not levels of this set)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026",
+   "title": "Buku Saku Skrining Kesehatan Jiwa pada Anak dan Remaja (Kementerian Kesehatan Republik Indonesia, 2026)",
+   "year": 2026,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SDLB",
+    "SMPLB",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Buku saku (official guidance book, not a regulation); one of four pocket books launched 11 October 2026",
+   "number": null,
+   "issuer": "Kementerian Kesehatan RI; 'Dikeluarkan oleh: Direktorat Pelayanan Kesehatan Kelompok Rentan' (Ditjen Kesehatan Primer dan Komunitas); foreword by the Direktur Pelayanan Kesehatan Kelompok Rentan",
+   "date_signed": "2026-10",
+   "date_promulgated": "2026-10-11",
+   "status": "current guidance (foreword 'Jakarta, Oktober 2026'; launched in the Kemenkes release of 11 October 2026)",
+   "revokes": [],
+   "in_force_base": true,
+   "operator": "Health workers at FKTP/puskesmas (perawat, psikolog klinis, dokter) and educators (wali kelas, guru BK, guru UKS); LPKA staff with puskesmas",
+   "channels": [
+    "digital form via link/QR code (results recorded automatically)",
+    "printed form when there is no internet, scores entered into ASIK",
+    "rekam medis elektronik or manual notes"
+   ],
+   "target": "All children and adolescents aged 7–18; at school during CKG (once a year), at FKTP, and in LPKA.",
+   "sources": [
+    {
+     "url": "https://repository.kemkes.go.id/book/1545",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026",
+     "note": "Kemenkes library record with the Google Drive link to the PDF."
+    },
+    {
+     "url": "https://drive.usercontent.google.com/download?id=10nL76bgZX-UGAef6QQ9aOAuaAg4UlkBL&export=download&confirm=t",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10",
+     "sha256": "48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf",
+     "pages_read": "1-32 (32 pages; PDF page = printed page + 4)"
+    },
+    {
+     "url": "https://kemkes.go.id/id/tingkatkan-kualitas-sdm-kemenkes-tegaskan-kesehatan-jiwa-sangat-penting",
+     "kind": "official",
+     "read": "full",
+     "date_published": "2026-10-11",
+     "note": "Release: four pocket books (ibu hamil dan pascapersalinan, anak dan remaja, dewasa, lansia) 'Untuk mempercepat tindak lanjut hasil skrining di fasilitas pelayanan kesehatan primer'; screening reached more than 71.8 million people; 1.2% suspected depression, 0.9% anxiety (all ages)."
+    }
+   ],
+   "summary": "Kemenkes' pocket guide for health workers and teachers on mental-health screening of children and adolescents 7–18 with the Mini MINDHEAR Youth Scale Version 1 (MMYS V.1), integrated into CKG at school once a year. It sets three settings (school, FKTP, LPKA), who fills in the questionnaire (parent/guardian/caregiver for 7–9, self-report for 10–18, last 14 days), who screens (health workers; trained wali kelas, guru BK, guru UKS), the scoring and three result categories, documentation in ASIK, additional screening (ASSIST, printed SDQ), and follow-up: education package 1 for no symptoms; education package 2 plus referral to FKTP for initial counselling, examination and diagnosis for mild or severe results; FKTL for complications and IGD for emergencies. Guru BK may accompany pupils at school only under four puskesmas-led conditions. Instrument details: IN-060.",
+   "key_points": [
+    {
+     "quote": "Pendampingan dan konseling oleh Guru BK dilaksanakan jika:",
+     "ref": "Alur di sekolah, PDF p. 11 (printed p. 7); conditions: puskesmas coaching, puskesmas assessment that the case can be handled at school, school/guru BK judged able within its authority, coordination/monitoring/referral back to puskesmas"
+    },
+    {
+     "quote": "Usia 7 - 9 tahun dilakukan oleh orang tua/wali/pengasuh",
+     "ref": "PDF p. 11"
+    },
+    {
+     "quote": "Dapat dilakukan koordinasi untuk memastikan proses penyediaan baik oleh pihak sekolah maupun pihak puskesmas.",
+     "ref": "Langkah skrining (link/QR or printable form), PDF p. 17"
+    },
+    {
+     "quote": "Jika menggunakan formulir manual, skor hasil skrining dapat diinput secara manual ke dalam aplikasi ASIK",
+     "ref": "PDF p. 18"
+    },
+    "Who screens (PDF p. 17): health workers (perawat, psikolog klinis, dokter) and 'Guru Pendidik' (wali kelas, guru BK, guru UKS).",
+    "Follow-up actors: Edukasi Paket 1 and 2 by 'Guru BK dan atau guru lainnya, Petugas Kesehatan di FKTP ataupun di LPKA' with teacher-health worker coordination; konseling awal by perawat/psikolog klinis/dokter; diagnosis and treatment by psikolog klinis/dokter; pharmacological treatment by psychiatrists at FKTL (PDF pp. 22-28).",
+    {
+     "quote": "Segera rujuk ke IGD rumah sakit jika ditemukan kegawatdaruratan, penanganan lebih lanjut oleh psikiater",
+     "ref": "PDF p. 30 (printed p. 26)"
+    },
+    "Staff scripts tell the pupil results are confidential and recorded 'di dalam sistem'; when a pupil fears telling parents, the teacher looks for another trusted adult and may accompany the pupil (PDF pp. 17-20).",
+    "Hak cipta notice forbids reproduction without the publisher's written permission (PDF p. 3)."
+   ],
+   "system_implications": [
+    "This is the authoritative description of what the school's role in CKG mental-health screening is: logistics, education packages, and puskesmas-sanctioned accompaniment. School apps follow K-15 and build: CKG schedule/notice, education session plans (Paket 1 topics: tanda sehat jiwa, faktor protektif, manajemen stres; Paket 2 adds self-help, relaxation, grounding, P3LP, support system, referral education), a referral log, and a guru BK accompaniment record gated on a puskesmas hand-back.",
+    "Do not build MMYS screening or scoring in school apps, even though the book lets trained teachers score paper forms: results belong in ASIK, and the book carries a reproduction prohibition.",
+    "Referral-refusal and 'do not tell my parents' situations need a BK workflow step: record that the pupil declined, the agreed observation period, the trusted adult chosen (role only), and offer to accompany; never auto-notify parents from the app.",
+    "Crisis path (suicidality, self-harm, intent to harm others, psychosis): immediate escalation to IGD/119; show the official crisis lines in the BK module."
+   ],
+   "confidence": "high",
+   "notes": [
+    "The book is the first official Kemenkes publication found that names MMYS V.1 openly; earlier only a Scribd title of a 10 July 2025 directorate letter and a 7 July 2025 orientation deck on SlideShare pointed to it.",
+    "Sibling books: 'Buku Saku Skrining Kesehatan Jiwa pada Dewasa' (repository.kemkes.go.id/book/1544, 45 pp.) not downloaded (adult, out of scope)."
+   ]
+  },
+  {
+   "id": "RE-KEMKES-SURAT-MMYS-2025",
+   "title": "Surat pemberitahuan (perubahan) penggunaan instrumen skrining kesehatan jiwa bagi anak dan remaja — Direktorat Pelayanan Kesehatan Kelompok Rentan, 10 Juli 2025 (with 'Juknis Skrining Kesehatan Jiwa Anak dan Remaja MMYS V.1')",
+   "year": 2025,
+   "levels": [
+    "SD",
+    "MI",
+    "SMP",
+    "MTs",
+    "SMA",
+    "MA",
+    "SMK"
+   ],
+   "doc_type": "Directorate letter (surat edaran/pemberitahuan direktur) with technical note",
+   "number": null,
+   "issuer": "Direktorat Pelayanan Kesehatan Kelompok Rentan, Kementerian Kesehatan",
+   "date_signed": "2025-07-10",
+   "date_promulgated": null,
+   "status": "not obtained; existence supported by a journal reference and Scribd titles only",
+   "revokes": [],
+   "in_force_base": false,
+   "operator": "Puskesmas / dinas kesehatan",
+   "channels": [],
+   "target": "Children and adolescents in PKG/CKG Sekolah",
+   "sources": [
+    {
+     "url": "https://ejournal.uika-bogor.ac.id/index.php/Hearty/article/download/23530/8829",
+     "kind": "secondary",
+     "read": "partial",
+     "date_published": "2026",
+     "sha256": "bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e",
+     "pages_read": "reference list and method/results passages (21 pages)",
+     "note": "HEARTY 14(4) 2026, doi:10.32832/hearty.v14i4.23530, reference [22]: 'Kementerian Kesehatan Republik Indonesia. Surat pemberitahuan perubahan penggunaan instrumen skrining kesehatan jiwa bagi anak dan remaja. Direktorat Pelayanan Kesehatan Kelompok Rentan; 2025.'"
+    },
+    {
+     "url": "https://www.scribd.com/document/893935488/V0-Edaran-Direktur-Juknis-Skrining-Kesehatan-Jiwa-Anak-Dan-Remaja-MMYS-V1-10-Juli-25",
+     "kind": "secondary",
+     "read": "search-snippet",
+     "note": "Title only (Scribd not used as a source of content, per brief)."
+    }
+   ],
+   "summary": "A Kemenkes directorate letter of 10 July 2025 is cited as changing the instrument used for child and adolescent mental-health screening to the MMYS V.1 for PKG/CKG Sekolah. The letter itself was not found on any official host; its content is now covered by the October 2026 pocket book (RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026).",
+   "key_points": [
+    "Title wording 'perubahan penggunaan instrumen' suggests a switch from an earlier instrument (SATUSEHAT Mobile used the SDQ for ages 10–17 from late 2024, IN-044); not confirmed from the letter."
+   ],
+   "system_implications": [
+    "None beyond IN-060; do not cite the letter's content until an official copy is read."
+   ],
+   "confidence": "low",
+   "notes": [
+    "Searched for an official copy on kesprimkom, JDIH and the web; see not_found."
+   ]
   }
  ],
  "not_found": [
@@ -1204,6 +1572,84 @@
    "query_or_url": "Survei Lingkungan Belajar official technical guide (item wording, scale) 2025/2026",
    "date": "2026-11-29",
    "result": "Not found."
+  },
+  {
+   "query_or_url": "Petunjuk Teknis CKG Sekolah on kesprimkom.kemkes.go.id (Buku dan Pedoman, Kesehatan Jiwa, Keputusan Menteri, Keputusan Dirjen, Surat Edaran listings via the site's load_kategori_konten endpoint)",
+   "where": "kesprimkom.kemkes.go.id",
+   "date": "2026-11-30",
+   "result": "not listed there; Kepmenkes listing shows 84/2026 and 33/2025 but not 770/2025. Found instead on JDIH Kemenkes."
+  },
+  {
+   "query_or_url": "JDIH Kemenkes keyword search (documents?search=..., ?keyword=, ?q=)",
+   "where": "jdih.kemkes.go.id",
+   "date": "2026-11-30",
+   "result": "search is a Livewire form; URL parameters return the default list. Document page for 770/2025 reached through WebSearch."
+  },
+  {
+   "query_or_url": "https://ayosehat.kemkes.go.id/ckg",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "404"
+  },
+  {
+   "query_or_url": "https://keswa.kemkes.go.id/",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "proxy CONNECT 502 (host unreachable)"
+  },
+  {
+   "query_or_url": "https://internal-portal.kemdikbud.go.id/download/file/1467",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "proxy CONNECT 502"
+  },
+  {
+   "query_or_url": "Directorate letter of 10 July 2025 on MMYS V.1 (surat pemberitahuan penggunaan instrumen skrining kesehatan jiwa anak dan remaja) on an official host",
+   "where": "WebSearch (4 queries, Scribd excluded), kesprimkom listings",
+   "date": "2026-11-30",
+   "result": "not found; title cited in HEARTY 2026 ref. [22] and Scribd titles only"
+  },
+  {
+   "query_or_url": "Amendment or revocation of Kepmenkes HK.01.07/MENKES/770/2025; a 2026 CKG Sekolah juknis for school year 2026/2027",
+   "where": "WebSearch; JDIH record (no 'Peraturan Terkait')",
+   "date": "2026-11-30",
+   "result": "none found; JDIH shows 770/2025 'Berlaku'"
+  },
+  {
+   "query_or_url": "Text and number of the SKB on Kesehatan Jiwa Anak (nine ministries/agencies, 5 March 2026), incl. data confidentiality clauses",
+   "where": "WebSearch (1 query)",
+   "date": "2026-11-30",
+   "result": "only news reports of the signing; text not found (may belong to another R-23 agent)"
+  },
+  {
+   "query_or_url": "Kemenkes statement on what the school receives of individual CKG mental-health results",
+   "where": "Kepmenkes 770/2025 full text; pocket book 2026; kemkes.go.id releases 10 Feb 2026, 11 Oct 2026, 25 Oct 2024",
+   "date": "2026-11-30",
+   "result": "no provision gives schools individual results; only H-2 registration/completion feedback, teacher help on the day (SD), and per-school aggregate analysis"
+  },
+  {
+   "query_or_url": "https://www.kemkes.go.id/app_asset/file_content_download/17671714356954e56b739377.25784476.pdf",
+   "where": "curl (search hit for CKG juknis)",
+   "date": "2026-11-30",
+   "result": "unrelated: letter YP.01.04/B.V/2362/2025 of 31 Dec 2025 on SSI/ASIK downtime 1-6 Jan 2026 (confirms SSI = ASIK at sehatindonesiaku.kemkes.go.id); not used further"
+  },
+  {
+   "query_or_url": "https://pkmlubukbaja.batam.go.id/wp-content/uploads/sites/95/2026/07/PEDOMAN-TEKNIS-CKS-CUANKI_compressed.pdf",
+   "where": "curl",
+   "date": "2026-11-30",
+   "result": "local puskesmas innovation note (Batam), not the national juknis; not used"
+  },
+  {
+   "query_or_url": "https://lumajangkab.go.id/berita-opd/detail/6365",
+   "where": "WebFetch",
+   "date": "2026-11-30",
+   "result": "403"
+  },
+  {
+   "query_or_url": "sehatnegeriku.kemkes.go.id, peraturan.go.id",
+   "where": "not retried (listed unreachable in the brief)",
+   "date": "2026-11-30",
+   "result": "skipped"
   }
  ],
  "notes": [
@@ -1213,6 +1659,11 @@
   "A ministry English press release (No. 635, 26 Jul 2026) attributes under-16 device limits to Permen 6/2026; the regulation text has no such clause (they come from SE 18/2026 and PP 17/2025).",
   "sevima.com's summary of Kepmen 17/2026 mentions a restricted 'catatan kejadian' with fixed fields; not found in the 80-page text.",
   "Siaran Pers 979/2026 (guru BK at SNT 2 Banyumas) names an individual teacher; not used as an item (good-practice agent may cite it by school only).",
-  "Downloaded files are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-regulasi/ (one folder per document)."
+  "Downloaded files are in /tmp/claude-0/-home-user-fondasi/69c28f3d-03ff-5d9b-9d1e-92cf377cd0d2/scratchpad/bk/dl-regulasi/ (one folder per document).",
+  "R-23 (2026-11-30): Revised view of PG-CKG-SEKOLAH-2025-2026: the separate CKG Sekolah juknis is Kepmenkes HK.01.07/MENKES/770/2025 (found this pass on JDIH Kemenkes); the instrument is set out in the Kemenkes pocket book of October 2026 (instrumen-kemkes.json IN-060).",
+  "R-23 (2026-11-30): Tension to resolve in docs/counselling.md K-15: Kemenkes lets teachers (wali kelas, guru BK, guru UKS) help administer and, if trained, score the MMYS on paper, and the juknis flow lets 'tenaga kesehatan/guru' view self-filled answers on the day. K-15 remains right for school software: results live in ASIK/SATUSEHAT; the school app records only logistics, education sessions, referral status and puskesmas-sanctioned accompaniment.",
+  "R-23 (2026-11-30): Downloads (each in its own folder under scratchpad/agentB/dl/): kmk770-2025/doc.pdf sha256 44d41889b5623ec11d1fed010b2bf69d55c7fde54bd339f14ac0ac3f132e3613 (50 pp.); kmk084-2026/doc.pdf c9e058dde2f862d3178374f165f5605092c46fb175bc1e7f42b783ca797d59ec (122 pp., same file as the earlier pass); se731-2025/doc.pdf 7b026af3bfab4eb5f3ef5b93097e7759a89cae5f17e526496fefbf232658bd1a (6 pp.); bukusaku-keswa-anak/doc.pdf 48eb99044c8f93e77df891030e3b8eba51f3bbfb0fc15ebd5a8d7bdc360208cf (32 pp.); hearty-23530/doc.bin bdf20e9975b96e43e86dc0d0529d5e534d56d179ea1322789d50fd05b5c46b2e (21 pp.); kemkes-appasset/doc.bin ab0cc0d2426713f59f4a85457b053e5f3ab4fd66705c0dbbc401ef3189cf8c49 (1 p., unrelated); batam-cks/doc.bin 4f8c7950a0a1b2aff6684bb7165639206a1f3816e532d2c9d8a8e5d64886d71a (4 pp., local).",
+  "R-23 (2026-11-30): Scripts: scratchpad/agentB/scripts/ (links.py, clean.py watermark remover, update_*.py).",
+  "R-23 (2026-11-30): No text in any downloaded document or page tried to instruct the reader agent. Personal names and phone numbers of officials in the documents were not recorded."
  ]
 }

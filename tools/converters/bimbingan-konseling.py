@@ -33,7 +33,7 @@ import subprocess
 import sys
 import urllib.request
 
-VERSION = "2026-11-29"
+VERSION = "2026-11-30"
 SET = "bimbingan-konseling"
 
 DRIVE = "https://drive.usercontent.google.com/download?id={}&export=download&confirm=t"
@@ -126,6 +126,7 @@ HOTLINES = {
     "08111129129",   # SAPA 129, KemenPPPA (WhatsApp)
     "081110027727",  # KPAI pengaduan (WhatsApp, since 13 May 2024; kpai.go.id)
     "081218040427",  # ULT Kemendikdasmen (WhatsApp; kemendikdasmen.go.id)
+    "081278878812",  # Kemenkes CKG WhatsApp chatbot (Kepmenkes HK.01.07/MENKES/770/2025, p. 23)
 }
 PHONE = re.compile(r"(?<![\d.])(?:\+62|62|0)8\d[\d \-]{6,12}\d(?!\d)")
 NIK = re.compile(r"(?<!\d)\d{16}(?!\d)")

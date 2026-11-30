@@ -526,7 +526,7 @@
     "SMP",
     "MTs"
    ],
-   "summary": "When the puskesmas reports that a pupil screened positive in Cek Kesehatan Gratis, the school records only the fact of a follow-up need, the referral and its status, visible to the guru BK (or guru kelas in SD) and the head; screening answers stay with the health service. Expect about 1% of SD grade 4-6 and 7-11% of SMP pupils per grade.",
+   "summary": "CKG Sekolah (Kepmenkes 770/2025) is run by the puskesmas; the school does logistics only: class lists by level and sex, a parent notice with the official SATUSEHAT Mobile or WhatsApp link (never a school copy of the questionnaire), the completion status the puskesmas reports at H-2, the date and the puskesmas contact. Results go from the puskesmas to the pupil or parent, not to the school. When the puskesmas or a parent shares that a pupil needs mental-health follow-up, the school records only that fact, the referral and its status, visible to the guru BK (or guru kelas in SD) and the head; never the answers, score or category. The book of October 2026 gives teachers mental-health education package 1 for all classes and package 2 for referred pupils, and guru BK accompaniment only after the puskesmas hands the case back. Expect about 1% of SD grade 4-6 and 7-11% of SMP pupils per grade.",
    "roles": [
     "guru BK",
     "petugas UKS",
@@ -541,7 +541,10 @@
     "WB-15",
     "IN-044",
     "IN-045",
-    "PG-CKG-SEKOLAH-2025-2026"
+    "PG-CKG-SEKOLAH-2025-2026",
+    "PG-CKG-SEKOLAH-JUKNIS-2025",
+    "RE-KEMKES-BUKU-SAKU-KESWA-ANAK-2026",
+    "IN-060"
    ]
   },
   {
