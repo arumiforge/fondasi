@@ -10,7 +10,7 @@ identity, no AI attribution) is fixed everywhere.
 | [adopting.md](adopting.md) | **Start here in another repository**: starter prompt, audit areas, report format, base setup |
 | [agent-workflow.md](agent-workflow.md) | How Claude/Codex sessions work in every repo: memory files, start/end, tasks, decisions, context, parallel sessions |
 | [Domain knowledge catalogue](../catalog/README.md) | Source provenance, document editions, capabilities, application decisions, and the generated index |
-| [Education research round](education-research-round.md) | Cloud session prompts for product comparisons, education studies, upcoming policy and school workflow cases |
+| [Education research round](education-research-round.md) | Cloud session prompts for product comparisons, education studies, upcoming policy, school workflow cases and Ruang GTK |
 | [assets.md](assets.md) | Minify served copies only, keep originals, version every asset against stale caches |
 | [ai-assistant.md](ai-assistant.md) | AI help assistant: order of answers, OpenAI-compatible providers, round robin, Gemini, limits, privacy |
 | [school-admin.md](school-admin.md) | School administration feature catalog: 39 features with users, data sensitivity, Fondasi rules and data, priority; rules for biometric attendance, counselling, reports, money, notifications |
