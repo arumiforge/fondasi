@@ -1,9 +1,8 @@
 # School administration feature catalog (F-040)
 
-A map of the administration work that schools already do, and that can be done digitally, for every Arumi Studios
-app that serves schools. Apps pick features from it. For each feature, the catalog says who uses it, how sensitive
-its data is, which Fondasi rules and data sets apply, and which sources show the need. Fondasi holds the catalog and
-the rules. The features are built in the apps (F-015).
+A map of the administration work that can be done digitally in SD, MI, SMP and MTs (F-054). For each feature,
+the catalog records its users, data sensitivity, applicable Fondasi rules and data sets, and evidence of need.
+Apps pick features from the catalog and implement them (F-015).
 
 ## How the catalog is built
 
@@ -19,6 +18,9 @@ each recorded in the registers at the end of this page:
 A feature with no source yet is marked **usulan**: it comes from experience and must be confirmed by observation or an
 official document before an app relies on it. A feature becomes stronger as more sources confirm it; one product is
 enough to list it, not to settle how it should work.
+
+An idea observed at another level can support a proposal for SD, MI, SMP or MTs. Record the original context,
+target need, changes, limitations and a scenario for testing the adaptation.
 
 ## How an app uses the catalog
 
@@ -60,7 +62,7 @@ kependidikan (TU), operator sekolah, bendahara, pembina ekstrakurikuler, petugas
 | ADM-02 | Data guru dan tenaga kependidikan | Staff records: identity, employment, education, assignments | operator, TU, kepala sekolah | P | `skema-ptk`, `ekspor-dapodik` (PTK form) | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-03 | Kelas dan rombongan belajar | Classes, homeroom teachers, students per class per school year, moving up a grade | operator, wakasek | P | `tahun-ajaran`, `ekspor-dapodik` | Inti | Pr P-01; Re `ekspor-dapodik` |
 | ADM-04 | Mutasi siswa | Students joining, leaving and transferring, with letters and the origin or destination school | operator, TU | P | `sekolah`, `referensi-dapodik` (jenis pendaftaran) | Tambahan | usulan |
-| ADM-05 | Data alumni | Graduates and where they continue (school, university, work) | TU, BK | P | `sekolah`, `perguruan-tinggi` (planned, R-09) | Tambahan | usulan |
+| ADM-05 | Data alumni | Records for graduates of SD, MI, SMP and MTs and their reported next steps | TU, BK | P | `sekolah` for the target levels | Tambahan | usulan |
 | ADM-06 | Profil sekolah | NPSN, address, accreditation, letterhead, logo, officials who sign | operator, kepala sekolah | R | `sekolah`, `wilayah`, `batas-wilayah` | Inti | usulan |
 
 ### Kurikulum dan pembelajaran

@@ -3,6 +3,12 @@
 This catalogue connects source evidence to school capabilities, data sets, and decisions recorded by applications.
 Start in the [generated index](index.md) to browse by topic or follow a school capability back to its evidence.
 
+Education capabilities and derived data target **SD, MI, SMP and MTs** (F-054). For a source that covers several
+levels, cite the part applicable to the target. For an idea transferred from another level, record the original
+level and context, target level and need, reusable pattern, changes and limitations, and how to validate the
+adaptation. Use it as evidence for a proposal and label the basis of the claim. Verify policy applicability
+against sources that govern the target levels.
+
 ## Records
 
 Each `sources/<topic>.json` file is an array of source records. Topic filenames and source IDs use lowercase

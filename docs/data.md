@@ -1,5 +1,10 @@
 # Shared data: how it works (F-003)
 
+New or revised education data targets SD, MI, SMP and MTs (F-054). Extract the parts applicable to those
+levels when an official document is broader. An innovation from another level can inform a documented
+adaptation. In a school app, select the applicable records when importing a previously published mixed-level
+set. Review pinned consumers and give a narrower release its own version when migrating existing sets.
+
 ## Layout of a set
 
 ```

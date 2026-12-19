@@ -1,6 +1,7 @@
 # Fondasi domain knowledge roadmap
 
-Fondasi is the shared starting point for designing Arumi Studios applications in Indonesia. A team can discover
+Fondasi is the shared starting point for designing Arumi Studios applications in Indonesia. Its education
+target is **SD, MI, SMP and MTs** (F-054). A team can discover
 what is already in the repository, trace a capability to its evidence and edition, check what changed, and
 decide what to adapt for a particular application.
 
@@ -20,7 +21,7 @@ link it wherever it applies.
 
 | Area | What Fondasi should make discoverable |
 | --- | --- |
-| Education | Official guidance, curriculum, Pembelajaran Mendalam, teaching materials, assessments, AKM within AN, TKA, staff performance and competency reflection. Cover Ruang GTK, Ruang Murid, other ministry and government sources, and publicly documented workflows of school ecosystem products. |
+| Education (SD, MI, SMP and MTs) | Official guidance, curriculum, Pembelajaran Mendalam, teaching materials, assessments, AKM within AN, TKA, staff performance and competency reflection. Cover Ruang GTK, Ruang Murid, other public sources, and school ecosystem products. Document transferable innovations from other levels with their target need, changes and validation. |
 | Territory and shared reference data | Village, district and other administrative codes, boundaries, schools and other reference data, with source, stable codes, coverage and the version used by each application. |
 | Sport in Indonesia | Rules, age or eligibility categories, events or disciplines, competition formats, scoring and results across sports. Keep the issuing authority, jurisdiction and season visible. Athletics provides the existing example for extending coverage. |
 | Indonesian application design | Reusable UI and UX guidance, Indonesian language conventions, form patterns, accessibility, and feedback. Link the applicable Fondasi decision or source and leave application-specific choices with the adopting team. |
@@ -45,6 +46,10 @@ trigger, impact, resolution and a testable acceptance scenario. Label field repo
 From those records, connect **source → finding → need or idea → capability → application decision**. Prioritise
 ideas by the school need, source strength and a testable outcome. A research report can propose a capability
 before an application decides to implement it.
+
+For cross-level ideas, distinguish the original evidence from the proposed design in SD, MI, SMP or MTs.
+For example, a portfolio workflow used at SMA can inform an SMP proposal after adapting how evidence is
+collected and reviewed. Verify the SMP workflow and any applicable rules separately before adoption.
 
 ## Source and adoption lifecycle
 

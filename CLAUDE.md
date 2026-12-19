@@ -24,6 +24,9 @@ Shared foundation for every **Arumi Studios** application (education, athletics,
 | Adopting Fondasi in another repository: audit, interview, base setup | `templates/repo/` | `docs/adopting.md` |
 | Agent skills shared by every repo (`fondasi-adopt`, `fondasi-session`, `-server`, `-data`, `-web`, `-ui`, `-feedback`, `-visual`, `-ai`, `-guides`, `bahasa-indonesia-plain`) | `.claude/skills/` | below |
 
+Fondasi's education target is SD, MI, SMP and MTs. Document how ideas from other levels can be adapted to a
+target level when they provide useful evidence (F-054).
+
 Start every session with the `fondasi-session` skill and read `docs/progress.md`; update it before
 you finish. Decisions live in `docs/decisions.md` (IDs `F-001`…, separate from each app's own `D-…`).
 Never implement against an assumption that contradicts a recorded decision — ask, or record a new one.
