@@ -1,0 +1,283 @@
+#!/usr/bin/env python3
+"""Validate the domain catalogue and verify or regenerate its Markdown index."""
+
+import argparse
+from datetime import date
+from graphlib import TopologicalSorter
+import hashlib
+from html import escape
+import json
+from pathlib import Path
+import re
+import sys
+from urllib.parse import quote, urlsplit
+
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = ROOT / "catalog"
+FEATURES = ROOT / "docs" / "school-admin.md"
+SLUG = r"[a-z0-9]+(?:-[a-z0-9]+)*"
+SOURCE_FIELDS = "id title publisher kind edition issued url source_notes rights status artifact supersedes"
+CAPABILITY_FIELDS = "id feature summary evidence datasets decisions"
+KINDS = {"regulation", "guidance", "material", "platform", "research"}
+STATUSES = {"current", "superseded", "withdrawn", "unverified"}
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def distinct_keys(pairs):
+    result = dict(pairs)
+    require(len(result) == len(pairs), "duplicate JSON object key")
+    return result
+
+
+def records(path):
+    try:
+        raw = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=distinct_keys)
+        require(isinstance(raw, list) and raw, "expected a non-empty record array")
+        return raw
+    except ValueError as error:
+        raise ValueError(f"{path.relative_to(ROOT)}: {error}") from error
+
+
+def fields(record, names, context):
+    require(isinstance(record, dict), f"{context}: expected an object")
+    expected = set(names.split())
+    missing = sorted(expected - record.keys())
+    unknown = sorted(record.keys() - expected)
+    require(not missing and not unknown, f"{context}: missing fields {missing}, unknown fields {unknown}")
+
+
+def line(value, context):
+    require(isinstance(value, str) and value and value.isprintable() and value == value.strip(),
+            f"{context}: expected a non-empty single line")
+
+
+def pattern(value, expression, context):
+    line(value, context)
+    require(re.fullmatch(expression, value), f"{context}: invalid value {value!r}")
+
+
+def url(value, context):
+    line(value, context)
+    parsed = urlsplit(value)
+    require(parsed.scheme in {"http", "https"} and parsed.hostname and parsed.username is None
+            and not any(character.isspace() for character in value),
+            f"{context}: expected an HTTP(S) URL without credentials")
+
+
+def slugs(values, context):
+    require(isinstance(values, list), f"{context}: expected an array")
+    for value in values:
+        pattern(value, SLUG, context)
+    require(len(values) == len(set(values)), f"{context}: duplicate IDs")
+
+
+def source_file(value, context):
+    line(value, context)
+    path = ROOT / value
+    source_root = ROOT / "sources"
+    require(value.startswith("sources/") and path.is_relative_to(source_root)
+            and ".." not in path.parts and path.resolve().is_relative_to(source_root) and path.is_file(),
+            f"{context}: expected an existing file under sources/")
+    return path
+
+
+def verify_artifact(artifact, source_id):
+    context = f"{source_id}.artifact"
+    fields(artifact, "path sha256", context)
+    path = source_file(artifact["path"], f"{context}.path")
+    pattern(artifact["sha256"], r"[0-9a-f]{64}", f"{context}.sha256")
+    with path.open("rb") as stream:
+        actual = hashlib.file_digest(stream, "sha256").hexdigest()
+    require(actual == artifact["sha256"], f"{context}: checksum differs for {artifact['path']}")
+
+
+def read_sources():
+    topics = {}
+    sources = {}
+    for path in sorted((CATALOG / "sources").glob("*.json")):
+        topic = path.stem
+        pattern(topic, SLUG, "topic filename")
+        topics[topic] = []
+        for number, source in enumerate(records(path), start=1):
+            fields(source, SOURCE_FIELDS, f"{path.relative_to(ROOT)} entry {number}")
+            source_id = source["id"]
+            pattern(source_id, SLUG, f"{topic} entry {number} ID")
+            require(source_id not in sources, f"duplicate source ID {source_id}")
+            for name in ("title", "publisher", "rights", "kind", "status"):
+                line(source[name], f"{source_id}.{name}")
+            require(source["kind"] in KINDS, f"{source_id}: unknown source kind")
+            require(source["status"] in STATUSES, f"{source_id}: unknown source status")
+            if source["edition"] is not None:
+                line(source["edition"], f"{source_id}.edition")
+            if source["issued"] is not None:
+                pattern(source["issued"], r"\d{4}-\d{2}-\d{2}", f"{source_id}.issued")
+                require(date.fromisoformat(source["issued"]).isoformat() == source["issued"],
+                        f"{source_id}: invalid issue date")
+            if source["url"] is not None:
+                url(source["url"], f"{source_id}.url")
+            if source["source_notes"] is not None:
+                source_file(source["source_notes"], f"{source_id}.source_notes")
+            require(source["url"] or source["source_notes"], f"{source_id}: record an official URL or source notes")
+            if source["artifact"] is not None:
+                verify_artifact(source["artifact"], source_id)
+            slugs(source["supersedes"], f"{source_id}.supersedes")
+            sources[source_id] = source
+            topics[topic].append(source)
+
+    require(sources, "no source records found under catalog/sources/")
+    verify_replacements(sources)
+    return topics, sources
+
+
+def verify_replacements(sources):
+    successors = {}
+    for source_id, source in sources.items():
+        for replaced in source["supersedes"]:
+            require(replaced in sources, f"{source_id}: unknown replaced source {replaced}")
+            require(sources[replaced]["status"] == "superseded",
+                    f"{source_id}: replaced source {replaced} must have status superseded")
+            require(replaced not in successors, f"{replaced}: multiple replacement editions")
+            successors[replaced] = source_id
+    require(all(source["status"] != "superseded" or source_id in successors
+                for source_id, source in sources.items()), "each superseded source needs a replacement")
+    graph = {source_id: source["supersedes"] for source_id, source in sources.items()}
+    tuple(TopologicalSorter(graph).static_order())
+
+
+def read_capabilities(sources):
+    features = set(re.findall(r"^\|\s*(ADM-\d+)\s*\|", FEATURES.read_text(encoding="utf-8"), re.M))
+    capabilities = {}
+    for number, entry in enumerate(records(CATALOG / "capabilities.json"), start=1):
+        fields(entry, CAPABILITY_FIELDS, f"capability entry {number}")
+        capability_id = entry["id"]
+        pattern(capability_id, SLUG, f"capability entry {number} ID")
+        require(capability_id not in capabilities, f"duplicate capability ID {capability_id}")
+        line(entry["summary"], f"{capability_id}.summary")
+        line(entry["feature"], f"{capability_id}.feature")
+        require(entry["feature"] in features, f"{capability_id}: unknown feature {entry['feature']}")
+        slugs(entry["datasets"], f"{capability_id}.datasets")
+        for name in entry["datasets"]:
+            require((ROOT / "data" / name / "manifest.json").is_file(), f"{capability_id}: unknown data set {name}")
+        verify_evidence(entry["evidence"], sources, capability_id)
+        verify_decisions(entry["decisions"], capability_id)
+        capabilities[capability_id] = entry
+    return sorted(capabilities.values(), key=lambda entry: (entry["feature"], entry["id"]))
+
+
+def verify_evidence(entries, sources, context):
+    require(isinstance(entries, list) and entries, f"{context}.evidence: expected a non-empty array")
+    for entry in entries:
+        fields(entry, "source locator", f"{context}.evidence")
+        pattern(entry["source"], SLUG, f"{context}.evidence.source")
+        require(entry["source"] in sources, f"{context}: unknown evidence {entry['source']}")
+        line(entry["locator"], f"{context}.evidence.locator")
+
+
+def verify_decisions(entries, context):
+    require(isinstance(entries, list), f"{context}.decisions: expected an array")
+    for entry in entries:
+        fields(entry, "app id url", f"{context}.decisions")
+        pattern(entry["app"], r"[\w.-]+/[\w.-]+", f"{context}.decisions.app")
+        pattern(entry["id"], r"D-\d+", f"{context}.decisions.id")
+        url(entry["url"], f"{context}.decisions.url")
+
+
+def table_text(value):
+    return re.sub(r"([\\`*_\[\]|])", r"\\\1", escape(value, quote=False))
+
+
+def link(label, target):
+    encoded = quote(target, safe=":/?#[]@!$&'()*+,;=%")
+    return f"[{table_text(label)}](<{encoded}>)"
+
+
+def joined(values):
+    return "<br>".join(values) or "—"
+
+
+def row(*cells):
+    return "| " + " | ".join(cells) + " |"
+
+
+def render_source(source):
+    edition = " · ".join(value for value in (source["edition"], source["issued"]) if value)
+    artifact = source["artifact"]
+    provenance = []
+    if source["url"]:
+        provenance.append(link("Official source", source["url"]))
+    if source["source_notes"]:
+        provenance.append(link("Source notes", f"../{source['source_notes']}"))
+    return row(
+        f"`{source['id']}`", table_text(source["title"]), table_text(source["publisher"]),
+        table_text(edition) or "—", source["kind"], source["status"],
+        joined(provenance), link("Copy", f"../{artifact['path']}") if artifact else "—",
+        joined(f"`{source_id}`" for source_id in source["supersedes"]),
+    )
+
+
+def render_capability(entry, sources):
+    evidence = []
+    for reference in entry["evidence"]:
+        source = sources[reference["source"]]
+        artifact = source["artifact"]
+        target = f"../{artifact['path']}" if artifact else source["url"] or f"../{source['source_notes']}"
+        current = source["status"] == "current"
+        review = "" if current else f" **Review evidence ({source['status']})**"
+        evidence.append(f"{link(source['id'], target)} · {table_text(reference['locator'])}{review}")
+    return row(
+        f"`{entry['id']}`", link(entry["feature"], "../docs/school-admin.md"), table_text(entry["summary"]),
+        joined(evidence), joined(link(name, f"../data/{name}/manifest.json") for name in entry["datasets"]),
+        joined(link(f"{decision['app']} {decision['id']}", decision["url"]) for decision in entry["decisions"]),
+    )
+
+
+def render_index(topics, sources, capabilities):
+    lines = [
+        "# Fondasi domain index", "",
+        "Generated by `tools/catalog-check --write`. [Catalogue guide](README.md).", "",
+        "## School capabilities", "",
+        row("ID", "Feature", "Capability", "Evidence", "Data sets", "Application decisions"),
+        row("---", "---", "---", "---", "---", "---"),
+    ]
+    lines.extend(render_capability(entry, sources) for entry in capabilities)
+    lines.extend(["", "## Source topics", ""])
+    lines.extend(f"- [{topic}](#{topic})" for topic in sorted(topics))
+    for topic, entries in sorted(topics.items()):
+        lines.extend([
+            "", f"### {topic}", "", f"[Source records and reuse notes](sources/{topic}.json)", "",
+            row("ID", "Title", "Publisher", "Edition or date", "Kind", "Status", "Provenance", "Repository file",
+                "Replaces"),
+            row("---", "---", "---", "---", "---", "---", "---", "---", "---"),
+        ])
+        lines.extend(render_source(source) for source in sorted(entries, key=lambda entry: entry["id"]))
+    return "\n".join(lines) + "\n"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--write", action="store_true", help="regenerate catalog/index.md")
+    options = parser.parse_args()
+    index = CATALOG / "index.md"
+    try:
+        topics, sources = read_sources()
+        capabilities = read_capabilities(sources)
+        rendered = render_index(topics, sources, capabilities)
+        if options.write:
+            index.write_text(rendered, encoding="utf-8")
+        else:
+            require(index.is_file() and index.read_text(encoding="utf-8") == rendered,
+                    "catalog/index.md is missing or stale; run tools/catalog-check --write")
+    except (OSError, ValueError) as error:
+        print(f"ERROR {error}", file=sys.stderr)
+        return 1
+    print(f"ok     catalog ({len(sources)} sources, {len(capabilities)} capabilities)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "perangkat-ajar-dari-capaian-pembelajaran",
+    "feature": "ADM-09",
+    "summary": "Select official learning outcomes by subject and phase, then let teachers write and revise their learning goals, sequence and lesson materials.",
+    "evidence": [
+      {
+        "source": "bskap-046-h-kr-2025",
+        "locator": "Lampiran I–V, subject entries and their Capaian Pembelajaran sections"
+      },
+      {
+        "source": "bkpdm-020-2026",
+        "locator": "Lampiran I–II, revised Pendidikan Agama dan Budi Pekerti learning outcomes"
+      },
+      {
+        "source": "panduan-pembelajaran-asesmen-2025",
+        "locator": "Perencanaan Pembelajaran dan Asesmen"
+      }
+    ],
+    "datasets": ["capaian-pembelajaran", "mapel"],
+    "decisions": []
+  },
+  {
+    "id": "pengolahan-nilai-sumatif",
+    "feature": "ADM-11",
+    "summary": "Record assessment results by learning goal, keep formative feedback separate from final grades, and apply the school's chosen way of combining summative results.",
+    "evidence": [
+      {
+        "source": "permendikbudristek-21-2022",
+        "locator": "Pasal 7 and Pasal 9, processing and purposes of assessment"
+      },
+      {
+        "source": "panduan-pembelajaran-asesmen-2025",
+        "locator": "Chapter 5 section A, processing assessment results (PDF pp. 60–64)"
+      }
+    ],
+    "datasets": ["asesmen-rapor"],
+    "decisions": []
+  },
+  {
+    "id": "rapor-hasil-belajar",
+    "feature": "ADM-11",
+    "summary": "Prepare a report with the components for the learner's education level, including achievement descriptions and coverage of co-curricular activities.",
+    "evidence": [
+      {
+        "source": "permendikbudristek-21-2022",
+        "locator": "Pasal 8 ayat (1)–(5), reporting of assessment results"
+      },
+      {
+        "source": "panduan-pembelajaran-asesmen-2025",
+        "locator": "Chapter 5 section B, report components and achievement descriptions (PDF pp. 70–73)"
+      },
+      {
+        "source": "panduan-kokurikuler-2025",
+        "locator": "Chapter III sections 2–3, assessment and report descriptions (PDF pp. 61–62)"
+      }
+    ],
+    "datasets": ["asesmen-rapor"],
+    "decisions": []
+  },
+  {
+    "id": "latihan-tka-sd-smp",
+    "feature": "ADM-14",
+    "summary": "Offer Indonesian language and mathematics practice for SD/MI and SMP/MTs, organized around the published TKA competencies, item formats and sample questions.",
+    "evidence": [
+      {
+        "source": "bskap-047-h-an-2025",
+        "locator": "Lampiran parts II–IV, item formats, content and competencies, and sample questions"
+      }
+    ],
+    "datasets": ["kerangka-tka"],
+    "decisions": []
+  }
+]

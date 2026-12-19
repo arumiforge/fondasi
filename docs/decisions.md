@@ -458,3 +458,24 @@ Decision:
    would mean, and takes nothing without the interview of point 3.
 5. Wording: `CLAUDE.md`, `AGENTS.md`, `README.md`, `docs/app-pointer.md`, `docs/adopting.md`, `docs/data.md`, the
    repository templates, the `fondasi-*` skills and pages that said "binding" are rewritten to match.
+
+## F-053 — Domain knowledge catalogue and product decisions (2026-12-19)
+
+Status: accepted for the first catalogue iteration.
+
+The user asked to make Fondasi a domain knowledge base for the school application ecosystem and to enable
+parallel contribution. Start with four principles:
+
+1. **Provenance.** Record the issuer, edition, source URL or local source notes, and reuse terms. Verify permitted
+   copies in `sources/` by checksum. Keep a source ID per edition and record explicit replacements.
+2. **Domain modelling.** Organise records by education topic. Classify regulations, guidance, materials,
+   platform observations, and research so reviewers can see the basis for each claim.
+3. **Capability mapping.** Tie evidence to the existing school capability catalogue and data sets. Use the
+   source locator to record the part that supports the capability.
+4. **Traceability.** Record adopting application decisions in their application repositories under F-052.
+   Reference those decisions from Fondasi and flag capability evidence when its source edition is superseded.
+
+Git holds the catalogue records, preserved source files and generated index. GitHub Actions checks them as part
+of repository review. Agents can work in parallel with an explicit owner for each file under the
+[catalogue contribution workflow](agent-workflow.md#catalogue-rounds-in-fondasi). Consider a read-only web surface
+after validating the catalogue against several source and replacement rounds.

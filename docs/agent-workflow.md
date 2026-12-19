@@ -66,6 +66,27 @@ separate sessions on their own branches:
 
 Proven in SPMB (`docs/coordination.md` there).
 
+### Catalogue rounds in Fondasi
+
+When the user authorizes parallel work, one coordinator sets the catalogue contract and assigns file ownership
+before work starts. Treat each source topic file as one assignment and coordinate any capability records that
+reference IDs being added in another assignment. The coordinator owns `catalog/README.md`, shared indexes, CI,
+the root `README.md`, decisions, progress, and the changelog. The coordinator integrates changes and opens the
+single PR into `main` for Arumi Studios to review.
+
+- **Sessions with separate checkouts** start from the coordinator's integration revision, each on its assigned
+  branch. They submit their changes for review, with the checks run and any open questions.
+- **Sub-agents sharing the coordinator's worktree** edit only their assigned files and report evidence, checks,
+  and remaining issues. Leave branch switches, staging, commits, and pushes to the coordinator. If the user has
+  authorized nested delegation, split the assigned files again within that scope. Each file has one owner across
+  the round, and the delegating agent reviews the child results before reporting them.
+
+Follow the [catalogue procedure](../catalog/README.md) for source provenance, reuse permission, and keeping
+personal and account data out of the catalogue. Validate assigned records and evidence before handing them off.
+After integration, the coordinator reviews cross-references, regenerates the index, and runs `tools/catalog-check`
+and `tools/data-check`. Application adoption follows the F-052 interview and the decision belongs in the adopting
+repository.
+
 ## Codex and other agents
 
 Codex follows `AGENTS.md` and works only from briefs in the repository ([visual-assets.md](visual-assets.md)). The

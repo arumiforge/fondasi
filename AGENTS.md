@@ -14,4 +14,7 @@ Rules for every agent:
 - In other repositories Fondasi is a reference, not binding (F-052): only the commit rule above is mandatory there;
   ask the user before turning anything from Fondasi into new content in that repository.
 
+For catalogue work, use the [catalogue guide](catalog/README.md) and the
+[parallel contribution workflow](docs/agent-workflow.md#catalogue-rounds-in-fondasi).
+
 **Claude** (application work): read [`CLAUDE.md`](CLAUDE.md).

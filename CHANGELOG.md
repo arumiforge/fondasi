@@ -13,6 +13,8 @@ All notable changes ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/)).
   "binding" or "must follow" rewritten.
 
 ### Added
+- Domain knowledge catalogue (F-053) linking document editions, pilot school capabilities, data sets and application
+  decisions. Added a generated index, catalogue validation in GitHub Actions, and guidance for parallel contributions.
 - `bimbingan-konseling` 2026-11-30, R-23b intake (F-051): the official JDIH Kemenag copies of KMA 736/2026 and KMA
   943/2026 replace the blog scans as first sources (same text; 943's unread pages add the rintisan exception, Guru TIK
   in the 2-rombel floor, the KBC core team and the SKBK issuer), new `RE-KEMENAG-KMA83-2023` (sexual-violence handling
