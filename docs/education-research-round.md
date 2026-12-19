@@ -1,0 +1,119 @@
+# Education research round 01
+
+Start four independent sessions from `arumiforge/fondasi` on `main` in the **fondasi** Codex Cloud environment.
+Give each session the common prompt and exactly one of the track prompts below.
+
+## Common prompt for every session
+
+```text
+You are running one research track for the Fondasi education domain knowledge base in Codex Cloud.
+Use the fondasi Cloud environment and work in its arumiforge/fondasi checkout. Start from current
+origin/main containing F-053 (PR #56). Read AGENTS.md, docs/agent-workflow.md, catalog/README.md,
+and the relevant sections of docs/school-admin.md before starting. Use the branch and single
+output file specified in your track. Keep the shared catalogue and generated index available
+for the integration session by limiting this PR to the assigned report.
+
+Give every delegated session and sub-agent a detailed English prompt with explicit ownership,
+evidence requirements, acceptance checks, and handoff. If you delegate, use disjoint work and
+review each result. Use a planning ceiling of 300,000 tokens for this session and its delegated
+work when usage is available. Review scope around 200,000 and prepare a handoff by 240,000.
+When there is no usage meter, follow the sample bounds in your track. Record the search cutoff
+and what remains to check if the track needs a continuation.
+
+Write the report in English. Retain official Indonesian titles and labels. Use public material
+and record the stable URL, publisher, publication or update date when known, retrieval date,
+and exact location supporting a claim. Label direct observations, publisher claims, study
+findings, policy interpretations and proposed ideas according to their evidence. Record
+unknowns explicitly. Keep account records, identifiable personal data and credentials out
+of the output. Use links and short original summaries for material with unresolved reuse rights.
+
+For each finding, record the problem or opportunity, evidence and locator, relevant Indonesian
+school roles or levels, possible product adaptation, and verification still needed. Link an
+existing ADM ID when it fits. End with a short shortlist for integration, including proposed
+source entries and prioritized capabilities. Write no adoption decision for another repo.
+
+Run tools/catalog-check, tools/data-check and git diff --check. Verify your source links and
+check that the diff contains only the assigned report. Commit with the repository identity and
+conventions, then open a PR into main. The owner authorizes merge for your own PR in this
+research round only when GitHub checks are all green and the PR is mergeable. Recheck the
+exact PR head before merging. Report the PR URL, verified outcomes, limitations, and next step.
+```
+
+## 1. Indonesian school ecosystem products
+
+```text
+Track: Map publicly documented products that offer multi-module school ecosystems in Indonesia.
+Branch: research/education-competitors-round-01
+Own only: docs/research/education/competitors-round-01.md
+
+Select six to eight active products spanning school administration and learning or parent
+services. Include a mix of product types when available. Start with the product's official
+site, documentation, public demo or app-store listing. State when a claim is only documented
+by a vendor. Compare which roles and levels are served and which public workflows are visible
+for student and staff data, academic administration, communication and learning. Record
+pricing or deployment claims only when the source states them.
+
+Produce a comparable matrix with evidence for each product and three to five product
+opportunities tied to actual school needs. For each opportunity, describe the workflow and
+the outcome a school could verify. Record feature areas where public evidence is insufficient.
+```
+
+## 2. Education research from the latest 24 months
+
+```text
+Track: Review education studies published in the 24 months ending on your search date.
+Branch: research/education-studies-round-01
+Own only: docs/research/education/studies-round-01.md
+
+Record the search date, inclusive date range, source collections or search terms, and inclusion
+criteria. Select six to eight verifiable studies tied to teaching, assessment or school
+administration. Prioritize Indonesian school settings and state when a result comes from a
+different context. Prefer journal publisher pages, DOIs, government research or institutional
+repositories. Record study design, participants and setting, supported result, limitations,
+and whether you reviewed the full public paper or its abstract.
+
+Identify three to five product hypotheses. For each, explain who would benefit, what feature
+or process could be tested, what success could look like, and what the study leaves uncertain.
+Keep research findings and proposed adaptations distinguishable.
+```
+
+## 3. Indonesian education policy watch
+
+```text
+Track: Establish the first policy watch for changes affecting Indonesian school applications.
+Branch: research/education-policy-round-01
+Own only: docs/research/education/policy-round-01.md
+
+Select five to eight high-impact official items covering curriculum, assessment or GTK work.
+Look for adopted rules with upcoming effect or transition dates and official drafts with
+material consequences. Verify identifiers, signed text and dates against JDIH, the issuer or
+an official government publication. Record status as of the search date: draft, published
+with future effect, effective, amended, replaced, or withdrawn as supported by the source.
+Keep publication and effective dates distinct. Record transition details, affected levels
+or jurisdictions, replaced provisions, and exact articles or attachments.
+
+For each item, map affected roles, forms, workflow steps, validation rules or data sets to
+existing ADM entries where possible. Record the event that should trigger another review.
+End with a prioritized list of changes that would need application work and the evidence
+required before implementation.
+```
+
+## 4. School workflow problems and edge cases
+
+```text
+Track: Map cases faced by Indonesian educators and education personnel.
+Branch: research/education-edge-cases-round-01
+Own only: docs/research/education/edge-cases-round-01.md
+
+Select eight to ten cases across administration, teaching and assessment. Cover several
+roles, such as teachers, school operators, principals and administrative staff. Start
+from public official help articles, government guidance, published studies, and documented
+product workflows. For each case, write a generic scenario with role, school level when
+relevant, starting state, trigger, broken assumption, impact, legitimate resolution,
+and one testable acceptance scenario.
+
+Distinguish a documented case from a hypothesis for future interviews. Do not reproduce real
+people's details or request account records. Map each case to an ADM entry where possible
+and identify three cases with the clearest evidence and highest product impact. Describe
+what additional field evidence would change your priority.
+```

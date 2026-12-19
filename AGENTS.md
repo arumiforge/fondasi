@@ -11,6 +11,7 @@ Rules for every agent:
 - Open a pull request into `main` and never merge it; Arumi Studios merges.
 - The repository is private and proprietary (`LICENSE`); never publish its contents.
 - Docs, briefs and commits in English; anything users see in Indonesian; URL slugs in Indonesian.
+- Use a detailed English prompt when starting or delegating a Fondasi Cloud session or sub-agent assignment.
 - In other repositories Fondasi is a reference, not binding (F-052): only the commit rule above is mandatory there;
   ask the user before turning anything from Fondasi into new content in that repository.
 

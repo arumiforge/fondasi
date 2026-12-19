@@ -6,10 +6,13 @@ No secrets, emails or personal data.
 ## Current phase
 
 **Domain knowledge catalogue (F-053).** The first round connects existing curriculum, assessment and TKA documents
-to the school feature catalogue. Work in parallel by source topic or capability under the
+to the school feature catalogue (PR #56 merged). Work in parallel by source topic or capability under the
 [catalogue contribution workflow](agent-workflow.md#catalogue-rounds-in-fondasi). Use the
 [catalogue guide](../catalog/README.md) to collect the next batch, starting with official Ruang GTK references for
 Pembelajaran Mendalam.
+
+[Education research round 01](education-research-round.md) defines four independent Codex Cloud sessions.
+Review their reports before incorporating findings into shared records.
 
 **Foundation, data round.** Rules and standards are in place (F-001…F-025, merged through PR #4): server flow and
 app contract, settings/storage/Turnstile, conventions (Indonesian for everything users see), web baseline, UI and
@@ -35,7 +38,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 | Branch | Session label | Task | Status |
 | --- | --- | --- | --- |
-| `feat/fondasi-domain-catalog` | session domain catalogue | F-053 catalogue, initial evidence, parallel skills and CI | Implementation ready for review |
+| `feat/fondasi-domain-catalog` | session domain catalogue | F-053 catalogue, initial evidence, parallel skills and CI | PR #56 merged |
 | `nty/eloquent-davinci-myz72i` | session data-round 6 | R-18 `batas-wilayah`: PR #26 merged (Kudus); PR #28 `presisi` + cross-regency topology | PR #28 merged |
 | `nty/sekolah-koordinat` | session data-round 6 | R-17 latitude/longitude for every unit of `sekolah` (F-036) | PR #27 merged |
 | `nty/magical-ramanujan-54d9nu` | session data-round 7 (account A) | R-18 `batas-wilayah` for all of Jawa Tengah (Next steps 7); only `tools/converters/batas-wilayah.py`, `data/batas-wilayah/`, `sources/batas-wilayah/` | PR #30 merged; scope stays at Jawa Tengah |
