@@ -87,6 +87,18 @@ After integration, the coordinator reviews cross-references, regenerates the ind
 and `tools/data-check`. Application adoption follows the F-052 interview and the decision belongs in the adopting
 repository.
 
+### Cloud session briefs and working budget
+
+Launch each Codex session in the Fondasi Cloud environment, using a detailed English prompt for every session and
+sub-agent assignment. Include the goal, starting revision, owned files, evidence rules, deliverable, acceptance
+checks, merge authorization, and handoff. Use the [education research briefs](education-research-round.md) as a
+worked example.
+
+Plan each session around a 300,000-token ceiling, including its delegated work when usage is available. Review
+scope around 200,000 tokens and target a durable handoff by 240,000. This is a planning budget. When usage is
+unavailable, bound the sample size and record the exact cutoff, verified results, and next step in the output.
+Continue unfinished work in a fresh Cloud session with the branch, last good commit, and an English brief.
+
 ## Codex and other agents
 
 Codex follows `AGENTS.md` and works only from briefs in the repository ([visual-assets.md](visual-assets.md)). The
