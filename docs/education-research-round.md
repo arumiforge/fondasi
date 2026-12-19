@@ -1,6 +1,6 @@
 # Education research round 01
 
-Start four independent sessions from `arumiforge/fondasi` on `main` in the **fondasi** Codex Cloud environment.
+Start five independent sessions from `arumiforge/fondasi` on `main` in the **fondasi** Codex Cloud environment.
 Give each session the common prompt and exactly one of the track prompts below.
 
 ## Common prompt for every session
@@ -116,4 +116,39 @@ Distinguish a documented case from a hypothesis for future interviews. Do not re
 people's details or request account records. Map each case to an ADM entry where possible
 and identify three cases with the clearest evidence and highest product impact. Describe
 what additional field evidence would change your priority.
+```
+
+## 5. Ruang GTK source inventory and capability map
+
+```text
+Track: Map every Ruang GTK service area and establish the first intake queue for official documents.
+Branch: research/ruang-gtk-round-01
+Own only: docs/research/education/ruang-gtk-round-01.md
+
+Start from https://guru.kemendikdasmen.go.id/ and the official Ruang GTK help centre:
+https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/categories/44586577246105-Ruang-GTK
+Read sources/asesmen-rapor/SOURCE.txt and catalog/sources/asesmen.json to identify material
+already present in Fondasi. Verify the official menu labels and map each documented area,
+including Dokumen Rujukan, CP & ATP, Perangkat Ajar, Asesmen Murid, Ide Praktik, Bukti Karya,
+Video Inspirasi, Pelatihan Mandiri, Komunitas, Pengelolaan Kinerja, Refleksi Kompetensi,
+Sertifikasi Pendidik, Diklat, Seleksi Kepala Sekolah and Kelas. Record the actors, workflows,
+document types, support URL and verification status for each area. Label login-only areas
+described by documentation separately from workflows you can directly observe.
+
+Prioritize the official Dokumen Rujukan categories and material on Pembelajaran Mendalam,
+current curriculum, teaching and assessment, Pengelolaan Kinerja, and Refleksi Kompetensi.
+Build a first register of 12 to 20 verified public entries. For each, record the menu or
+category, issuer, edition or number, landing URL, file URL when available, reuse terms,
+existing Fondasi match, and proposed destination. Verify the edition against the document
+itself. Use the 10/2025 and 12/2025 mismatch already described in sources/asesmen-rapor/SOURCE.txt
+as a check against relying on the listing title alone. Identify official documents published
+outside Ruang GTK when they are the canonical copy of an item listed there.
+
+Classify intake entries as already present, candidate for a source copy, potential edition
+replacement, link only, or needs verification. Mark creator-uploaded work separately from
+official ministry material. Keep account, class, learner and performance records out of
+the report. Record which categories were fully enumerated, which were sampled, and where a
+follow-up is needed. End with the next collection batch and three to five capabilities tied
+to existing ADM entries where they fit. The integration session reviews candidates and adds
+eligible source files and catalogue entries.
 ```

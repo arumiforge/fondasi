@@ -11,8 +11,8 @@ to the school feature catalogue (PR #56 merged). Work in parallel by source topi
 [catalogue guide](../catalog/README.md) to collect the next batch, starting with official Ruang GTK references for
 Pembelajaran Mendalam.
 
-[Education research round 01](education-research-round.md) defines four independent Codex Cloud sessions.
-Review their reports before incorporating findings into shared records.
+[Education research round 01](education-research-round.md) defines five independent Codex Cloud sessions,
+including a Ruang GTK inventory. Review their reports before incorporating findings into shared records.
 
 **Foundation, data round.** Rules and standards are in place (F-001…F-025, merged through PR #4): server flow and
 app contract, settings/storage/Turnstile, conventions (Indonesian for everything users see), web baseline, UI and
