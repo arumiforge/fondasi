@@ -3,6 +3,9 @@
 Start five independent sessions from `arumiforge/fondasi` on `main` in the **fondasi** Codex Cloud environment.
 Give each session the common prompt and exactly one of the track prompts below.
 
+**Education target for all five tracks: SD, MI, SMP and MTs** (F-054). Evidence from other levels may
+support a documented adaptation to one of these levels.
+
 ## Common prompt for every session
 
 ```text
@@ -12,6 +15,13 @@ origin/main containing F-053 (PR #56). Read AGENTS.md, docs/agent-workflow.md, c
 and the relevant sections of docs/school-admin.md before starting. Use the branch and single
 output file specified in your track. Keep the shared catalogue and generated index available
 for the integration session by limiting this PR to the assigned report.
+
+Target SD, MI, SMP and MTs in all findings and proposals (F-054). For multi-level sources,
+cite the portions applicable to a target level. For an idea from another level, document
+the original context, a specific target level and need, the reusable pattern, what must
+change, limitations, and a testable validation plan. Label the proposed transfer separately
+from evidence observed at the original level. Verify that any policy or mandatory requirement
+applies to the target schools before treating it as a rule.
 
 Give every delegated session and sub-agent a detailed English prompt with explicit ownership,
 evidence requirements, acceptance checks, and handoff. If you delegate, use disjoint work and
@@ -46,8 +56,9 @@ Track: Map publicly documented products that offer multi-module school ecosystem
 Branch: research/education-competitors-round-01
 Own only: docs/research/education/competitors-round-01.md
 
-Select six to eight active products spanning school administration and learning or parent
-services. Include a mix of product types when available. Start with the product's official
+Select six to eight active products with administration, learning or parent workflows
+relevant to SD, MI, SMP or MTs. Include transferable workflows from products serving other
+levels when you can substantiate the proposed adaptation. Start with the product's official
 site, documentation, public demo or app-store listing. State when a claim is only documented
 by a vendor. Compare which roles and levels are served and which public workflows are visible
 for student and staff data, academic administration, communication and learning. Record
@@ -66,9 +77,9 @@ Branch: research/education-studies-round-01
 Own only: docs/research/education/studies-round-01.md
 
 Record the search date, inclusive date range, source collections or search terms, and inclusion
-criteria. Select six to eight verifiable studies tied to teaching, assessment or school
-administration. Prioritize Indonesian school settings and state when a result comes from a
-different context. Prefer journal publisher pages, DOIs, government research or institutional
+criteria. Select six to eight verifiable studies relevant to teaching, assessment or school
+administration in SD, MI, SMP or MTs. Prioritize Indonesian school settings and state when a
+result comes from a different context. Prefer journal publisher pages, DOIs, government research or institutional
 repositories. Record study design, participants and setting, supported result, limitations,
 and whether you reviewed the full public paper or its abstract.
 
@@ -84,7 +95,8 @@ Track: Establish the first policy watch for changes affecting Indonesian school 
 Branch: research/education-policy-round-01
 Own only: docs/research/education/policy-round-01.md
 
-Select five to eight high-impact official items covering curriculum, assessment or GTK work.
+Select five to eight high-impact official items covering curriculum, assessment or GTK work
+applicable to SD, MI, SMP or MTs.
 Look for adopted rules with upcoming effect or transition dates and official drafts with
 material consequences. Verify identifiers, signed text and dates against JDIH, the issuer or
 an official government publication. Record status as of the search date: draft, published
@@ -105,7 +117,7 @@ Track: Map cases faced by Indonesian educators and education personnel.
 Branch: research/education-edge-cases-round-01
 Own only: docs/research/education/edge-cases-round-01.md
 
-Select eight to ten cases across administration, teaching and assessment. Cover several
+Select eight to ten cases across administration, teaching and assessment in SD, MI, SMP or MTs. Cover several
 roles, such as teachers, school operators, principals and administrative staff. Start
 from public official help articles, government guidance, published studies, and documented
 product workflows. For each case, write a generic scenario with role, school level when
@@ -137,7 +149,9 @@ described by documentation separately from workflows you can directly observe.
 
 Prioritize the official Dokumen Rujukan categories and material on Pembelajaran Mendalam,
 current curriculum, teaching and assessment, Pengelolaan Kinerja, and Refleksi Kompetensi.
-Build a first register of 12 to 20 verified public entries. For each, record the menu or
+Build a first register of 12 to 20 verified public entries relevant to SD, MI, SMP or MTs.
+Label any candidate from another level as a proposed adaptation and explain its use in the
+target level. For each entry, record the menu or
 category, issuer, edition or number, landing URL, file URL when available, reuse terms,
 existing Fondasi match, and proposed destination. Verify the edition against the document
 itself. Use the 10/2025 and 12/2025 mismatch already described in sources/asesmen-rapor/SOURCE.txt

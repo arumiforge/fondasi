@@ -479,3 +479,15 @@ Git holds the catalogue records, preserved source files and generated index. Git
 of repository review. Agents can work in parallel with an explicit owner for each file under the
 [catalogue contribution workflow](agent-workflow.md#catalogue-rounds-in-fondasi). Consider a read-only web surface
 after validating the catalogue against several source and replacement rounds.
+
+## F-054 — Education targets SD, MI, SMP and MTs (2026-12-19)
+
+Status: accepted.
+
+1. Fondasi's education research, new reference data, and product capabilities serve SD, MI, SMP and MTs.
+2. Innovations from other levels are eligible as evidence for an adaptation. Record the original level and
+   context, target level and need, transferable elements, planned changes, evidence limits and validation.
+   Establish the applicability of requirements to the target schools using governing sources.
+3. For multi-level official publications, retain provenance and cite the parts that apply to the target levels.
+   Preserve permitted originals as issued. For published mixed-level data, verify pinned consumers and plan
+   a versioned transition before narrowing coverage. New education research briefs inherit this target.

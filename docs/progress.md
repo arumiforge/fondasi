@@ -5,6 +5,10 @@ No secrets, emails or personal data.
 
 ## Current phase
 
+**Education target (F-054).** Target SD, MI, SMP and MTs. Record innovations from other levels as proposed
+adaptations with an explicit target, changes, limitations and validation. Scope the five Cloud research tracks and
+new data work to that target. Review consumers before narrowing previously published mixed-level data.
+
 **Domain knowledge catalogue (F-053).** The first round connects existing curriculum, assessment and TKA documents
 to the school feature catalogue (PR #56 merged). Work in parallel by source topic or capability under the
 [catalogue contribution workflow](agent-workflow.md#catalogue-rounds-in-fondasi). Use the
@@ -54,10 +58,8 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Next steps (in this order, one PR per data set; interview the user when something is ambiguous)
 
-1. **R-01 is done** (`sekolah` 2026-11-26, all levels). To refresh it later: `fetch --groups=dikdas,dikmen,paud,dikmas
-   <raw> <regency codes>` in up to twenty workers (F-029; split the 514 regencies by size, ≈ 500 pages/min, ≈ 1 h for
-   all 31,000 pages), then `build --groups=dikdas,dikmen,paud,dikmas`. Cloud containers are suspended a few minutes
-   after the session goes idle: keep a Monitor on the worker logs and relaunch after a restart.
+1. **R-01 is done** (`sekolah` 2026-11-26, mixed-level release). Plan a refresh for SD, MI, SMP and MTs with
+   a school-form filter and check the consumers of the published set before changing its coverage.
 2. **R-06 done** (`kaldik-madrasah-jateng` 2026-06-29, PR #15 merged). Still missing: the national guideline Keputusan Dirjen Pendis 4860/2026 (optional; the Kanwil decree
    follows it). The 4 SKB 2027 cuti bersama days not in the decree are listed in `skb_days_not_in_this_calendar`.
 3. **R-10b done as far as sources allow** (atletik sets 2026-11-27): O2SN 2026 (all 17,595 table rows checked) and
@@ -82,19 +84,17 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
    outcomes) is in too; transcription `transkripsi-020/2.1-*.txt` … `2.6-*.txt`. New printing errors go to `ERRATA` in
    `capaian-pembelajaran-agama.py`.
    **R-16 done** (`kerangka-tka` 2026-03-06): framework SD/MI and SMP/MTs from 047, administration from 56/2026;
-   rebuild `python3 -I tools/converters/kerangka-tka.py sources/kerangka-tka data`. Add the SMA/SMK framework when
-   BSKAP publishes one (F-033). Sample questions and the 2026 category limits (secondary) are in; replace the limits
-   when an official document states them. **R-17 done** (`sekolah` 2026-11-27, F-036): coordinates of every unit from `/satpen/detail/<npsn>`. To refresh:
-   `python3 -I tools/converters/sekolah.py coords data/sekolah <raw outside the repo> sources/sekolah/koordinat
-   --threads=160` (≈ 7 h for 540,000 pages; resumable; delete the TSVs first for a new crawl), then `coords-merge
-   data/sekolah sources/sekolah/koordinat sources/sekolah/batas-wilayah <date>` and `tools/data-check --write`.
-   A list refresh (`build`) drops the coordinate fields: run `coords-merge` after it.
-5. **R-09** waits for PDDikti (user, 2026-11-28: BIMA's e-catalog is partial, see data-requests). **R-07**: the
+   rebuild `python3 -I tools/converters/kerangka-tka.py sources/kerangka-tka data`. Sample questions and the 2026
+   category limits (secondary source) are in; use the official limits for SD/MI and SMP/MTs when published.
+   **R-17 done** (`sekolah` 2026-11-27, F-036): coordinates of every unit in the historical release. Refresh
+   coordinates only for the target schools after the scoped R-01 list refresh. A list build drops the coordinate
+   fields; run `coords-merge` after it.
+5. **R-09** is retired under F-054. **R-07**: the
    Panduan Aplikasi Dapodik versi 2027 and five exports from the application (2026-11-28) have no code tables; the
    exports' structure is `ekspor-dapodik` (F-038, files not kept). `referensi-dapodik` 2026-10-13 holds the option
    labels (F-039, no codes). Still needed: the codes, from the Dapodik local web service (`*_id` with `*_id_str`) run
    by the user's tool. Never commit a school's export.
-   When the user uploads R-12 or R-02/R-07/R-09 zips: verify SHA-256, keep raw files in `sources/<set>/`,
+   When the user uploads R-12 or R-02/R-07 zips: verify SHA-256, keep raw files in `sources/<set>/`,
    build the set.
 6. `wilayah` / `kodepos`: **current** (R-14 done 2026-11-26). Kepmendagri 300.2.2-2430/2025 changes only island
    data (four islands move to Aceh Singkil); `data/wilayah` 2026-02-13 matches its region totals exactly, and

@@ -12,6 +12,7 @@ Rules for every agent:
 - The repository is private and proprietary (`LICENSE`); never publish its contents.
 - Docs, briefs and commits in English; anything users see in Indonesian; URL slugs in Indonesian.
 - Use a detailed English prompt when starting or delegating a Fondasi Cloud session or sub-agent assignment.
+- Target only SD, MI, SMP and MTs in education work. Include ideas from other levels when their proposed adaptation to a target level is documented (F-054).
 - In other repositories Fondasi is a reference, not binding (F-052): only the commit rule above is mandatory there;
   ask the user before turning anything from Fondasi into new content in that repository.
 
