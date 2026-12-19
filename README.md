@@ -5,7 +5,8 @@ services), whatever its stack. Private; proprietary (`LICENSE`).
 
 Browse the [domain knowledge index](catalog/index.md) to trace school capabilities to official sources and data
 sets, find a document edition, or follow an application decision. Use the [catalogue guide](catalog/README.md) to
-add or update an entry.
+add or update an entry. The [roadmap](docs/domain-knowledge-roadmap.md) records the cross-domain scope, research
+and adoption workflow, and proposed web phase.
 
 | Folder | What |
 | --- | --- |
