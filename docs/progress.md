@@ -5,6 +5,12 @@ No secrets, emails or personal data.
 
 ## Current phase
 
+**Domain knowledge catalogue (F-053).** The first round connects existing curriculum, assessment and TKA documents
+to the school feature catalogue. Work in parallel by source topic or capability under the
+[catalogue contribution workflow](agent-workflow.md#catalogue-rounds-in-fondasi). Use the
+[catalogue guide](../catalog/README.md) to collect the next batch, starting with official Ruang GTK references for
+Pembelajaran Mendalam.
+
 **Foundation, data round.** Rules and standards are in place (F-001…F-025, merged through PR #4): server flow and
 app contract, settings/storage/Turnstile, conventions (Indonesian for everything users see), web baseline, UI and
 feedback, Codex visual assets, agent workflow, assets, AI assistant, printing/QR/visitors, guides, decoration without
@@ -29,6 +35,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 | Branch | Session label | Task | Status |
 | --- | --- | --- | --- |
+| `feat/fondasi-domain-catalog` | session domain catalogue | F-053 catalogue, initial evidence, parallel skills and CI | Implementation ready for review |
 | `nty/eloquent-davinci-myz72i` | session data-round 6 | R-18 `batas-wilayah`: PR #26 merged (Kudus); PR #28 `presisi` + cross-regency topology | PR #28 merged |
 | `nty/sekolah-koordinat` | session data-round 6 | R-17 latitude/longitude for every unit of `sekolah` (F-036) | PR #27 merged |
 | `nty/magical-ramanujan-54d9nu` | session data-round 7 (account A) | R-18 `batas-wilayah` for all of Jawa Tengah (Next steps 7); only `tools/converters/batas-wilayah.py`, `data/batas-wilayah/`, `sources/batas-wilayah/` | PR #30 merged; scope stays at Jawa Tengah |
@@ -177,6 +184,7 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 
 ## Session log (newest first, keep the last 10)
 
+- 2026-12-19 · session domain catalogue · `feat/fondasi-domain-catalog` — F-053 pilot, generated index, CI, and parallel contribution guidance ready for review.
 - 2026-11-30 · session bk-r23b · `nty/intelligent-euler-dpek9m` — F-052 after a short interview: Fondasi is a reference, not binding (only the commit rule is fixed); interview every time content is taken; update checks on request; CLAUDE.md, AGENTS.md, README, app pointer, adopting, templates, skills and "binding" pages rewritten.
 - 2026-11-30 · session bk-r23b · `nty/intelligent-euler-dpek9m` — R-23b intake: first zip without PDFs, re-upload; files checked against the browser's SOURCE.txt; three sub-agents (KMA 736/943 official = scans; KMA 83/2023, SE 19/2026, SRA; 111/2014 BN vs mirror); quotes spot-checked; interview → F-051 (§7 M-02/M-03/M-05, S-12).
 - 2026-11-30 · session bk-r23 · `nty/zen-fermat-ekkwtx` — Session ended at the user's request; R-23b intake handoff (zip check, three-way sub-agent split) in Next steps 9.
@@ -186,4 +194,3 @@ retry once later; if it still fails, ask the user to merge in the GitHub UI.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-049: `angket-kebutuhan-bk` written by Arumi (interview: need statements on a 4-point scale, safety block separate and only in named mode, versions SD awal/SD atas/SMP); 76 items plus 9 safety items, converter checks writing rules and SKKPD names; status uji-coba.
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-048 review with the user: structure, safe-school workflow (replacing TPPK) and roles per level become rules; research implications filtered (high/medium confidence) into `docs/counselling.md` (105 evidence ids checked); ADM-21 split into ADM-21, ADM-40, ADM-41; madrasah as practice with a note; instruments: open government ones plus Arumi's own questionnaire (planned `angket-kebutuhan-bk`).
 - 2026-11-30 · session bk-research · `nty/intelligent-newton-xmgfuk` — F-047: interview (all as data, four kinds of online services, copy instrument items only when published openly, depth over breadth); official BK documents read in full (111/2014, 11/2025, Kepdirjen 17/2025, 7 Jurus BK Hebat modules; Permendikdasmen 6/2026 ends TPPK); five sub-agents (regulations, studies, apps, webinars and practices, instruments; two usage-limit stops, resumed); `data/bimbingan-konseling` draft with quotes checked and 27 candidate features; brief R-23.
-- 2026-11-29 · session typing-module · `pw/amazing-maxwell-r8cl0x` — F-046: interview on adapting typing.com for school apps (PC labs, SD + SMP first, assignments/targets/grades, charts not chat), then levels by skill instead of by class after the user's point about regions; `docs/typing-practice.md`, catalog ADM-39 and register Pr P-02. Next: content set `latihan-mengetik` when an app starts the module.

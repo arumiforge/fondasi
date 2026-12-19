@@ -8,6 +8,7 @@ Shared foundation for every **Arumi Studios** application (education, athletics,
 | Server: preparing a VPS, checking it, the contract every app on it follows | `server/` | `docs/server-playbook.md`, `docs/app-contract.md` |
 | Standards: settings (env vs panel), file storage (local, S3/R2), Turnstile, secrets | — | `docs/settings.md`, `docs/storage.md` |
 | Public reference data: regions, schools, calendars, Dapodik references, athletics… | `data/` | `docs/data.md`, `data/README.md` |
+| Domain knowledge catalogue: source documents, school capabilities and application decisions | `catalog/` | `catalog/README.md`, `catalog/index.md` |
 | Conventions for every repo: language, Indonesian URLs, commits without AI attribution | `templates/repo/` | `docs/conventions.md` |
 | Web app baseline: security, uploads, personal data, audit log, Indonesian identity fields, performance, monitoring, staging, tests, public pages | — | `docs/web-baseline.md` |
 | UI/UX rules against generic AI-made design; feedback (toast, undo, form errors, dialogs, banners) | — | `docs/ui.md`, `docs/feedback.md` |

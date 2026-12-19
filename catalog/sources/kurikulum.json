@@ -1,0 +1,36 @@
+[
+  {
+    "id": "bskap-046-h-kr-2025",
+    "title": "Keputusan Kepala BSKAP tentang Capaian Pembelajaran pada Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Badan Standar, Kurikulum, dan Asesmen Pendidikan, Kemendikdasmen",
+    "kind": "regulation",
+    "edition": "Nomor 046/H/KR/2025",
+    "issued": "2025-07-16",
+    "url": "https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf",
+    "source_notes": "sources/capaian-pembelajaran/SOURCE.txt",
+    "rights": "Public government decision. The copy is published by BPMP Kepulauan Bangka Belitung and documented in sources/capaian-pembelajaran/SOURCE.txt.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/capaian-pembelajaran/Kepka_BSKAP_No_046_H_KR_2025_Capaian_Pembelajaran.pdf",
+      "sha256": "45809d2c88a612f90ee5adbd60d71a8952527d6924c626d126ea6926ae3d3394"
+    },
+    "supersedes": []
+  },
+  {
+    "id": "bkpdm-020-2026",
+    "title": "Keputusan Kepala BKPDM tentang Perubahan atas Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran pada Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Badan Kebijakan Pendidikan Dasar dan Menengah, Kemendikdasmen",
+    "kind": "regulation",
+    "edition": "Nomor 020 Tahun 2026",
+    "issued": "2026-06-11",
+    "url": null,
+    "source_notes": "sources/capaian-pembelajaran/SOURCE.txt",
+    "rights": "Public government decision. The scanned copy is documented in sources/capaian-pembelajaran/SOURCE.txt. This decision amends the religious-education outcomes of 046/H/KR/2025.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/capaian-pembelajaran/Kepka_BKPDM_No_020_Tahun_2026_Perubahan_Kepka_BSKAP_046_H_KR_2025.pdf",
+      "sha256": "598278746b0f62333fdcab520d5dd4c1a9650c94bd3906acff4254100976552b"
+    },
+    "supersedes": []
+  }
+]

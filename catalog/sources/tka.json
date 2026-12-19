@@ -1,0 +1,36 @@
+[
+  {
+    "id": "bskap-047-h-an-2025",
+    "title": "Peraturan Kepala BSKAP tentang Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat",
+    "publisher": "Badan Standar, Kurikulum, dan Asesmen Pendidikan, Kemendikdasmen",
+    "kind": "regulation",
+    "edition": "Nomor 047/H/AN/2025",
+    "issued": "2025-07-24",
+    "url": null,
+    "source_notes": "sources/kerangka-tka/SOURCE.txt",
+    "rights": "Public government regulation. The Pusmendik copy is documented in sources/kerangka-tka/SOURCE.txt. Third-party texts and images in examples retain their owners' rights. See THIRD_PARTY_NOTICES.md.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/kerangka-tka/Perka_BSKAP_No_047_H_AN_2025_Kerangka_Asesmen_TKA_SD_MI_dan_SMP_MTs.pdf",
+      "sha256": "25f2dd0e292108893298a9684004dcaf3c003fe8ee6b2e1ecff243ceccd8d04b"
+    },
+    "supersedes": []
+  },
+  {
+    "id": "kepmendikdasmen-56-2026",
+    "title": "Keputusan Menteri Pendidikan Dasar dan Menengah tentang Pedoman Penyelenggaraan Tes Kemampuan Akademik dan Asesmen Nasional",
+    "publisher": "Kementerian Pendidikan Dasar dan Menengah",
+    "kind": "regulation",
+    "edition": "Nomor 56 Tahun 2026",
+    "issued": "2026-03-06",
+    "url": null,
+    "source_notes": "sources/kerangka-tka/SOURCE.txt",
+    "rights": "Public government decision. The Pusmendik copy is documented in sources/kerangka-tka/SOURCE.txt.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/kerangka-tka/Kepmendikdasmen_No_56_Tahun_2026_Pedoman_Penyelenggaraan_TKA_dan_AN.pdf",
+      "sha256": "1d1f8d037ac849e29a320d7f247981f816387f7d92e1c4b67140ee75b9b0585a"
+    },
+    "supersedes": []
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "panduan-pembelajaran-asesmen-2024",
+    "title": "Panduan Pembelajaran dan Asesmen",
+    "publisher": "Badan Standar, Kurikulum, dan Asesmen Pendidikan, Kemendikbudristek",
+    "kind": "guidance",
+    "edition": "2024",
+    "issued": null,
+    "url": "https://uploads.belajar.id/document/files/Panduan_Pembelajaran_dan_Asesmen_01j1z0waaj2pwy101n8qn148fv.pdf",
+    "source_notes": "sources/asesmen-rapor/SOURCE.txt",
+    "rights": "Public government guide recorded in sources/asesmen-rapor/SOURCE.txt. Historical link.",
+    "status": "superseded",
+    "artifact": null,
+    "supersedes": []
+  },
+  {
+    "id": "panduan-pembelajaran-asesmen-2025",
+    "title": "Panduan Pembelajaran dan Asesmen Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Badan Standar, Kurikulum, dan Asesmen Pendidikan, Kemendikdasmen",
+    "kind": "guidance",
+    "edition": "Edisi Revisi Ke-3, Juli 2025",
+    "issued": null,
+    "url": "https://guru.kemendikdasmen.go.id/dokumen/P3J9R5eDYQ",
+    "source_notes": "sources/asesmen-rapor/SOURCE.txt",
+    "rights": "Public government guide published via Ruang GTK. See THIRD_PARTY_NOTICES.md.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/asesmen-rapor/Panduan_Pembelajaran_dan_Asesmen_Edisi_Revisi_2025.pdf",
+      "sha256": "922cfc46ad344a02dbaf836aa5295c4ecc83e9c6fd408710363d450810d2eb59"
+    },
+    "supersedes": [
+      "panduan-pembelajaran-asesmen-2024"
+    ]
+  },
+  {
+    "id": "permendikbudristek-21-2022",
+    "title": "Peraturan Menteri Pendidikan, Kebudayaan, Riset, dan Teknologi tentang Standar Penilaian Pendidikan pada Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+    "kind": "regulation",
+    "edition": "Nomor 21 Tahun 2022",
+    "issued": "2022-04-26",
+    "url": "https://guru.kemendikdasmen.go.id/dokumen/JovDnPe0jY",
+    "source_notes": "sources/asesmen-rapor/SOURCE.txt",
+    "rights": "Public government regulation. The Ruang GTK file is the official copy with the ministry legal-documentation footer.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/asesmen-rapor/Permendikbudristek_No_21_Tahun_2022_Standar_Penilaian_Pendidikan.pdf",
+      "sha256": "cd412d083cf5dbfe7dc0b05c41f536d378d7fcaa9fc2421b92f2124e7b732fc9"
+    },
+    "supersedes": []
+  },
+  {
+    "id": "permendikdasmen-10-2025",
+    "title": "Peraturan Menteri Pendidikan Dasar dan Menengah tentang Standar Kompetensi Lulusan pada Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Kementerian Pendidikan Dasar dan Menengah",
+    "kind": "regulation",
+    "edition": "Nomor 10 Tahun 2025",
+    "issued": "2025-06-10",
+    "url": "https://jdih.surabaya.go.id/peraturan/4688",
+    "source_notes": "sources/asesmen-rapor/SOURCE.txt",
+    "rights": "Public government regulation. JDIH Kota Surabaya publishes the signed copy identified in sources/asesmen-rapor/SOURCE.txt.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/asesmen-rapor/Permendikdasmen_No_10_Tahun_2025_Standar_Kompetensi_Lulusan.pdf",
+      "sha256": "08a07d2facbdb41a134a054b033e7eb6890e81d59c90299cc00c1f04b949c1ad"
+    },
+    "supersedes": []
+  },
+  {
+    "id": "panduan-kokurikuler-2025",
+    "title": "Panduan Kokurikuler Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah",
+    "publisher": "Badan Standar, Kurikulum, dan Asesmen Pendidikan, Kemendikdasmen",
+    "kind": "guidance",
+    "edition": "2025",
+    "issued": null,
+    "url": "https://repositori.kemendikdasmen.go.id/33287/",
+    "source_notes": "sources/asesmen-rapor/SOURCE.txt",
+    "rights": "Public government guide in the Kemendikdasmen repository. See THIRD_PARTY_NOTICES.md.",
+    "status": "current",
+    "artifact": {
+      "path": "sources/asesmen-rapor/1753779343_manage_file.pdf",
+      "sha256": "340d1fc4ffb35572acc4da8b452fb295161021a2147e948f54f76ebf77f7ee46"
+    },
+    "supersedes": []
+  }
+]
